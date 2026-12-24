@@ -1,0 +1,603 @@
+[battle.622890]
+It's the Brat Boss!{WAIT}{CLEAR}Brat Boss
+{SAY}You ready for this!?{/SAY}{WAIT}
+
+[battle.622925]
+Brat Boss
+{SAY}Ugh!{PAUSE:1E} I give up.{/SAY}{WAIT}
+
+[battle.622953]
+Ghost Bat
+{SAY}I am the Great King of Terror!{WAIT}Prepare yourself!{/SAY}{WAIT}
+
+[battle.622992]
+Ghost Bat
+{SAY}Tch,{PAUSE:1E} dammit~{/SAY}{WAIT}
+
+[battle.623025]
+Batty
+{SAY}Hm? This attack.{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E} I remember it! ...Ah! It's you! I'll never forget that face!{WAIT}To beat you, I had the mighty aliens remodel me with their power.{WAIT}And the name of the reborn me is... Batty!{WAIT}Well? Good name, huh?{/SAY}{WAIT}
+
+[battle.623183]
+{CLEAR}Batty
+{SAY}You're actually a pretty good guy. But you still have to die!!{/SAY}{WAIT}
+
+[battle.623230]
+{CLEAR}Batty
+{SAY}I knew it, you're a nasty guy. You have to die!!{/SAY}{WAIT}
+
+[battle.623281]
+Dr. Croiset
+{SAY}{NAME:19}.{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E}{PAUSE:50} Psycho.{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E} use your Psycho!{/SAY}{WAIT}
+
+[battle.623354]
+Dark Soldier
+{SAY}Be grateful!!{WAIT}The great Dark Soldier will send you to the next world personally!!{/SAY}{WAIT}
+
+[battle.623472]
+Michael
+{SAY}You must go no further.{/SAY}{WAIT}
+
+[battle.623507]
+Michael
+{SAY}You should listen when you're warned.{/SAY}{WAIT}
+
+[battle.623539]
+Batty
+{SAY}Heh heh heh. Do you get it?{WAIT}If it's too bright, just wear sunglasses!{WAIT}Cool, aren't I?{WAIT}I call it Batty Dandy!{WAIT}And I'm not asking what {NAME:19} thinks of the name anymore, nyah!{WAIT}{CLEAR}Prepare yourself!{/SAY}{WAIT}
+
+[battle.623667]
+{CLEAR}Prepare yourself!{PAUSE:3C}
+
+[battle.623680]
+{CLEAR}Prepare yourself!{PAUSE:3C}
+
+[battle.623693]
+{CLEAR}Prepare yourself!{PAUSE:3C}
+
+[battle.623707]
+{CLEAR}Batty
+{SAY}It's d-{PAUSE:1E}dark, I can't see.{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E}{/SAY}{WAIT}
+
+[battle.623754]
+Michael
+{SAY}You must go no further.{WAIT}Turn back. If you don't, you will die.{WAIT}Turn back!{/SAY}{WAIT}
+
+[battle.623832]
+{NAME:01}
+{SAY}You're the one who killed {NAME:03}!{/SAY}{WAIT}{CLEAR}Crewel
+{SAY}Whatever do you mean?{/SAY}{WAIT}{CLEAR}{NAME:01}
+{SAY}Don't play dumb! You're the one who attacked Pokin Hut!{/SAY}{WAIT}{CLEAR}Crewel
+{SAY}Ah, that puny little hut. What of it?{/SAY}{WAIT}{CLEAR}{NAME:01}
+{SAY}You killed {NAME:03}.{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E} {NAME:03}!{/SAY}{WAIT}{CLEAR}Crewel
+{SAY}Sorry, I don't remember. You see... I do so like killing humans.{/SAY}{WAIT}{CLEAR}{NAME:01}
+{SAY}Damn it! You killed {NAME:03}!{/SAY}{WAIT}
+
+[battle.624075]
+{NAME:01}
+{SAY}This is for {NAME:03}!{/SAY}{WAIT}
+
+[battle.624091]
+{NAME:01}
+{SAY}Damn it!{/SAY}{WAIT}
+
+[battle.624104]
+{NAME:01}
+{SAY}Dammit all!{/SAY}{WAIT}
+
+[battle.624124]
+{NAME:02}
+{SAY}{NAME:01}!{/SAY}{WAIT}{CLEAR}Crewel
+{SAY}Now then, you lot are next.{/SAY}{WAIT}
+
+[battle.624169]
+{CLEAR}
+《The Mirror of Prayer shattered!》{WAIT}
+
+[battle.624196]
+{CLEAR}Crewel
+{SAY}W-who's there!!{WAIT}
+
+[battle.624224]
+Batty
+{SAY}How about this!{WAIT}Now it's not too bright and it's not too dark!{WAIT}I'm a genius!{WAIT}Don't you think so?{/SAY}
+
+
+[battle.624289]
+{CLEAR}Batty
+{SAY}But of course!{WAIT}Umbrellas were cheap at a bargain sale.{WAIT}I call it Batty Umbrella!{WAIT}Now, come on!{/SAY}{WAIT}
+
+[battle.624362]
+{CLEAR}Batty
+{SAY}You really, really tick me off.{WAIT}Umbrellas were cheap at a bargain sale.{WAIT}I call it Batty Umbrella!{WAIT}Now, come on!{/SAY}{WAIT}
+
+[battle.624445]
+{PAUSE:58}Batty
+{SAY}T-{PAUSE:3C}too bright!
+{PAUSE:B8}{PAUSE:D0}.{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E}Forget you saw this, too!{/SAY}{PAUSE:B8}
+
+[battle.624507]
+Batty
+{SAY}I've been waiting.{WAIT}I'm no fool, you know.{WAIT}If light is my weakness, I just have to wait underground.{WAIT}I am absolutely not a comedy character.{WAIT}I'm a real, serious monster.{WAIT}Behold! This body, shining gold! I call it.{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E}{PAUSE:1E} Batty Gold!{WAIT}Here I come!{/SAY}{WAIT}
+
+[battle.624695]
+{CLEAR}Batty
+{SAY}Huh?
+{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E}Oh, I get it! I was... weak!{WAIT}When did you all get so strong!{WAIT}{NAME:19}, I miss Mt. Tsukubane!{WAIT}No fair!{WAIT}{PAUSE:14}.{PAUSE:14}.{PAUSE:14}.{PAUSE:1E}You'll pay for this!{/SAY}{PAUSE:3C}
+
+[battle.624832]
+{CLEAR}{NAME:01}
+{SAY}This time I'll avenge {NAME:03}.{PAUSE:1E}.{PAUSE:1E}. I'll avenge {NAME:03}!!!{WAIT}
+
+[battle.624873]
+{CLEAR}Crewel
+{SAY}...D-damn you.{WAIT}This is the end! Die!{/SAY}{WAIT}
+
+[battle.624927]
+Michael
+{SAY}Why don't you understand!{WAIT}This is the last time! Go back!{/SAY}{WAIT}
+
+[battle.624997]
+{NAME:03}
+{SAY}What's with this thing! We attack it with our weapons and nothing hits!{/SAY}{WAIT}
+
+[battle.625047]
+{CLEAR}{NAME:01}
+{SAY}W.{PAUSE:1E}..what is that!!!{/SAY}{WAIT}{CLEAR}{NAME:02}
+{SAY}.{PAUSE:1E}.{PAUSE:1E}.A UFO!?{/SAY}{WAIT}
+
+[battle.625099]
+{CLEAR}{NAME:03}
+{SAY}!!!!!!!{/SAY}{WAIT}
+
+[battle.625127]
+Batty
+{SAY}...I wasn't asleep, nope.{WAIT}I was waiting for you.{WAIT}I hadn't shown up in ages, so you missed me, didn't you?{/SAY}
+
+
+[battle.625187]
+{CLEAR}Batty
+{SAY}...Thank you.{/SAY}{WAIT}
+
+[battle.625210]
+{CLEAR}Batty
+{SAY}...Stupid. Stupid, stupid, stupid!{/SAY}{WAIT}
+
+[battle.625243]
+{CLEAR}Batty
+{SAY}...I was working part-time to save up money so Emperor Catastrophe would remodel me.{WAIT}Wanna know what the job was?{/SAY}
+
+
+[battle.625321]
+{CLEAR}Batty
+{SAY}I was a mannequin at a department store.{WAIT}I let you off back there, you know.{/SAY}{WAIT}
+
+[battle.625370]
+{CLEAR}Batty
+{SAY}..Why are you always like that?{WAIT}Just listen to me for once!{/SAY}{WAIT}
+
+[battle.625414]
+{CLEAR}Batty
+{SAY}Anyway, I've been reborn!{WAIT}I call it... "Batty Special Turbo"!{WAIT}Well... Cool, isn't it?{/SAY}
+
+
+[battle.625499]
+{CLEAR}Batty
+{SAY}Good, an honest answer.{/SAY}{WAIT}
+
+[battle.625522]
+{CLEAR}Batty
+{SAY}I'm never asking you again!{/SAY}{WAIT}
+
+[battle.625551]
+Batty
+{SAY}Behold the reborn Batty!{WAIT}3,{PAUSE:1E} 2,{PAUSE:1E} 1... "Batty Special Turbo", switch on!{PAUSE:1E}{/SAY}
+
+
+[battle.625648]
+Batty
+{SAY}You'll paaaay for this!!{/SAY}{WAIT}
+
+[battle.625704]
+{CLEAR}Michael
+{SAY}Wait.{WAIT}I want you to hear me out.{/SAY}{WAIT}{CLEAR}{NAME:01}
+{SAY}Shut up! New York got crushed because of you!{/SAY}{WAIT}{CLEAR}Michael
+{SAY}I am sorry about New York.{/SAY}{WAIT}
+
+[battle.625808]
+{CLEAR}Batty
+{SAY}Hey, I was here first.{WAIT}Move it! They can't see my face!{/SAY}{WAIT}{CLEAR}Michael
+{SAY}What happened to New York is not what I wanted.{/SAY}{WAIT}
+
+[battle.625903]
+{CLEAR}Batty
+{SAY}Hey, pops.{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E}{PAUSE:5A} You're hogging the best part.{PAUSE:3C} I said I was first.{PAUSE:3C} Move it!{/SAY}{PAUSE:5A}
+
+[battle.625989]
+{CLEAR}Michael
+{SAY}{NAME:19}, wait just a little longer.{WAIT}I will persuade Lady Larwa, I promise.{WAIT}Wait until then.{/SAY}{WAIT}{CLEAR}{NAME:01}
+{SAY}Quit talking crap!{/SAY}{WAIT}
+
+[battle.626076]
+{CLEAR}Batty
+{SAY}I said move, pops.{PAUSE:1E} Huff,{PAUSE:1E} puff. This machine is heavy.{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E}{PAUSE:B4}{/SAY}
+
+
+[battle.626147]
+{CLEAR}Michael
+{SAY}Even if you fight, {NAME:19}, this is no enemy you people can beat.{/SAY}{WAIT}
+
+[battle.626190]
+{CLEAR}Batty
+{SAY}Hey! You makin' fun of me!?{PAUSE:64} Why are you hiding widdle me!{/SAY}{PAUSE:90}
+
+
+[battle.626249]
+{CLEAR}Michael
+{SAY}I do not want you and your friends to die, {NAME:19}.{/SAY}{WAIT}
+
+[battle.626288]
+{CLEAR}Batty
+{SAY}I'm the star, y'know.{PAUSE:3C} Such a star, there may soon be a Batty Side Story and a Batty's Big Adventure!{/SAY}{PAUSE:B8}
+
+
+[battle.626387]
+{CLEAR}Michael
+{SAY}So, {NAME:19}, stop this pointless fight.{/SAY}{WAIT}{CLEAR}{NAME:01}
+{SAY}Don't screw with us! We won't know if it's pointless till we try!{/SAY}{WAIT}
+
+[battle.626467]
+{CLEAR}Batty
+{SAY}Move, I said.{PAUSE:1E} They can't see me, pops!{/SAY}{PAUSE:D6}
+
+
+[battle.626513]
+{CLEAR}{NAME:02}
+{SAY}Say, won't you fight alongside us, too?{/SAY}{WAIT}{CLEAR}{NAME:01}
+{SAY}{NAME:02}!{PAUSE:1E} What are you saying!{/SAY}{WAIT}
+
+[battle.626577]
+{CLEAR}Batty
+{SAY}Huff,{PAUSE:1E} puff.{PAUSE:3C} This machine really is heavy..{PAUSE:5A} I built it myself, so I can't complain.{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E}{/SAY}{PAUSE:E6}
+
+
+[battle.626674]
+{CLEAR}Michael
+{SAY}...I cannot fight alongside you.{WAIT}Half the blood in my veins is alien.{/SAY}{WAIT}{CLEAR}{NAME:04}
+{SAY}What...?{/SAY}{WAIT}{CLEAR}Michael
+{SAY}Stop this pointless fight. You cannot win.{/SAY}{WAIT}
+
+[battle.626796]
+{CLEAR}Batty
+{SAY}Hey!{PAUSE:1E} I'm having a hard time back here!{/SAY}{PAUSE:D6}
+
+
+[battle.626842]
+{CLEAR}{NAME:01}
+{SAY}Don't give us that crap!{/SAY}{WAIT}{CLEAR}Michael
+{SAY}So even this won't convince you...{/SAY}{WAIT}{CLEAR}{NAME:01}
+{SAY}Shut up!{/SAY}{WAIT}
+
+[battle.626908]
+{CLEAR}Batty
+{SAY}Huff,{PAUSE:1E} puff,{PAUSE:1E} huff.{PAUSE:5A} I-it's no use.{PAUSE:5A} I-I'm at my limit.{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E}{PAUSE:AA}
+
+
+[battle.626985]
+{CLEAR}Michael
+{SAY}Do as you please...{WAIT}
+
+[battle.627014]
+{CLEAR}Batty
+{SAY}F-finally, that nuisance is gone..{PAUSE:32}
+
+
+[battle.627048]
+{CLEAR}{NAME:01}
+{SAY}You bastard!!{WAIT}
+
+[battle.627070]
+Batty
+{SAY}...What'd widdle me ever do... H-how cruel.{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E}{/SAY}{WAIT}
+
+[battle.627132]
+Batty
+{SAY}{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E}What'd widdle me ever do.{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E}{WAIT}H-{PAUSE:1E}how cruel.{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E}{/SAY}{WAIT}
+
+[battle.627263]
+Batty
+{SAY}Surprised!?{WAIT}Lord Tutanka remodeled me! I call it...{WAIT}"Batty Mecha Type"!{WAIT}If I do say so myself, I'm insanely strong! So strong I ignore the battle balance!{/SAY}{WAIT}{CLEAR}Batty
+{SAY}{NAME:19}'s journey ends here!{WAIT}{CLEAR}Prepare yourself!{/SAY}{WAIT}
+
+[battle.627429]
+Batty
+{SAY}T-{PAUSE:1E}too heavy, can't move.{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E}{/SAY}{WAIT}
+
+[battle.627474]
+　
+《Got the "strange stone"!》{WAIT}{CLEAR}
+
+[battle.627507]
+Lucifer
+{SAY}{PAUSE:14}.{PAUSE:14}.{PAUSE:14}.My name is Lucifer.{WAIT}Who is it that would disturb the peace of Luna City...{/SAY}{WAIT}{CLEAR}{NAME:02}
+{SAY}Wait!{WAIT}You escaped from Earth and came here, didn't you!{/SAY}{WAIT}{CLEAR}Lucifer
+{SAY}...That is so.{WAIT}We are the Native Earth.{WAIT}I am our very memory, handed down from ages long past.{WAIT}I remember that day clearly...{/SAY}{WAIT}{CLEAR}{NAME:02}
+{SAY}Then why fight us?!{WAIT}Can't we just live on Earth together!{/SAY}{WAIT}{CLEAR}{NAME:01}
+{SAY}{NAME:02}!{/SAY}{WAIT}{CLEAR}{NAME:04}
+{SAY}W-what...{/SAY}{WAIT}{CLEAR}Lucifer
+{SAY}The beautiful blue planet is ours.{WAIT}It does not belong to lower creatures like you.{/SAY}{WAIT}{CLEAR}{NAME:01}
+{SAY}What was that!{/SAY}{WAIT}{CLEAR}{NAME:02}
+{SAY}Why do we have to fight!{/SAY}{WAIT}{CLEAR}Lucifer
+{SAY}To us, you are no enemy.{WAIT}You are mere trash clinging to the Earth.{WAIT}And trash that does nothing but foul it.{WAIT}Our purpose is to defeat God, who banished us.{/SAY}{WAIT}{CLEAR}{NAME:04}
+{SAY}God!?{/SAY}{WAIT}{CLEAR}Lucifer
+{SAY}We have no time to waste on trash.{WAIT}Now, give us back the beautiful blue planet.{/SAY}{WAIT}{CLEAR}{NAME:02}
+{SAY}Wait!{/SAY}{WAIT}
+
+[battle.628098]
+{CLEAR}Lucifer
+{SAY}...It cannot be.{PAUSE:14}.{PAUSE:14}.{PAUSE:14}{WAIT}{CLEAR}
+
+[battle.628139]
+{CLEAR}Michael
+{SAY}Die! Die, {NAME:19}!!{WAIT}
+
+[battle.628167]
+{CLEAR}{NAME:02}
+{SAY}Wait! Weren't you trying to bring humans and aliens together!{/SAY}{WAIT}{CLEAR}Michael
+{SAY}I have no such wish anymore! Listen, {NAME:19}!{WAIT}The one you killed in Atlantis was my mother!{WAIT}The Native Earth took her, and the very first child she bore was me!{/SAY}{WAIT}{CLEAR}{NAME:02}
+{SAY}...No!{/SAY}{WAIT}{CLEAR}Michael
+{SAY}Mother was remade to give birth to Alien Soldiers.{WAIT}But to me, she was the only mother I had!{/SAY}{WAIT}{CLEAR}Michael
+{SAY}{NAME:19}! I will never forgive you...!{/SAY}{WAIT}{CLEAR}{NAME:02}
+{SAY}What are you saying!{WAIT}She was {NAME:19}'s mother!{/SAY}{WAIT}{CLEAR}Michael
+{SAY}What...!?{/SAY}{WAIT}{CLEAR}{NAME:01}
+{SAY}What did you say!?{/SAY}{WAIT}{CLEAR}{NAME:04}
+{SAY}W-{PAUSE:14}what!?{/SAY}{WAIT}{CLEAR}{NAME:02}
+{SAY}She was {NAME:19}'s mother!{/SAY}{WAIT}{CLEAR}Michael
+{SAY}Lies!{/SAY}{WAIT}{CLEAR}{NAME:02}
+{SAY}It's not a lie!{WAIT}She really was {NAME:19}'s mother!{/SAY}{WAIT}{CLEAR}Michael
+{SAY}...Then why, why did you kill her!{WAIT}Why did you kill your own mother!{/SAY}{WAIT}{CLEAR}{NAME:02}
+{SAY}.{PAUSE:1E}.{PAUSE:1E}.Because it's what his mother wished for.{/SAY}{WAIT}{CLEAR}Michael
+{SAY}.{PAUSE:1E}.{PAUSE:1E}.Lies!{WAIT}Lies!{PAUSE:14} Lies!{/SAY}{WAIT}{CLEAR}{NAME:02}
+{SAY}...It's not a lie.{/SAY}{WAIT}{CLEAR}Michael
+{SAY}Lies!{/SAY}{WAIT}
+
+[battle.628779]
+{NAME:02}
+{SAY}{NAME:19}! We're getting nowhere like this!{WAIT}Look, that thing keeps giving birth to Crystal Boys, one after another!{/SAY}{WAIT}
+
+[battle.628846]
+{NAME:02}
+{SAY}{NAME:19}, something's... wrong!{WAIT}What does this mean...{/SAY}{WAIT}
+
+[battle.628945]
+{NAME:04}
+{SAY}...Ohh.{PAUSE:1E}.{PAUSE:1E}. ...Are you God.{PAUSE:1E}.{PAUSE:1E}. Are you truly God...{/SAY}{WAIT}{CLEAR}{SAY}{NAME:04}, you need not suffer any longer. Your journey is over.{/SAY}{WAIT}{CLEAR}{NAME:04}
+{SAY}...Ohh, God.{PAUSE:1E}.{PAUSE:1E}.{/SAY}{WAIT}{CLEAR}{SAY}{NAME:01}, congratulations, truly.{WAIT}You have done truly well.{WAIT}Now there is nothing more you need do.{WAIT}Open your heart and become one with me.{/SAY}{WAIT}{CLEAR}{NAME:01}
+{SAY}Huh?{/SAY}{WAIT}{CLEAR}{SAY}Open your heart. And please, accept me.{/SAY}{WAIT}{CLEAR}{NAME:02}
+{SAY}What happens if we accept you?{/SAY}{WAIT}{CLEAR}{SAY}Perfect life will be born. Now, open your heart.{/SAY}{WAIT}{CLEAR}{SAY}What is the matter? Now, be at ease, open your heart and accept me.{/SAY}{WAIT}{CLEAR}{NAME:04}
+{SAY}God. I accept you.{WAIT}.{PAUSE:1E}.{PAUSE:1E}.Ohh, Fahrah! At last, I'll know the truth.{/SAY}{WAIT}
+
+[battle.629389]
+{CLEAR}{SAY}.{PAUSE:1E}.{PAUSE:1E}.{NAME:04}.{WAIT}Erase the image of the woman named Fahrah that is in your brain.{WAIT}That image is too strong, and you cannot become one with me.{/SAY}{WAIT}{CLEAR}{NAME:04}
+{SAY}Erase her image?{/SAY}{WAIT}{CLEAR}{SAY}Forget her.{WAIT}To be reborn, you must cast everything away.{/SAY}{WAIT}{CLEAR}{NAME:04}
+{SAY}.{PAUSE:1E}.{PAUSE:1E}.God.{WAIT}I cannot forget Fahrah.{/SAY}{WAIT}{CLEAR}{SAY}Forget her.{/SAY}{WAIT}{CLEAR}{NAME:04}
+{SAY}I cannot.{/SAY}{WAIT}{CLEAR}{SAY}Forget her.{/SAY}{WAIT}{CLEAR}{NAME:04}
+{SAY}I cannot.{/SAY}{WAIT}{CLEAR}{SAY}Forget her!{/SAY}{WAIT}{CLEAR}{NAME:04}
+{SAY}.{PAUSE:1E}.{PAUSE:1E}.Ohh, God.{WAIT}.{PAUSE:1E}.{PAUSE:1E}.I understand.{WAIT}I will forget Fahrah.{/SAY}{WAIT}{CLEAR}{SAY}Now, rejoice that you can be reborn.{/SAY}{WAIT}
+
+[battle.629760]
+　
+《The anger of {NAME:19} and co. is gone》{WAIT}
+
+[battle.629782]
+{SAY}I've been waiting for you...{/SAY}{WAIT}{CLEAR}{NAME:01}
+{SAY}Who are you!{/SAY}{WAIT}{CLEAR}{SAY}I'm you.{WAIT}I am the minus you.{WAIT}Your "anger" is what I am.{/SAY}{WAIT}{CLEAR}{NAME:04}
+{SAY}What!?{/SAY}{WAIT}{CLEAR}{SAY}I am what your own minds gave birth to. I am you yourselves.{WAIT}The anger inside you{WAIT}gave birth to me.{/SAY}{WAIT}
+
+[battle.629960]
+{CLEAR}{SAY}Rage, rage!{WAIT}
+
+[battle.629975]
+{CLEAR}{SAY}Hahaha... rage, rage!{WAIT}The more you rage, the bigger I grow.{WAIT}The more you hurt me, the bigger I grow!{WAIT}And then I'll become a new god!{/SAY}{WAIT}
+
+[battle.630078]
+{CLEAR}{SAY}You people could never heal anyone else!{/SAY}{WAIT}
+
+[battle.630115]
+{CLEAR}{SAY}Rage, rage!{WAIT}
+
+[battle.630130]
+{CLEAR}{SAY}Hahaha... rage, rage!{WAIT}The more you rage, the bigger I grow.{WAIT}The more you hurt me, the bigger I grow!{WAIT}And then I'll become a new god!{/SAY}{WAIT}
+
+[battle.630233]
+{CLEAR}{SAY}You people could never heal anyone else!{/SAY}{WAIT}
+
+[battle.630270]
+{CLEAR}{SAY}Rage, rage!{WAIT}
+
+[battle.630285]
+{CLEAR}{SAY}Hahaha... rage, rage!{WAIT}The more you rage, the bigger I grow.{WAIT}The more you hurt me, the bigger I grow!{WAIT}And then I'll become a new god!{/SAY}{WAIT}
+
+[battle.630388]
+{CLEAR}{SAY}You people could never heal anyone else!{/SAY}{WAIT}
+
+[battle.630437]
+　
+《The sorrow of {NAME:19} and co. is gone》{WAIT}
+
+[battle.630460]
+{SAY}I am the "sorrow" of {NAME:19} and co.{WAIT}Grieve! Grieve!{WAIT}And make me a god!{/SAY}{WAIT}
+
+[battle.630511]
+{SAY}That's it, that's it!{WAIT}Take all your weapons and run wild!{/SAY}{WAIT}
+
+[battle.630552]
+{SAY}The more you hurt me, the bigger I grow!{/SAY}{WAIT}
+
+[battle.630588]
+{SAY}That's it, that's it!{WAIT}Take all your weapons and run wild!{/SAY}{WAIT}
+
+[battle.630629]
+{SAY}The more you hurt me, the bigger I grow!{/SAY}{WAIT}
+
+[battle.630665]
+{SAY}That's it, that's it!{WAIT}Take all your weapons and run wild!{/SAY}{WAIT}
+
+[battle.630706]
+{SAY}The more you hurt me, the bigger I grow!{/SAY}{WAIT}
+
+[battle.630742]
+{SAY}That's it, that's it!{WAIT}Take all your weapons and run wild!{/SAY}{WAIT}
+
+[battle.630783]
+{SAY}The more you hurt me, the bigger I grow!{/SAY}{WAIT}
+
+[battle.630819]
+{SAY}That's it, that's it!{WAIT}Take all your weapons and run wild!{/SAY}{WAIT}
+
+[battle.630860]
+{SAY}The more you hurt me, the bigger I grow!{/SAY}{WAIT}
+
+[battle.630895]
+Grieve!{WAIT}
+
+[battle.630906]
+　
+《The anxiety of {NAME:19} and co. is gone》{WAIT}
+
+[battle.630929]
+{SAY}I am the "anxiety" of {NAME:19} and co.{WAIT}The very "anxiety" that lives in the hearts of {NAME:19} and co.!{/SAY}{WAIT}
+
+[battle.630982]
+{SAY}That's it, that's it!{WAIT}Take all your weapons and run wild!{WAIT}And keep feeding your anxiety!{/SAY}{WAIT}
+
+[battle.631042]
+{SAY}Guard your bodies with all your armor!{WAIT}The more you guard, the stronger anxiety grows!{WAIT}And make me a god!{/SAY}{WAIT}
+
+[battle.631109]
+{SAY}You people are cowards who can't even let go of your weapons!{/SAY}{WAIT}
+
+[battle.631156]
+{SAY}You people are cowards who can't do a thing without armor to guard your bodies!{/SAY}{WAIT}
+
+[battle.631209]
+{SAY}That's it, that's it!{WAIT}Take all your weapons and run wild!{WAIT}And keep feeding your anxiety!{/SAY}{WAIT}
+
+[battle.631269]
+{SAY}Guard your bodies with all your armor!{WAIT}The more you guard, the stronger anxiety grows!{WAIT}And make me a god!{/SAY}{WAIT}
+
+[battle.631336]
+You people are cowards who can't even let go of your weapons!{WAIT}
+
+[battle.631381]
+You people are cowards who can't do a thing without armor to guard your bodies!{WAIT}
+
+[battle.631434]
+Batty
+{SAY}Heh heh heh. I've been showing up more often lately, and boy, am I happy.{WAIT}Anyway, widdle me has a present for you guys!{WAIT}
+
+[battle.631526]
+Batty
+{SAY}It's called the "Bat Sword", the ultimate weapon, made by widdle me with all my heart!{WAIT}It's not to thank you for earlier or anything!{WAIT}I just don't wanna see {NAME:19} get beaten!{WAIT}The one who beats {NAME:19} is widdle me!{/SAY}{WAIT}{CLEAR}
+《Got the Bat Sword!》{WAIT}{CLEAR}Poseidon
+{SAY}Out of my way!{WAIT}
+
+[battle.631700]
+Whoaaa~!
+Don't you forget about me, everybody~!{WAIT}
+
+[battle.631748]
+Michael
+{SAY}Lord Ra Mu, please stop this fight!{/SAY}{WAIT}{CLEAR}Ra Mu
+{SAY}Oh.{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E} So there is one who gives orders to me, a god...{WAIT}Michael, I will pretend I did not hear that.{WAIT}Now, stand aside!{/SAY}{WAIT}{CLEAR}Michael
+{SAY}Lord Ra Mu.{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E}{/SAY}{WAIT}{CLEAR}Ra Mu
+{SAY}Stand aside!{/SAY}{WAIT}{CLEAR}Michael
+{SAY}Lord Ra Mu, please stop this fight!{/SAY}{WAIT}{CLEAR}Ra Mu
+{SAY}You give orders to a god!{WAIT}You fool!{/SAY}{WAIT}{CLEAR}Michael
+{SAY}Lord Ra Mu, you must not fight the humans!{/SAY}{WAIT}{CLEAR}Ra Mu
+{SAY}Silence!{/SAY}{WAIT}{CLEAR}Michael
+{SAY}Lord Ra Mu, I offer you my life.{WAIT}Please, I beg you, stop this fight!{/SAY}{WAIT}{CLEAR}Ra Mu
+{SAY}Those who give orders to a god, die!{/SAY}{WAIT}{CLEAR}Michael
+{SAY}Lord Ra Mu, I offer you my life.{/SAY}{WAIT}
+
+[battle.632125]
+{CLEAR}Michael
+{SAY}.{PAUSE:1E}.{PAUSE:1E}.{/SAY}{WAIT}{CLEAR}{NAME:19}
+{SAY}!{/SAY}{WAIT}
+
+[battle.632165]
+{CLEAR}　
+《Ra Mu's barrier shattered》{WAIT}
+
+[battle.632197]
+{NAME:01}
+{SAY}Whoa!{WAIT}If it isn't {NAME:19}.{WAIT}Man, it's been a while.{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E}{WAIT}But this is no time for that!{/SAY}{HOLD}
+
+[battle.632271]
+Batty
+{SAY}Lord T-Rex, they're all yours!{WAIT}Please beat {NAME:19} and co. to a bloody pulp!{/SAY}{WAIT}
+
+[battle.632330]
+Batty
+{SAY}...Lord T-Rex... but I'm on your side.{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E}{/SAY}{WAIT}
+
+[battle.632390]
+Fatimaria
+{SAY}...Th-thank you...{/SAY}{WAIT}
+
+[battle.632419]
+Batty
+{SAY}Surprised? I remodeled myself.{WAIT}You can do anything if you put your mind to it!{WAIT}I call it Batty Special Great WX.{WAIT}Huh?{PAUSE:1E} How did I know you'd be here?{WAIT}Heh heh. Intuition, pure intuition.{WAIT}{NAME:19} hadn't been to this island yet, see.{WAIT}I've been waiting right here.{WAIT}Now prepare yourself! I won't lose anymore!{/SAY}{HOLD}
+
+[battle.632611]
+A Bless soldier appeared!
+
+
+[battle.632630]
+《Knocked out the Bless soldier!》{WAIT}
+
+[battle.632655]
+Bless soldiers appeared!
+
+
+[battle.632676]
+《Knocked out the Bless soldiers!》{WAIT}
+
+[battle.632703]
+Bless soldier A
+{SAY}Fire!!!{WAIT}
+
+[battle.632725]
+{CLEAR}{NAME:02}
+{SAY}Wait!!{/SAY}{WAIT}{CLEAR}{NAME:01}
+{SAY}We don't want to fight!{/SAY}{WAIT}{CLEAR}{NAME:04}
+{SAY}Stop this!{/SAY}{WAIT}
+
+[battle.632777]
+{CLEAR}Linda
+{SAY}Stop it!!{/SAY}{WAIT}{CLEAR}{NAME:01}
+{SAY}...!?{/SAY}{WAIT}
+
+[battle.632835]
+{CLEAR}{SAY}...I wanted to see you...{/SAY}{WAIT}{CLEAR}{NAME:19}
+{SAY}{NAME:16}!{/SAY}{WAIT}{CLEAR}{SAY}I wanted to see you.{PAUSE:14}.{PAUSE:14}.{WAIT}How I longed to see you, {NAME:19}...{/SAY}{WAIT}{CLEAR}{NAME:19}
+{SAY}{NAME:16}!{PAUSE:5A} {NAME:16}!{/SAY}{WAIT}{CLEAR}{SAY}The aliens took me and made me look like this.{WAIT}They said I have a 《great power》...{WAIT}{NAME:19}, did {NAME:16}'s power pass down to you, too?{WAIT}.{PAUSE:14}.{PAUSE:14}.{NAME:19}!{/SAY}{WAIT}{CLEAR}{NAME:19}
+{SAY}{NAME:16}!{PAUSE:5A} {NAME:16}!{/SAY}{WAIT}{CLEAR}{SAY}{NAME:19}...{WAIT}What a fine man you've become.{WAIT}{NAME:19}!{WAIT}I'm so happy. I'm truly so happy.{/SAY}{WAIT}{CLEAR}{NAME:19}
+{SAY}{NAME:16}!{/SAY}{WAIT}{CLEAR}{SAY}{NAME:19}, it's too late for my body...{/SAY}{WAIT}{CLEAR}{NAME:19}
+{SAY}{NAME:16}!{/SAY}{WAIT}{CLEAR}{SAY}{NAME:19}, kill me.{WAIT}If you kill me, no more aliens will be born.{WAIT}Kill {NAME:16}.{PAUSE:14}.{PAUSE:14}.{PAUSE:14} Kill me.{/SAY}{WAIT}{CLEAR}{NAME:19}
+{SAY}.{PAUSE:14}.{PAUSE:14}.{/SAY}{WAIT}{CLEAR}{SAY}I was truly happy to see you.{PAUSE:14}.{PAUSE:14}.{WAIT}Now, kill {NAME:16}!{/SAY}{WAIT}
+
+[battle.633293]
+{CLEAR}{SAY}{NAME:16} loves {NAME:19} so very much...{WAIT}Goodbye.{PAUSE:14}.{PAUSE:14}.{WAIT}
+
+[battle.633340]
+{CLEAR}{NAME:02}
+{SAY}You're not God!{/SAY}{WAIT}{CLEAR}{SAY}You simply took it upon yourselves to call a being you made up "God".{WAIT}I created the aliens and the humans.{WAIT}But the aliens refused to give me a body.{/SAY}{WAIT}{CLEAR}{NAME:04}
+{SAY}What!?{/SAY}{WAIT}{CLEAR}{SAY}I am a being of pure mind.{WAIT}I am a perfect mind, but I have no flesh.{WAIT}Now, for the first time in this universe, perfect life will be born!{/SAY}{WAIT}{CLEAR}{NAME:01}
+{SAY}Don't screw with us!{/SAY}{WAIT}{CLEAR}{SAY}Your purpose is to grow, to evolve, and to give me a body.{WAIT}That is why I left the "God Stones".{/SAY}{WAIT}{CLEAR}{NAME:04}
+{SAY}What!?{/SAY}{WAIT}{CLEAR}{SAY}It was also I who used Cosmo Stones in the aliens' bodies.{WAIT}You have grown splendidly.{WAIT}Now, open your hearts.{/SAY}{WAIT}{CLEAR}{NAME:01}
+{SAY}Don't screw with us!{/SAY}{WAIT}{CLEAR}{SAY}.{PAUSE:1E}.{PAUSE:1E}.Foolish creatures.{WAIT}Then I shall have you lose consciousness.{WAIT}Before you know it, you will become a new life!!{/SAY}{WAIT}
+
+[battle.633847]
+{SAY}Impossible.{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E}{WAIT}.{PAUSE:1E}.{PAUSE:1E}.{PAUSE:1E}Y-you people are...{/SAY}{WAIT}
+
