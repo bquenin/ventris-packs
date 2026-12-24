@@ -1,0 +1,117 @@
+[dat-43.000]
+The colors of the panels
+
+[dat-43.001]
+Developing 1: hulls
+
+[dat-43.002]
+Developing 2: engine, fwd. bridge
+
+[dat-43.003]
+Developing 3: weapons
+
+[dat-43.004]
+Shortening development time
+
+[dat-43.005]
+Where Research Mode starts
+
+[dat-43.006]
+Cutting development costs
+
+[dat-43.007]
+How hulls and bridges unlock
+
+[dat-43.008]
+A shortcut to end research
+
+[dat-43.009]
+Limits on carrying weapons
+
+[dat-43.010]
+Parts that hulls can share
+
+[dat-43.011]
+About aircraft
+
+[dat-43.012]
+Why to develop widely
+
+[dat-43.013]
+Not enough funds and time
+
+[dat-43.014]
+The effects of special shells
+
+[dat-43.015]
+Large guns: Auto Reload System
+
+[dat-43.016]
+Same-level hulls also differ
+
+[dat-43.017]
+Some parts can't be unlocked
+
+[dat-43.019]
+\#y26#u90Develop a hull first. The#nbetter the part, the heavier#nit is, so without a better#nhull you can't even carry it.
+
+[dat-43.020]
+\#y26#u90Develop the boiler, turbine and#nforward bridge a hull needs, to#nraise the ship's basic#nperformance. With each new#nhull, always develop these too.
+
+[dat-43.021]
+\#y26#u90In developing weapons, keep a#ngood balance between anti-ship,#nanti-air and anti-submarine.
+
+[dat-43.022]
+\#y26#u90Select a chip under#ndevelopment in the tree, and#nyou can shorten its time. Each#nunit of time costs as much as#ndeveloping the part itself.
+
+[dat-43.023]
+\#y26#u90When you use the chain cursor,#nyou can shorten the time and#nfinish a part even if the one#nbefore it isn't finished. Handy#nwhen you must have a part.
+
+[dat-43.024]
+\#y26#u90There are two ways to cut#ncosts: 10% off for a part you#nhave already picked up in#nbattle, and up to 20% off for#nmerit medals. The two add up.
+
+[dat-43.025]
+\#y26#u90Hulls and bridges are unlocked#ntogether by ship type and#nnation. They increase after#ncertain stages, so it is best#nto keep some funds in hand.
+
+[dat-43.026]
+\#y26#u90You can end research at any time by#npressing the #B04 button.
+
+[dat-43.027]
+\#y26#u90Some types of ship can't carry#nsome weapons. You can check this#nin the details window, so look#nwell when you develop them.
+
+[dat-43.028]
+\#y26#u90All but destroyers and frigates#ncan share turbines. Develop#none, and many hulls can use it,#nso it is best to do so early.
+
+[dat-43.029]
+\#y26#u90Only carriers and aviation#nbattleships carry planes. Cruisers#nand battleships can carry#nseaplanes with a launcher, VTOLs#nand helicopters with a helipad.
+
+[dat-43.030]
+\#y26#u90You get results sooner if you#ndon't shorten the time much,#nbut develop many things at once#nand keep on doing missions.
+
+[dat-43.031]
+\#y26#u90Apart from the usual stages,#nyou can also gain funds and#ntime by doing exercises. Make#ngood use of them. You can#ngain them in multiplayer too.
+
+[dat-43.032]
+\#y26#u90Fuse shells hit a wider area in#nintercept mode. AP shells can#nhit below the surface. Warhead#narmor makes rockets and the#nlike harder to intercept.
+
+[dat-43.033]
+\#y26#u90The stronger your guns, the
+longer they take to load, and
+that spoils their power. Develop
+the auxiliary "Auto Reload
+System" along with your guns.
+
+[dat-43.034]
+\#y26#u90Even hulls of one type and level
+(say, Battleship I) differ by
+nation in weight limit and HP,
+and in deck area and steps, so
+some are easier to design.
+
+[dat-43.035]
+\#y26#u90One clear of the game won't unlock
+all. Some parts need special
+conditions, such as clearing
+certain stages, or secrets from
+secret bases you destroy.
+

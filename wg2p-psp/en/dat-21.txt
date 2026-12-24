@@ -1,0 +1,261 @@
+[dat-21.000]
+You can't set out in a submarine.
+
+[dat-21.001]
+Type
+
+[dat-21.002]
+Ship
+
+[dat-21.003]
+Time
+
+[dat-21.004]
+Battle Report
+
+[dat-21.005]
+Clear Time
+
+[dat-21.006]
+\#U90Inferno
+
+[dat-21.007]
+Clear if
+
+[dat-21.008]
+Enemy
+
+[dat-21.009]
+Time  Weather
+
+[dat-21.010]
+Time
+
+[dat-21.011]
+Sky
+
+[dat-21.012]
+1st
+
+[dat-21.013]
+2nd
+
+[dat-21.014]
+3rd
+
+[dat-21.015]
+Defend Hawaii
+
+[dat-21.016]
+Defend London
+
+[dat-21.017]
+Just Destroy Everything!
+
+[dat-21.018]
+Demon of Repairs
+
+[dat-21.019]
+Get the Power of the Flash!
+
+[dat-21.020]
+Unidentified Flying Objects
+
+[dat-21.021]
+End Inferno Mode and
+return to the main menu.
+
+[dat-21.022]
+Start the stage.
+
+[dat-21.023]
+\#Y4#= You have conquered Map 1!
+ As a reward the King grants you
+ the special flag "Rest Stop."
+
+[dat-21.024]
+\#Y4#= You have conquered Map 2!
+ As a reward the King grants you
+ the special "Champion's Flag."
+
+[dat-21.025]
+\#Y4#= You have conquered Map 3!
+ As a reward the King grants you
+\#U90 the special "Flag of Odd Power."#Z
+
+[dat-21.026]
+\#Y4#= You have conquered Map 4!
+ As a reward the King grants you
+ the special "Big Catch Flag."
+
+[dat-21.027]
+\#Y4#= You have conquered Map 5!
+ As a reward the King grants you
+ the "Optical Camo Flag."
+
+[dat-21.028]
+\#Y4#= You have conquered Map 6!
+ As a reward the King grants you
+ the special flag "AFK."
+
+[dat-21.029]
+\#Y4#= You have conquered every map!
+ As a reward you have received from
+ the King the special "Pirate Flag."
+
+[dat-21.030]
+ALTET
+
+[dat-21.031]
+BAB
+
+[dat-21.032]
+29Q, Escort Flotilla 4
+
+[dat-21.033]
+Amatsukaze
+
+[dat-21.034]
+Ayanami
+
+[dat-21.035]
+Yukikaze
+
+[dat-21.036]
+A140
+
+[dat-21.037]
+Mackensen
+
+[dat-21.038]
+Salamis
+
+[dat-21.039]
+St. Elmo
+
+[dat-21.040]
+Akashio
+
+[dat-21.041]
+Dipole Mode
+
+[dat-21.042]
+Benatawa
+
+[dat-21.043]
+Ramkana
+
+[dat-21.045]
+Ginkonshiki Maru
+
+[dat-21.046]
+Kyodai Jingi
+
+[dat-21.047]
+Beloved Catherine
+
+[dat-21.048]
+Network Inferno: 1st if
+
+[dat-21.049]
+Network Inferno: 2nd if
+
+[dat-21.050]
+Network Inferno: 3rd if
+
+[dat-21.051]
+Network Inferno: 1st if
+
+[dat-21.052]
+Network Inferno: 2nd if
+
+[dat-21.053]
+Network Inferno: 3rd if
+
+[dat-21.054]
+Network Inferno: 1st if
+
+[dat-21.055]
+Network Inferno: 2nd if
+
+[dat-21.056]
+Network Inferno: 3rd if
+
+[dat-21.057]
+Network Inferno: 1st if
+
+[dat-21.058]
+Network Inferno: 2nd if
+
+[dat-21.059]
+Network Inferno: 3rd if
+
+[dat-21.060]
+Network Inferno: 1st if
+
+[dat-21.061]
+Network Inferno: 2nd if
+
+[dat-21.062]
+Network Inferno: 3rd if
+
+[dat-21.063]
+Network Inferno: 1st if
+
+[dat-21.064]
+Network Inferno: 2nd if
+
+[dat-21.065]
+Network Inferno: 3rd if
+
+[dat-21.066]
+Survival
+
+[dat-21.067]
+\#Y4#=You conquered "The Parted Twin Blades"
+ and received the "New Warhead Armor
+ Research Paper."
+
+[dat-21.068]
+\#Y4#=You conquered "In the Ruts of Original
+ Sin" and received the "155mm AGS
+ Research Paper."
+
+[dat-21.069]
+\#Y4#=You conquered "Vaterland" and
+ received the "Squid Ring Laser
+ Research Paper."
+
+[dat-21.070]
+\#Y4#=End Survival and
+return to the main menu.
+
+[dat-21.071]
+Start the stage.
+
+[dat-21.072]
+Survival Mode
+
+[dat-21.073]
+Boss Rush
+
+[dat-21.074]
+End Boss Rush and
+return to the main menu.
+
+[dat-21.075]
+Start the stage.
+
+[dat-21.076]
+Boss Rush Mode
+
+[dat-21.077]
+Special Duty
+
+[dat-21.078]
+End Special Duty and
+return to the main menu.
+
+[dat-21.079]
+Start the stage.
+

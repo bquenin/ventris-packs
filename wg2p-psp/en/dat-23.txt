@@ -1,0 +1,231 @@
+[dat-23.000]
+Sound
+
+[dat-23.001]
+Aim Speed
+
+[dat-23.002]
+Aim Range
+
+[dat-23.003]
+Aim Sway
+
+[dat-23.004]
+Controls
+
+[dat-23.005]
+Display
+
+[dat-23.006]
+Save Settings
+
+[dat-23.007]
+Restore Defaults
+
+[dat-23.008]
+Settings Done
+
+[dat-23.009]
+To Details
+
+[dat-23.010]
+BGM Volume
+
+[dat-23.011]
+SE Volume
+
+[dat-23.012]
+Voice Volume
+
+[dat-23.013]
+In Frame
+
+[dat-23.014]
+Centered
+
+[dat-23.015]
+Slowest
+
+[dat-23.016]
+Slow
+
+[dat-23.017]
+Standard
+
+[dat-23.018]
+Fast
+
+[dat-23.019]
+On
+
+[dat-23.020]
+None
+
+[dat-23.021]
+Gauges
+
+[dat-23.022]
+Ship HP
+
+[dat-23.023]
+Ship Name
+
+[dat-23.024]
+Minimap
+
+[dat-23.025]
+Weapon Slots
+
+[dat-23.026]
+Director
+
+[dat-23.027]
+Sub Camera
+
+[dat-23.028]
+Show
+
+[dat-23.029]
+Hide
+
+[dat-23.030]
+Normal
+
+[dat-23.031]
+Simple
+
+[dat-23.032]
+Large
+
+[dat-23.033]
+Ask to Save
+
+[dat-23.034]
+Each Stage
+
+[dat-23.035]
+Each Area
+
+[dat-23.036]
+None
+
+[dat-23.037]
+With [Each Stage] you are asked whether to save
+
+[dat-23.038]
+each time you clear a stage; with [Each Area],
+
+[dat-23.039]
+only when the area of operations changes.
+
+[dat-23.041]
+On
+
+[dat-23.042]
+None
+
+[dat-23.043]
+\#B51Back #B50OK
+
+[dat-23.044]
+\#B50OK
+
+[dat-23.045]
+\#u80Press the button you want to set.
+
+[dat-23.046]
+\#B14Choose  #B51Back  #B50OK
+
+[dat-23.047]
+Restore the default settings?
+
+[dat-23.048]
+Discard the settings and quit?
+
+[dat-23.049]
+Discard the settings?
+
+[dat-23.050]
+Yes
+
+[dat-23.051]
+No
+
+[dat-23.054]
+Controller Type 1
+
+[dat-23.055]
+Controller Type 2
+
+[dat-23.056]
+Controller Type 3
+
+[dat-23.057]
+Custom
+
+[dat-23.058]
+Fire
+
+[dat-23.059]
+Switch Weapon: Down
+
+[dat-23.060]
+Switch Weapon: Up
+
+[dat-23.061]
+Auto-Turn Mode
+
+[dat-23.062]
+Port: turn left
+
+[dat-23.063]
+Starboard: turn right
+
+[dat-23.064]
+Intercept (Submerge)
+
+[dat-23.065]
+Precision Fire (Surface)
+
+[dat-23.066]
+Engine Output Up
+
+[dat-23.067]
+Engine Output Down
+
+[dat-23.068]
+Port (Vision Effect)
+
+[dat-23.069]
+Starboard (Vision Eff.)
+
+[dat-23.070]
+Radar Range
+
+[dat-23.071]
+Camera to Default
+
+[dat-23.072]
+Aim Up/Down
+
+[dat-23.073]
+Normal
+
+[dat-23.074]
+Reverse
+
+[dat-23.075]
+Settings Done
+
+[dat-23.090]
+Up/Down: Camera Zoom
+
+[dat-23.091]
+Left/Right: Camera Range
+
+[dat-23.092]
+Aim
+
+[dat-23.093]
+Pause Menu
+

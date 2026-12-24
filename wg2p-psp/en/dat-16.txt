@@ -1,0 +1,5344 @@
+[dat-16.0000]
+Start
+
+[dat-16.0001]
+Refit
+
+[dat-16.0002]
+Settings
+
+[dat-16.0003]
+Start the operation.
+
+[dat-16.0004]
+Change your ship's equipment.
+
+[dat-16.0005]
+Change the settings.
+
+[dat-16.0006]
+Setting out for battle.
+
+[dat-16.0007]
+Entering refit mode.
+
+[dat-16.0008]
+Quit the game and return to the title.
+Are you sure?
+
+[dat-16.0009]
+Quit the game and return to the menu.
+Are you sure?
+
+[dat-16.0010]
+You need the "System L" to set out.
+Please fit it in refit mode.
+
+[dat-16.0011]
+You need at least 1 "Apotheosis V" to set out.
+Please fit it in refit mode.
+
+[dat-16.0012]
+You need at least 1 "TPex" to set out.
+Please fit it in refit mode.
+
+[dat-16.0013]
+This battle has scenes that need "ASW weapons."
+Set out anyway?
+
+[dat-16.0014]
+This battle has scenes that need "anti-air weapons."
+Set out anyway?
+
+[dat-16.0015]
+     Save
+
+[dat-16.0016]
+     Load
+
+[dat-16.0017]
+    Results
+
+[dat-16.0018]
+   Options
+
+[dat-16.0019]
+To Title
+
+[dat-16.0020]
+To Menu
+
+[dat-16.0021]
+   Total Results
+
+[dat-16.0022]
+Stage Records
+
+[dat-16.0023]
+   Gallery
+
+[dat-16.0024]
+   Glossary
+
+[dat-16.0025]
+\#c66488Transports#C      @@@@@~r~tNm
+
+[dat-16.0026]
+\#c66488Small Craft#C     @@@@@~r~tNm
+
+[dat-16.0027]
+\#c66488@Destroyers#C      @@@@@~r~tNm
+
+[dat-16.0028]
+\#c66488@Cruisers#C        @@@@@~r~tNm
+
+[dat-16.0029]
+\#c66488@Carriers#C        @@@@@~r~tNm
+
+[dat-16.0030]
+\#c66488Submarines#C      @@@@@~r~tNm
+
+[dat-16.0031]
+\#c66488V-Web Ships#C     @@@@@~r~tNm
+
+[dat-16.0032]
+\#c66488@Aircraft#C        @@@@@~r~tNm
+
+[dat-16.0034]
+\#U90** New **
+
+[dat-16.0035]
+\#U90#c8444** Empty **
+
+[dat-16.0036]
+\#u75#c6488Wpn 1#C#U100
+
+[dat-16.0037]
+\#u75#c6488Wpn 2#C#U100
+
+[dat-16.0038]
+\#u75#c6488Wpn 3#C#U100
+
+[dat-16.0039]
+\#u75#c6488Wpn 4#C#U100
+
+[dat-16.0040]
+\#u75#c6488Wpn 5#C#U100
+
+[dat-16.0041]
+\#u75#c6488Wpn 6#C#U100
+
+[dat-16.0042]
+\#u75#c6488Wpn 7#C#U100
+
+[dat-16.0043]
+\#u75#c6488Speed#C#U100
+
+[dat-16.0046]
+\#M51#=Hull
+
+[dat-16.0047]
+\#M51#=Engine
+
+[dat-16.0048]
+\#M51#=Facility
+
+[dat-16.0049]
+\#M51#=Weapons
+
+[dat-16.0050]
+\#M51#=Aux
+
+[dat-16.0051]
+\#M51#=Air
+
+[dat-16.0052]
+\#M51#=Arcs
+
+[dat-16.0053]
+\#M51#=Specs
+
+[dat-16.0054]
+\#M51#=Rating
+
+[dat-16.0055]
+\#M51#=Test
+
+[dat-16.0056]
+\#M51#=Done
+
+[dat-16.0057]
+\#U80#M55#=Type#M57#=#U100　~sCa5~sCa3~sCa4
+
+[dat-16.0058]
+\#U80#M55#=Hull Wt.#M57#=#U100　~iWgt
+
+[dat-16.0059]
+\#U80#M55#=HP#M57#=#U100　~iHp
+
+[dat-16.0060]
+\#U80#M55#=Defense#M57#=#U100　~iDl
+
+[dat-16.0061]
+\#U80#M55#=Def.Rate#M57#=#U100　~iVp% ~iDk#z80#M57#=Def.#Z
+
+[dat-16.0062]
+\#U80#M55#=Power#M57#=#U100　~pCa3~pCa4
+
+[dat-16.0063]
+\#U80#M55#=Output#M57#=#U100　~iOt
+
+[dat-16.0064]
+\#U80#M55#=Engine#M57#=#U100　~pCa3~pCa4
+
+[dat-16.0065]
+\#U80#M55#=Rev.Eff.#M57#=#U100　~iEf
+
+[dat-16.0066]
+\#U80#M55#=Speed#M57#=#U100　~iSpkt
+
+[dat-16.0067]
+\#U80#M55#=Layout
+
+[dat-16.0068]
+\#U80#M55#=　　　　#M57#=#U100  Normal
+
+[dat-16.0069]
+\#U80#M55#=　　　　#M57#=#U100  Shifted
+
+[dat-16.0070]
+\#U80#M55#=F.Bridge#M57#=#U100　~pCa5~pCa3~pCa4
+
+[dat-16.0071]
+\#U80#M55#=A.Bridge#M57#=#U100　~pCa5~pCa3~pCa4
+
+[dat-16.0072]
+\#U80#M55#=Search.#M57#=#U100　~iLtx
+
+[dat-16.0073]
+\#U80#M55#=Command#M57#=#U100　~iCt
+
+[dat-16.0074]
+\#U80#M55#=Surf.Det#M57#=#U100　~iRd
+
+[dat-16.0075]
+\#U80#M55#=Sub.Det#M57#=#U100　~iSn
+
+[dat-16.0076]
+\#U80#M55#=Wpn 1
+
+[dat-16.0077]
+\#U80#M55#=Wpn 2
+
+[dat-16.0078]
+\#U80#M55#=Wpn 3
+
+[dat-16.0079]
+\#U80#M55#=Wpn 4
+
+[dat-16.0080]
+\#U80#M55#=Wpn 5
+
+[dat-16.0081]
+\#U80#M55#=Wpn 6
+
+[dat-16.0082]
+\#U80#M55#=Wpn 7
+
+[dat-16.0084]
+\#M57#=#ox300#=@@~r~tMtx
+
+[dat-16.0085]
+\#U80#M55#=Aux 1
+
+[dat-16.0086]
+\#U80#M55#=Aux 2
+
+[dat-16.0087]
+\#U80#M55#=Aux 3
+
+[dat-16.0088]
+\#U80#M55#=Aux 4
+
+[dat-16.0089]
+\#U80#M55#=Aux 5
+
+[dat-16.0090]
+\#U80#M55#=Aux 6
+
+[dat-16.0091]
+\#U80#M55#=Aux 7
+
+[dat-16.0092]
+\#U80#M55#=Aux 8
+
+[dat-16.0093]
+\#U80#M55#=Aux 9
+
+[dat-16.0094]
+\#U80#M55#=Aux 10
+
+[dat-16.0096]
+\#M55#=~cTime
+
+[dat-16.0097]
+\#M55#=~cWeather
+
+[dat-16.0098]
+\#M69#=~cTrial
+
+[dat-16.0099]
+10:00
+
+[dat-16.0100]
+14:00
+
+[dat-16.0101]
+18:00
+
+[dat-16.0102]
+22:00
+
+[dat-16.0103]
+ Clear
+
+[dat-16.0104]
+ Cloudy
+
+[dat-16.0105]
+ Rain
+
+[dat-16.0106]
+ Snow
+
+[dat-16.0107]
+ Fog
+
+[dat-16.0108]
+ Storm
+
+[dat-16.0109]
+Save the ship design and start the test.
+Are you sure?
+
+[dat-16.0110]
+Return to choosing a design type?
+
+[dat-16.0111]
+Yes
+
+[dat-16.0112]
+No
+
+[dat-16.0113]
+\#U80#M55#=Air 1
+
+[dat-16.0114]
+\#U80#M55#=Air 2
+
+[dat-16.0115]
+\#U80#M55#=Air 3
+
+[dat-16.0116]
+\#U80#M55#=Air 4
+
+[dat-16.0117]
+\#U80#M55#=Air 5
+
+[dat-16.0118]
+\#U80#M55#=Air 6
+
+[dat-16.0119]
+\#U80#M55#=Air 7
+
+[dat-16.0121]
+\#u80#M57#=@@@@@@ @@@ @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@~r~ANm
+
+[dat-16.0122]
+\#M55Atk
+
+[dat-16.0123]
+\#M55AA
+
+[dat-16.0124]
+\#M55Def.
+
+[dat-16.0125]
+\#M55Utl
+
+[dat-16.0126]
+\#M55Cmd.
+
+[dat-16.0127]
+\#M55Agi.
+
+[dat-16.0128]
+\#M55Attack
+
+[dat-16.0129]
+\#M55AA
+
+[dat-16.0130]
+\#M55Def.
+
+[dat-16.0131]
+\#M55Util.
+
+[dat-16.0132]
+\#M55Cmd/Det.
+
+[dat-16.0133]
+\#M55Agi.
+
+[dat-16.0134]
+\#M55Rate
+
+[dat-16.0135]
+\#M55#=Attack#M57#=    @@@@@@~r~pAt
+
+[dat-16.0136]
+\#M55#=Weight#M57#=    @@@@@@~r~pWtt
+
+[dat-16.0137]
+\#M55#=Reload#M57#=    @@@@@@~r~pCh
+
+[dat-16.0138]
+\#M55#=Ammo#M57#=      @@@@@@~r~pAm
+
+[dat-16.0139]
+\#M55#=Spread#M57#=    @@@@@@~r~pRg
+
+[dat-16.0140]
+\#M55#=Shots#M57#=       @@@@@@~r~pSh
+
+[dat-16.0141]
+\#M55#=Range#M57#=     @@@@@@~r~pDs
+
+[dat-16.0142]
+\#M55#=Output#M57#=    @@@@@@~r~pOt
+
+[dat-16.0143]
+\#M55#=Efficiency#M57#=@@@@@@~r~pEf
+
+[dat-16.0144]
+\#M55#=Exhaust#M57#=   @@@@@@~r~pPg
+
+[dat-16.0145]
+\#M55#=Command#M57#=   @@@@@@~r~pCt0
+
+[dat-16.0146]
+\#M55#=Weight#M57#=    @@@@@@~r~pWtt
+
+[dat-16.0147]
+\#M55#=Surf.Det#M57#=  @@@@@@~r~pRd
+
+[dat-16.0148]
+\#M55#=Sub.Det#M57#=   @@@@@@~r~pSn
+
+[dat-16.0149]
+\#M55#=Exhaust#M57#=   @@@@@@~r~pPb
+
+[dat-16.0150]
+\#M55#=Launch#M57#=    @@@@@@~r~pTk
+
+[dat-16.0151]
+\#M55#=NightVis.+#M57#=@@@@@@~r~pNv
+
+[dat-16.0152]
+\#M55#=Ammo +#M57#=    @@@@@@~r~pIn%
+
+[dat-16.0153]
+\#M55#=Aircraft#M57#=@@@@@@~r~pAr
+
+[dat-16.0155]
+\#M55#=HP#M57#=        @@@@@@~r~aVh
+
+[dat-16.0156]
+\#M55#=Surf.Det#M57#=  @@@@@@~r~aVr
+
+[dat-16.0157]
+\#M55#=Sub.Det#M57#=   @@@@@@~r~aVs
+
+[dat-16.0158]
+\#M55#=Rudder#M57#=@@@@@@~r~aVt
+
+[dat-16.0159]
+\#M55#=Command#M57#=   @@@@@@~r~aVc
+
+[dat-16.0160]
+\#M55#=Speed +#M57#=     @@@@~r~aPs%
+
+[dat-16.0161]
+\#M55#=Command %#M57#=   @@@@~r~aPc%
+
+[dat-16.0162]
+\#M55#=Spread Adj.#M57#= @@@@~r~aPr%
+
+[dat-16.0163]
+\#M55#=Reload Cut#M57#=  @@@@~r~aPg%
+
+[dat-16.0164]
+\#M55#=Fire Prev.#M57#=  @@@@~r~aPf%
+
+[dat-16.0165]
+\#M55#=Flood Prev.#M57#= @@@@~r~aPl%
+
+[dat-16.0166]
+\#M55#=Optical Def.#M57#=@@@@~r~aPn%
+
+[dat-16.0167]
+\#M55#=Shell Def.#M57#=  @@@@~r~aPa%
+
+[dat-16.0168]
+\#M55#=Radar Jam#M57#=   @@@@~r~aPd%
+
+[dat-16.0169]
+\#M55#=Fire Ext.#M57#=  @@@@~r~aPx%
+
+[dat-16.0170]
+\#M55#=Drainage#M57#=   @@@@~r~aPo%
+
+[dat-16.0171]
+\#M55#=Guide Jam#M57#=  @@@@~r~aPe%
+
+[dat-16.0172]
+\#M55#=ECM Relief#M57#= @@@@~r~aPm
+
+[dat-16.0173]
+\#M55#=Range +#M57#=    @@@@~r~aPi%
+
+[dat-16.0174]
+\#M55#=Accel.#M57#=    @Lv@@@~r~aLf
+
+[dat-16.0175]
+\#M55#=Reverse#M57#=   @Lv@@@~r~aLb
+
+[dat-16.0176]
+\#M55#=Turning#M57#=   @Lv@@@~r~aLt
+
+[dat-16.0177]
+\#M55#=Auto Wpn#M57#=  @Lv@@@~r ~aLw
+
+[dat-16.0178]
+\#M55#=Aegis#M57#=     @Lv@@@~r ~aLa
+
+[dat-16.0179]
+\#M55#=Display#M57#=   @Lv@@@~r ~aLd
+
+[dat-16.0180]
+\#M55#=Weight#M57#=    @@@@@@~r~aWtt
+
+[dat-16.0181]
+\#M55#=Max Wt.#M57#=   @@@@@@~r~sWm
+
+[dat-16.0182]
+\#M55#=Hull Wt.#M57#=  @@@@@@~r~sWt
+
+[dat-16.0183]
+\#M55#=HP#M57#=        @@@@@@~r~sHp0
+
+[dat-16.0184]
+\#M55#=Capacity#M57#=  @@@@@@~r~sAi
+
+[dat-16.0185]
+\#M55#=Turning#M57#=   @@@@@@~r~sTr
+
+[dat-16.0186]
+\#M55#=Aux.#M57#=      @@@@@@~r~sAd
+
+[dat-16.0187]
+\#M55#=Speed#M57#=     @@@@@@~r~ASp
+
+[dat-16.0188]
+\#M55#=Range#M57#=     @@@@@@~r~ADt
+
+[dat-16.0189]
+\#M55#=Night#M57#=     @@@@@@~r~ANt
+
+[dat-16.0190]
+\#M55#=Storm#M57#=     @@@@@@~r~AWt
+
+[dat-16.0191]
+\#M55#=HP#M57#=        @@@@@@~r~AHp
+
+[dat-16.0200]
+Japan Escort I
+
+[dat-16.0201]
+EU Destroyer
+
+[dat-16.0202]
+Japan Escort II
+
+[dat-16.0203]
+Special Destroyer
+
+[dat-16.0204]
+Twin Destroyer
+
+[dat-16.0205]
+\#M4DD
+
+[dat-16.0206]
+\#M10DD
+
+[dat-16.0207]
+\#M4CA
+
+[dat-16.0208]
+\#M10CA
+
+[dat-16.0209]
+\#M4BB
+
+[dat-16.0210]
+\#M10BB
+
+[dat-16.0211]
+\#M4CV
+
+[dat-16.0212]
+\#M10CV
+
+[dat-16.0213]
+\#M4BV
+
+[dat-16.0214]
+\#M10BV
+
+[dat-16.0215]
+\#M4FF
+
+[dat-16.0216]
+\#M10FF
+
+[dat-16.0217]
+\#M4SS
+
+[dat-16.0218]
+\#M10SS
+
+[dat-16.0219]
+~c#M4Ship
+
+[dat-16.0220]
+~c#M10Ship
+
+[dat-16.0221]
+~c#M4AA
+
+[dat-16.0222]
+~c#M10AA
+
+[dat-16.0223]
+~c#M4ASW
+
+[dat-16.0224]
+~c#M10ASW
+
+[dat-16.0225]
+~c#M4Auto
+
+[dat-16.0226]
+~c#M10Auto
+
+[dat-16.0227]
+~c#M4Subs
+
+[dat-16.0228]
+~c#M10Subs
+
+[dat-16.0229]
+\#M8Weapon
+
+[dat-16.0230]
+\#M8Attack
+
+[dat-16.0231]
+\#M8Rng.
+
+[dat-16.0232]
+\#M8Shot
+
+[dat-16.0233]
+\#M8Ammo
+
+[dat-16.0238]
+~c#M4Surf
+
+[dat-16.0239]
+~c#M10Surf
+
+[dat-16.0240]
+~c#M4Air
+
+[dat-16.0241]
+~c#M10Air
+
+[dat-16.0244]
+~c#M4Heli
+
+[dat-16.0245]
+~c#M10Heli
+
+[dat-16.0256]
+\#M55#=Weight#M57#=        @@@@@@@~r~sWt
+
+[dat-16.0257]
+\#M55#=Max Wt.#M57#=       @@@@@@@~r~sWm
+
+[dat-16.0258]
+\#M55#=HP#M57#=            @@@@@@@~r~sHp0
+
+[dat-16.0259]
+\#M55#=Capacity#M57#=      @@@@@@@~r~sAi
+
+[dat-16.0260]
+\#M55#=Turning#M57#=       @@@@@@@~r~sTr
+
+[dat-16.0261]
+\#M55#=Aux.#M57#=          @@@@@@@~r~sAd
+
+[dat-16.0262]
+End the free mission and
+return to the main menu.
+
+[dat-16.0263]
+Start the stage.
+
+[dat-16.0264]
+\#B01Back #B00OK
+
+[dat-16.0265]
+This stage has no briefing.
+
+[dat-16.0266]
+Start the stage.
+(With event replay)
+
+[dat-16.0267]
+Advised Weapons
+
+[dat-16.0268]
+Required Weapons
+
+[dat-16.0269]
+Fixed Weapons
+
+[dat-16.0270]
+Anti-Ship
+
+[dat-16.0271]
+Anti-Air
+
+[dat-16.0272]
+Anti-Sub
+
+[dat-16.0273]
+Anti-Ship/Anti-Sub
+
+[dat-16.0274]
+Anti-Ship/Anti-Air
+
+[dat-16.0275]
+All-Round
+
+[dat-16.0276]
+TPex/Apotheosis V
+
+[dat-16.0277]
+TPex
+
+[dat-16.0278]
+Apotheosis V
+
+[dat-16.0279]
+System L/Anti-Sub
+
+[dat-16.0290]
+\#M2#=~cRefit~C
+
+[dat-16.0291]
+\#M55#=Hull Wt.
+
+[dat-16.0292]
+\#M55#=Speed
+
+[dat-16.0293]
+\#M55#=Def.Rate
+
+[dat-16.0294]
+\#M55#=Parts
+
+[dat-16.0304]
+~c#c6272#U90[Placement Mode]~C
+
+[dat-16.0305]
+~c#c6777#U90Edit Mode~C
+
+[dat-16.0306]
+~c#c6732#U90<<Delete Mode>>~C
+
+[dat-16.0307]
+~c#c6272#U90[Engine Placement Mode]~C
+
+[dat-16.0308]
+~c#c6777#U90Engine Edit Mode~C
+
+[dat-16.0309]
+~c#c6732#U90<<Engine Delete Mode>>~C
+
+[dat-16.0310]
+~c#c6448#U90- UNDO Mode -~C
+
+[dat-16.0313]
+\#c448@Error: can be placed
+
+[dat-16.0315]
+There are not enough of this part in stock.
+
+[dat-16.0316]
+The selected part can't be copied.
+
+[dat-16.0317]
+There are not enough of this part in stock.
+
+[dat-16.0318]
+You can carry only ~tNn0 turbine(s).
+
+[dat-16.0319]
+You can carry only ~tNn0 searchlight(s).
+
+[dat-16.0320]
+You can't place the same part in the same place.
+
+[dat-16.0321]
+This is over the most that can be placed.
+
+[dat-16.0322]
+You can carry only ~tNn0 elevator(s).
+
+[dat-16.0323]
+You can carry only ~tNn0 catapult(s).
+
+[dat-16.0324]
+You can carry only ~tNn0 launcher(s).
+
+[dat-16.0325]
+You can carry only ~tNn0 helipad(s).
+
+[dat-16.0326]
+You can carry only ~tNn0 motor(s).
+
+[dat-16.0327]
+\#M17DD
+
+[dat-16.0328]
+\#M17CA
+
+[dat-16.0329]
+\#M17BB
+
+[dat-16.0330]
+\#M17FF
+
+[dat-16.0331]
+\#M17CV
+
+[dat-16.0332]
+\#M17BV
+
+[dat-16.0333]
+\#M17SS
+
+[dat-16.0334]
+Weapon
+
+[dat-16.0335]
+Engine
+
+[dat-16.0336]
+Facil.
+
+[dat-16.0337]
+Aux
+
+[dat-16.0338]
+Air
+
+[dat-16.0339]
+Def.
+
+[dat-16.0340]
+Func.
+
+[dat-16.0341]
+Done
+
+[dat-16.0342]
+Simple
+
+[dat-16.0343]
+\#M51#=Upgrade
+
+[dat-16.0344]
+\#M51#=AutoDsgn
+
+[dat-16.0345]
+\#M51#=Save Plan
+
+[dat-16.0346]
+Simple Design
+
+[dat-16.0347]
+Special Plans
+
+[dat-16.0348]
+Multiplayer Plans
+
+[dat-16.0349]
+\#U80#M51#=Save Multi
+
+[dat-16.0350]
+\#M51#=Attack
+
+[dat-16.0351]
+\#M51#=Defense
+
+[dat-16.0352]
+\#M51#=Special
+
+[dat-16.0353]
+\#M51#=Balanced
+
+[dat-16.0354]
+\#M51#=Attack
+
+[dat-16.0355]
+\#M51#=Defense
+
+[dat-16.0356]
+There is no hull you can use.
+
+[dat-16.0357]
+\#M51#=AutoDsgn
+
+[dat-16.0358]
+\#M51#=Hull
+
+[dat-16.0360]
+Return to the dock?
+
+[dat-16.0361]
+\#u80#M51#=Wpn 1#C#Z
+
+[dat-16.0362]
+\#u80#M51#=Wpn 2#C#Z
+
+[dat-16.0363]
+\#u80#M51#=Wpn 3#C#Z
+
+[dat-16.0364]
+\#u80#M51#=Wpn 4#C#Z
+
+[dat-16.0365]
+\#u80#M51#=Wpn 5#C#Z
+
+[dat-16.0366]
+\#u80#M51#=Wpn 6#C#Z
+
+[dat-16.0367]
+\#u80#M51#=Wpn 7#C#Z
+
+[dat-16.0368]
+　　　　　　　　　　　 　~c#M69#=Clear All
+
+[dat-16.0369]
+\#u80#M53#=Wpn 1#C#Z
+
+[dat-16.0370]
+\#u80#M53#=Wpn 2#C#Z
+
+[dat-16.0371]
+\#u80#M53#=Wpn 3#C#Z
+
+[dat-16.0372]
+\#u80#M53#=Wpn 4#C#Z
+
+[dat-16.0373]
+\#u80#M53#=Wpn 5#C#Z
+
+[dat-16.0374]
+\#u80#M53#=Wpn 6#C#Z
+
+[dat-16.0375]
+\#u80#M53#=Wpn 7#C#Z
+
+[dat-16.0376]
+　　　　　　　　　　　 ~c#M69#=Clear All
+
+[dat-16.0377]
+\#u80#M51#=Boiler#C#Z
+
+[dat-16.0378]
+\#u80#M51#=Turbine#C#Z
+
+[dat-16.0379]
+\#u80#M51#=Funnel#C#Z
+
+[dat-16.0380]
+　　　　　　　 　  ~c#M69#=Clear All
+
+[dat-16.0381]
+\#u80#M51#=F.Bridge#C#Z
+
+[dat-16.0382]
+\#u80#M51#=A.Bridge#C#Z
+
+[dat-16.0383]
+\#u80#M51#=Search.#C#Z
+
+[dat-16.0384]
+\#u80#M51#=Magazine#C#Z
+
+[dat-16.0385]
+\#u80#M51#=Launcher#C#Z
+
+[dat-16.0386]
+\#u70#M51#=Helipad#C#Z
+
+[dat-16.0387]
+\#u60#M51#=Elevator#C#Z
+
+[dat-16.0388]
+\#u70#M51#=Catapult#C#Z
+
+[dat-16.0389]
+　　　　　　　 　 ~c#M69#=Clear All
+
+[dat-16.0391]
+@@@@@@  #ox248#=~r~tMtx~R#ox-248#=#ox270#=#U80#M57#=Ammo#C#Z#ox-310#=#ox380#=~r~tNn0~R#ox-380#=#u90#=~pCa3~pCa5~pCa4~pVr#z80#u80~pBr
+
+[dat-16.0393]
+@@@@@@　#ox240#=~r~tMtx~R#ox-240#u80#=~pCa5~pCa3~pCa4
+
+[dat-16.0394]
+@@@@@@　#ox240#=~r~tMtx~R#ox-240#u80#=~pCa5~pCa3~pCa4
+
+[dat-16.0396]
+@@@@@@　~tMtx
+
+[dat-16.0397]
+Remove all weapons.
+Are you sure?
+
+[dat-16.0398]
+Remove all engine parts.
+Are you sure?
+
+[dat-16.0399]
+Remove all facilities.
+Are you sure?
+
+[dat-16.0400]
+\#u70#M51#=Aux. 1
+
+[dat-16.0401]
+\#u70#M51#=Aux. 2
+
+[dat-16.0402]
+\#u70#M51#=Aux. 3
+
+[dat-16.0403]
+\#u70#M51#=Aux. 4
+
+[dat-16.0404]
+\#u70#M51#=Aux. 5
+
+[dat-16.0405]
+\#u70#M51#=Aux. 6
+
+[dat-16.0406]
+\#u70#M51#=Aux. 7
+
+[dat-16.0407]
+\#u70#M51#=Aux. 8
+
+[dat-16.0408]
+\#u70#M51#=Aux. 9
+
+[dat-16.0409]
+\#u70#M51#=Aux. 10
+
+[dat-16.0410]
+　　　　　　　 　 ~c#M69#=Clear All Aux.
+
+[dat-16.0413]
+Remove all auxiliaries.
+Are you sure?
+
+[dat-16.0414]
+There are no auxiliaries to register.
+
+[dat-16.0415]
+\#M51#=Place
+
+[dat-16.0416]
+\#M51#=Remove
+
+[dat-16.0417]
+\#M51#=Swap
+
+[dat-16.0418]
+\#M51#=Move All
+
+[dat-16.0419]
+\#M51#=Normal
+
+[dat-16.0420]
+\#M51#=PlaceAll
+
+[dat-16.0421]
+There are no parts to swap in.
+
+[dat-16.0422]
+There are no parts you can carry.
+
+[dat-16.0423]
+If you remove this, aircraft will be deleted.
+
+[dat-16.0424]
+\#u80#M51#=Boiler
+
+[dat-16.0425]
+\#u80#M51#=Turbine
+
+[dat-16.0428]
+\#M55#=@@@@@@　#ox240#=~r#B40#=~tMtx#B41~R#ox-240#u80#=~pCa5~pCa3~pCa4
+
+[dat-16.0429]
+\#M55#=@@@@@@　#ox240#=~r~tMtx#B41~R#ox-240#u80#=~pCa5~pCa3~pCa4
+
+[dat-16.0430]
+\#M55#=@@@@@@　#ox240#=~r#B40#=~tMtx   ~R#ox-240#u80#=~pCa5~pCa3~pCa4
+
+[dat-16.0431]
+\#M55#=@@@@@@  @#B40  Normal  #B41
+
+[dat-16.0432]
+\#M55#=@@@@@@  @@@@Normal
+
+[dat-16.0433]
+\#M55#=@@@@@@  @#B40 Shifted  #B41
+
+[dat-16.0434]
+\#M69#=@@@@@@  @@@@@@OK@@@@@@@@  @@@@
+
+[dat-16.0436]
+Please set the boilers and turbines.
+
+[dat-16.0441]
+\#M51#=Single
+
+[dat-16.0442]
+\#M51#=Twin
+
+[dat-16.0443]
+\#M51#=Triple
+
+[dat-16.0444]
+\#M51#=Quad
+
+[dat-16.0445]
+\#M51#=Quint
+
+[dat-16.0446]
+\#M51#=Sept.
+
+[dat-16.0449]
+\#M55Attack#M57    @@@@@@@@@@@@~r~pAt
+
+[dat-16.0450]
+\#M55Reload#M57    @@@@@@@@@@@@~r~pCh
+
+[dat-16.0451]
+\#M55Ammo#M57      @@@@@@@@@@@@~r~pAm
+
+[dat-16.0452]
+\#M55Spread#M57    @@@@@@@@@@@@~r~pRg
+
+[dat-16.0453]
+\#M55Range#M57     @@@@@@@@@@@@~r~pDs
+
+[dat-16.0454]
+\#M55Output#M57    @@@@@@@@@@@@~r~pOt
+
+[dat-16.0455]
+\#M55Efficiency#M57@@@@@@@@@@@@~r~pEf
+
+[dat-16.0456]
+\#M55Exhaust#M57   @@@@@@@@@@@@~r~pPg
+
+[dat-16.0457]
+\#M55Command#M57   @@@@@@@@@@@@~r~pCt0
+
+[dat-16.0458]
+\#M55Surf.Det#M57  @@@@@@@@@@@@~r~pRd
+
+[dat-16.0459]
+\#M55Sub.Det#M57   @@@@@@@@@@@@~r~pSn
+
+[dat-16.0460]
+\#M55Exhaust#M57   @@@@@@@@@@@@~r~pPb
+
+[dat-16.0461]
+\#M55Launch#M57    @@@@@@@@@@@@~r~pTk
+
+[dat-16.0462]
+\#M55NightVis.+#M57@@@@@@@@@@@@~r~pNv
+
+[dat-16.0463]
+\#M55Aircraft#M57@@@@@@@@@@@@~r~pAr
+
+[dat-16.0464]
+\#M55Ammo +#M57    @@@@@@@@@@@@~r~pIn%
+
+[dat-16.0465]
+\#M55Weight#M57    @@@@@@@@@@@@~r~pWtt
+
+[dat-16.0466]
+\#M55Stock#M57     @@@@@@@@@@@@~r~pZk
+
+[dat-16.0467]
+Remove the "Turbines" now carried.
+Are you sure?
+
+[dat-16.0468]
+Remove the "Gas Turbines" now carried.
+Are you sure?
+
+[dat-16.0469]
+\#M51#=Sort   #B40   None   #B41
+
+[dat-16.0470]
+\#M51#=Sort   #B40  Attack  #B41
+
+[dat-16.0471]
+\#M51#=Sort   #B40  Weight  #B41
+
+[dat-16.0472]
+\#M51#=Sort   #B40  Range   #B41
+
+[dat-16.0473]
+\#M51#=Sort   #B40  Spread  #B41
+
+[dat-16.0474]
+\#M51#=Sort   #B40 Command  #B41
+
+[dat-16.0475]
+\#M51#=Sort   #B40 Surf.Det #B41
+
+[dat-16.0476]
+\#M51#=Sort   #B40 Sub.Det  #B41
+
+[dat-16.0477]
+\#M51#=Sort   #B40  Launch  #B41
+
+[dat-16.0478]
+\#M51#=Sort   #B40  Output  #B41
+
+[dat-16.0479]
+\#M51#=Sort   #B40 Rev.Eff. #B41
+
+[dat-16.0480]
+\#M51#=Sort   #B40 Exhaust  #B41
+
+[dat-16.0481]
+\#M51#=Sort   #B40    HP    #B41
+
+[dat-16.0482]
+\#M51#=Sort   #B40   Load   #B41
+
+[dat-16.0483]
+\#M51#=Sort   #B40  Speed   #B41
+
+[dat-16.0484]
+\#M51#=Show   #B40   All    #B41
+
+[dat-16.0485]
+\#M51#=Show   #B40  Owned   #B41
+
+[dat-16.0486]
+\#M51#=Show   #B40   Mass   #B41
+
+[dat-16.0487]
+\#M51#=Show   #B40   Ship   #B41
+
+[dat-16.0488]
+\#M51#=Show   #B40    AA    #B41
+
+[dat-16.0489]
+\#M51#=Show   #B40 Anti-Sub #B41
+
+[dat-16.0490]
+\#M51#=Show   #B40  Japan   #B41
+
+[dat-16.0491]
+\#M51#=Show   #B40   USA    #B41
+
+[dat-16.0492]
+\#M51#=Show   #B40    UK    #B41
+
+[dat-16.0493]
+\#M51#=Show   #B40 Germany  #B41
+
+[dat-16.0494]
+\#M51#=Show   #B40  Night   #B41
+
+[dat-16.0495]
+\#M51#=Show   #B40  Storm   #B41
+
+[dat-16.0496]
+\#M51#=Show   #B40   VTOL   #B41
+
+[dat-16.0498]
+\#M51#=List
+
+[dat-16.0500]
+\#M55#=HP#M57#=            @@@@@@@@~r~aVh
+
+[dat-16.0501]
+\#M55#=Surf.Det#M57#=      @@@@@@@@~r~aVr
+
+[dat-16.0502]
+\#M55#=Sub.Det#M57#=       @@@@@@@@~r~aVs
+
+[dat-16.0503]
+\#M55#=Rudder Resp#M57#=   @@@@@@@@~r~aVt
+
+[dat-16.0504]
+\#M55#=Command#M57#=       @@@@@@@@~r~aVc
+
+[dat-16.0505]
+\#u70#M55#=Speed Bonus#Z#M57#=       @@@@@@@@~r~aPs%
+
+[dat-16.0506]
+\#M55#=Command % #Z#M57#=　　@@@@@@@@~r~aPc%
+
+[dat-16.0507]
+\#M55#=Spread Adj.#Z#M57#=   @@@@@@@@~r~aPr%
+
+[dat-16.0508]
+\#u83#M55#=Reload Cut#Z#M57#=      @@@@@@@@~r~aPg%
+
+[dat-16.0509]
+\#u83#M55#=Fire Prevent.#Z#M57#=   @@@@@@@@~r~aPf%
+
+[dat-16.0510]
+\#u84#M55#=Flood Prev.#Z#M57#=     @@@@@@@@~r~aPl%
+
+[dat-16.0511]
+\#u62#M55#=Energy Defense#Z#M57#=      @@@@@@@@~r~aPn%
+
+[dat-16.0512]
+\#M55#=Shell Def.#M57#=    @@@@@@@@~r~aPa%
+
+[dat-16.0513]
+\#M55#=Radar Jam#M57#=     @@@@@@@@~r~aPd%
+
+[dat-16.0514]
+\#M55#=Fire Ext.#M57#=     @@@@@@@@~r~aPx%
+
+[dat-16.0515]
+\#M55#=Drainage#M57#=      @@@@@@@@~r~aPo%
+
+[dat-16.0516]
+\#u84#M55#=Guidance Jam#Z#M57#=    @@@@@@@@~r~aPe%
+
+[dat-16.0517]
+\#u63#M55#=Guid.Jam Relief#Z#M57#=     @@@LV@@@~r~aPm
+
+[dat-16.0518]
+\#u63#M55#=Aegis Range +#Z#M57#=       @@@@@@@@~r~aPi%
+
+[dat-16.0519]
+\#M55#=Accel.#M57#=        @@@@@@@@~rLv ~aLf
+
+[dat-16.0520]
+\#M55#=Reverse#M57#=       @@@@@@@@~rLv ~aLb
+
+[dat-16.0521]
+\#M55#=Turning#M57#=       @@@@@@@@~rLv ~aLt
+
+[dat-16.0522]
+\#M55#=Auto Wpn LV#M57#=   @@@@@@@@~rLv ~aLw
+
+[dat-16.0523]
+\#M55#=Aegis LV#M57#=      @@@@@@@@~rLv ~aLa
+
+[dat-16.0524]
+\#M55#=Display LV#M57#=    @@@@@@@@~rLv ~aLd
+
+[dat-16.0525]
+\#M55#=Weight    #M57#=　　@@@@@@@@~r~aWtt
+
+[dat-16.0526]
+\#M55#=Stock     #M57#=　　@@@@@@@@~r~aZk
+
+[dat-16.0531]
+\#z90#M55#=Stock   #M57#=@@@@@~r~pZk#Z
+
+[dat-16.0532]
+\#z90#M55#=Weight  #M57#=@@@@@~r~pWtt#Z
+
+[dat-16.0533]
+\#z90#M55#=Attack  #M57#=@@@@@~r~pAt#Z
+
+[dat-16.0534]
+\#z90#M55#=Ammo    #M57#=@@@@@~r~pAm#Z
+
+[dat-16.0535]
+\#z90#M55#=Reload#M57#=@@@@@~r~pCh#Z
+
+[dat-16.0536]
+\#z90#M55#=Spread  #M57#=@@@@@~r~pRg#Z
+
+[dat-16.0537]
+\#z90#M55#=Range   #M57#=@@@@@~r~pDs#Z
+
+[dat-16.0538]
+\#z90#M55#=Output  #M57#=@@@@@~r~pOt#Z
+
+[dat-16.0539]
+\#z90#M55#=Rev.Eff.#M57#=@@@@@~r~pEf#Z
+
+[dat-16.0540]
+\#z90#M55#=Command #M57#=@@@@@~r~pCt0#Z
+
+[dat-16.0541]
+\#z90#M55#=Exhaust#M57#=@@@@@~r~pPg#Z
+
+[dat-16.0542]
+\#z90#M55#=Launch#M57#=@@@@@~r~pTk#Z
+
+[dat-16.0543]
+\#z90#M55#=Surf.Det#M57#=@@@@@~r~pRd#Z
+
+[dat-16.0544]
+\#z90#M55#=Sub.Det#M57#=@@@@@~r~pSn#Z
+
+[dat-16.0545]
+\#z90#M55#=Launch#M57#=@@@@@~r~pTk#Z
+
+[dat-16.0546]
+\#z90#M55#=Ammo +#M57#=@@@@@~r~pIn%#Z
+
+[dat-16.0547]
+\#M51#=Finish
+
+[dat-16.0548]
+\#M51#=Cancel
+
+[dat-16.0549]
+\#U82#=#M51#=SwitchShip
+
+[dat-16.0550]
+Save this ship and return to the dock.
+
+[dat-16.0551]
+Return to the dock without saving changes.
+
+[dat-16.0552]
+Save this ship and switch to another design.
+
+[dat-16.0553]
+\#M51#=Specs
+
+[dat-16.0554]
+\#M51#=#U68#=Clear Bad#Z Pt
+
+[dat-16.0555]
+\#M51#=Hull
+
+[dat-16.0556]
+\#M51#=ShipName
+
+[dat-16.0557]
+\#M51#=Flag
+
+[dat-16.0558]
+\#M51#=AutoDsgn
+
+[dat-16.0559]
+\#M51#=Save Plan
+
+[dat-16.0560]
+\#M51#=Help
+
+[dat-16.0561]
+\#c838@Debug Menu#C
+
+[dat-16.0562]
+\#M51#=Weapon List
+
+[dat-16.0563]
+\#M51#=#U85#=Tutorial
+
+[dat-16.0564]
+\#M51#=Adjutant
+
+[dat-16.0565]
+\#M51#=#U68#=Change#Z BGM
+
+[dat-16.0566]
+Remove the parts with errors.
+
+[dat-16.0567]
+Save this ship and show its specifications.
+
+[dat-16.0568]
+Save this ship and start the tutorial.
+
+[dat-16.0569]
+Yes
+
+[dat-16.0570]
+No
+
+[dat-16.0571]
+\#M51#=None
+
+[dat-16.0572]
+\#M51#=Nagi
+
+[dat-16.0573]
+\#M51#=Tsukuba
+
+[dat-16.0574]
+\#M51#=Werner
+
+[dat-16.0575]
+\#M51#=Braun
+
+[dat-16.0576]
+Save (All Ships)
+
+[dat-16.0577]
+Load (All Ships)
+
+[dat-16.0578]
+Swap Hulls
+
+[dat-16.0579]
+Part Colors
+
+[dat-16.0580]
+Default Ship Name
+
+[dat-16.0581]
+**Unused**
+
+[dat-16.0582]
+Save Plan
+
+[dat-16.0583]
+Load Plan
+
+[dat-16.0584]
+~dDl Def.
+
+[dat-16.0586]
+\#M55#=Belt#M57#=      @@@@@@@@@@@~r~dSd
+
+[dat-16.0587]
+\#M55#=Deck#M57#=      @@@@@@@@@@@~r~dDk
+
+[dat-16.0588]
+\#M55#=Underwtr#M57#=  @@@@@@@@@@@~r~dUd
+
+[dat-16.0589]
+\#M55#=Armor Wt#M57#=  @@@@@@@@@@@~r~dWtt
+
+[dat-16.0590]
+\#M55#=Def.Rate#M57#=  @@@@@@@@@@@~r~iVp% ~iD2
+
+[dat-16.0591]
+\#M55#=Hull Wt.#M57#= @@@@@@/~sWmt
+
+[dat-16.0599]
+There is no slot that can carry it.
+
+[dat-16.0600]
+\#M51#=AntiShip
+
+[dat-16.0601]
+\#M51#=Anti-Air
+
+[dat-16.0602]
+\#M51#=Anti-Sub
+
+[dat-16.0603]
+Digital Plan 1
+
+[dat-16.0604]
+Digital Plan 2
+
+[dat-16.0605]
+Digital Plan 3
+
+[dat-16.0606]
+Digital Plan 4
+
+[dat-16.0607]
+Digital Plan 5
+
+[dat-16.0608]
+Digital Plan 6
+
+[dat-16.0609]
+Digital Plan 7
+
+[dat-16.0610]
+Digital Plan 8
+
+[dat-16.0611]
+Digital Plan 9
+
+[dat-16.0612]
+Digital Plan 10
+
+[dat-16.0613]
+\#u85Multi Plan 1
+
+[dat-16.0614]
+\#u85Multi Plan 2
+
+[dat-16.0615]
+\#u85Multi Plan 3
+
+[dat-16.0616]
+\#u85Multi Plan 4
+
+[dat-16.0617]
+\#u85Multi Plan 5
+
+[dat-16.0618]
+\#Y3Basic equipment with the focus
+on fighting ships.
+
+[dat-16.0619]
+\#Y3Basic equipment with the focus
+on fighting aircraft.
+
+[dat-16.0620]
+\#Y3Basic equipment with the focus
+on fighting submarines.
+
+[dat-16.0621]
+Digital Plan
+  Ship No.1
+
+[dat-16.0622]
+Digital Plan
+  Ship No.2
+
+[dat-16.0623]
+Digital Plan
+  Ship No.3
+
+[dat-16.0624]
+Digital Plan
+  Ship No.4
+
+[dat-16.0625]
+Digital Plan
+  Ship No.5
+
+[dat-16.0626]
+Digital Plan
+  Ship No.6
+
+[dat-16.0627]
+Digital Plan
+  Ship No.7
+
+[dat-16.0628]
+Digital Plan
+  Ship No.8
+
+[dat-16.0629]
+Digital Plan
+  Ship No.9
+
+[dat-16.0630]
+Digital Plan
+  Ship No.10
+
+[dat-16.0631]
+Multi Plan
+  Ship No.1
+
+[dat-16.0632]
+Multi Plan
+  Ship No.2
+
+[dat-16.0633]
+Multi Plan
+  Ship No.3
+
+[dat-16.0634]
+Multi Plan
+  Ship No.4
+
+[dat-16.0635]
+Multi Plan
+  Ship No.5
+
+[dat-16.0636]
+~cAuto Design
+
+[dat-16.0637]
+Apply "~tSt" to
+the current ship slot.
+Are you sure?
+
+[dat-16.0638]
+You don't have the parts you need.
+
+[dat-16.0639]
+\#u80#M55Wpn 1#C#Z
+
+[dat-16.0640]
+\#u80#M55Wpn 2#C#Z
+
+[dat-16.0641]
+\#u80#M55Wpn 3#C#Z
+
+[dat-16.0642]
+\#u80#M55Wpn 4#C#Z
+
+[dat-16.0643]
+\#u80#M55Wpn 5#C#Z
+
+[dat-16.0644]
+\#u80#M55Wpn 6#C#Z
+
+[dat-16.0645]
+\#u80#M55Wpn 7#C#Z
+
+[dat-16.0646]
+\#u80#M55Speed#C#Z
+
+[dat-16.0647]
+\#u80#M57#=#Z#ox226~r~tMt x~R#ox-226#u80#=~pCa3~pCa5~pCa4~pVr#z80#u70#=~pBr
+
+[dat-16.0650]
+\#U80#M55Hull Wt.
+
+[dat-16.0652]
+\#U80#M55HP
+
+[dat-16.0654]
+\#U80#M55Load
+
+[dat-16.0658]
+\#M51#=~c#B40 Weapon #B41
+
+[dat-16.0659]
+\#M51#=~c#B40 Facil. #B41
+
+[dat-16.0660]
+\#M51#=~c#B40  Aux   #B41
+
+[dat-16.0661]
+\#M51#=~c#B40  Air   #B41
+
+[dat-16.0662]
+\#u80#M55Wpn 1#C#Z
+
+[dat-16.0663]
+\#u80#M55Wpn 2#C#Z
+
+[dat-16.0664]
+\#u80#M55Wpn 3#C#Z
+
+[dat-16.0665]
+\#u80#M55Wpn 4#C#Z
+
+[dat-16.0666]
+\#u80#M55Wpn 5#C#Z
+
+[dat-16.0667]
+\#u80#M55Wpn 6#C#Z
+
+[dat-16.0668]
+\#u80#M55Wpn 7#C#Z
+
+[dat-16.0669]
+\#u80#M55Power#C#Z
+
+[dat-16.0670]
+\#u80#M55Engine#C#Z
+
+[dat-16.0671]
+\#u60#M55Aux. 1#C#Z
+
+[dat-16.0672]
+\#u60#M55Aux. 2#C#Z
+
+[dat-16.0673]
+\#u60#M55Aux. 3#C#Z
+
+[dat-16.0674]
+\#u60#M55Aux. 4#C#Z
+
+[dat-16.0675]
+\#u60#M55Aux. 5#C#Z
+
+[dat-16.0676]
+\#u60#M55Aux. 6#C#Z
+
+[dat-16.0677]
+\#u60#M55Aux. 7#C#Z
+
+[dat-16.0678]
+\#u60#M55Aux. 8#C#Z
+
+[dat-16.0679]
+\#u60#M55Aux. 9#C#Z
+
+[dat-16.0680]
+\#u60#M55Aux. 10#C#Z
+
+[dat-16.0681]
+\#u60#M55Plane 1#C#Z
+
+[dat-16.0682]
+\#u60#M55Plane 2#C#Z
+
+[dat-16.0683]
+\#u60#M55Plane 3#C#Z
+
+[dat-16.0684]
+\#u60#M55Plane 4#C#Z
+
+[dat-16.0685]
+\#u60#M55Plane 5#C#Z
+
+[dat-16.0686]
+\#u60#M55Plane 6#C#Z
+
+[dat-16.0687]
+\#u60#M55Plane 7#C#Z
+
+[dat-16.0692]
+~cSave Plan
+
+[dat-16.0693]
+ #c4666  None#C   
+
+[dat-16.0694]
+Weapons
+
+[dat-16.0695]
+Aux
+
+[dat-16.0696]
+Hull
+
+[dat-16.0697]
+Engine
+
+[dat-16.0698]
+Facilities
+
+[dat-16.0699]
+Aircraft
+
+[dat-16.0700]
+\#u80Hull
+
+[dat-16.0702]
+\#u80#M55#=Wpn 1#C#Z
+
+[dat-16.0703]
+\#u80#M55#=Wpn 2#C#Z
+
+[dat-16.0704]
+\#u80#M55#=Wpn 3#C#Z
+
+[dat-16.0705]
+\#u80#M55#=Wpn 4#C#Z
+
+[dat-16.0706]
+\#u80#M55#=Wpn 5#C#Z
+
+[dat-16.0707]
+\#u80#M55#=Wpn 6#C#Z
+
+[dat-16.0708]
+\#u80#M55#=Wpn 7#C#Z
+
+[dat-16.0709]
+\#u80#M55#=Speed#C#Z
+
+[dat-16.0710]
+\#u80#M57#=#Z#ox226~r~tMt x~R#ox-226#u80#=~pCa3~pCa5~pCa4~pVr#z80#u70#=~pBr
+
+[dat-16.0712]
+\#u80#M55#=Aux. 1#C#Z
+
+[dat-16.0713]
+\#u80#M55#=Aux. 2#C#Z
+
+[dat-16.0714]
+\#u80#M55#=Aux. 3#C#Z
+
+[dat-16.0715]
+\#u80#M55#=Aux. 4#C#Z
+
+[dat-16.0716]
+\#u80#M55#=Aux. 5#C#Z
+
+[dat-16.0717]
+\#u80#M55#=Aux. 6#C#Z
+
+[dat-16.0718]
+\#u80#M55#=Aux. 7#C#Z
+
+[dat-16.0719]
+\#u80#M55#=Aux. 8#C#Z
+
+[dat-16.0720]
+\#u80#M55#=Aux. 9#C#Z
+
+[dat-16.0721]
+\#u80#M55#=Aux. 10#C#Z
+
+[dat-16.0723]
+\#U80#M55#=Type
+
+[dat-16.0724]
+\#U80#M55#=Hull Wt.
+
+[dat-16.0725]
+\#U80#M55#=HP
+
+[dat-16.0726]
+\#U80#M55#=Defense
+
+[dat-16.0727]
+\#U80#M55#=Def.Rate
+
+[dat-16.0728]
+\#U80#M55#=Power
+
+[dat-16.0729]
+\#U80#M55#=Output
+
+[dat-16.0730]
+\#U80#M55#=Engine
+
+[dat-16.0731]
+\#U80#M55#=Rev.Eff.
+
+[dat-16.0732]
+\#U80#M55#=Layout
+
+[dat-16.0733]
+\#U80#M55#=Speed
+
+[dat-16.0734]
+\#U80#M55#=F.Bridge
+
+[dat-16.0735]
+\#U80#M55#=A.Bridge
+
+[dat-16.0736]
+\#U80#M55#=Search.
+
+[dat-16.0737]
+\#U80#M55#=Command
+
+[dat-16.0738]
+\#U80#M55#=Surf.Det
+
+[dat-16.0739]
+\#U80#M55#=Sub.Det
+
+[dat-16.0744]
+\#M57#=~iVp% ~iDk#z80#M57#=Def.#C#Z
+
+[dat-16.0751]
+\#M57#=Normal
+
+[dat-16.0752]
+\#M57#=Shifted
+
+[dat-16.0755]
+\#M57#=~iLtx
+
+[dat-16.0759]
+\#U80#M55#=Air 1
+
+[dat-16.0760]
+\#U80#M55#=Air 2
+
+[dat-16.0761]
+\#U80#M55#=Air 3
+
+[dat-16.0762]
+\#U80#M55#=Air 4
+
+[dat-16.0763]
+\#U80#M55#=Air 5
+
+[dat-16.0764]
+\#U80#M55#=Air 6
+
+[dat-16.0765]
+\#U80#M55#=Air 7
+
+[dat-16.0767]
+\#M57#=@@@@@~r~ANm x
+
+[dat-16.0768]
+\#U80#M55#=Load
+
+[dat-16.0770]
+This plan is already registered.
+It will be overwritten with the current ship.
+Are you sure?
+
+[dat-16.0771]
+Erase the plan.
+Are you sure?
+
+[dat-16.0772]
+There are no registered plans.
+
+[dat-16.0773]
+The bridge is not placed correctly.
+
+[dat-16.0774]
+The engine is not placed correctly.
+
+[dat-16.0775]
+The funnel is not placed correctly.
+
+[dat-16.0776]
+The hull is over its weight limit.
+Use fewer parts or lower the defense.
+
+[dat-16.0777]
+The Aegis System is not on board.
+Continue anyway?
+
+[dat-16.0778]
+No weapon that works with Aegis mode is on board.
+Continue anyway?
+
+[dat-16.0779]
+No weapon for evasion is on board.
+Continue anyway?
+
+[dat-16.0780]
+Remove the parts with errors.
+
+[dat-16.0781]
+~cPlease select a slot to upgrade.
+
+[dat-16.0784]
+\#M51~c#B40 Weapon #B41
+
+[dat-16.0785]
+\#M51~c#B40 Facil. #B41
+
+[dat-16.0786]
+\#M51~c#B40  Aux   #B41
+
+[dat-16.0787]
+\#M51~c#B40  Air   #B41
+
+[dat-16.0788]
+\#u80#M51#=Wpn 1#C#Z
+
+[dat-16.0789]
+\#u80#M51#=Wpn 2#C#Z
+
+[dat-16.0790]
+\#u80#M51#=Wpn 3#C#Z
+
+[dat-16.0791]
+\#u80#M51#=Wpn 4#C#Z
+
+[dat-16.0792]
+\#u80#M51#=Wpn 5#C#Z
+
+[dat-16.0793]
+\#u80#M51#=Wpn 6#C#Z
+
+[dat-16.0794]
+\#u80#M51#=Wpn 7#C#Z
+
+[dat-16.0795]
+\#u80#M51#=Power#C#Z
+
+[dat-16.0796]
+\#u80#M51#=Engine#C#Z
+
+[dat-16.0797]
+\#u80#M51#=Funnel#C#Z
+
+[dat-16.0798]
+\#u80#M51#=F.Bridge#C#Z
+
+[dat-16.0799]
+\#u80#M51#=A.Bridge#C#Z
+
+[dat-16.0800]
+\#u80#M51#=Search.#C#Z
+
+[dat-16.0801]
+\#u80#M51#=Launcher#C#Z
+
+[dat-16.0802]
+\#u80#M51#=Helipad#C#Z
+
+[dat-16.0803]
+\#u70#M51#=Elevator#C#Z
+
+[dat-16.0804]
+\#u80#M51#=Catapult#C#Z
+
+[dat-16.0805]
+\#u60#M51#=Aux. 1#C#Z
+
+[dat-16.0806]
+\#u60#M51#=Aux. 2#C#Z
+
+[dat-16.0807]
+\#u60#M51#=Aux. 3#C#Z
+
+[dat-16.0808]
+\#u60#M51#=Aux. 4#C#Z
+
+[dat-16.0809]
+\#u60#M51#=Aux. 5#C#Z
+
+[dat-16.0810]
+\#u60#M51#=Aux. 6#C#Z
+
+[dat-16.0811]
+\#u60#M51#=Aux. 7#C#Z
+
+[dat-16.0812]
+\#u60#M51#=Aux. 8#C#Z
+
+[dat-16.0813]
+\#u60#M51#=Aux. 9#C#Z
+
+[dat-16.0814]
+\#u60#M51#=Aux. 10#C#Z
+
+[dat-16.0815]
+\#u60#M51#=Aircraft 1#C#Z
+
+[dat-16.0816]
+\#u60#M51#=Aircraft 2#C#Z
+
+[dat-16.0817]
+\#u60#M51#=Aircraft 3#C#Z
+
+[dat-16.0818]
+\#u60#M51#=Aircraft 4#C#Z
+
+[dat-16.0819]
+\#u60#M51#=Aircraft 5#C#Z
+
+[dat-16.0823]
+Automatic upgrade.
+
+[dat-16.0824]
+~tSs2
+\#oy10#=Changed ~tSs0
+to ~tSs1.
+\#oy10#= 
+
+[dat-16.0825]
+%-20s x%d
+
+[dat-16.0829]
+There were no parts that could be
+upgraded automatically.
+
+[dat-16.0830]
+There are no parts that can be upgraded.
+
+[dat-16.0831]
+Start the design tutorial?
+ 
+\#c8666(You can play the tutorial at any time
+from "Function" in the design menu.)#C
+
+[dat-16.0832]
+\#M63#=Cursor
+
+[dat-16.0833]
+\#M73#=Dl
+
+[dat-16.0834]
+\#M73#=Md
+
+[dat-16.0835]
+\#M73#=Fa
+
+[dat-16.0837]
+\#M61#=Eng.
+
+[dat-16.0838]
+\#M61#=Exh.x~tNn2
+
+[dat-16.0839]
+\#M61#=Brdg
+
+[dat-16.0840]
+\#c8855This type of ship can't carry it.
+
+[dat-16.0841]
+\#c8855@Can't go beside centerline (no room)
+
+[dat-16.0842]
+\#c8855@Forward bridge is behind the aft one
+
+[dat-16.0843]
+\#c8855@Aft bridge is ahead of the forward one
+
+[dat-16.0844]
+\#c8855Outside the area for the sides
+
+[dat-16.0845]
+\#c8855Outside the area for the deck
+
+[dat-16.0846]
+\#c8855Sunk into the ship
+
+[dat-16.0847]
+\#c8855Overlaps another part
+
+[dat-16.0848]
+\#M19Fi
+
+[dat-16.0849]
+\#M19At
+
+[dat-16.0850]
+\#M19Bo
+
+[dat-16.0851]
+\#M19Re
+
+[dat-16.0852]
+\#M19Tr
+
+[dat-16.0856]
+\#M51Air 1
+
+[dat-16.0857]
+\#M51Air 2
+
+[dat-16.0858]
+\#M51Air 3
+
+[dat-16.0859]
+\#M51Air 4
+
+[dat-16.0860]
+\#M51Air 5
+
+[dat-16.0861]
+\#M51Air 6
+
+[dat-16.0862]
+\#M51Air 7
+
+[dat-16.0863]
+\#M69#=~cClear Planes
+
+[dat-16.0865]
+\#M8Loadable
+
+[dat-16.0869]
+You can't carry any more.
+
+[dat-16.0870]
+There are no aircraft you can carry.
+
+[dat-16.0871]
+Remove all aircraft.
+
+[dat-16.0874]
+\#M51#=Swap
+
+[dat-16.0875]
+\#M51#=Set
+
+[dat-16.0876]
+\#M51#=Remove
+
+[dat-16.0878]
+\#M55Speed#M57     @@@@@@@@@@@@~r~ASp
+
+[dat-16.0879]
+\#M55Range#M57     @@@@@@@@@@@@~r~ADt
+
+[dat-16.0880]
+\#M55Night#M57     @@@@@@@@@@@@~r~ANt
+
+[dat-16.0881]
+\#M55Storm#M57     @@@@@@@@@@@@~r~AWt
+
+[dat-16.0882]
+\#M55HP#M57        @@@@@@@@@@@@~r~AHp
+
+[dat-16.0883]
+\#M51#=Number    #B40#= 1  #B41
+
+[dat-16.0884]
+\#M51#=Number    #B40#= 2  #B41
+
+[dat-16.0885]
+\#M51#=Number    #B40#= 3  #B41
+
+[dat-16.0886]
+\#M51#=Number    #B40#= 4  #B41
+
+[dat-16.0887]
+\#M51#=Number    #B40#= 5  #B41
+
+[dat-16.0888]
+\#M51#=Number    #B40#= 6  #B41
+
+[dat-16.0889]
+\#M51#=Number    #B40#= 7  #B41
+
+[dat-16.0890]
+\#M51#=Number    #B40#= 8  #B41
+
+[dat-16.0891]
+\#M51#=Number    #B40#= 9  #B41
+
+[dat-16.0892]
+\#M51#=Number  #B40#=  10  #B41
+
+[dat-16.0893]
+\#M51#=Number  #B40#=  11  #B41
+
+[dat-16.0894]
+\#M51#=Number  #B40#=  12  #B41
+
+[dat-16.0895]
+\#M51#=Number  #B40#=  13  #B41
+
+[dat-16.0896]
+\#M51#=Number  #B40#=  14  #B41
+
+[dat-16.0897]
+\#M51#=Number  #B40#=  15  #B41
+
+[dat-16.0898]
+\#M51#=Number  #B40#=  16  #B41
+
+[dat-16.0899]
+\#M51#=Number  #B40#=  17  #B41
+
+[dat-16.0900]
+\#M51#=Number  #B40#=  18  #B41
+
+[dat-16.0901]
+\#M51#=Number  #B40#=  19  #B41
+
+[dat-16.0902]
+\#M51#=Number  #B40#=  20  #B41
+
+[dat-16.0903]
+\#M51#=Number  #B40#=  21  #B41
+
+[dat-16.0904]
+\#M51#=Number  #B40#=  22  #B41
+
+[dat-16.0905]
+\#M51#=Number  #B40#=  23  #B41
+
+[dat-16.0906]
+\#M51#=Number  #B40#=  24  #B41
+
+[dat-16.0907]
+\#M51#=Number  #B40#=  25  #B41
+
+[dat-16.0908]
+\#M51#=Number  #B40#=  26  #B41
+
+[dat-16.0909]
+\#M51#=Number  #B40#=  27  #B41
+
+[dat-16.0910]
+\#M51#=Number  #B40#=  28  #B41
+
+[dat-16.0911]
+\#M51#=Number  #B40#=  29  #B41
+
+[dat-16.0912]
+\#M51#=Number  #B40#=  30  #B41
+
+[dat-16.0913]
+\#M51#=Group     #B40#=A#B41
+
+[dat-16.0914]
+\#M51#=Group     #B40#=B#B41
+
+[dat-16.0915]
+Both
+
+[dat-16.0916]
+Side
+
+[dat-16.0917]
+Top
+
+[dat-16.0918]
+All
+
+[dat-16.0919]
+Ship
+
+[dat-16.0920]
+Anti-Air
+
+[dat-16.0921]
+Anti-Sub
+
+[dat-16.0922]
+Auto
+
+[dat-16.0930]
+Weapon
+
+[dat-16.0932]
+Atk
+
+[dat-16.0933]
+Anti-Air
+
+[dat-16.0934]
+Def.
+
+[dat-16.0935]
+Utl
+
+[dat-16.0936]
+Cmd.
+
+[dat-16.0937]
+Agi.
+
+[dat-16.0938]
+Attack
+
+[dat-16.0939]
+Anti-Air
+
+[dat-16.0940]
+Def.
+
+[dat-16.0941]
+Util.
+
+[dat-16.0942]
+Cmd/Det.
+
+[dat-16.0943]
+Agi.
+
+[dat-16.0944]
+\#Y3British battleship, designed as the
+production version of the Dreadnought.
+Five twin 30.5cm turrets; secondary
+guns raised to 10cm.
+
+[dat-16.0945]
+\#Y3Fictional British battleship (a real
+ship had the name). Three triple 41cm
+turrets, 43cm armor, 30.3kt: a very
+well-balanced ship.
+
+[dat-16.0946]
+\#Y3Unfinished British battleship, an
+enlarged King George V class with
+nine 41cm guns. Two were laid
+down, but the war stopped them.
+
+[dat-16.0947]
+\#Y3British battleship. To carry
+many 41cm guns under treaty limits,
+all were massed forward: an odd
+design that startled the world.
+
+[dat-16.0948]
+\#Y3The most complete and well-balanced of
+the battleships Britain built during WWI.
+Carries eight 38.1cm guns, among others.
+
+[dat-16.0949]
+\#Y3British battleship. A little slower
+than the Queen Elizabeth class, but
+with stronger secondaries.
+Eight 38.1cm, twelve 15.5cm, 20kt.
+
+[dat-16.0950]
+\#Y3Aviation battleship design proposed
+in Britain (Type A). Has
+battleship-size 41cm guns, armor to
+match, and a fair number of planes.
+
+[dat-16.0951]
+\#Y3Fictional British aviation
+battleship (a real carrier had the
+name). Planes and armor match its
+rivals, but guns and speed do not.
+
+[dat-16.0952]
+\#Y3British Class B heavy cruiser, improved
+from the York class. Smaller than Class
+A, with fewer guns. Low, flat bridge.
+
+[dat-16.0953]
+\#Y3British treaty heavy cruiser. Carries
+eight 20.3cm guns, but its armor is thin.
+AA guns and armor were added later.
+
+[dat-16.0954]
+\#Y3British treaty light cruiser,
+designed from the heavy cruiser
+Exeter. Eight 15.2cm guns but weak
+armor. Known for its single funnel.
+
+[dat-16.0955]
+\#Y3British heavy cruiser. An improved
+Kent class, without bulges and with
+a little more armor. AA weapons and
+radar were added later.
+
+[dat-16.0956]
+\#Y3British light cruiser, first group
+of the Town class, designed to
+rival Japan's Mogami. Twelve 15.2cm
+guns give a heavy broadside.
+
+[dat-16.0957]
+\#Y3British fleet carrier, built with
+all the country's know-how. Its
+deck doubles as armor. Many planes,
+dual-purpose guns, catapults.
+
+[dat-16.0958]
+\#Y3Britain's first fleet carrier.
+Known for its large island and
+funnel, and a flight deck joined
+to the bow. Carries few planes.
+
+[dat-16.0959]
+\#Y3British fleet carrier. A large,
+much-strengthened Illustrious class
+that carries many planes. Later
+refitted with an angled deck.
+
+[dat-16.0960]
+\#Y3British fleet carrier. An improved, larger
+Ark Royal, but the stress on protection
+cut the number of planes (improved later).
+
+[dat-16.0961]
+\#Y3Early British treaty destroyer, first
+to carry two quadruple 53.3cm torpedo
+tubes. Four 12.7cm guns, 35kt.
+
+[dat-16.0962]
+\#Y3Late British treaty destroyer. Redesigned
+to bring weight back down to the A class.
+Slightly faster, but armed much the same.
+
+[dat-16.0963]
+\#Y3Large British destroyer. To rival
+heavily armed Axis destroyers, it
+has four twin 12.7cm turrets but
+fewer torpedo tubes.
+
+[dat-16.0964]
+\#Y3Britain's newest frigate, now under
+study. Built from an experimental
+trimaran (triple hull). Its sharp
+lines are for stealth.
+
+[dat-16.0965]
+\#Y3The German Navy's largest battleship.
+Eight 38.1cm guns, twelve 15.5cm,
+many machine guns. Strong in attack
+and defense, but slow.
+
+[dat-16.0966]
+\#Y3German capital ship built under the
+Versailles Treaty: a "pocket
+battleship," faster than battleships
+and stronger than cruisers.
+
+[dat-16.0967]
+\#Y3Main battleship begun under
+Germany's Plan Z. A strong ship, but
+canceled as the war went badly. Here
+it has four twin 43.2cm turrets.
+
+[dat-16.0968]
+\#Y3German dreadnought. Six
+twin 30.5cm turrets and solid
+armor. The first ship in the world
+with a full damage control system.
+
+[dat-16.0969]
+\#Y3Battlecruiser of Germany's Plan Z.
+Three twin 38.1cm turrets and
+almost 33kt, at the cost of armor. The
+war ended before it was laid down.
+
+[dat-16.0970]
+\#Y3German battleship begun as the
+Versailles Treaty was scrapped.
+An enlarged Deutschland with
+more guns and much more speed.
+
+[dat-16.0971]
+\#Y3Fictional German aviation battleship. It
+tried to balance guns, armor and planes,
+and ended up halfway at each. Fair speed.
+
+[dat-16.0972]
+\#Y3Fictional German aviation
+battleship, enlarged from the Bayern
+class. Slightly weaker guns, but far
+better speed, armor and planes.
+
+[dat-16.0973]
+\#Y3German heavy cruiser. Only eight 20.3cm
+guns, but strong 60-caliber ones.
+Shaped like German battleships to
+confuse the enemy.
+
+[dat-16.0974]
+\#Y3Fictional German heavy cruiser, an
+extension of the Admiral Hipper.
+Many guns and torpedo tubes; armor
+and speed well balanced.
+
+[dat-16.0975]
+\#Y3Germany's first light cruiser after WWI.
+The world's first warship to use electric
+welding in its hull, but dated by the war.
+
+[dat-16.0976]
+\#Y3The German Navy's last light
+cruiser, developed from the Leipzig
+class. Slightly better performance,
+but armed much the same.
+
+[dat-16.0977]
+\#Y3German light cruiser. Unlike the Emden, it
+can train all its guns to one side: one
+triple 15.5cm turret forward, two aft.
+
+[dat-16.0978]
+\#Y3Unfinished German heavy cruiser. Canceled
+midway and sold to the Soviets. Many guns
+and tubes, but mediocre armor and speed.
+
+[dat-16.0979]
+\#Y3Unfinished large German carrier, converted
+from a liner. Carries many planes, but at
+the cost of AA weapons and speed.
+
+[dat-16.0980]
+\#Y3Germany's first fleet carrier. Laid
+down soon after the Versailles
+Treaty was scrapped, but delayed,
+and scuttled unfinished.
+
+[dat-16.0981]
+\#Y3Fictional German fleet carrier, redesigned
+from the converted carrier Seydlitz. More
+armor and planes, but still mediocre.
+
+[dat-16.0982]
+\#Y3Unfinished German carrier. An improved
+Admiral Hipper was to be converted. An
+unarmored ship with few planes.
+
+[dat-16.0983]
+\#Y3Germany's first destroyer after
+WWI, also called Type 1934.
+Lightly armed: five 12.7cm guns,
+two twin 53.3cm torpedo tubes.
+
+[dat-16.0984]
+\#Y3Large German destroyer. Ordered along with
+the Z17 type, but with many improvements
+and four of the newest 15.5cm guns.
+
+[dat-16.0985]
+\#Y3Unfinished large German destroyer.
+It was planned to be the first
+with diesel engines, and to carry
+a high-grade gunnery radar.
+
+[dat-16.0986]
+\#Y3Germany's newest air defense frigate
+(Type F124). Carries many missiles,
+and is well protected, with
+high-tensile steel in the bridge.
+
+[dat-16.0987]
+\#Y3Japan's first home-designed
+super-dreadnought, then the world's
+largest ship. Six twin 35.6cm turrets,
+but doubtful speed and armor.
+
+[dat-16.0988]
+\#Y3Fictional Japanese battlecruiser,
+designed to follow the Kongo
+class. Four triple 35.6cm
+turrets, more armor and AA guns.
+
+[dat-16.0989]
+\#Y3#=Japan's first super-dreadnought,
+with eight 35.6cm guns. Designed
+and built in Britain, the rest in
+Japan. A very complete design.
+
+[dat-16.0990]
+\#Y3Japanese battleship. A strong ship
+with four twin 41cm turrets, then
+the world's largest, and a fairly
+fast 25kt. Served long in the war.
+
+[dat-16.0991]
+\#Y3Fictional giant Japanese battleship,
+a Super Yamato. Four twin 50.8cm
+turrets. One shell of the test guns
+weighed almost 2 tons.
+
+[dat-16.0992]
+\#Y3Japan's first home-built battleship.
+Two twin 30.5cm and six twin 25cm
+turrets, but the Dreadnought came
+first and outdated it.
+
+[dat-16.0993]
+\#Y3The very name of Japanese battleships.
+The world's largest and strongest,
+with three triple 46cm turrets, yet
+sunk by massed air power.
+
+[dat-16.0994]
+\#Y3Japanese aviation battleship. Built
+as an improved Fuso; turrets 5
+and 6 gave way to a flight deck to
+make up for lost air power.
+
+[dat-16.0995]
+\#Y3Fictional Japanese aviation battleship. An
+enlarged Ise with room for more planes.
+Speed, armor and guns are better too.
+
+[dat-16.0996]
+\#Y3Japanese light cruiser, designed to
+replace aging WWI ships. Good at searching
+and torpedo attack; led torpedo squadrons.
+
+[dat-16.0997]
+\#Y3Japanese cruiser (heavy after the
+treaty). Three twin 20.3cm turrets to
+rival new US and UK light cruisers.
+First to carry a scout plane.
+
+[dat-16.0998]
+\#Y3Japanese heavy cruiser. Built as a light
+cruiser, but designed from the start to be
+refitted with 20.3cm guns as a heavy one.
+
+[dat-16.0999]
+\#Y3Japanese heavy cruiser, one of
+Japan's first treaty cruisers. Puts
+more weight on guns and torpedoes
+than those of other countries.
+
+[dat-16.1000]
+\#Y3Japanese light cruiser. An improved Kuma
+type with 61cm torpedoes. Its odd square
+bridge was built to house a seaplane.
+
+[dat-16.1001]
+\#Y3Japanese treaty heavy cruiser. Known for
+its huge bridge, swollen by flagship
+facilities. Among the best in torpedoes.
+
+[dat-16.1002]
+\#Y3Japanese heavy cruiser. An improved Mogami
+with all guns forward under thicker armor,
+and the stern given over to aircraft.
+
+[dat-16.1003]
+\#Y3Japanese light cruiser. An
+experiment in the smallest hull with
+a full light cruiser's strength.
+Excellent, but frail and unstable.
+
+[dat-16.1004]
+\#Y3Japanese fleet carrier. Its deck
+was armored so that hits would
+not stop flights, but the weight
+cut the number of planes.
+
+[dat-16.1005]
+\#Y3Small Japanese carrier. Treaty changes
+after work began asked too much of the
+hull, and made for an unstable design.
+
+[dat-16.1006]
+\#Y3Japanese carrier, converted from
+the Yamato type battleship Shinano.
+Boasts solid protection, but
+carries few planes for its size.
+
+[dat-16.1007]
+\#Y3Japanese fleet carrier, the first designed
+after leaving the treaty. Ideal armor,
+speed and planes: the definitive carrier.
+
+[dat-16.1008]
+\#Y3Japanese fleet carrier. Designed
+from the Hiryu to turn out carriers
+fast as war neared. Medium-sized,
+fair planes, weak armor.
+
+[dat-16.1009]
+\#Y3Japanese AA destroyer, built to
+guard carriers in air battles. The
+hull is as big as a light cruiser's,
+and it kept its torpedoes.
+
+[dat-16.1010]
+\#Y3Large Japanese destroyer, a new
+design following the Asashio type.
+The newest at the start of the
+war, with better speed and range.
+
+[dat-16.1011]
+\#Y3Japanese MSDF escort ship with the
+Aegis system. The hull follows the
+US Arleigh Burke class; some
+electronics are Japan's own.
+
+[dat-16.1012]
+\#Y3Large Japanese destroyer finished late
+in the war. Boasts three quintuple 61cm
+torpedo tubes and a speed of 40kt.
+
+[dat-16.1013]
+\#Y3US battleship. A fast ship that came late
+in the war and served as a mainstay long
+after. Three triple 41cm turrets, 33.5kt.
+
+[dat-16.1014]
+\#Y3US battleship. Five twin 30.5cm,
+fourteen 12.7cm, 21kt: a strong
+dreadnought for its day, but
+retired by the arms treaty.
+
+[dat-16.1015]
+\#Y3Fictional US battleship. Triple 46cm
+turrets, and more armor to match,
+but far slower than the Iowa class.
+
+[dat-16.1016]
+\#Y3US battleship, the first designed
+after the treaty ended. Its
+excellent basic design became the
+model for later US battleships.
+
+[dat-16.1017]
+\#Y3The first US super-dreadnought with 35.6cm
+guns, though others finished theirs first.
+Slow, because of its old engines.
+
+[dat-16.1018]
+\#Y3US battleship, designed as an improved
+New Mexico. Later rebuilt so heavily that
+it came to resemble the South Dakota.
+
+[dat-16.1019]
+\#Y3Fictional US aviation battleship. Four
+triple 41cm turrets, more than the Iowa,
+and many high-angle guns. Average planes.
+
+[dat-16.1020]
+\#Y3Fictional US aviation battleship.
+Has 35.6cm guns, but only 31cm
+armor: doubtful in a gun duel
+with a strong battleship.
+
+[dat-16.1021]
+\#Y3US light cruiser. In fact built
+with 12.7cm dual-purpose guns, to
+give carrier forces air defense.
+Later ships had no torpedoes.
+
+[dat-16.1022]
+\#Y3US heavy cruiser built soon after the
+treaty lapsed. A larger hull for stability
+made room for more anti-aircraft weapons.
+
+[dat-16.1023]
+\#Y3US light cruiser, the first designed
+after the treaty lapsed. Strong,
+with four triple 15.5cm turrets. The
+most built of any cruiser class.
+
+[dat-16.1024]
+\#Y3A late US treaty heavy cruiser. Strong
+in gunfire, with nine 20.3cm guns, and
+better armored than earlier types.
+
+[dat-16.1025]
+\#Y3US heavy cruiser, improved from the
+Pensacola class. Three triple 20.3cm
+turrets. Later lost its torpedoes
+and gained electronics.
+
+[dat-16.1026]
+\#Y3US light cruiser. Known for its
+long forecastle and four tall
+funnels. Built to scout and lead
+destroyers, but mediocre in battle.
+
+[dat-16.1027]
+\#Y3The first US missile cruiser
+with the Aegis system. Many VLS
+cells make it excellent against
+aircraft, ships and submarines.
+
+[dat-16.1028]
+\#Y3The last US treaty heavy cruiser.
+Based on the light cruiser
+Brooklyn's hull, with more guns and
+armor. First with dual-purpose guns.
+
+[dat-16.1029]
+\#Y3US fleet carrier. An enlarged Yorktown
+with many planes and ample armor and AA
+weapons: the culmination of US carriers.
+
+[dat-16.1030]
+\#Y3US fleet carrier from after the war. A
+giant with many planes and solid armor,
+but only two AA missile launchers.
+
+[dat-16.1031]
+\#Y3US converted carrier, built on the hull of
+a battlecruiser that the treaty canceled.
+A very complete design for its time.
+
+[dat-16.1032]
+\#Y3US fleet carrier, designed under
+treaty limits. So much capacity
+was asked of a small hull that
+speed and stability suffered.
+
+[dat-16.1033]
+\#Y3US fleet carrier. An enlarged Ranger
+class, improved throughout: better
+armor, speed, number of planes and more.
+
+[dat-16.1034]
+\#Y3Medium US destroyer built after
+the treaty. Five 12.7cm guns, two
+quintuple 53.3cm tubes. Shifted
+engines give better protection.
+
+[dat-16.1035]
+\#Y3The main US destroyer of WWII,
+designed to rival the Kagero
+type; 175 were built. Well balanced
+in attack, defense and speed.
+
+[dat-16.1036]
+\#Y3US destroyer, then the largest,
+using all that the treaty allowed.
+A flotilla flagship, made unstable
+by its large bridge.
+
+[dat-16.1037]
+\#Y3A stealth destroyer the US planned
+and suspended. Made for land attack,
+with AGS, VLS and helicopters. Known
+for its sharp form.
+
+[dat-16.1038]
+\#Y3Aegis escort ship built by Japan's
+Self-Defense Force. Carries
+anti-ship and AA missile VLS, a 57mm
+rapid-fire gun and 20mm CIWS.
+
+[dat-16.1039]
+\#M51#=Boiler
+
+[dat-16.1040]
+\#M51#=Turbine
+
+[dat-16.1041]
+\#M51#=Funnel
+
+[dat-16.1042]
+\#M51#=F.Bridge
+
+[dat-16.1043]
+\#M51#=A.Bridge
+
+[dat-16.1044]
+\#M51#=Search.
+
+[dat-16.1045]
+\#M51#=Magazine
+
+[dat-16.1046]
+\#M51#=Launcher
+
+[dat-16.1047]
+\#M51#=Helipad
+
+[dat-16.1048]
+\#M51#=Elevator
+
+[dat-16.1049]
+\#M51#=Catapult
+
+[dat-16.1050]
+\#M51#=Weapons
+
+[dat-16.1051]
+\#M51#=Engine
+
+[dat-16.1052]
+\#M51#=Facility
+
+[dat-16.1053]
+\#M51#=Aux
+
+[dat-16.1054]
+\#M51#=Air
+
+[dat-16.1055]
+\#M55#=~cEquipped~C
+
+[dat-16.1056]
+\#M55#=~cSelect~C
+
+[dat-16.1057]
+There are directions I can't attack
+
+[dat-16.1058]
+I can't attack to the rear
+
+[dat-16.1059]
+Secondary damage happens easily
+
+[dat-16.1060]
+In case secondary damage happens
+
+[dat-16.1061]
+There isn't enough room for guns
+
+[dat-16.1062]
+There isn't enough room for weapons
+
+[dat-16.1063]
+What is VP?
+
+[dat-16.1064]
+What are focused and full armor?
+
+[dat-16.1065]
+Parts that don't affect VP
+
+[dat-16.1066]
+Caliber, barrel length, barrel count
+
+[dat-16.1067]
+What is spread?
+
+[dat-16.1068]
+My guns don't hit the enemy
+
+[dat-16.1069]
+There aren't enough auxiliary slots
+
+[dat-16.1070]
+I can't pick up items well 1
+
+[dat-16.1071]
+I can't pick up items well 2
+
+[dat-16.1072]
+Using ship types: DDs and cruisers
+
+[dat-16.1073]
+Using ship types: battleships
+
+[dat-16.1074]
+Using ship types: carriers
+
+[dat-16.1075]
+Using ship types: submarines
+
+[dat-16.1076]
+When your guns feel weak
+
+[dat-16.1077]
+I can't beat enemy submarines
+
+[dat-16.1078]
+Enemy lasers keep beating me
+
+[dat-16.1079]
+There are enemies I can't lock on to
+
+[dat-16.1080]
+I can't place special warheads
+
+[dat-16.1081]
+\#y26#u90Weapons differ in the directions#nthey can fire, and some can't hit#na target that is too close. When#nthe design is done, check the#narcs of fire under "Function."
+
+[dat-16.1082]
+\#y26#u90To attack astern with guns and#nother weapons of limited arc,#nmount them facing backward.#nWith a part selected, press #B03#nto turn it around.
+
+[dat-16.1083]
+\#y26#u90Try a shifted layout, with
+boilers and turbines placed in
+turn. It makes secondary damage
+from a hit less likely. Some
+auxiliaries also prevent it.
+
+[dat-16.1084]
+\#y26#u90Even with a shifted layout,
+secondary damage happens. Carry
+an Auto Extinguisher for fires
+and an Emergency Pump for
+flooding, to stop it spreading.
+
+[dat-16.1085]
+\#y26#u90Try superfiring: raise some
+of the weapons and place
+them as in the picture.
+With a part selected, press
+\#B03 to change its height.
+
+[dat-16.1086]
+\#y26#u90Adjust the bridge, funnel and
+other facilities. To favor
+attack, you can even remove
+the aft bridge. Use a thick
+funnel with high exhaust.
+
+[dat-16.1087]
+\#y26#u90VP is short for Vital Part. It
+is the share of the hull that
+is covered with heavy armor:
+wherever engines, facilities,
+main guns and so on are placed.
+
+[dat-16.1088]
+\#y26#u90At 54% VP, armor changes from
+focused to full. Focused armor is
+light, and covers only the vital
+parts. Full armor is heavy, and
+covers the whole hull.
+
+[dat-16.1089]
+\#y26#u90Some weapons don't affect#nVP, such as machine guns,#ndepth charges and mines.#nPlace them near the bow#nor stern to save space.
+
+[dat-16.1090]
+\#y26#u90Of like weapons, a larger
+caliber (10.0cm) hits harder,
+and a longer barrel (45Cal.) has
+more range and a bit more power.
+More barrels fire more shells.
+
+[dat-16.1091]
+\#y26#u90This shows how widely shells
+land around the point you aim
+at. A smaller number means a
+narrower area: they are more
+likely to hit the target.
+
+[dat-16.1092]
+\#y26#u90To hit more with weapons of wide
+spread, carry the auxiliary
+"Firing Delay System." More
+barrels also raise the odds of
+at least one hit.
+
+[dat-16.1093]
+\#y26#u90Some auxiliaries do several
+jobs in one, so make use of
+them. But they can't be carried
+unless you remove all others
+with the same functions.
+
+[dat-16.1094]
+\#y26#u90If you try to pick up an item but#ncan't turn tightly enough, slow#ndown and turn gently. Auxiliaries#nsuch as Rapid Turning help too.
+
+[dat-16.1095]
+\#y26#u90A Rescue Helicopter can't#nattack, but once launched it#npicks up lifeboats and items by#nitself. Make good use of it.
+
+[dat-16.1096]
+\#y26#u90Destroyers and cruisers are#nagile, good when speed counts,#nbut not tough enough to fight#npowerful enemies. They can#nalso carry torpedoes.
+
+[dat-16.1097]
+\#y26#u90Battleships carry many strong#nweapons and are very tough. But#nthey are slow to move, and can't#ncarry torpedoes or depth charges,#nso are poor against subs.
+
+[dat-16.1098]
+\#y26#u90Carriers hold many aircraft:#ngood for air combat and attacks#nover a wide area. But their#narmor and weapons are weak, so#nthey are poor up close.
+
+[dat-16.1099]
+\#y26#u90A sub is small, but only ASW
+weapons can hit it, so it does
+well against surface ships. It
+is slow submerged, but if deep
+enough it can go unseen.
+
+[dat-16.1100]
+\#y26#u90Rather than more power in each#nshot, it can work better to have#nmore barrels and more guns. Try#nsmall multi-barrel guns.
+
+[dat-16.1101]
+\#y26#u90You need "ASW weapons" to
+attack submarines. Battleships
+can carry few of them, so use
+a cruiser or destroyer in the
+early anti-submarine missions.
+
+[dat-16.1102]
+\#y26#u90The auxiliary "Electromagnetic
+Shield" works on lasers and
+other optical weapons. Better
+ones absorb more damage, so
+carry the best you can.
+
+[dat-16.1103]
+\#y26#u90Enemies you can't lock on to
+carry a jamming system called
+ECM. Use weapons that need no
+lock, or carry the auxiliary
+"ECCM" to cancel it.
+
+[dat-16.1104]
+\#y26#u90Once a special warhead is
+developed, it works on all your
+guns automatically. There is no
+need to place it in refit mode.
+
+[dat-16.1105]
+00 (Title)
+
+[dat-16.1106]
+01 (Strategy Screen)
+
+[dat-16.1107]
+02 (Main Menu)
+
+[dat-16.1108]
+03 (Briefing)
+
+[dat-16.1109]
+04 (Development)
+
+[dat-16.1110]
+05 (Refit)
+
+[dat-16.1111]
+06 (Sea Battle A)
+
+[dat-16.1112]
+07 (Sea Battle B)
+
+[dat-16.1113]
+08 (Sea Battle C)
+
+[dat-16.1114]
+09 (Sea Battle D)
+
+[dat-16.1115]
+10 (Sea Battle E)
+
+[dat-16.1116]
+11 (Sea Battle F)
+
+[dat-16.1117]
+12 (Sea Battle G)
+
+[dat-16.1118]
+13 (Sea Battle H)
+
+[dat-16.1119]
+14 (Sea Battle I)
+
+[dat-16.1120]
+15 (Sea Battle J)
+
+[dat-16.1121]
+16 (Sea Battle K)
+
+[dat-16.1122]
+17 (Boss A)
+
+[dat-16.1123]
+18 (Boss B)
+
+[dat-16.1124]
+19 (Boss C)
+
+[dat-16.1125]
+20 (Boss D)
+
+[dat-16.1126]
+21 (Boss E)
+
+[dat-16.1127]
+22 (Final Boss)
+
+[dat-16.1128]
+23 (Repairs)
+
+[dat-16.1129]
+24 (Event 1)
+
+[dat-16.1130]
+25 (Event 2)
+
+[dat-16.1131]
+26 (Event 3)
+
+[dat-16.1132]
+27 (Event 4)
+
+[dat-16.1133]
+28 (General Event)
+
+[dat-16.1134]
+29 (Dark Clouds)
+
+[dat-16.1135]
+30 (Area Movie)
+
+[dat-16.1136]
+31 (Ending: Staff)
+
+[dat-16.1137]
+32 (Ending: Japan)
+
+[dat-16.1138]
+33 (Ending: Wilkia)
+
+[dat-16.1139]
+34 (Ending: Germany)
+
+[dat-16.1140]
+This ship carries ~tMt ~pCa3~pCa5~pCa4~pVr as her main weapons. She is a super ~sKd, boasting tremendous attack power.
+
+[dat-16.1141]
+This ship carries ~tMt ~pCa3~pCa5~pCa4~pVr as her main weapons. She is a ~sKd that boasts enormous attack power.
+
+[dat-16.1142]
+This ship carries ~tMt ~pCa3~pCa5~pCa4~pVr as her main weapons. She is a ~sKd with very high attack power.
+
+[dat-16.1143]
+This ship carries ~tMt ~pCa3~pCa5~pCa4~pVr as her main weapons. She is a ~sKd with high attack power.
+
+[dat-16.1144]
+This ship is a ~sKd that carries ~tMt ~pCa3~pCa5~pCa4~pVr as her main weapons.
+
+[dat-16.1145]
+This ship carries no weapon that can be used in battle, and can't be called a surface combatant. Some kind of weapon should be fitted as soon as possible.
+
+[dat-16.1146]
+This ship is a drill battleship with a giant bow drill and giant side blades as fixed weapons. But she carries no other weapon to attack with.
+
+[dat-16.1147]
+This ship is a drill battleship with a giant bow drill and giant side blades as standard, and also carries ~tMt ~pCa3~pCa5~pCa4~pVr.
+
+[dat-16.1148]
+This ship carries weapons that can deal with any enemy, and should be able to respond flexibly in any kind of operation.
+
+[dat-16.1149]
+This ship carries no anti-submarine weapons, and so is powerless against submarines. But if you expect only other kinds of attack, there is no particular problem.
+
+[dat-16.1150]
+This ship carries only weapons for anti-air and anti-submarine attack. As she can't attack ships or ground targets, it will be hard to carry out an operation.
+
+[dat-16.1151]
+This ship carries no weapons for anti-air attack, and so is lacking in air defense. She is unsuited to operations where the enemy has much air power.
+
+[dat-16.1152]
+This ship carries only weapons for attacking ships. You had better not take part in operations where anti-air or anti-submarine combat is expected.
+
+[dat-16.1153]
+This ship can only attack aircraft. We strongly recommend that you fit anti-ship and anti-submarine weapons immediately.
+
+[dat-16.1154]
+This ship can only attack submarines. We strongly recommend that you fit anti-air and anti-ship weapons immediately.
+
+[dat-16.1155]
+As a distinctive weapon, she carries the "Crab." This weapon fires lasers that close on the enemy like pincers. It should be useful for attacking dense groups of ground targets.
+
+[dat-16.1156]
+As a distinctive weapon, she carries the "Cat." This weapon fires high-power beams from both eyes of a cat-shaped turret.
+
+[dat-16.1157]
+As a distinctive weapon, she carries a "Flamethrower." This weapon can start fires where it hits.
+
+[dat-16.1158]
+As a distinctive weapon, she carries a "Wave Gun." This is a very powerful energy weapon that turns all the energy in the ship into a beam and fires it.
+
+[dat-16.1159]
+As a distinctive weapon, she carries a "Railgun." It accelerates shells with enormous electromagnetic force, and is the strongest of the guns that fire solid shot.
+
+[dat-16.1160]
+As a distinctive weapon, she carries a "Gatling Gun" of 127 to 254mm caliber. By bundling several barrels it fires faster, and throws more shells than a single gun of the same caliber.
+
+[dat-16.1161]
+As a distinctive weapon, she carries a large "Gatling Gun" of 305 to 406mm caliber. By bundling several large barrels it fires faster, and throws more shells than a single gun of the same caliber.
+
+[dat-16.1162]
+As a distinctive weapon, she carries a "Minelayer." Once laid, its mines work by a signal that tells friend from foe, so they do not react to your own ship.
+
+[dat-16.1163]
+As a distinctive weapon, she carries "Minelayer Torpedoes." These lay mines at a distance. Once laid, the mines work by a signal that tells friend from foe, so they do not react to your own ship.
+
+[dat-16.1164]
+As a distinctive weapon, she carries "Multi-Warhead Missiles." These powerful missiles split into 3 near the target, and are guided to the enemy again by radio waves.
+
+[dat-16.1165]
+As a distinctive weapon, she carries a "Guided Plasma Gun." This is a powerful weapon that is sure to finish off any enemy ship it is locked on to.
+
+[dat-16.1166]
+As a distinctive weapon, she carries a "Plasma Gun." This is a powerful weapon that releases plasma like lightning, and damages everything it pierces.
+
+[dat-16.1167]
+As a distinctive weapon, she carries a "Diffusion Plasma Gun." This weapon spreads its plasma at the point it was fired at, and does damage over a wide area.
+
+[dat-16.1168]
+As a distinctive weapon, she carries a weapon armed with a "Special Warhead," which has tremendous destructive power.
+
+[dat-16.1169]
+As a distinctive weapon, she carries "Supersonic Torpedoes." These are extremely fast torpedoes, running through the water at 5400 kilometers an hour.
+
+[dat-16.1170]
+As a distinctive weapon, she carries a "Laser Weapon." It is powerful: it reaches the target in an extremely short time, is easy to aim, and has high destructive power.
+
+[dat-16.1171]
+As a distinctive weapon, she carries a "Death Ray Projector." This weapon focuses light on a single point and destroys the target with the heat. It is highly destructive, but slow to fire and hard to aim.
+
+[dat-16.1172]
+As a distinctive weapon, she carries a "Particle Beam Weapon." It is highly destructive, but the beam is bent by the Earth's magnetic field, which makes it a little hard to aim.
+
+[dat-16.1173]
+As a distinctive weapon, she carries a "Cluster Rocket Gun." This weapon fires large rockets that hold many small bombs. It isn't accurate, but it works well on dense groups of ground targets.
+
+[dat-16.1174]
+As a distinctive weapon, she carries a "Chaff Rocket Launcher." It fires rockets that scatter scraps of metal in the air, and hinder the enemy's guided weapons for a certain time.
+
+[dat-16.1175]
+As a distinctive weapon, she carries a "Pulse Laser." This weapon is ideal for intercepting aircraft and missiles.
+
+[dat-16.1176]
+As a distinctive weapon, she carries the new "AGS (Advanced Gun System)" of 155 to 280mm caliber. It is the only gun that can fire guided shells, which correct their course near the point of impact and hit the target almost exactly.
+
+[dat-16.1177]
+As a distinctive weapon, she carries a new "Rapid-Fire Gun" of 57 to 152mm caliber. It keeps firing as long as you hold the trigger, and, though a gun, can even intercept missiles: an excellent weapon.
+
+[dat-16.1178]
+As a distinctive weapon, she carries the "Squid Ink Wave Gun." This is the ultimate weapon, which spouts squid ink at super-high pressure and destroys everything there is.
+
+[dat-16.1179]
+As a distinctive weapon, she carries a "Photon Howitzer." This weapon uses the annihilation of matter and antimatter to release a vast amount of destructive energy.
+
+[dat-16.1180]
+As a distinctive weapon, she carries "Special Warhead Mines." Their powerful blast should wipe out the enemy fleet along with the ship that hits them.
+
+[dat-16.1181]
+As a distinctive weapon, she carries "Napalm Missiles." They radiate intense heat over a wide area around the blast, and burn everything to ashes.
+
+[dat-16.1182]
+As a distinctive weapon, she carries "EMP Missiles." They raise a fierce storm of electromagnetic waves over a wide area around the blast, and put electronic equipment out of action.
+
+[dat-16.1183]
+As a distinctive weapon, she carries "Drill Missiles." When they hit an enemy ship they go whirring through the armor, reach the inside of the ship, and explode.
+
+[dat-16.1184]
+As a distinctive weapon, she carries the "Squid Ring Laser." It is exceptionally slow for an optical weapon, but its power is considerable, so it may be handy if you use it well.
+
+[dat-16.1185]
+It has to be said that this ship's defense is extremely low. She is very lightly protected, probably to save weight.
+
+[dat-16.1186]
+This ship's defense is very low compared with the attack power of her weapons. But as a way to save weight, this too is one method.
+
+[dat-16.1187]
+This ship's defense is appropriate, and there seems to be no problem at all.
+
+[dat-16.1188]
+This ship's defense seems high compared with the attack power of her weapons. It is a design that raises her chances of surviving in battle.
+
+[dat-16.1189]
+This ship's defense seems very high compared with the attack power of her weapons. It wastes some of the weight limit, but is probably meant to make her harder to sink.
+
+[dat-16.1190]
+This ship's speed seems extremely high. But at ~iSp knots her turning circle grows larger, and she may become difficult to handle.
+
+[dat-16.1191]
+This ship's speed is high enough to call her a super-high-speed ~sKd. At ~iSp knots, she should be able to make fools of enemy fleets.
+
+[dat-16.1192]
+This ship's speed is standard for a ~sKd. With a top speed of ~iSp knots, you should be able to fight the early battles with an easy mind.
+
+[dat-16.1193]
+This ship's speed is low. At ~iSp knots she is poor at evading, and in a real battle she could become a target for the enemy.
+
+[dat-16.1194]
+It has to be said that this ship's speed is extremely low. A top speed of ~iSp knots seems to be a problem.
+
+[dat-16.1195]
+The three basics of attack, defense and speed come together on the ultimate level: a wonderfully excellent design.
+
+[dat-16.1196]
+An ideal design, in which the three basics of attack, defense and speed come together on a high level.
+
+[dat-16.1197]
+A standard design with fairly good balance. You would do well to go on refitting on the basis of this design.
+
+[dat-16.1198]
+There are a few shortcomings, but they don't seem likely to be much of a problem in practice.
+
+[dat-16.1199]
+A design that leaves room for worry. It seems to be a little out of balance in places.
+
+[dat-16.1200]
+No description yet
+
+[dat-16.1201]
+A small, fast ship. Cheap, and turns well,
+but its defense is low: unsuited to head-on
+fleet action. Use tactics based on speed.
+
+[dat-16.1202]
+An all-round ship for any combat: ships,
+ground, air or subs. Well balanced, but a poor
+design may leave it halfway at everything.
+
+[dat-16.1203]
+Two cruisers joined side by side. Wider than
+an ordinary ship, it can carry large weapons.
+
+[dat-16.1204]
+The strongest of ships. Heavy armor, and can
+carry powerful large weapons. Can't carry depth
+charges and so on, so is poor against subs.
+
+[dat-16.1205]
+Two battleships joined side by side. Its width
+lets it carry large weapons, and many of them.
+Can't carry depth charges and the like.
+
+[dat-16.1206]
+A special battleship with a giant drill at
+the bow. Even when out of ammunition, it
+can attack enemy ships by ramming them.
+
+[dat-16.1207]
+A battleship shaped like a duck. Its
+odd shape isn't much like a warship,
+but it turns surprisingly tightly.
+
+[dat-16.1208]
+Joins the strengths of battleship and carrier.
+If well designed, the strongest of all. Guns,
+armor and speed are hard to balance.
+
+[dat-16.1209]
+Can carry many aircraft, and attack
+distant targets with them. But its defense
+is low, so it is unsuited to close combat.
+
+[dat-16.1210]
+Makes the heat that drives the ship. Small,
+for destroyers. At least 1 is needed; the
+more you carry, the higher the output.
+
+[dat-16.1211]
+Produces the heat that drives the ship.
+Designed for cruisers. At least 1 is needed;
+the more you carry, the higher the output.
+
+[dat-16.1212]
+Makes the heat that drives the ship. For
+(aviation) battleships. At least 1 is needed;
+the more you carry, the higher the output.
+
+[dat-16.1213]
+Produces the heat that drives the ship.
+Designed for carriers. At least 1 is needed;
+the more you carry, the higher the output.
+
+[dat-16.1214]
+A high-output power plant using nuclear power.
+Unlike boilers it makes no smoke, so it needs
+no funnel. Its drawbacks are weight and bulk.
+
+[dat-16.1215]
+An engine that can drive a ship by itself.
+Small but with high output, it can be
+mounted away from the center of the ship.
+
+[dat-16.1216]
+Turns heat from the boilers into
+power. Designed small, for destroyers.
+You must carry at least 1.
+
+[dat-16.1217]
+Turns heat from the boilers into power. For
+cruisers, carriers, battleships and aviation
+battleships. You must carry at least 1.
+
+[dat-16.1218]
+The destroyer's control tower. You
+must carry one. Search and command
+ability differ from one to another.
+
+[dat-16.1219]
+A second control tower for a destroyer's
+stern. Backs up the forward bridge and
+raises search and command. Not essential.
+
+[dat-16.1220]
+The cruiser's control tower. You
+must carry one. Search and command
+ability differ from one to another.
+
+[dat-16.1221]
+A secondary control tower for the stern of a
+cruiser. Backs up the forward bridge and raises
+search and command ability. Not essential.
+
+[dat-16.1222]
+The control tower of battleships and aviation
+battleships. You must carry one. Search and
+command ability differ from one to another.
+
+[dat-16.1223]
+A second tower for the stern of (aviation)
+battleships. Backs up the forward bridge;
+raises search and command. Not essential.
+
+[dat-16.1224]
+The tower of carriers and aviation battleships.
+Needed (the latter may use a battleship's).
+Search and command ability differ.
+
+[dat-16.1225]
+Launches aircraft. Lets you carry seaplanes.
+
+[dat-16.1226]
+Aircraft facilities for carriers and
+aviation battleships. The more you
+carry, the faster your aircraft launch.
+
+[dat-16.1227]
+A ship's main guns, for ships, ground and air.
+The larger the caliber, the greater the power.
+To fire astern, mount them facing backward.
+
+[dat-16.1228]
+Guns for ships, ground and air. They can
+point higher and fire faster than other guns,
+so are excellent for anti-air interception.
+
+[dat-16.1229]
+For ships, ground and air. Splits just
+before the target to hit a wide area.
+Works well on dense groups of targets.
+
+[dat-16.1230]
+A large rocket gun for ships and ground.
+Short in range but powerful, it works
+well up close against large ships.
+
+[dat-16.1231]
+Small multiple rockets for ships, ground
+and air. Their power is low, but they can
+hit aircraft and be used in any situation.
+
+[dat-16.1232]
+Bombs that travel through the water. Light
+but powerful, and good against ships, but
+slow. Get close and fire them in succession.
+
+[dat-16.1233]
+Ultra-high-performance anti-ship
+bombs, overwhelmingly fast and hard
+to evade. Their drawback is weight.
+
+[dat-16.1234]
+High-performance anti-ship bombs that burn with
+oxygen. Faster, and with a fainter wake, they
+are harder to evade than normal ones. Heavy.
+
+[dat-16.1235]
+Anti-submarine bombs that automatically
+home in on enemy submarines. They show
+their tremendous power against submarines.
+
+[dat-16.1236]
+Anti-ship torpedoes. Longer range and better
+hit rate than others, and they home in on
+the target. Powerful, but on the heavy side.
+
+[dat-16.1237]
+A new anti-ship bomb that hits a wide area
+around the point of impact. Take the utmost
+care not to be caught in the blast yourself.
+
+[dat-16.1238]
+Special torpedoes with mines in the
+warhead. On reaching the target they
+split and scatter many mines around it.
+
+[dat-16.1239]
+New long-range missiles with powerful
+special warheads, for ships and ground.
+Heavy, with few rounds, but of high power.
+
+[dat-16.1240]
+Missiles for ships and ground. They split
+just before the target to hit a wide area.
+Work well on dense groups of targets.
+
+[dat-16.1241]
+A vertical launcher for all-round missiles
+that hit any target, even submarines. It
+takes little space, so many fit on the deck.
+
+[dat-16.1242]
+A vertical launcher for missiles against
+ships and ground. Holds few rounds each, but
+takes little space, so many fit on the deck.
+
+[dat-16.1243]
+Launches cruise missiles of long range and
+high power against ships and ground. Its
+drawback is the small number of rounds.
+
+[dat-16.1244]
+Launches missiles as destructive as
+large-caliber guns, for ships and ground. Its
+drawbacks are its size and rather few rounds.
+
+[dat-16.1245]
+Launches anti-submarine missiles. Stronger,
+longer-ranged and faster than depth charges.
+The launcher is large, but holds many rounds.
+
+[dat-16.1246]
+Launches anti-air missiles. With overwhelming
+range and homing, they are sure to bring down
+enemy aircraft. Large, but holds many rounds.
+
+[dat-16.1247]
+Throws mines. Even without contact,
+they explode when an enemy ship merely
+comes within a certain distance.
+
+[dat-16.1248]
+Throws and lays mines. The mines stay on the
+surface, and explode when a ship touches them.
+
+[dat-16.1249]
+Anti-submarine rockets. Better than
+depth charges in attack power, rate
+of fire and time to reach the target.
+
+[dat-16.1250]
+An anti-submarine depth charge gun of high
+power. A little slower to reach the target than
+ASW rockets, but fires in every direction.
+
+[dat-16.1251]
+Bombs thrown in the water, the standard
+against subs. Only for cruisers and
+destroyers. Can't be thrown ahead of the ship.
+
+[dat-16.1252]
+Machine guns for ground and air. They can
+also clear torpedoes and mines. We recommend
+them for an automatic weapon slot.
+
+[dat-16.1253]
+Autocannon for ground and air. Excellent rate
+of fire, range, power and accuracy; can clear
+torpedoes and mines. Best in an automatic slot.
+
+[dat-16.1254]
+Rotary autocannon for ships, ground and air.
+Better than autocannon in power and range,
+but with the arc and size of a turret.
+
+[dat-16.1255]
+Large-caliber rotary cannon for ships, ground
+and air. Very large, but beats a Vulcan Gun,
+and even many guns, when its fire is massed.
+
+[dat-16.1256]
+An optical weapon against aircraft. Excellent
+rate of fire and accuracy, and extremely
+fast, but can't intercept mines or torpedoes.
+
+[dat-16.1257]
+A gravity weapon second only to the Wave Gun.
+Hits all targets. Those caught in it can't
+move and keep taking damage until it fades.
+
+[dat-16.1258]
+The ultimate weapon, with overwhelming power
+against all but submarines. Giant, fires only
+ahead and has few rounds, but is invincible.
+
+[dat-16.1259]
+A special weapon for ships, ground and air
+that uses plasma. Bulky and heavy, but
+strong and accurate, with a fair few rounds.
+
+[dat-16.1260]
+A special optical weapon. Rather weak, but it
+does damage by neutralizing electromagnetic
+shields. Fires in all directions; short range.
+
+[dat-16.1261]
+A special optical weapon that sends 8 curving
+lasers to the target. Strong, wide and fast,
+but slow to load. Fires in all directions.
+
+[dat-16.1262]
+A special optical weapon. On reaching the
+target its laser splits and turns sharply.
+Rather weak, but fires in all directions.
+
+[dat-16.1263]
+A special optical weapon whose 3 lasers meet at
+the target and destroy it. Nothing to complain
+of in power or speed. Fires in all directions.
+
+[dat-16.1264]
+A special optical weapon with a laser that hits
+every target, submarines included. Its arc is
+the same as a gun's; it can't fire behind.
+
+[dat-16.1265]
+A laser that applies the krypton light
+condenser. Strong, with many rounds, but
+huge and too heavy. Fires in all directions.
+
+[dat-16.1266]
+A laser weapon that applies electron energy.
+Strong, with many rounds, but gigantic and
+too heavy. Fires in all directions.
+
+[dat-16.1267]
+A strong optical weapon for ships and ground,
+all laser technology. Heavy, few rounds, but
+powerful. Fires in all directions.
+
+[dat-16.1268]
+A turreted optical weapon using charged
+particles, for ships, ground and air. A
+medium-sized turret with quite some power.
+
+[dat-16.1269]
+A cat-shaped optical turret for ships, ground
+and air. Small and light, so many fit; fires in
+all directions. Also nice as a deck ornament.
+
+[dat-16.1270]
+An optical weapon for ships, ground and air.
+Fires strong Crab Rays that pinch the enemy, in
+all directions. Also nice as a deck ornament.
+
+[dat-16.1271]
+A gun that shoots flames. It can set enemy
+ships on fire, but its drawback is short range.
+
+[dat-16.1272]
+Fires shells at super-high speed by magnetic
+force: the strongest solid shot. For ships,
+ground, air. No bigger than a large gun.
+
+[dat-16.1273]
+Fires shells at super-high speed by magnetic
+force: the strongest solid shot. For ships,
+ground, air. Works on strong shields.
+
+[dat-16.1274]
+A defense using electromagnetic waves. A strong
+field bends the particles of optical weapons
+and reduces damage. Higher grades protect more.
+
+[dat-16.1275]
+An aiming device that finds the exact distance
+to the enemy by radio waves. Improves
+interception. Higher grades are better.
+
+[dat-16.1276]
+Sends out jamming waves, and
+lowers the search ability of enemy
+radar. Higher grades are better.
+
+[dat-16.1277]
+Sonar, for finding vessels under the
+water. Raises your ship's underwater
+search ability. Higher grades are better.
+
+[dat-16.1278]
+Radar, for finding vessels on the
+surface. Raises your ship's surface
+search ability. Higher grades are better.
+
+[dat-16.1279]
+Staggers the firing of your weapons so shells
+disturb each other less, for better accuracy
+(less spread). Higher grades are more accurate.
+
+[dat-16.1280]
+Loads ammunition automatically. Loading
+time is shorter, so you can fire more in a
+short time. Higher grades shorten it more.
+
+[dat-16.1281]
+Fights fires automatically, for a better chance
+of putting them out. Fire left alone may set
+off the magazine, which is very dangerous.
+
+[dat-16.1282]
+Pumps water automatically when flooded, to
+keep the ship balanced and stop the flooding.
+If it can't keep up, your speed drops greatly.
+
+[dat-16.1283]
+A special device for better acceleration and
+deceleration. Goes from a stop to full speed,
+or from full speed to a stop, in a short time.
+
+[dat-16.1284]
+An improved weapons command system, which
+controls and corrects weapons automatically.
+Greatly improves command and interception.
+
+[dat-16.1285]
+A new steering gear. The ship
+responds better to the helm.
+
+[dat-16.1286]
+A mysterious device that raises the
+ship's top speed, response to the
+helm, command ability and durability.
+
+[dat-16.1287]
+A mysterious device that raises the ship's
+durability, but greatly lowers its top speed.
+
+[dat-16.1288]
+A mysterious device that raises the
+ship's top speed and durability,
+but lowers its command ability.
+
+[dat-16.1289]
+A mysterious device that raises the ship's
+durability, but dulls its response to the helm.
+
+[dat-16.1290]
+A mysterious device that raises the ship's
+top speed, command ability and durability.
+
+[dat-16.1291]
+A mysterious device that raises the
+ship's top speed, response to the
+helm, command ability and durability.
+
+[dat-16.1292]
+A mysterious auxiliary propulsion
+device. The ship gets far faster,
+but responds worse to the helm.
+
+[dat-16.1293]
+A strange charm. Keep it aboard, and no
+fire, flooding or other secondary damage
+will occur. It works so well it's creepy.
+
+[dat-16.1294]
+Doubles the number of shots your
+weapons fire, though command ability
+drops and ammunition runs out sooner.
+
+[dat-16.1295]
+A bonus device that raises the "merit
+points" gained when you clear a stage.
+
+[dat-16.1296]
+An improved bonus device that raises the
+"merit points" gained when you clear a stage.
+
+[dat-16.1297]
+Fakes your battle results. Raises rewards
+by 10%, but lowers command ability.
+
+[dat-16.1298]
+A device that takes the fight out
+of the enemy. They won't attack
+you unless you attack them first.
+
+[dat-16.1299]
+A thruster that shoots strong jets of water
+from the ship's sides to help it move. You
+can turn even with the engines at "Stop."
+
+[dat-16.1300]
+Blends the hull into the background so it
+can't be seen. Only your wake shows, so
+the enemy is less likely to attack you.
+
+[dat-16.1301]
+A large anti-ship torpedo that
+kills with a single hit, and homes
+in on the target automatically.
+
+[dat-16.1302]
+Two destroyer hulls joined side by
+side. Wider than an ordinary
+destroyer, it can carry large weapons.
+
+[dat-16.1303]
+A mobile surface ship of the Japanese MSDF,
+a type whose purpose is to escort shipping.
+
+[dat-16.1304]
+Propulsion made for submarines. Turns heat
+from a diesel or reactor into electricity to
+drive the ship. You must carry at least 1.
+
+[dat-16.1306]
+A bridge for modern ships, with far
+greater search and command ability.
+
+[dat-16.1307]
+A bridge for modern ships. Backs up the forward
+bridge, and raises search and command ability.
+
+[dat-16.1308]
+Amplifies faint light electrically to improve
+sight in the dark. Useless without any light
+source; blinded by looking at strong light.
+
+[dat-16.1309]
+Gives you sight by heat. Catches the
+outlines of hot objects. You can see
+regardless of the weather or time of day.
+
+[dat-16.1310]
+Gives you digitally processed sight. Corrects
+the view to be near daylight even at night or
+in bad weather, and tells friend from foe.
+
+[dat-16.1311]
+Makes weapons act by themselves. Automates
+suitable weapons in certain slots. Higher
+grades control more weapons.
+
+[dat-16.1312]
+A defense using a gravitational
+field. Set up around the ship, the
+field reduces damage from solid shot.
+
+[dat-16.1313]
+An anti-air gun, read "sea-whiz." Fires very
+fast, and shoots down missiles and planes that
+come near. Best in an automatic weapon slot.
+
+[dat-16.1314]
+An information and weapons command system
+that locks on to several targets at once. Use
+it with missiles and other guided weapons.
+
+[dat-16.1315]
+Launches scraps of metal that hinder
+enemy missiles and optical weapons
+from homing in on your ship.
+
+[dat-16.1316]
+Sends out waves that confuse homing radar,
+and hinders the guidance of missiles.
+
+[dat-16.1317]
+Launches decoys. Until destroyed, a decoy
+draws guided and optical weapons to itself.
+
+[dat-16.1318]
+Launches heat sources that hinder
+enemy missiles and guided torpedoes
+from homing in on your ship.
+
+[dat-16.1319]
+Launches scraps of metal and heat
+sources, to hinder guided and optical
+weapons from homing in on your ship.
+
+[dat-16.1320]
+Measures direction, distance and
+altitude in three dimensions. Improves
+surface and underwater detection.
+
+[dat-16.1321]
+The giant gun of the colossal railway gun
+Dora Durhi, improved. Its overwhelming 160cm
+shells bring ultimate destruction.
+
+[dat-16.1322]
+A command device made for gunnery. Detects
+and identifies targets, and orders weapons to
+intercept threats at once. Raises command.
+
+[dat-16.1323]
+A gunnery device whose computer lets
+you attack more targets. Improves
+command and surface detection.
+
+[dat-16.1324]
+A computing system that gathers and processes
+all kinds of information. Improves surface
+and underwater detection and command.
+
+[dat-16.1325]
+Finds a target's position by tracing infrared
+sources. Raises surface detection and command.
+
+[dat-16.1326]
+Finds a target's position
+electronically. Raises command.
+
+[dat-16.1327]
+A sonar that works with the Aegis System,
+and lets you lock on to several submarines.
+
+[dat-16.1328]
+Finds a target's position electronically.
+Raises surface detection and command.
+
+[dat-16.1329]
+When particles of opposite charge collide,
+their annihilation can erase even a
+continent. Truly the ultimate superweapon.
+
+[dat-16.1330]
+A defense that sends out strong
+electromagnetic waves and the like, to confuse
+the radar of the enemy's guidance devices.
+
+[dat-16.1331]
+Counters the enemy's electronic interference
+(ECM). Relieves the jamming of your lock-on.
+
+[dat-16.1332]
+A guidance system using GPS (Global
+Positioning System). Extends lock-on
+range when the Aegis System is used.
+
+[dat-16.1333]
+A guidance system using INS (Inertial
+Navigation System). Extends lock-on
+range when the Aegis System is used.
+
+[dat-16.1334]
+A guidance system using GPS (Global Positioning
+System) and INS (Inertial Navigation System)
+together. Greatly extends Aegis range.
+
+[dat-16.1335]
+A device that helps control engine output.
+It makes rapid acceleration possible. (Press
+\#B17 on the directional buttons twice.)
+
+[dat-16.1336]
+A device that helps control engine
+output. It makes rapid turning
+possible. (Press #B06 or #B07 twice.)
+
+[dat-16.1337]
+An extra magazine for your weapons'
+ammunition. Each one you carry raises
+the total rounds of every weapon by 40%.
+
+[dat-16.1338]
+A device that helps control engine output.
+It makes rapid reversing possible. (When
+going astern, press #B19 twice.)
+
+[dat-16.1339]
+Insurance against disasters to come. Prevents
+"flooding." Bye-bye to pumps, bucket brigades,
+and swimming and diving meets inside the ship.
+
+[dat-16.1340]
+Insurance against disasters to come.
+Prevents "fire." One for every ship, for
+peace of mind, with a lifetime guarantee.
+
+[dat-16.1341]
+Insurance against disasters to come. Prevents
+"engine damage." Safe by design: shell me, I
+dare you! Farewell to life adrift.
+
+[dat-16.1342]
+An engine that fuses deuterium and the like for
+vast energy. One alone moves even a giant hull
+with ease. Needs no funnel to clear smoke.
+
+[dat-16.1343]
+The ultimate weapon, overwhelming against
+all but subs. Fires only ahead and has few
+rounds, but is very strong for its size.
+
+[dat-16.1344]
+An astounding device that lets all weapons
+attack by themselves. Just move the ship and it
+fights for you. Sailing one-handed is no dream.
+
+[dat-16.1345]
+An amazing thing that sends snipers running.
+A mystery device of astounding foresight.
+Always as good as precision fire mode.
+
+[dat-16.1346]
+A mysterious device that makes automatic
+lock-on possible. Even in normal play,
+the cursor locks on to enemies by itself.
+
+[dat-16.1347]
+A mysterious device for rapid acceleration,
+reverse and turning (press the same direction
+twice). Better than the early devices for each.
+
+[dat-16.1348]
+An unknown device that supplies ammunition
+and energy to your weapons, one after
+another. Fire any weapon as much as you like.
+
+[dat-16.1349]
+A super-science device that cushions all
+energy and physical attacks (80% defense).
+With this you should withstand any attack.
+
+[dat-16.1350]
+A mine launcher. A ship that touches a mine
+sets off a fierce blast that does great damage
+all around. Take care not to be caught in it.
+
+[dat-16.1351]
+A helicopter with anti-ship and
+anti-ground weapons. Can be carried
+by ships that have a helipad.
+
+[dat-16.1352]
+A helicopter with anti-submarine weapons.
+Can be carried by ships that have a helipad.
+
+[dat-16.1353]
+A helicopter built for rescue. Can be carried
+by ships that have a helipad. Picks up
+survivors near the ship by itself, then lands.
+
+[dat-16.1354]
+A deck facility for helicopters to land and
+take off. With it the ship can carry
+helicopters and VTOL (vertical takeoff) planes.
+
+[dat-16.1355]
+An extra magazine for your weapons'
+ammunition. Each one you carry raises
+the total rounds of every weapon by 20%.
+
+[dat-16.1356]
+A submarine's conning tower. You
+must carry one. Search and command
+ability differ from one to another.
+
+[dat-16.1357]
+A large light that shines around the ship. To
+see enemies and land near you in the dark,
+place several at the bow, stern and bridge.
+
+[dat-16.1358]
+An extra magazine for your weapons'
+ammunition. Each one you carry raises
+the total rounds of every weapon by 25%.
+
+[dat-16.1359]
+Air facilities for carriers. Compressed
+air drives a truck that hurls planes off
+at high speed. Shortens the launch time.
+
+[dat-16.1360]
+A type that has become the mainstay of late.
+New electronics and missiles in a destroyer's
+hull. Carries helicopters and VTOLs.
+
+[dat-16.1361]
+A special ship that can submerge. It is slow
+under the water, but hard for surface enemies
+to find, and suited to surprise attacks.
+
+[dat-16.1362]
+An electronic device meant for finding schools
+of fish. Perhaps it could also be used to
+detect objects lurking on the sea floor.
+
+[dat-16.1364]
+A destroyer smaller than the Destroyer I. Its
+displacement is small, but its long forecastle
+(high deck) makes it easy to fit weapons.
+
+[dat-16.1365]
+A destroyer smaller even than the Small
+Destroyer. The least displacement of all, but
+the hull is so small that it is hard to hit.
+
+[dat-16.1366]
+A special cruiser with a streamlined bow and
+a flat hull. Large displacement, and nearly
+all of it is deck, so place weapons freely.
+
+[dat-16.1367]
+A battleship one size smaller. Displaces
+about as much as a large cruiser, but
+takes large guns. A rather small target.
+
+[dat-16.1368]
+The ultimate drill battleship, with 2 bow
+drills. Drill to your heart's content.
+Large, flat deck: carries many weapons too.
+
+[dat-16.1369]
+A large carrier. Its displacement is beyond
+compare with others: holds 30 squadrons,
+and many weapons and air facilities.
+
+[dat-16.1370]
+A special submarine shaped like a giant shark.
+Guaranteed to make the enemy cower in terror.
+Large; carries many torpedoes and missiles.
+
+[dat-16.1371]
+A large aviation battleship. A special hull
+form with a wider deck than usual. Carries 20
+squadrons and many giant weapons as well.
+
+[dat-16.1372]
+Carries the smoke from the boilers out of
+the ship. A ship needs more exhaust capacity
+than the number of boilers it carries.
+
+[dat-16.1373]
+A diesel engine developed for submarines.
+Electricity charged on the surface drives the
+ship submerged. You must carry at least 1.
+
+[dat-16.1374]
+Detects mines laid on or under the water, and
+shows them on the radar. Carry it when a
+submarine enters an enemy base to avoid damage.
+
+[dat-16.1375]
+A torpedo launcher for submarines. Its
+drawback is a rather narrow arc, due to the
+shape of the tubes. Can fire while submerged.
+
+[dat-16.1376]
+A torpedo launcher in a turret. Unlike normal
+ones it can turn, so it fires torpedoes over
+a wider angle. Can fire while submerged.
+
+[dat-16.1377]
+A homing anti-ship bomb for submarines. With
+sonar in the warhead, it tracks enemy ships
+more accurately. Can fire while submerged.
+
+[dat-16.1378]
+A high-speed torpedo developed for submarines.
+Burns oxygen for more speed, so it is hard to
+evade. Can fire while submerged.
+
+[dat-16.1379]
+High-performance torpedoes for submarines,
+faster than sonic oxygen torpedoes. Hard to
+evade and powerful. Can fire while submerged.
+
+[dat-16.1380]
+A device that controls and corrects
+weapons automatically. Improves command
+and the effect of interception.
+
+[dat-16.1382]
+An unknown auxiliary propulsion
+device. The ship gets far faster,
+but responds worse to the helm.
+
+[dat-16.1383]
+An aircraft that excels in
+anti-ship combat. Can be carried by
+carriers and aviation battleships.
+
+[dat-16.1384]
+An aircraft with anti-air weapons, for
+winning air superiority. Can be carried
+by carriers and aviation battleships.
+
+[dat-16.1385]
+Carries torpedoes, and is the only aircraft
+that can attack submarines. Can be carried
+by carriers and aviation battleships.
+
+[dat-16.1386]
+Carries bombs and missiles for ground targets.
+For carriers and aviation battleships. Weak
+against fighters, so have an escort ready.
+
+[dat-16.1387]
+A seaplane with anti-submarine
+weapons. Can be carried by battleships
+and cruisers that have a launcher.
+
+[dat-16.1388]
+A seaplane suited to anti-air combat.
+Can be carried by battleships and
+cruisers that have a launcher.
+
+[dat-16.1390]
+An anti-submarine bomb that splits into many
+small torpedoes just before the target.
+
+[dat-16.1391]
+A special optical weapon. It flies in a spin,
+at a speed far too slow for a laser. Despite
+its looks, its attack power is rather high.
+
+[dat-16.1392]
+An optical weapon that uses charged particles.
+Spreads after firing to attack a wide area.
+Works well on dense groups of targets.
+
+[dat-16.1393]
+A vertical launcher for anti-submarine
+missiles. It takes little space, so
+many fit in the free space on the deck.
+
+[dat-16.1394]
+A vertical launcher for anti-air
+missiles. It takes little space, so
+many fit in the free space on the deck.
+
+[dat-16.1395]
+An optical weapon that uses charged
+particles. After firing, it homes
+in on the target and attacks.
+
+[dat-16.1396]
+An optical weapon that uses plasma. After
+firing, it homes in on the target and attacks.
+
+[dat-16.1397]
+A plasma weapon for ships, ground and air.
+Spreads after firing to attack a wide area.
+Works well on dense groups of targets.
+
+[dat-16.1398]
+A plasma weapon for ships, ground
+and air. After firing, it homes
+in on the target and attacks.
+
+[dat-16.1399]
+Launches all-purpose missiles that can attack
+every target, submarines included. Weaker than
+other missiles, but fit for any situation.
+
+[dat-16.1400]
+A gun that is fully automatic, with no
+crew in the turret. For ships, ground and
+air; excellent rate of fire and accuracy.
+
+[dat-16.1401]
+Fires shells packed with a highly
+flammable substance. Ships that are
+hit are very likely to catch fire.
+
+[dat-16.1402]
+Fires illumination rounds for watching
+targets at night. They burn for a certain
+time, then go out. A hit does no damage.
+
+[dat-16.1403]
+Fires shells packed with scraps of metal to
+hinder enemy missiles. Can break the lock-on
+of guided missiles and guided lasers.
+
+[dat-16.1404]
+Shells of nothing but sound, smoke
+and light, fired to send a certain
+signal. They have no attack power.
+
+[dat-16.1405]
+A gun of nothing but sound, used at ceremonies
+and the like. Go on, liven things up.
+
+[dat-16.1406]
+Throws mines that home in on enemy ships once
+in the water. Weak, but they track at high
+speed, so they work well against small vessels.
+
+[dat-16.1407]
+Throws special mines against submarines. Once
+in the water they settle at the depth subs
+reach, and explode when an enemy touches them.
+
+[dat-16.1408]
+Throws a dummy at weapons that home in on
+your ship by radar waves. When thrown, it
+breaks the lock-on of those weapons.
+
+[dat-16.1409]
+Throws a dummy at weapons that home in
+on your ship by its heat. When thrown,
+it breaks the lock-on of those weapons.
+
+[dat-16.1410]
+A homing anti-ship bomb. With sonar in the
+warhead, it tracks enemy ships more accurately.
+
+[dat-16.1411]
+An anti-submarine bomb that tracks enemy
+subs automatically. Better propellant, and
+more of it, have greatly extended its range.
+
+[dat-16.1412]
+A special torpedo with a rocket booster. Flies
+to a point above the target, drops, and becomes
+a homing torpedo. Fast over long distances.
+
+[dat-16.1413]
+A special torpedo with a rocket booster. Lands near the target, drops the booster, and becomes a homing torpedo.
+
+[dat-16.1414]
+A special torpedo with a rocket booster. Lands near the target, drops the booster, and becomes a homing torpedo.
+
+[dat-16.1415]
+A cluster torpedo that scatters iron around its
+track to destroy mines. For sweeping a friendly
+fleet's path, or nearing a mined enemy base.
+
+[dat-16.1416]
+An anti-ship and anti-ground missile
+of extremely long range. Attack from
+outside the enemy's range.
+
+[dat-16.1417]
+A small drill-shaped missile. When it hits
+an enemy ship it spins through the armor and
+explodes inside. Can also attack submarines.
+
+[dat-16.1418]
+Fires high-energy photons. They burst on impact
+and do great damage over a wide area. Extremely
+effective on dense groups of targets.
+
+[dat-16.1419]
+The ultimate weapon, which spouts squid ink at
+super-high pressure and destroys anything. It
+has few rounds, but the enemy will sink first.
+
+[dat-16.1420]
+An antique cannon. It just fires balls of iron,
+and its power, range and accuracy are all
+awful. A sinking ball may reach a submarine.
+
+[dat-16.1421]
+A missile with a special napalm warhead.
+A fierce reaction sends out intense heat
+over a wide area, and burns everything.
+
+[dat-16.1422]
+An improved anti-submarine bomb that
+tracks enemy subs automatically. Shows
+tremendous power in anti-submarine combat.
+
+[dat-16.1423]
+A missile with a special jamming device. At the
+target it sends out fierce waves that confuse
+electronics in range and paralyze ships.
+
+[dat-16.1425]
+An advanced gun system against ships and ground
+that fires long-range guided shells. A small
+turret, but with fine power, speed and range.
+
+[dat-16.1426]
+A launcher that fires small self-guided
+missiles for air defense. Indispensable
+in battles between modern ships.
+
+[dat-16.1427]
+Sends out a laser to mark targets for aircraft.
+The mark ends when a target is destroyed, or
+when you lock on to more than the limit.
+
+[dat-16.1428]
+Set at independence in 1856. Swan:
+the people, whose forebears came
+from the far north. Deep green and
+light blue: forest and sea. Pale
+green: the soil they cleared.
+
+[dat-16.1429]
+The national flag of Japan, a sun
+design called Hinomaru. Set when
+the country opened and needed one
+flag. White is holiness and
+purity; red, love and vigor.
+
+[dat-16.1430]
+The US flag, the Stars and
+Stripes. The stripes are the
+states at independence, the
+stars the states today. A star
+was added with each new state.
+
+[dat-16.1431]
+Known as the Union Jack. Unites
+St. George's cross of England,
+St. Andrew's of Scotland and St.
+Patrick's of Northern Ireland,
+to show the United Kingdom.
+
+[dat-16.1432]
+Set by the Weimar Constitution
+in 1919. Colors of a student corps
+in the Napoleonic Wars: freedom
+and unity. Black: diligence. Red:
+passion. Gold: honor.
+
+[dat-16.1433]
+The Japanese war flag: 16 rays
+from the sun. First the army's,
+later the navy's too. Flown at
+the stern, it was also called
+the "warship flag."
+
+[dat-16.1434]
+From the old Wilkian flag.
+Sword: power. Crown: authority.
+Snake: life and wisdom. Olive:
+victory. Ears of rice:
+prosperity. Set at the coup.
+
+[dat-16.1435]
+The flag of the US Marines,
+America's elite. Spread eagle:
+always ready for battle. Globe
+and anchor: goes all over the
+world. In this form since 1939.
+
+[dat-16.1436]
+The flag of the US Navy, set
+in 1959. In a circle of rope are
+a US warship of the age of sail,
+the bald eagle, the national
+bird, and a ship's anchor.
+
+[dat-16.1437]
+Flag of the British Navy and
+royal ships, the White Ensign.
+White is from Nelson's flag at
+Trafalgar. In blue: government
+ships. In red: civilian.
+
+[dat-16.1438]
+The old German war flag
+(fictional). The black cross on
+white is the Teutonic Knights'.
+It came back against Napoleon,
+set in red, black and white.
+
+[dat-16.1439]
+The flag of NATO's Standing Naval
+Force Mediterranean (STANAVFORMED,
+or SNFM). A shield with the name
+above, NATO's star emblem in the
+center, and waves below.
+
+[dat-16.1440]
+A ring of 12 stars on blue. First
+adopted by the Council of Europe
+in 1985. Fixed at 12 in 1995,
+whatever the membership. 12 is
+perfection and fullness.
+
+[dat-16.1441]
+A world map centered on the North
+Pole, in olive leaves, the symbol
+of peace. Set in 1947. By rule, it
+must not fly below national flags.
+
+[dat-16.1442]
+The navy flag of today's
+Republic of Germany. On the
+national black, red and gold is
+the eagle, the symbol of the
+federation (the Bundesadler).
+
+[dat-16.1443]
+Flags for messages between
+ships: letters, numbers, 3
+substitutes and 1 answering
+flag. Also used to give fleets
+orders when radio was poor.
+
+[dat-16.1444]
+The letter Z in signal flags.
+Alone: "I require a tug," "I am
+shooting nets." Famed as the
+Japanese fleet's battle signal
+in the Russo-Japanese War.
+
+[dat-16.1445]
+An old Japanese doll charm against
+rain, common since about Edo. Some
+trace it to China's "Sunny Girl."
+If it rains it loses its head, so
+it's desperate too.
+
+[dat-16.1446]
+A carp streamer, flown for the
+Boys' Festival since Edo. A carp
+that climbs a waterfall becomes
+a dragon, they say: a prayer for
+a child's growth and success.
+
+[dat-16.1447]
+Yellow, fluffy, impossible to
+hate: that lovely rascal "Mr.
+Ducky." Come on, row out with
+Mr. Ducky onto the thrilling,
+heart-pounding high seas!
+
+[dat-16.1448]
+This ship is run by a beginner.
+Beware of sudden starts, turns,
+stops, reversing and shelling. We
+take no responsibility if you come
+too close and are damaged or sunk.
+
+[dat-16.1449]
+The classic duty souvenir. Hang
+it up, put a pot on it, use it
+as a sling, send it to Ma. Good
+for me, good for you. Do as you
+please with it, 'kay?
+
+[dat-16.1450]
+Thank-you sale, at a loss! Or,
+frankly, a clearance of prewar
+stock? Killer-sweet bean soup,
+new uniforms: first come, first
+served! Go on, rob me blind!
+
+[dat-16.1451]
+All hands aboard strive to
+let our visitors rest with
+their minds at ease. Please
+make yourself at home.
+★Effect: Faster repairs.
+
+[dat-16.1452]
+Your sweat is beautiful! Run
+to that sunset! Blood, sweat,
+tears, friendship, pure
+youth: the champion's flag!
+★Effect: Kill score x2.
+
+[dat-16.1453]
+Navies worldwide praise it! Even
+Harpoons miss! Its awesome aura
+guards you from all naval gunfire.
+★Effect: Enemy accuracy -(tiny)
+
+[dat-16.1454]
+Japanese fishermen fly it
+to pray for a safe trip
+and big catch. Each boat
+has its own lucky design.
+★Effect: Funds for a win x1.2.
+
+[dat-16.1455]
+Has optical camouflage: bends
+light to hide the ship. A master
+dyer's finest work; its one flaw
+is that no one can see it.
+★Effect: Enemy radar -10%
+
+[dat-16.1456]
+Used in online games to
+tell others that a player
+is away from the keyboard
+(mostly, fallen asleep).
+★Effect: No damage in repairs.
+
+[dat-16.1457]
+A typical pirate flag since
+the 18th century: Jolly
+Roger. From the French
+pirate Bartholomew Roberts.
+★Effect: Only funds or parts.
+
+[dat-16.1458]
+A special flag guaranteed to look
+just perfect on an Aegis ship.
+Actually quite a rare item?
+★Effect: Lock-ons at one time
+for missiles and the like +1.
+
+[dat-16.1459]
+This ship is ecological and
+saves energy and ammunition.
+The money saved lets us
+carry more ammunition.
+★Effect: Ammunition +20%.
+
+[dat-16.1460]
+Status
+
+[dat-16.1461]
+Weapons A
+
+[dat-16.1462]
+Weapons B
+
+[dat-16.1463]
+Weapons C
+
+[dat-16.1464]
+Hull
+
+[dat-16.1465]
+Facility
+
+[dat-16.1466]
+Engine
+
+[dat-16.1467]
+Auxiliary
+
+[dat-16.1468]
+Aircraft
+
+[dat-16.1469]
+\#U95Help
+
+[dat-16.1470]
+\#x11#U72Tutorial#Z
+
+[dat-16.1471]
+End Research
+
+[dat-16.1472]
+Research
+
+[dat-16.1473]
+Development Completed
+
+[dat-16.1474]
+Development Canceled
+
+[dat-16.1475]
+Gun Development
+
+[dat-16.1476]
+Special Warhead Development
+
+[dat-16.1477]
+High-Angle Gun Development
+
+[dat-16.1478]
+Machine Gun Development
+
+[dat-16.1479]
+Special Machine Gun Development
+
+[dat-16.1480]
+New Gun Development
+
+[dat-16.1481]
+Torpedo Development
+
+[dat-16.1482]
+Mine/Depth Charge Development
+
+[dat-16.1483]
+Missile Development
+
+[dat-16.1484]
+Rocket Development
+
+[dat-16.1485]
+Flare Development
+
+[dat-16.1486]
+Bioweapon Development
+
+[dat-16.1487]
+Optical Weapon Development
+
+[dat-16.1488]
+Plasma Weapon Development
+
+[dat-16.1489]
+Electromagnetic Weapon Development
+
+[dat-16.1490]
+Wave Weapon Development
+
+[dat-16.1491]
+Antimatter Weapon Development
+
+[dat-16.1492]
+Hull Development
+
+[dat-16.1493]
+Forward Bridge Development
+
+[dat-16.1494]
+Aft Bridge Development
+
+[dat-16.1495]
+Air Facility Development
+
+[dat-16.1496]
+Boiler Development
+
+[dat-16.1497]
+Turbine Development
+
+[dat-16.1498]
+Funnel Development
+
+[dat-16.1499]
+Attack Auxiliary Development
+
+[dat-16.1500]
+Defense Auxiliary Development
+
+[dat-16.1501]
+Movement Auxiliary Development
+
+[dat-16.1502]
+Enigmatech Development
+
+[dat-16.1503]
+Seaplane Development
+
+[dat-16.1504]
+Attacker Development
+
+[dat-16.1505]
+Fighter Development
+
+[dat-16.1506]
+Bomber Development
+
+[dat-16.1507]
+Recon Plane Development
+
+[dat-16.1508]
+Helicopter Development
+
+[dat-16.1509]
+Status
+
+[dat-16.1510]
+Items    :
+
+[dat-16.1511]
+Completed:
+
+[dat-16.1512]
+Underway :
+
+[dat-16.1513]
+Not begun:
+
+[dat-16.1516]
+Unavailable
+
+[dat-16.1517]
+Available
+
+[dat-16.1518]
+Underway
+
+[dat-16.1519]
+Completed
+
+[dat-16.1520]
+Left
+
+[dat-16.1521]
+Cost
+
+[dat-16.1522]
+Total
+
+[dat-16.1523]
+No Funds
+
+[dat-16.1528]
+Stage Clear
+
+[dat-16.1529]
+Not owned
+
+[dat-16.1530]
+Wt.
+
+[dat-16.1531]
+/
+
+[dat-16.1532]
+:
+
+[dat-16.1534]
+All Research
+
+[dat-16.1535]
+Attack
+
+[dat-16.1536]
+Cmd.
+
+[dat-16.1537]
+Out.
+
+[dat-16.1538]
+Rev.Eff.
+
+[dat-16.1539]
+HP
+
+[dat-16.1540]
+Launch Time
+
+[dat-16.1541]
+Dummy
+
+[dat-16.1542]
+Speed
+
+[dat-16.1543]
+HP
+
+[dat-16.1544]
+Surf.Det
+
+[dat-16.1545]
+Sub.Det
+
+[dat-16.1546]
+Rudder
+
+[dat-16.1547]
+Command
+
+[dat-16.1548]
+Speed Bonus
+
+[dat-16.1549]
+Cmd. %
+
+[dat-16.1550]
+SpreadAdj
+
+[dat-16.1551]
+Reload +
+
+[dat-16.1552]
+Fire Prev.
+
+[dat-16.1553]
+Flood Prev.
+
+[dat-16.1554]
+Optical Def.
+
+[dat-16.1555]
+Shell Def.
+
+[dat-16.1556]
+Radar Jam
+
+[dat-16.1557]
+FireEx
+
+[dat-16.1558]
+Drainage
+
+[dat-16.1559]
+GuideJam
+
+[dat-16.1560]
+ECM Relief
+
+[dat-16.1561]
+Range +
+
+[dat-16.1562]
+Rapid Acceleration
+
+[dat-16.1563]
+Reverse
+
+[dat-16.1564]
+Rapid Turning
+
+[dat-16.1565]
+AutoWpnLV
+
+[dat-16.1566]
+Aegis LV
+
+[dat-16.1567]
+Display LV
+
+[dat-16.1568]
+Weight
+
+[dat-16.1569]
+Stock
+
+[dat-16.1597]
+End research and development.
+
+[dat-16.1598]
+Begin development. Are you sure?
+
+[dat-16.1599]
+: shorten its development time
+
+[dat-16.1600]
+You don't have enough funds to develop this.
+
+[dat-16.1601]
+A part needed for this is not developed yet, or is underway.
+
+[dat-16.1602]
+You don't have a part needed for this.
+
+[dat-16.1603]
+You haven't been awarded a medal needed for this.
+
+[dat-16.1604]
+You haven't cleared a map needed for this.
+
+[dat-16.1605]
+: shorten its development time.
+
+[dat-16.1606]
+Time:
+
+[dat-16.1607]
+Cost:
+
+[dat-16.1608]
+\#B51Cancel #B50OK
+
+[dat-16.1609]
+\#B50OK
+
+[dat-16.1610]
+: development completed.
+
+[dat-16.1611]
+, 
+
+[dat-16.1612]
+You are about to develop a new type of hull.
+To use this hull you will need a forward
+bridge and engine made for it.
+
+[dat-16.1613]
+Funds
+
+[dat-16.1614]
+Cost
+
+[dat-16.1615]
+Left
+
+[dat-16.1617]
+=
+
+[dat-16.1620]
+Save the current state and start the tutorial.
+
+[dat-16.1621]
+Save the current state and return to the dock.
+
+[dat-16.1622]
+Return to the dock without saving the current state.
+
+[dat-16.1623]
+Done
+
+[dat-16.1624]
+Unlock
+
+[dat-16.1625]
+Funds : 
+
+[dat-16.1626]
+Display size : 
+
+[dat-16.1627]
+L
+
+[dat-16.1628]
+M
+
+[dat-16.1629]
+S
+
+[dat-16.1630]
+Stock
+
+[dat-16.1631]
+Completed
+
+[dat-16.1632]
+Underway
+
+[dat-16.1633]
+Available
+
+[dat-16.1634]
+Unavailable
+
+[dat-16.1635]
+Unavailable (locked)
+
+[dat-16.1636]
+Invisible Marker
+
+[dat-16.1637]
+\#Y5Development is complete. You can
+use any number of it in refit mode.
+
+[dat-16.1638]
+\#Y5You can shorten the time by adding
+funds or by clearing stages.
+
+[dat-16.1639]
+\#Y5An item you can develop. Items in a
+row can be developed all at once.
+
+[dat-16.1640]
+\#Y5An item you can't develop because
+you lack the funds.
+
+[dat-16.1641]
+\#Y5An item you can't develop because
+its conditions have not been met.
+
+[dat-16.1642]
+\#Y5Meet the conditions, and a chip will
+be added to the tree here.
+
+[dat-16.1643]
+Weapons A
+
+[dat-16.1644]
+Weapons B
+
+[dat-16.1645]
+Weapons C
+
+[dat-16.1646]
+Hull
+
+[dat-16.1647]
+Facilities
+
+[dat-16.1648]
+Engine
+
+[dat-16.1649]
+Auxiliary
+
+[dat-16.1650]
+Aircraft
+
+[dat-16.1651]
+\#B4End  #B50OK
+
+[dat-16.1652]
+\#u80 #B6Page Up #B7Page Down #B51Menu #B3#B5Status #B2Details #B50OK
+
+[dat-16.1653]
+\#u80 #B6Zoom #B3#B5Status #B4End #B2Details  #B51Back #B50OK
+
+[dat-16.1654]
+\#B3#B5Status  #B4End  #B51Menu #B50Expand
+
+[dat-16.1655]
+\#B6Previous #B7Next #B51Back
+
+[dat-16.1656]
+\#B51Back
+
+[dat-16.1657]
+\#B13Change Time  #B50OK #B51Cancel
+
+[dat-16.1658]
+\#u80 #B6Zoom #B3#B5Status #B4End #B51Back #B50OK
+
+[dat-16.1659]
+\#B6Page Up #B7Page Down  #B51Back  #B50OK
+
+[dat-16.1660]
+\#B51Menu #B3#B5Status
+

@@ -1,0 +1,285 @@
+[dat-25.000]
+Save
+
+[dat-25.001]
+Load
+
+[dat-25.002]
+Orders
+
+[dat-25.003]
+"%s"
+
+[dat-25.004]
+Merit
+
+[dat-25.005]
+Funds
+
+[dat-25.006]
+Parts
+
+[dat-25.007]
+Inferno
+
+[dat-25.008]
+Survival
+
+[dat-25.009]
+Special Duty
+
+[dat-25.010]
+Boss Rush
+
+[dat-25.011]
+Clears
+
+[dat-25.012]
+Routes
+
+[dat-25.015]
+Play Time
+
+[dat-25.016]
+No data
+
+[dat-25.017]
+The data is corrupted
+
+[dat-25.018]
+You can save
+
+[dat-25.019]
+Not enough free space
+
+[dat-25.020]
+Different version
+
+[dat-25.021]
+Earlier version
+
+[dat-25.022]
+Can't be chosen
+
+[dat-25.023]
+Consecutive
+
+[dat-25.024]
+Survival
+
+[dat-25.025]
+Boss Rush
+
+[dat-25.026]
+There is no suspended data
+
+[dat-25.027]
+\#z88A Memory Card (8MB) (for PlayStation 2) is not correctly
+inserted in MEMORY CARD slot 1. Saving this game's data
+requires at least 80KB of free space. As it is, you will
+not be able to save the game.
+Start anyway?
+
+[dat-25.028]
+\#z88There is not enough free space on the Memory Card (8MB)
+(for PlayStation 2) in MEMORY CARD slot 1. Saving this
+game's data requires at least 80KB of free space. As it is,
+you will not be able to save the game.
+Start anyway?
+
+[dat-25.029]
+Checking the Memory Card (8MB) (for PlayStation 2)
+in MEMORY CARD slot 1.
+Please do not turn off the power, reset,
+or insert or remove the Memory Card (8MB)
+(for PlayStation 2) or the controller.
+
+[dat-25.030]
+Accessing the Memory Card (8MB) (for PlayStation 2).
+Please wait a moment.
+Please do not turn off the power, reset,
+or insert or remove the Memory Card (8MB)
+(for PlayStation 2) or the controller.
+
+[dat-25.031]
+\#z88The save data will be loaded.
+Are you sure?
+
+[dat-25.032]
+\#z88The save data will be loaded.
+Are you sure?
+
+[dat-25.033]
+
+Load complete
+
+[dat-25.034]
+\#z88There is no save data for this game
+
+[dat-25.035]
+
+The version of the save data has changed
+
+[dat-25.036]
+
+This game's save data is corrupted
+
+[dat-25.037]
+
+Load failed
+
+[dat-25.038]
+\#z88A Memory Card (8MB) (for PlayStation 2)
+is not correctly inserted in MEMORY CARD slot 1
+
+[dat-25.039]
+
+There are no cleared stages
+
+[dat-25.040]
+Saving to the Memory Card (8MB) (for PlayStation 2).
+Please wait a moment.
+Please do not turn off the power, reset,
+or insert or remove the Memory Card (8MB)
+(for PlayStation 2) or the controller.
+
+[dat-25.041]
+\#z88Do you want to save?
+
+[dat-25.042]
+\#z88Save your progress up to here?
+
+[dat-25.043]
+\#z88You will go straight on to the next stage in your current state.
+Save your progress up to here?
+
+[dat-25.044]
+\#z88Are you sure you don't want to save?
+
+[dat-25.045]
+
+Save complete
+
+[dat-25.046]
+
+Save failed
+
+[dat-25.047]
+The data could not be saved, as there is not enough
+free space on the Memory Card (8MB) (for PlayStation 2)
+in MEMORY CARD slot 1.
+Adding one save for this game requires
+at least 41KB of free space.
+
+[dat-25.048]
+The data can't be saved, as there is not enough
+free space on the Memory Card (8MB) (for PlayStation 2)
+in MEMORY CARD slot 1.
+Adding one save for this game requires
+at least 41KB of free space.
+
+[dat-25.049]
+\#z88The Memory Card (8MB) (for PlayStation 2)
+in MEMORY CARD slot 1 is not formatted.
+Do you want to format it?
+
+[dat-25.050]
+Formatting the Memory Card (8MB) (for PlayStation 2).
+Please wait a moment.
+Please do not turn off the power, reset,
+or insert or remove the Memory Card (8MB)
+(for PlayStation 2) or the controller.
+
+[dat-25.051]
+The Memory Card (8MB) (for PlayStation 2)
+in MEMORY CARD slot 1 could not be formatted.
+
+[dat-25.052]
+\#z88There is already saved data.
+Overwrite it?
+
+[dat-25.053]
+The Memory Card (8MB) (for PlayStation 2)
+in MEMORY CARD slot 1 is already formatted.
+Formatting was canceled.
+
+[dat-25.054]
+A Memory Card (8MB) (for PlayStation 2) is not correctly
+inserted in MEMORY CARD slot 1.
+Formatting was canceled.
+
+[dat-25.055]
+The Memory Card (8MB) (for PlayStation 2)
+in MEMORY CARD slot 1 has been changed.
+Saving is canceled.
+
+[dat-25.056]
+\#z88There is suspended data.
+Load the suspended data?
+
+[dat-25.057]
+\#z88Stop saving?
+
+[dat-25.058]
+\#z88The data can't be saved, as there is not enough
+free space on the Memory Card (8MB) (for PlayStation 2)
+in MEMORY CARD slot 1.
+Saving this game's data requires
+at least 80KB of free space.
+
+[dat-25.059]
+\#z88Load the save data of "Aegis of a Fallen Nation 2035:
+Warship Gunner" from the Memory Card (8MB)
+(for PlayStation 2) in MEMORY CARD slot 1.
+Are you sure?
+
+[dat-25.060]
+
+\#z88No save data for "Aegis of a Fallen Nation 2035:
+Warship Gunner" was found
+
+[dat-25.061]
+
+\#z88This save data for "Aegis of a Fallen Nation 2035:
+Warship Gunner" is corrupted
+
+[dat-25.062]
+\#z88The load failed.
+This save data for "Aegis of a Fallen Nation 2035:
+Warship Gunner" may be corrupted.
+
+[dat-25.063]
+Bonus 1
+
+[dat-25.064]
+Bonus 2
+
+[dat-25.065]
+Bonus 3
+
+[dat-25.066]
+\#z91The import of save data from "Aegis of a Fallen Nation
+2035: Warship Gunner" will end.
+
+[dat-25.067]
+Import is complete up to Bonus 1
+
+[dat-25.068]
+Bonus 1 was imported
+
+[dat-25.069]
+Bonus 2 could not be obtained, as there is
+no free design ship slot
+
+[dat-25.070]
+Import is complete up to Bonus 2
+
+[dat-25.071]
+Import succeeded up to Bonus 2
+
+[dat-25.072]
+Import is complete up to Bonus 3
+
+[dat-25.073]
+Import succeeded up to Bonus 3
+

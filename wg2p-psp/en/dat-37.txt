@@ -1,0 +1,4590 @@
+[dat-37.0000]
+Guns
+
+[dat-37.0001]
+10.0cm
+
+[dat-37.0004]
+~Ca1~Ca045Cal.
+
+[dat-37.0005]
+50Cal. 
+
+[dat-37.0008]
+55Cal. 
+
+[dat-37.0010]
+60Cal. 
+
+[dat-37.0012]
+65Cal. 
+
+[dat-37.0014]
+70Cal. 
+
+[dat-37.0016]
+75Cal. 
+
+[dat-37.0018]
+Twin
+
+[dat-37.0019]
+Triple
+
+[dat-37.0020]
+Tri.
+
+[dat-37.0021]
+12.7cm
+
+[dat-37.0024]
+14.0cm
+
+[dat-37.0027]
+Quad
+
+[dat-37.0028]
+Quad
+
+[dat-37.0029]
+15.2cm
+
+[dat-37.0032]
+15.5cm
+
+[dat-37.0035]
+20.3cm
+
+[dat-37.0038]
+25.4cm
+
+[dat-37.0041]
+28.0cm
+
+[dat-37.0044]
+30.5cm
+
+[dat-37.0047]
+35.6cm
+
+[dat-37.0050]
+38.1cm
+
+[dat-37.0053]
+40.6cm
+
+[dat-37.0056]
+41.0cm
+
+[dat-37.0059]
+43.2cm
+
+[dat-37.0062]
+45.7cm
+
+[dat-37.0065]
+46.0cm
+
+[dat-37.0068]
+50.8cm
+
+[dat-37.0071]
+56.0cm
+
+[dat-37.0074]
+61.0cm
+
+[dat-37.0077]
+80.0cm
+
+[dat-37.0080]
+100cm Gun
+
+[dat-37.0083]
+160.0cm
+
+[dat-37.0086]
+Special Warhead
+
+[dat-37.0087]
+Specl.
+
+[dat-37.0088]
+Time Fuse Shell
+
+[dat-37.0089]
+Time F
+
+[dat-37.0090]
+Time
+
+[dat-37.0092]
+Prox. Fuse Shell
+
+[dat-37.0093]
+Prox F
+
+[dat-37.0094]
+Prox
+
+[dat-37.0095]
+Armor Piercing
+
+[dat-37.0096]
+AP
+
+[dat-37.0097]
+New Armor Piercing
+
+[dat-37.0098]
+New AP
+
+[dat-37.0099]
+New AP
+
+[dat-37.0100]
+Warhead Armor
+
+[dat-37.0101]
+W.head
+
+[dat-37.0102]
+New Warhead Armor
+
+[dat-37.0103]
+New W.H.
+
+[dat-37.0104]
+New WH
+
+[dat-37.0105]
+ High-Angle Gun 
+
+[dat-37.0106]
+Machine Guns
+
+[dat-37.0107]
+7.7mm Machine Gun
+
+[dat-37.0111]
+12.7mm Machine Gun
+
+[dat-37.0113]
+20mm Machine Gun
+
+[dat-37.0116]
+25mm Machine Gun
+
+[dat-37.0119]
+28mm Machine Gun
+
+[dat-37.0122]
+37mm Machine Gun
+
+[dat-37.0125]
+40mm Machine Gun
+
+[dat-37.0136]
+Special Machine Guns
+
+[dat-37.0137]
+Sp. MG
+
+[dat-37.0138]
+SpMG
+
+[dat-37.0139]
+40mm Vulcan
+
+[dat-37.0140]
+40Vulc
+
+[dat-37.0141]
+57mm Vulcan
+
+[dat-37.0142]
+57Vulc
+
+[dat-37.0144]
+88mm Vulcan
+
+[dat-37.0145]
+88Vulc
+
+[dat-37.0147]
+127mm Gatling
+
+[dat-37.0148]
+127Gatl
+
+[dat-37.0150]
+203mm Gatling
+
+[dat-37.0151]
+203Gatl
+
+[dat-37.0153]
+254mm Gatling
+
+[dat-37.0154]
+254Gatl
+
+[dat-37.0156]
+305mm Gatling
+
+[dat-37.0157]
+305Gatl
+
+[dat-37.0159]
+356mm Gatling
+
+[dat-37.0160]
+356Gatl
+
+[dat-37.0162]
+381mm Gatling
+
+[dat-37.0163]
+381Gatl
+
+[dat-37.0165]
+406mm Gatling
+
+[dat-37.0166]
+406Gatl
+
+[dat-37.0168]
+New Guns
+
+[dat-37.0169]
+57mm
+
+[dat-37.0170]
+57Gn
+
+[dat-37.0171]
+76mm
+
+[dat-37.0172]
+76Gn
+
+[dat-37.0173]
+100mm
+
+[dat-37.0174]
+100Gn
+
+[dat-37.0175]
+114mm
+
+[dat-37.0176]
+114Gn
+
+[dat-37.0177]
+127mm
+
+[dat-37.0178]
+127Gn
+
+[dat-37.0179]
+152mm
+
+[dat-37.0180]
+152Gn
+
+[dat-37.0199]
+ Torpedo
+
+[dat-37.0200]
+45.0cm Tor
+
+[dat-37.0204]
+Quint
+
+[dat-37.0205]
+Qnt.
+
+[dat-37.0206]
+48.3cm Tor
+
+[dat-37.0209]
+Sept.
+
+[dat-37.0210]
+Sep.
+
+[dat-37.0211]
+53.3cm Tor
+
+[dat-37.0214]
+61.0cm Tor
+
+[dat-37.0215]
+ASW Torp
+
+[dat-37.0216]
+Anti-Sub
+
+[dat-37.0217]
+ASW~Ca0~Ca1
+
+[dat-37.0218]
+New ASW Torp
+
+[dat-37.0219]
+New Anti-Sub
+
+[dat-37.0220]
+New
+
+[dat-37.0221]
+New ASW~Ca0
+
+[dat-37.0222]
+32.4cm Homing
+
+[dat-37.0223]
+32.4Guid
+
+[dat-37.0225]
+45.0cm Homing
+
+[dat-37.0226]
+45.0Guid
+
+[dat-37.0227]
+48.3cm Homing
+
+[dat-37.0228]
+48.3Guid
+
+[dat-37.0229]
+53.3cm Homing
+
+[dat-37.0230]
+53.3Guid
+
+[dat-37.0231]
+61.0cm Homing
+
+[dat-37.0232]
+61.0Guid
+
+[dat-37.0233]
+68.0cm Homing
+
+[dat-37.0234]
+68.0cGuid
+
+[dat-37.0236]
+80.0cm Homing
+
+[dat-37.0237]
+80.0Guid
+
+[dat-37.0238]
+Acoustic Trp
+
+[dat-37.0239]
+Acoustic Homing
+
+[dat-37.0240]
+Acoustic
+
+[dat-37.0241]
+Mine Sweep T
+
+[dat-37.0242]
+Sweep T.
+
+[dat-37.0243]
+Swep
+
+[dat-37.0244]
+45.0cm Oxygen
+
+[dat-37.0245]
+45.0 Oxy
+
+[dat-37.0246]
+48.3cm Oxygen
+
+[dat-37.0247]
+48.3 Oxy
+
+[dat-37.0248]
+53.3cm Oxygen
+
+[dat-37.0249]
+53.3 Oxy
+
+[dat-37.0250]
+61.0cm Oxygen
+
+[dat-37.0251]
+61.0 Oxy
+
+[dat-37.0252]
+68.0cm Oxygen
+
+[dat-37.0253]
+68.0 Oxy
+
+[dat-37.0254]
+80.0cm Oxygen
+
+[dat-37.0255]
+80.0 Oxy
+
+[dat-37.0256]
+Supersonic
+
+[dat-37.0257]
+Supersonic
+
+[dat-37.0258]
+New S.Sonic
+
+[dat-37.0259]
+New Supersonic
+
+[dat-37.0260]
+N.SSn
+
+[dat-37.0261]
+68.0cm Tor
+
+[dat-37.0263]
+80.0cm Tor
+
+[dat-37.0264]
+Special Torp
+
+[dat-37.0265]
+Spec
+
+[dat-37.0266]
+Long-Range Anti-Sub
+
+[dat-37.0267]
+Lng AS
+
+[dat-37.0268]
+Contact Minelayer
+
+[dat-37.0269]
+Cont
+
+[dat-37.0270]
+Prox. Minelayer
+
+[dat-37.0271]
+Prox
+
+[dat-37.0272]
+48.3cm Sub
+
+[dat-37.0273]
+48.3 Sub
+
+[dat-37.0274]
+48Sb
+
+[dat-37.0275]
+48.3cm Turret
+
+[dat-37.0276]
+48.3Turr
+
+[dat-37.0277]
+48Gn
+
+[dat-37.0278]
+61cm Sub
+
+[dat-37.0279]
+61 Sub
+
+[dat-37.0280]
+61Sb
+
+[dat-37.0281]
+61cm Turret
+
+[dat-37.0282]
+61Turr
+
+[dat-37.0283]
+61Gn
+
+[dat-37.0284]
+80cm Sub
+
+[dat-37.0285]
+80 Sub
+
+[dat-37.0286]
+80Sb
+
+[dat-37.0287]
+80cm Turret
+
+[dat-37.0288]
+80Turr
+
+[dat-37.0289]
+80Gn
+
+[dat-37.0290]
+Sub Acoustic
+
+[dat-37.0291]
+SubAcoust
+
+[dat-37.0292]
+SubAco
+
+[dat-37.0293]
+Sub Supersonic
+
+[dat-37.0294]
+SubSSnc
+
+[dat-37.0295]
+Sub New Supersonic
+
+[dat-37.0296]
+Sub NSonc
+
+[dat-37.0297]
+SubNSon
+
+[dat-37.0298]
+Sub Contact Mines
+
+[dat-37.0299]
+Sub Cont
+
+[dat-37.0300]
+SbCont
+
+[dat-37.0301]
+Sub Prox. Mines
+
+[dat-37.0302]
+Sub Prox
+
+[dat-37.0303]
+SbProx
+
+[dat-37.0304]
+Mines/Charges
+
+[dat-37.0305]
+Depth Charge
+
+[dat-37.0306]
+Rocket Depth Charge
+
+[dat-37.0307]
+DC Gun
+
+[dat-37.0308]
+Contact Mine
+
+[dat-37.0309]
+Proximity Mine
+
+[dat-37.0310]
+Decoy Launcher I
+
+[dat-37.0311]
+Decoy 1
+
+[dat-37.0312]
+Dcy1
+
+[dat-37.0313]
+Guided Mine
+
+[dat-37.0314]
+Guid
+
+[dat-37.0315]
+Decoy Launcher II
+
+[dat-37.0316]
+Decoy 2
+
+[dat-37.0317]
+Dcy2
+
+[dat-37.0318]
+Anti-Sub Rocket
+
+[dat-37.0319]
+AS Rkt
+
+[dat-37.0320]
+Sub-Depth Mine
+
+[dat-37.0321]
+Sub Mine
+
+[dat-37.0322]
+Sub
+
+[dat-37.0323]
+New AS Rocket
+
+[dat-37.0324]
+N.AS Rkt
+
+[dat-37.0325]
+New AS
+
+[dat-37.0326]
+Special Mines
+
+[dat-37.0327]
+Missiles
+
+[dat-37.0328]
+ShipM 1
+
+[dat-37.0329]
+Ship 1
+
+[dat-37.0330]
+ShipM 2
+
+[dat-37.0331]
+Ship 2
+
+[dat-37.0332]
+ShipM 3
+
+[dat-37.0333]
+Ship 3
+
+[dat-37.0334]
+MultiM 1
+
+[dat-37.0335]
+Multi 1
+
+[dat-37.0336]
+Mlt 1
+
+[dat-37.0337]
+MultiM 2
+
+[dat-37.0338]
+Multi 2
+
+[dat-37.0339]
+Mlt 2
+
+[dat-37.0340]
+MultiM 3
+
+[dat-37.0341]
+Multi 3
+
+[dat-37.0342]
+Mlt 3
+
+[dat-37.0343]
+Anti-Ship VLS I
+
+[dat-37.0344]
+Ship V 1
+
+[dat-37.0345]
+Anti-Ship VLS II
+
+[dat-37.0346]
+Ship V 2
+
+[dat-37.0347]
+Anti-Ship VLS III
+
+[dat-37.0348]
+Ship V 3
+
+[dat-37.0349]
+Multi-Purpose VLS I
+
+[dat-37.0350]
+Mult V 1
+
+[dat-37.0351]
+Multi-Purpose VLS II
+
+[dat-37.0352]
+Mult V 2
+
+[dat-37.0353]
+Multi-Purpose VLS III
+
+[dat-37.0354]
+Mult V 3
+
+[dat-37.0355]
+Air M 1
+
+[dat-37.0356]
+AA 1
+
+[dat-37.0357]
+Air M 2
+
+[dat-37.0358]
+AA 2
+
+[dat-37.0359]
+Air M 3
+
+[dat-37.0360]
+AA 3
+
+[dat-37.0361]
+Anti-Air VLS I
+
+[dat-37.0362]
+AA V 1
+
+[dat-37.0363]
+Anti-Air VLS II
+
+[dat-37.0364]
+AA V 2
+
+[dat-37.0365]
+Anti-Air VLS III
+
+[dat-37.0366]
+AA V 3
+
+[dat-37.0367]
+Laser
+
+[dat-37.0368]
+ClustM 1
+
+[dat-37.0369]
+Clust 1
+
+[dat-37.0370]
+Clu 1
+
+[dat-37.0371]
+ClustM 2
+
+[dat-37.0372]
+Clust 2
+
+[dat-37.0373]
+Clu 2
+
+[dat-37.0374]
+ClustM 3
+
+[dat-37.0375]
+Clust 3
+
+[dat-37.0376]
+Clu 3
+
+[dat-37.0377]
+Cluster VLS I
+
+[dat-37.0378]
+Clst V 1
+
+[dat-37.0379]
+Clu V 1
+
+[dat-37.0380]
+Cluster VLS II
+
+[dat-37.0381]
+Clst V 2
+
+[dat-37.0382]
+Clu V 2
+
+[dat-37.0383]
+Cluster VLS III
+
+[dat-37.0384]
+Clst V 3
+
+[dat-37.0385]
+Clu V 3
+
+[dat-37.0386]
+Sub M 1
+
+[dat-37.0387]
+ASW 1
+
+[dat-37.0388]
+Sub M 2
+
+[dat-37.0389]
+ASW 2
+
+[dat-37.0390]
+Sub M 3
+
+[dat-37.0391]
+ASW 3
+
+[dat-37.0392]
+Anti-Sub VLS I
+
+[dat-37.0393]
+ASW V 1
+
+[dat-37.0394]
+Anti-Sub VLS II
+
+[dat-37.0395]
+ASW V 2
+
+[dat-37.0396]
+Anti-Sub VLS III
+
+[dat-37.0397]
+ASW V 3
+
+[dat-37.0398]
+ASROC I
+
+[dat-37.0399]
+ASROC 1
+
+[dat-37.0400]
+ASROC II
+
+[dat-37.0401]
+ASROC 2
+
+[dat-37.0402]
+ASROC III
+
+[dat-37.0403]
+ASROC 3
+
+[dat-37.0404]
+Crse M
+
+[dat-37.0405]
+Crse
+
+[dat-37.0406]
+Special Warhead VLS
+
+[dat-37.0407]
+RAM Launcher
+
+[dat-37.0408]
+RAM
+
+[dat-37.0409]
+Drill M
+
+[dat-37.0410]
+Drill
+
+[dat-37.0411]
+LongRnge
+
+[dat-37.0412]
+Long R
+
+[dat-37.0413]
+EMP Missile
+
+[dat-37.0414]
+EMP
+
+[dat-37.0415]
+EMP
+
+[dat-37.0416]
+Napalm Missile
+
+[dat-37.0417]
+Napalm
+
+[dat-37.0418]
+Napm
+
+[dat-37.0419]
+Rocket Gun
+
+[dat-37.0420]
+12cm x30
+
+[dat-37.0421]
+12cm x30
+
+[dat-37.0423]
+20cm x12
+
+[dat-37.0424]
+20cm x12
+
+[dat-37.0425]
+30cm Rocket Gun
+
+[dat-37.0426]
+30cm
+
+[dat-37.0427]
+Napalm Howitzer
+
+[dat-37.0428]
+Napalm H
+
+[dat-37.0429]
+38cm Rocket Gun
+
+[dat-37.0430]
+38cm
+
+[dat-37.0432]
+45cm Rocket Gun
+
+[dat-37.0433]
+45cm
+
+[dat-37.0435]
+60cm Rocket Gun
+
+[dat-37.0436]
+60cm
+
+[dat-37.0437]
+Dubious Cannon
+
+[dat-37.0438]
+Cann
+
+[dat-37.0439]
+80cm Rocket Gun
+
+[dat-37.0440]
+80cm
+
+[dat-37.0442]
+Flamethrower
+
+[dat-37.0443]
+Flamethr
+
+[dat-37.0444]
+Flam
+
+[dat-37.0445]
+Cluster Rocket Gun
+
+[dat-37.0446]
+Clust
+
+[dat-37.0447]
+Clu
+
+[dat-37.0448]
+New Flamethrower
+
+[dat-37.0449]
+NewFlame
+
+[dat-37.0450]
+NFlm
+
+[dat-37.0451]
+Signal Guns
+
+[dat-37.0452]
+Illumination Flare
+
+[dat-37.0453]
+Ilum
+
+[dat-37.0454]
+Signal Flare
+
+[dat-37.0455]
+Sign
+
+[dat-37.0456]
+Salute Gun
+
+[dat-37.0457]
+Chaff
+
+[dat-37.0458]
+Bio Weapons
+
+[dat-37.0459]
+Bio
+
+[dat-37.0460]
+Crab Ray
+
+[dat-37.0461]
+Crab
+
+[dat-37.0462]
+Crab Ray 2
+
+[dat-37.0463]
+Crab 2
+
+[dat-37.0464]
+Cat Beam
+
+[dat-37.0465]
+Cat
+
+[dat-37.0466]
+Kitty Beam
+
+[dat-37.0467]
+Kitty
+
+[dat-37.0468]
+SquidRing
+
+[dat-37.0469]
+Squd
+
+[dat-37.0470]
+Optical Weapons
+
+[dat-37.0471]
+Opt.
+
+[dat-37.0472]
+AA Laser 1
+
+[dat-37.0473]
+AA Laser 2
+
+[dat-37.0474]
+AA Laser 3
+
+[dat-37.0475]
+Death Ray
+
+[dat-37.0476]
+DthRay
+
+[dat-37.0477]
+S.Death Ray
+
+[dat-37.0478]
+S.DthRay
+
+[dat-37.0479]
+SDeath
+
+[dat-37.0480]
+Krypton
+
+[dat-37.0481]
+Krypt
+
+[dat-37.0482]
+Electron
+
+[dat-37.0483]
+Elect
+
+[dat-37.0484]
+Krypton 2
+
+[dat-37.0485]
+Krypt 2
+
+[dat-37.0486]
+Electron 2
+
+[dat-37.0487]
+Elect 2
+
+[dat-37.0488]
+α Laser I
+
+[dat-37.0489]
+α 1
+
+[dat-37.0490]
+α Laser II
+
+[dat-37.0491]
+α 2
+
+[dat-37.0492]
+α Laser III
+
+[dat-37.0493]
+α 3
+
+[dat-37.0494]
+β Laser I
+
+[dat-37.0495]
+β 1
+
+[dat-37.0496]
+β Laser II
+
+[dat-37.0497]
+β 2
+
+[dat-37.0498]
+β Laser III
+
+[dat-37.0499]
+β 3
+
+[dat-37.0500]
+γ Laser I
+
+[dat-37.0501]
+γ 1
+
+[dat-37.0502]
+γ Laser II
+
+[dat-37.0503]
+γ 2
+
+[dat-37.0504]
+δ Laser I
+
+[dat-37.0505]
+δ 1
+
+[dat-37.0506]
+δ Laser II
+
+[dat-37.0507]
+δ 2
+
+[dat-37.0508]
+γ Laser III
+
+[dat-37.0509]
+γ 3
+
+[dat-37.0510]
+δ Laser III
+
+[dat-37.0511]
+δ 3
+
+[dat-37.0512]
+ε Laser I
+
+[dat-37.0513]
+ε 1
+
+[dat-37.0514]
+ε Laser II
+
+[dat-37.0515]
+ε 2
+
+[dat-37.0516]
+ε Laser III
+
+[dat-37.0517]
+ε 3
+
+[dat-37.0518]
+Plasma Wpn.
+
+[dat-37.0519]
+Plasma
+
+[dat-37.0520]
+Particle Gun I
+
+[dat-37.0521]
+Partic 1
+
+[dat-37.0522]
+Part 1
+
+[dat-37.0523]
+Particle Gun II
+
+[dat-37.0524]
+Partic 2
+
+[dat-37.0525]
+Part 2
+
+[dat-37.0526]
+Particle Gun III
+
+[dat-37.0527]
+Partic 3
+
+[dat-37.0528]
+Part 3
+
+[dat-37.0529]
+Diff.Part 1
+
+[dat-37.0530]
+Diffus 1
+
+[dat-37.0531]
+Diff 1
+
+[dat-37.0532]
+Diff.Part 2
+
+[dat-37.0533]
+Diffus 2
+
+[dat-37.0534]
+Diff 2
+
+[dat-37.0535]
+Diff.Part 3
+
+[dat-37.0536]
+Diffus 3
+
+[dat-37.0537]
+Diff 3
+
+[dat-37.0538]
+Guid.Part 1
+
+[dat-37.0539]
+Guided 1
+
+[dat-37.0540]
+Guid 1
+
+[dat-37.0541]
+Guid.Part 2
+
+[dat-37.0542]
+Guided 2
+
+[dat-37.0543]
+Guid 2
+
+[dat-37.0544]
+Guid.Part 3
+
+[dat-37.0545]
+Guided 3
+
+[dat-37.0546]
+Guid 3
+
+[dat-37.0547]
+Plasma 1
+
+[dat-37.0548]
+Plasma 1
+
+[dat-37.0549]
+Pls 1
+
+[dat-37.0550]
+Plasma 2
+
+[dat-37.0551]
+Plasma 2
+
+[dat-37.0552]
+Pls 2
+
+[dat-37.0553]
+Diff.Plasma 1
+
+[dat-37.0554]
+DifPl 1
+
+[dat-37.0555]
+Diff.Plasma 2
+
+[dat-37.0556]
+DifPl 2
+
+[dat-37.0557]
+Guid.Plasma 1
+
+[dat-37.0558]
+GuiPl 1
+
+[dat-37.0559]
+Guid.Plasma 2
+
+[dat-37.0560]
+GuiPl 2
+
+[dat-37.0561]
+EM Weapons
+
+[dat-37.0562]
+Elec
+
+[dat-37.0563]
+Turret RG
+
+[dat-37.0564]
+Turret
+
+[dat-37.0565]
+Turr
+
+[dat-37.0566]
+Railgun
+
+[dat-37.0567]
+RailG
+
+[dat-37.0568]
+ I
+
+[dat-37.0569]
+Railgun II
+
+[dat-37.0570]
+RailG 2
+
+[dat-37.0571]
+ II
+
+[dat-37.0572]
+Railgun α
+
+[dat-37.0573]
+RailG α
+
+[dat-37.0574]
+ α
+
+[dat-37.0575]
+Railgun β
+
+[dat-37.0576]
+RailG β
+
+[dat-37.0577]
+ β
+
+[dat-37.0578]
+Railgun ∞
+
+[dat-37.0579]
+RailG ∞
+
+[dat-37.0581]
+Wave Weapons
+
+[dat-37.0582]
+Wave
+
+[dat-37.0583]
+Wave Gun
+
+[dat-37.0584]
+α Wave Gun
+
+[dat-37.0585]
+α Wave
+
+[dat-37.0586]
+β Wave Gun
+
+[dat-37.0587]
+β Wave
+
+[dat-37.0588]
+Super Wave Gun
+
+[dat-37.0589]
+S.Wave
+
+[dat-37.0590]
+S.
+
+[dat-37.0591]
+Squid Ink Wave Gun
+
+[dat-37.0592]
+Squid WG
+
+[dat-37.0593]
+Wave Pistol
+
+[dat-37.0594]
+Gun
+
+[dat-37.0595]
+Antimatter
+
+[dat-37.0596]
+Antim.
+
+[dat-37.0597]
+Photon Howitzer
+
+[dat-37.0598]
+Photon
+
+[dat-37.0599]
+Phot
+
+[dat-37.0600]
+Antimatter Gun
+
+[dat-37.0601]
+Anti
+
+[dat-37.0602]
+Hull
+
+[dat-37.0603]
+Destroyer I
+
+[dat-37.0604]
+Dest 1
+
+[dat-37.0605]
+DD 1
+
+[dat-37.0606]
+Jpn. 
+
+[dat-37.0608]
+US 
+
+[dat-37.0609]
+UK 
+
+[dat-37.0610]
+Ger. 
+
+[dat-37.0611]
+Destroyer II
+
+[dat-37.0612]
+Dest 2
+
+[dat-37.0613]
+DD 2
+
+[dat-37.0614]
+Destroyer III
+
+[dat-37.0615]
+Dest 3
+
+[dat-37.0616]
+DD 3
+
+[dat-37.0617]
+Destroyer IV
+
+[dat-37.0618]
+Dest 4
+
+[dat-37.0619]
+DD 4
+
+[dat-37.0620]
+Destroyer V
+
+[dat-37.0621]
+Dest 5
+
+[dat-37.0622]
+DD 5
+
+[dat-37.0623]
+Frigate I
+
+[dat-37.0624]
+FF 1
+
+[dat-37.0625]
+Frigate II
+
+[dat-37.0626]
+FF 2
+
+[dat-37.0627]
+Cruiser I
+
+[dat-37.0628]
+Crui 1
+
+[dat-37.0629]
+CA 1
+
+[dat-37.0630]
+Cruiser II
+
+[dat-37.0631]
+Crui 2
+
+[dat-37.0632]
+CA 2
+
+[dat-37.0633]
+Cruiser III
+
+[dat-37.0634]
+Crui 3
+
+[dat-37.0635]
+CA 3
+
+[dat-37.0636]
+Cruiser IV
+
+[dat-37.0637]
+Crui 4
+
+[dat-37.0638]
+CA 4
+
+[dat-37.0639]
+Cruiser V
+
+[dat-37.0640]
+Crui 5
+
+[dat-37.0641]
+CA 5
+
+[dat-37.0642]
+Cruiser VI
+
+[dat-37.0643]
+Crui 6
+
+[dat-37.0644]
+CA 6
+
+[dat-37.0645]
+Cruiser VII
+
+[dat-37.0646]
+Crui 7
+
+[dat-37.0647]
+CA 7
+
+[dat-37.0648]
+Cruiser VIII
+
+[dat-37.0649]
+Crui 8
+
+[dat-37.0650]
+CA 8
+
+[dat-37.0651]
+Cruiser IX
+
+[dat-37.0652]
+Crui 9
+
+[dat-37.0653]
+CA 9
+
+[dat-37.0654]
+Cruiser X
+
+[dat-37.0655]
+Crs 10
+
+[dat-37.0656]
+CA10
+
+[dat-37.0657]
+Carrier I
+
+[dat-37.0658]
+CV 1
+
+[dat-37.0659]
+Carrier II
+
+[dat-37.0660]
+CV 2
+
+[dat-37.0661]
+Carrier III
+
+[dat-37.0662]
+CV 3
+
+[dat-37.0663]
+Carrier IV
+
+[dat-37.0664]
+CV 4
+
+[dat-37.0665]
+Carrier V
+
+[dat-37.0666]
+CV 5
+
+[dat-37.0667]
+Battleship I
+
+[dat-37.0668]
+BB 1
+
+[dat-37.0669]
+Battleship II
+
+[dat-37.0670]
+BB 2
+
+[dat-37.0671]
+Battleship III
+
+[dat-37.0672]
+BB 3
+
+[dat-37.0673]
+Battleship IV
+
+[dat-37.0674]
+BB 4
+
+[dat-37.0675]
+Battleship V
+
+[dat-37.0676]
+BB 5
+
+[dat-37.0677]
+Battleship VI
+
+[dat-37.0678]
+BB 6
+
+[dat-37.0679]
+Battleship VII
+
+[dat-37.0680]
+BB 7
+
+[dat-37.0681]
+Battleship VIII
+
+[dat-37.0682]
+BB 8
+
+[dat-37.0683]
+AvBB 1
+
+[dat-37.0684]
+AvBB 1
+
+[dat-37.0685]
+BV 1
+
+[dat-37.0686]
+AvBB 2
+
+[dat-37.0687]
+AvBB 2
+
+[dat-37.0688]
+BV 2
+
+[dat-37.0689]
+AvBB 3
+
+[dat-37.0690]
+AvBB 3
+
+[dat-37.0691]
+BV 3
+
+[dat-37.0692]
+Submarine I
+
+[dat-37.0693]
+Sub 1
+
+[dat-37.0694]
+SS 1
+
+[dat-37.0695]
+Submarine II
+
+[dat-37.0696]
+Sub 2
+
+[dat-37.0697]
+SS 2
+
+[dat-37.0698]
+Shark Submarine
+
+[dat-37.0699]
+Shark
+
+[dat-37.0700]
+Shrk
+
+[dat-37.0701]
+Tiny DD
+
+[dat-37.0702]
+TinyDD
+
+[dat-37.0703]
+T.DD
+
+[dat-37.0704]
+Small DD
+
+[dat-37.0705]
+Sml DD
+
+[dat-37.0706]
+S.DD
+
+[dat-37.0707]
+Twin DD
+
+[dat-37.0708]
+Twn DD
+
+[dat-37.0709]
+TwDD
+
+[dat-37.0710]
+Spec. CA
+
+[dat-37.0711]
+Spc CA
+
+[dat-37.0712]
+SpCA
+
+[dat-37.0713]
+Twin CA
+
+[dat-37.0714]
+Twn CA
+
+[dat-37.0715]
+TwCA
+
+[dat-37.0716]
+Small Battleship
+
+[dat-37.0717]
+Sml BB
+
+[dat-37.0718]
+S.BB
+
+[dat-37.0719]
+Drill Battleship
+
+[dat-37.0720]
+Duck Battleship
+
+[dat-37.0721]
+Duck
+
+[dat-37.0722]
+Twin Battleship
+
+[dat-37.0723]
+Twn BB
+
+[dat-37.0724]
+TwBB
+
+[dat-37.0725]
+True Drill
+
+[dat-37.0726]
+TruDrill
+
+[dat-37.0727]
+Tr
+
+[dat-37.0728]
+Giant BV
+
+[dat-37.0729]
+Gnt BV
+
+[dat-37.0730]
+G.BV
+
+[dat-37.0731]
+Giant Carrier
+
+[dat-37.0732]
+Gnt CV
+
+[dat-37.0733]
+G.CV
+
+[dat-37.0734]
+Destroyer VI
+
+[dat-37.0735]
+Dest 6
+
+[dat-37.0736]
+DD 6
+
+[dat-37.0737]
+Carrier VI
+
+[dat-37.0738]
+CV 6
+
+[dat-37.0739]
+Forward Bridge
+
+[dat-37.0740]
+Destroyer Bridge I
+
+[dat-37.0741]
+Destroyer Bridge II
+
+[dat-37.0742]
+Destroyer Bridge III
+
+[dat-37.0743]
+Destroyer Bridge IV
+
+[dat-37.0744]
+Destroyer Bridge V
+
+[dat-37.0745]
+Destroyer Bridge α
+
+[dat-37.0746]
+Dest α
+
+[dat-37.0747]
+DD α
+
+[dat-37.0748]
+Cruiser Bridge I
+
+[dat-37.0749]
+Cruiser Bridge II
+
+[dat-37.0750]
+Cruiser Bridge III
+
+[dat-37.0751]
+Cruiser Bridge IV
+
+[dat-37.0752]
+Cruiser Bridge V
+
+[dat-37.0753]
+Cruiser Bridge α
+
+[dat-37.0754]
+Crui α
+
+[dat-37.0755]
+CA α
+
+[dat-37.0756]
+Carrier Bridge I
+
+[dat-37.0757]
+Carrier Bridge II
+
+[dat-37.0758]
+Carrier Bridge III
+
+[dat-37.0759]
+Carrier Bridge IV
+
+[dat-37.0760]
+Carrier Bridge V
+
+[dat-37.0761]
+Carrier Bridge α
+
+[dat-37.0762]
+Carr α
+
+[dat-37.0763]
+CV α
+
+[dat-37.0764]
+Battleship Bridge I
+
+[dat-37.0765]
+Battleship Bridge II
+
+[dat-37.0766]
+Battleship Bridge III
+
+[dat-37.0767]
+Battleship Bridge IV
+
+[dat-37.0768]
+Battleship Bridge V
+
+[dat-37.0769]
+Battleship Bridge VI
+
+[dat-37.0770]
+Battleship Bridge VII
+
+[dat-37.0771]
+Battleship Bridge α
+
+[dat-37.0772]
+Batt α
+
+[dat-37.0773]
+BB α
+
+[dat-37.0774]
+Battleship Bridge β
+
+[dat-37.0775]
+Batt β
+
+[dat-37.0776]
+BB β
+
+[dat-37.0777]
+Submarine Bridge I
+
+[dat-37.0778]
+Submarine Bridge II
+
+[dat-37.0779]
+Destroyer Bridge β
+
+[dat-37.0780]
+Dest β
+
+[dat-37.0781]
+DD β
+
+[dat-37.0782]
+Cruiser Bridge β
+
+[dat-37.0783]
+Crui β
+
+[dat-37.0784]
+CA β
+
+[dat-37.0785]
+Cruiser Bridge γ
+
+[dat-37.0786]
+Crui γ
+
+[dat-37.0787]
+CA γ
+
+[dat-37.0788]
+Battleship Bridge γ
+
+[dat-37.0789]
+Batt γ
+
+[dat-37.0790]
+BB γ
+
+[dat-37.0791]
+Battleship Bridge δ
+
+[dat-37.0792]
+Batt δ
+
+[dat-37.0793]
+BB δ
+
+[dat-37.0794]
+New Crui
+
+[dat-37.0795]
+New CA
+
+[dat-37.0796]
+N.CA
+
+[dat-37.0797]
+New Carr
+
+[dat-37.0798]
+New CV
+
+[dat-37.0799]
+N.CV
+
+[dat-37.0800]
+New Batt
+
+[dat-37.0801]
+New BB
+
+[dat-37.0802]
+N.BB
+
+[dat-37.0803]
+Myst. BB
+
+[dat-37.0804]
+Mys BB
+
+[dat-37.0805]
+M.BB
+
+[dat-37.0806]
+Destroyer Bridge VI
+
+[dat-37.0807]
+Destroyer Bridge γ
+
+[dat-37.0808]
+Dest γ
+
+[dat-37.0809]
+DD γ
+
+[dat-37.0810]
+Cruiser Bridge VI
+
+[dat-37.0811]
+Cruiser Bridge δ
+
+[dat-37.0812]
+Crui δ
+
+[dat-37.0813]
+CA δ
+
+[dat-37.0814]
+Carrier Bridge VI
+
+[dat-37.0815]
+Carrier Bridge β
+
+[dat-37.0816]
+Carr β
+
+[dat-37.0817]
+CV β
+
+[dat-37.0818]
+Aft Bridge
+
+[dat-37.0819]
+Extensions
+
+[dat-37.0820]
+Fac.
+
+[dat-37.0821]
+Launcher
+
+[dat-37.0822]
+Lnch
+
+[dat-37.0823]
+L.Launch
+
+[dat-37.0824]
+L.Lnch
+
+[dat-37.0825]
+L.La
+
+[dat-37.0826]
+Catapult
+
+[dat-37.0827]
+CAT
+
+[dat-37.0828]
+CT
+
+[dat-37.0829]
+ELV
+
+[dat-37.0830]
+EV
+
+[dat-37.0831]
+Helipad
+
+[dat-37.0832]
+H.P.
+
+[dat-37.0833]
+L.Helipad
+
+[dat-37.0834]
+L.H.P.
+
+[dat-37.0835]
+L.H
+
+[dat-37.0836]
+Magazine
+
+[dat-37.0837]
+Mag.
+
+[dat-37.0838]
+Light Magazine
+
+[dat-37.0839]
+Lt.Mag
+
+[dat-37.0840]
+LMag
+
+[dat-37.0841]
+Large Magazine
+
+[dat-37.0842]
+Lg.Mag
+
+[dat-37.0843]
+BMag
+
+[dat-37.0844]
+Boiler
+
+[dat-37.0845]
+Boiler I
+
+[dat-37.0846]
+Boil 1
+
+[dat-37.0847]
+BO 1
+
+[dat-37.0848]
+Destroyer
+
+[dat-37.0849]
+Dest
+
+[dat-37.0850]
+Dest~Ip
+
+[dat-37.0851]
+Cruiser
+
+[dat-37.0852]
+Crui
+
+[dat-37.0853]
+Crui~Ip
+
+[dat-37.0854]
+Carrier
+
+[dat-37.0855]
+Battleship
+
+[dat-37.0856]
+Boiler II
+
+[dat-37.0857]
+Boil 2
+
+[dat-37.0858]
+BO 2
+
+[dat-37.0859]
+Boiler III
+
+[dat-37.0860]
+Boil 3
+
+[dat-37.0861]
+BO 3
+
+[dat-37.0862]
+Boiler IV
+
+[dat-37.0863]
+Boil 4
+
+[dat-37.0864]
+BO 4
+
+[dat-37.0865]
+Boiler V
+
+[dat-37.0866]
+Boil 5
+
+[dat-37.0867]
+BO 5
+
+[dat-37.0868]
+Boiler VI
+
+[dat-37.0869]
+Boil 6
+
+[dat-37.0870]
+BO 6
+
+[dat-37.0871]
+Boiler VII
+
+[dat-37.0872]
+Boil 7
+
+[dat-37.0873]
+BO 7
+
+[dat-37.0874]
+Boiler VIII
+
+[dat-37.0875]
+Boil 8
+
+[dat-37.0876]
+BO 8
+
+[dat-37.0877]
+Boiler α
+
+[dat-37.0878]
+Boil α
+
+[dat-37.0879]
+BO α
+
+[dat-37.0880]
+Boiler β
+
+[dat-37.0881]
+Boil β
+
+[dat-37.0882]
+BO β
+
+[dat-37.0883]
+Diesel I
+
+[dat-37.0884]
+Dies 1
+
+[dat-37.0885]
+Di 1
+
+[dat-37.0886]
+Diesel II
+
+[dat-37.0887]
+Dies 2
+
+[dat-37.0888]
+Di 2
+
+[dat-37.0889]
+Diesel III
+
+[dat-37.0890]
+Dies 3
+
+[dat-37.0891]
+Di 3
+
+[dat-37.0892]
+Diesel IV
+
+[dat-37.0893]
+Dies 4
+
+[dat-37.0894]
+Di 4
+
+[dat-37.0895]
+Diesel α
+
+[dat-37.0896]
+Dies α
+
+[dat-37.0897]
+Di α
+
+[dat-37.0898]
+Sub Reac 1
+
+[dat-37.0899]
+SubRe1
+
+[dat-37.0900]
+Sub Reac 2
+
+[dat-37.0901]
+SubRe2
+
+[dat-37.0902]
+Sub Reac 3
+
+[dat-37.0903]
+SubRe3
+
+[dat-37.0904]
+Sub Reac 4
+
+[dat-37.0905]
+SubRe4
+
+[dat-37.0906]
+Sub Reac α
+
+[dat-37.0907]
+SubReα
+
+[dat-37.0908]
+Reactor I
+
+[dat-37.0909]
+Reac 1
+
+[dat-37.0910]
+Re 1
+
+[dat-37.0911]
+Reactor II
+
+[dat-37.0912]
+Reac 2
+
+[dat-37.0913]
+Re 2
+
+[dat-37.0914]
+Reactor III
+
+[dat-37.0915]
+Reac 3
+
+[dat-37.0916]
+Re 3
+
+[dat-37.0917]
+Reactor IV
+
+[dat-37.0918]
+Reac 4
+
+[dat-37.0919]
+Re 4
+
+[dat-37.0920]
+Reactor V
+
+[dat-37.0921]
+Reac 5
+
+[dat-37.0922]
+Re 5
+
+[dat-37.0923]
+Reactor VI
+
+[dat-37.0924]
+Reac 6
+
+[dat-37.0925]
+Re 6
+
+[dat-37.0926]
+Reactor VII
+
+[dat-37.0927]
+Reac 7
+
+[dat-37.0928]
+Re 7
+
+[dat-37.0929]
+Reactor VIII
+
+[dat-37.0930]
+Reac 8
+
+[dat-37.0931]
+Re 8
+
+[dat-37.0932]
+Reactor α
+
+[dat-37.0933]
+Reac α
+
+[dat-37.0934]
+Re α
+
+[dat-37.0935]
+Reactor β
+
+[dat-37.0936]
+Reac β
+
+[dat-37.0937]
+Re β
+
+[dat-37.0938]
+Gas Turbine I
+
+[dat-37.0939]
+GasT 1
+
+[dat-37.0940]
+GT 1
+
+[dat-37.0941]
+Gas Turbine II
+
+[dat-37.0942]
+GasT 2
+
+[dat-37.0943]
+GT 2
+
+[dat-37.0944]
+Gas Turbine III
+
+[dat-37.0945]
+GasT 3
+
+[dat-37.0946]
+GT 3
+
+[dat-37.0947]
+Gas Turbine IV
+
+[dat-37.0948]
+GasT 4
+
+[dat-37.0949]
+GT 4
+
+[dat-37.0950]
+Gas Turbine V
+
+[dat-37.0951]
+GasT 5
+
+[dat-37.0952]
+GT 5
+
+[dat-37.0953]
+Gas Turbine VI
+
+[dat-37.0954]
+GasT 6
+
+[dat-37.0955]
+GT 6
+
+[dat-37.0956]
+Gas Turbine VII
+
+[dat-37.0957]
+GasT 7
+
+[dat-37.0958]
+GT 7
+
+[dat-37.0959]
+Gas Turbine VIII
+
+[dat-37.0960]
+GasT 8
+
+[dat-37.0961]
+GT 8
+
+[dat-37.0962]
+Gas Turbine α
+
+[dat-37.0963]
+GasT α
+
+[dat-37.0964]
+GT α
+
+[dat-37.0965]
+Gas Turbine β
+
+[dat-37.0966]
+GasT β
+
+[dat-37.0967]
+GT β
+
+[dat-37.0968]
+Fusion 1
+
+[dat-37.0969]
+Fu 1
+
+[dat-37.0970]
+Fusion 2
+
+[dat-37.0971]
+Fu 2
+
+[dat-37.0972]
+Boiler γ
+
+[dat-37.0973]
+Boil γ
+
+[dat-37.0974]
+BO γ
+
+[dat-37.0975]
+Boiler δ
+
+[dat-37.0976]
+Boil δ
+
+[dat-37.0977]
+BO δ
+
+[dat-37.0978]
+Boiler ε
+
+[dat-37.0979]
+Boil ε
+
+[dat-37.0980]
+BO ε
+
+[dat-37.0981]
+Reactor γ
+
+[dat-37.0982]
+Reac γ
+
+[dat-37.0983]
+Re γ
+
+[dat-37.0984]
+Reactor δ
+
+[dat-37.0985]
+Reac δ
+
+[dat-37.0986]
+Re δ
+
+[dat-37.0987]
+Reactor ε
+
+[dat-37.0988]
+Reac ε
+
+[dat-37.0989]
+Re ε
+
+[dat-37.0990]
+Fusion 3
+
+[dat-37.0991]
+Fu 3
+
+[dat-37.0992]
+Fusion 4
+
+[dat-37.0993]
+Fu 4
+
+[dat-37.0994]
+Gas Turbine γ
+
+[dat-37.0995]
+GasT γ
+
+[dat-37.0996]
+GT γ
+
+[dat-37.0997]
+Gas Turbine δ
+
+[dat-37.0998]
+GasT δ
+
+[dat-37.0999]
+GT δ
+
+[dat-37.1000]
+Gas Turbine ε
+
+[dat-37.1001]
+GasT ε
+
+[dat-37.1002]
+GT ε
+
+[dat-37.1003]
+Turbine
+
+[dat-37.1004]
+Dest 7
+
+[dat-37.1005]
+DD 7
+
+[dat-37.1006]
+Dest 8
+
+[dat-37.1007]
+DD 8
+
+[dat-37.1008]
+Std. 1
+
+[dat-37.1009]
+St 1
+
+[dat-37.1010]
+Std. 2
+
+[dat-37.1011]
+St 2
+
+[dat-37.1012]
+Std. 3
+
+[dat-37.1013]
+St 3
+
+[dat-37.1014]
+Std. 4
+
+[dat-37.1015]
+St 4
+
+[dat-37.1016]
+Std. 5
+
+[dat-37.1017]
+St 5
+
+[dat-37.1018]
+Std. 6
+
+[dat-37.1019]
+St 6
+
+[dat-37.1020]
+Std. 7
+
+[dat-37.1021]
+St 7
+
+[dat-37.1022]
+Std. 8
+
+[dat-37.1023]
+St 8
+
+[dat-37.1024]
+Std. α
+
+[dat-37.1025]
+St α
+
+[dat-37.1026]
+Std. β
+
+[dat-37.1027]
+St β
+
+[dat-37.1028]
+Sub 3
+
+[dat-37.1029]
+SS 3
+
+[dat-37.1030]
+Sub 4
+
+[dat-37.1031]
+SS 4
+
+[dat-37.1032]
+Sub α
+
+[dat-37.1033]
+SS α
+
+[dat-37.1034]
+Dest δ
+
+[dat-37.1035]
+DD δ
+
+[dat-37.1036]
+Dest ε
+
+[dat-37.1037]
+DD ε
+
+[dat-37.1038]
+Std. γ
+
+[dat-37.1039]
+St γ
+
+[dat-37.1040]
+Std. δ
+
+[dat-37.1041]
+St δ
+
+[dat-37.1042]
+Std. ε
+
+[dat-37.1043]
+St ε
+
+[dat-37.1044]
+Funnel
+
+[dat-37.1045]
+Funnel I
+
+[dat-37.1046]
+Funnel II
+
+[dat-37.1047]
+Funnel III
+
+[dat-37.1048]
+Funnel IV
+
+[dat-37.1049]
+Funnel V
+
+[dat-37.1050]
+Funnel VI
+
+[dat-37.1051]
+Funnel VII
+
+[dat-37.1052]
+Funnel VIII
+
+[dat-37.1053]
+Funnel α
+
+[dat-37.1054]
+Attack Auxiliary
+
+[dat-37.1055]
+Atk
+
+[dat-37.1056]
+Radr 1
+
+[dat-37.1057]
+Rd 1
+
+[dat-37.1058]
+Radr 2
+
+[dat-37.1059]
+Rd 2
+
+[dat-37.1060]
+Radr 3
+
+[dat-37.1061]
+Rd 3
+
+[dat-37.1062]
+Radr 4
+
+[dat-37.1063]
+Rd 4
+
+[dat-37.1064]
+Radr 5
+
+[dat-37.1065]
+Rd 5
+
+[dat-37.1066]
+Radr 6
+
+[dat-37.1067]
+Rd 6
+
+[dat-37.1068]
+Radr α
+
+[dat-37.1069]
+Rd α
+
+[dat-37.1070]
+Radr β
+
+[dat-37.1071]
+Rd β
+
+[dat-37.1072]
+FC.R 1
+
+[dat-37.1073]
+FC 1
+
+[dat-37.1074]
+FC.R 2
+
+[dat-37.1075]
+FC 2
+
+[dat-37.1076]
+FC.R 3
+
+[dat-37.1077]
+FC 3
+
+[dat-37.1078]
+FC.R 4
+
+[dat-37.1079]
+FC 4
+
+[dat-37.1080]
+FC.R 5
+
+[dat-37.1081]
+FC 5
+
+[dat-37.1082]
+FC.R 6
+
+[dat-37.1083]
+FC 6
+
+[dat-37.1084]
+FC.R α
+
+[dat-37.1085]
+FC α
+
+[dat-37.1086]
+FC.R β
+
+[dat-37.1087]
+FC β
+
+[dat-37.1088]
+FC.R γ
+
+[dat-37.1089]
+FC γ
+
+[dat-37.1090]
+Aegis 1
+
+[dat-37.1091]
+Aeg 1
+
+[dat-37.1092]
+Aegis 2
+
+[dat-37.1093]
+Aeg 2
+
+[dat-37.1094]
+Aegis 3
+
+[dat-37.1095]
+Aeg 3
+
+[dat-37.1096]
+Dely 1
+
+[dat-37.1097]
+Dl 1
+
+[dat-37.1098]
+Dely 2
+
+[dat-37.1099]
+Dl 2
+
+[dat-37.1100]
+Dely 3
+
+[dat-37.1101]
+Dl 3
+
+[dat-37.1102]
+Dely 4
+
+[dat-37.1103]
+Dl 4
+
+[dat-37.1104]
+Dely 5
+
+[dat-37.1105]
+Dl 5
+
+[dat-37.1106]
+Dely 6
+
+[dat-37.1107]
+Dl 6
+
+[dat-37.1108]
+Dely α
+
+[dat-37.1109]
+Dl α
+
+[dat-37.1110]
+Dely β
+
+[dat-37.1111]
+Dl β
+
+[dat-37.1112]
+Dely γ
+
+[dat-37.1113]
+Dl γ
+
+[dat-37.1114]
+Intc 1
+
+[dat-37.1115]
+In 1
+
+[dat-37.1116]
+Intc 2
+
+[dat-37.1117]
+In 2
+
+[dat-37.1118]
+Intc 3
+
+[dat-37.1119]
+In 3
+
+[dat-37.1120]
+Sonr 1
+
+[dat-37.1121]
+Sn 1
+
+[dat-37.1122]
+Sonr 2
+
+[dat-37.1123]
+Sn 2
+
+[dat-37.1124]
+Sonr 3
+
+[dat-37.1125]
+Sn 3
+
+[dat-37.1126]
+Sonr 4
+
+[dat-37.1127]
+Sn 4
+
+[dat-37.1128]
+Sonr 5
+
+[dat-37.1129]
+Sn 5
+
+[dat-37.1130]
+Sonr 6
+
+[dat-37.1131]
+Sn 6
+
+[dat-37.1132]
+Sonr α
+
+[dat-37.1133]
+Sn α
+
+[dat-37.1134]
+Sonr β
+
+[dat-37.1135]
+Sn β
+
+[dat-37.1136]
+Mine Det
+
+[dat-37.1137]
+Mine
+
+[dat-37.1138]
+3D Rad
+
+[dat-37.1139]
+3D
+
+[dat-37.1140]
+Fish Fnd
+
+[dat-37.1141]
+Fish
+
+[dat-37.1142]
+Wpn.Cmd.
+
+[dat-37.1143]
+WCmd
+
+[dat-37.1144]
+New WpnCmd
+
+[dat-37.1145]
+N.WCmd
+
+[dat-37.1146]
+FireCtrl
+
+[dat-37.1147]
+F.Ctrl
+
+[dat-37.1148]
+FCtl
+
+[dat-37.1149]
+New Fire
+
+[dat-37.1150]
+N.Fire
+
+[dat-37.1151]
+NFir
+
+[dat-37.1152]
+Multi R.
+
+[dat-37.1153]
+MultiF
+
+[dat-37.1154]
+MulF
+
+[dat-37.1155]
+Infrared
+
+[dat-37.1156]
+InfRed
+
+[dat-37.1157]
+IR
+
+[dat-37.1158]
+E.Opt. 1
+
+[dat-37.1159]
+E.Op 1
+
+[dat-37.1160]
+EO 1
+
+[dat-37.1161]
+E.Opt. 2
+
+[dat-37.1162]
+E.Op 2
+
+[dat-37.1163]
+EO 2
+
+[dat-37.1164]
+NightVis
+
+[dat-37.1165]
+NVis
+
+[dat-37.1166]
+Thermal
+
+[dat-37.1167]
+Ther
+
+[dat-37.1168]
+Digital
+
+[dat-37.1169]
+Digi
+
+[dat-37.1170]
+Load 1
+
+[dat-37.1171]
+Ld 1
+
+[dat-37.1172]
+Load 2
+
+[dat-37.1173]
+Ld 2
+
+[dat-37.1174]
+Load 3
+
+[dat-37.1175]
+Ld 3
+
+[dat-37.1176]
+Load 4
+
+[dat-37.1177]
+Ld 4
+
+[dat-37.1178]
+Load 5
+
+[dat-37.1179]
+Ld 5
+
+[dat-37.1180]
+Load 6
+
+[dat-37.1181]
+Ld 6
+
+[dat-37.1182]
+Load α
+
+[dat-37.1183]
+Ld α
+
+[dat-37.1184]
+Load β
+
+[dat-37.1185]
+Ld β
+
+[dat-37.1186]
+Load γ
+
+[dat-37.1187]
+Ld γ
+
+[dat-37.1188]
+Discount Device
+
+[dat-37.1189]
+Disc
+
+[dat-37.1190]
+Discount Device II
+
+[dat-37.1191]
+Disc 2
+
+[dat-37.1192]
+ECM I
+
+[dat-37.1193]
+ECM II
+
+[dat-37.1194]
+ECM III
+
+[dat-37.1195]
+ECCM I
+
+[dat-37.1196]
+ECCM II
+
+[dat-37.1197]
+ECCM III
+
+[dat-37.1198]
+GPS Guidance
+
+[dat-37.1199]
+GPS
+
+[dat-37.1200]
+INS Guidance
+
+[dat-37.1204]
+Ammo Asm
+
+[dat-37.1205]
+AmmA
+
+[dat-37.1206]
+Defense Auxiliary
+
+[dat-37.1207]
+Grav
+
+[dat-37.1208]
+Jamming 1
+
+[dat-37.1209]
+Jam 1
+
+[dat-37.1210]
+Jm 1
+
+[dat-37.1211]
+Jamming 2
+
+[dat-37.1212]
+Jam 2
+
+[dat-37.1213]
+Jm 2
+
+[dat-37.1214]
+Jamming 3
+
+[dat-37.1215]
+Jam 3
+
+[dat-37.1216]
+Jm 3
+
+[dat-37.1217]
+Jamming 4
+
+[dat-37.1218]
+Jam 4
+
+[dat-37.1219]
+Jm 4
+
+[dat-37.1220]
+Jamming 5
+
+[dat-37.1221]
+Jam 5
+
+[dat-37.1222]
+Jm 5
+
+[dat-37.1223]
+Jamming 6
+
+[dat-37.1224]
+Jam 6
+
+[dat-37.1225]
+Jm 6
+
+[dat-37.1226]
+Jamming α
+
+[dat-37.1227]
+Jam α
+
+[dat-37.1228]
+Jm α
+
+[dat-37.1229]
+Jamming β
+
+[dat-37.1230]
+Jam β
+
+[dat-37.1231]
+Jm β
+
+[dat-37.1232]
+Fire Ext 1
+
+[dat-37.1233]
+Fire 1
+
+[dat-37.1234]
+FE 1
+
+[dat-37.1235]
+Fire Ext 2
+
+[dat-37.1236]
+Fire 2
+
+[dat-37.1237]
+FE 2
+
+[dat-37.1238]
+Fire Ext 3
+
+[dat-37.1239]
+Fire 3
+
+[dat-37.1240]
+FE 3
+
+[dat-37.1241]
+Fire Ext 4
+
+[dat-37.1242]
+Fire 4
+
+[dat-37.1243]
+FE 4
+
+[dat-37.1244]
+Fire Ext 5
+
+[dat-37.1245]
+Fire 5
+
+[dat-37.1246]
+FE 5
+
+[dat-37.1247]
+Fire Ext 6
+
+[dat-37.1248]
+Fire 6
+
+[dat-37.1249]
+FE 6
+
+[dat-37.1250]
+Fire Ext α
+
+[dat-37.1251]
+Fire α
+
+[dat-37.1252]
+FE α
+
+[dat-37.1253]
+Fire Ext β
+
+[dat-37.1254]
+Fire β
+
+[dat-37.1255]
+FE β
+
+[dat-37.1256]
+EmPump 1
+
+[dat-37.1257]
+Pump 1
+
+[dat-37.1258]
+Pu 1
+
+[dat-37.1259]
+EmPump 2
+
+[dat-37.1260]
+Pump 2
+
+[dat-37.1261]
+Pu 2
+
+[dat-37.1262]
+EmPump 3
+
+[dat-37.1263]
+Pump 3
+
+[dat-37.1264]
+Pu 3
+
+[dat-37.1265]
+EmPump 4
+
+[dat-37.1266]
+Pump 4
+
+[dat-37.1267]
+Pu 4
+
+[dat-37.1268]
+EmPump 5
+
+[dat-37.1269]
+Pump 5
+
+[dat-37.1270]
+Pu 5
+
+[dat-37.1271]
+EmPump 6
+
+[dat-37.1272]
+Pump 6
+
+[dat-37.1273]
+Pu 6
+
+[dat-37.1274]
+EmPump α
+
+[dat-37.1275]
+Pump α
+
+[dat-37.1276]
+Pu α
+
+[dat-37.1277]
+EmPump β
+
+[dat-37.1278]
+Pump β
+
+[dat-37.1279]
+Pu β
+
+[dat-37.1280]
+Grav.Def 1
+
+[dat-37.1281]
+Grav 1
+
+[dat-37.1282]
+Gr 1
+
+[dat-37.1283]
+Grav.Def 2
+
+[dat-37.1284]
+Grav 2
+
+[dat-37.1285]
+Gr 2
+
+[dat-37.1286]
+Grav.Def 3
+
+[dat-37.1287]
+Grav 3
+
+[dat-37.1288]
+Gr 3
+
+[dat-37.1289]
+Grav.Def 4
+
+[dat-37.1290]
+Grav 4
+
+[dat-37.1291]
+Gr 4
+
+[dat-37.1292]
+Grav.Def 5
+
+[dat-37.1293]
+Grav 5
+
+[dat-37.1294]
+Gr 5
+
+[dat-37.1295]
+Grav.Def 6
+
+[dat-37.1296]
+Grav 6
+
+[dat-37.1297]
+Gr 6
+
+[dat-37.1298]
+Grav.Def α
+
+[dat-37.1299]
+Grav α
+
+[dat-37.1300]
+Gr α
+
+[dat-37.1301]
+Grav.Def β
+
+[dat-37.1302]
+Grav β
+
+[dat-37.1303]
+Gr β
+
+[dat-37.1304]
+EM Shield I
+
+[dat-37.1305]
+Elec 1
+
+[dat-37.1306]
+EM 1
+
+[dat-37.1307]
+EM Shield II
+
+[dat-37.1308]
+Elec 2
+
+[dat-37.1309]
+EM 2
+
+[dat-37.1310]
+EM Shield III
+
+[dat-37.1311]
+Elec 3
+
+[dat-37.1312]
+EM 3
+
+[dat-37.1313]
+EM Shield IV
+
+[dat-37.1314]
+Elec 4
+
+[dat-37.1315]
+EM 4
+
+[dat-37.1316]
+EM Shield V
+
+[dat-37.1317]
+Elec 5
+
+[dat-37.1318]
+EM 5
+
+[dat-37.1319]
+EM Shield VI
+
+[dat-37.1320]
+Elec 6
+
+[dat-37.1321]
+EM 6
+
+[dat-37.1322]
+EM Shield α
+
+[dat-37.1323]
+Elec α
+
+[dat-37.1324]
+EM α
+
+[dat-37.1325]
+EM Shield β
+
+[dat-37.1326]
+Elec β
+
+[dat-37.1327]
+EM β
+
+[dat-37.1328]
+Charm
+
+[dat-37.1329]
+Chrm
+
+[dat-37.1330]
+Fire Insurance
+
+[dat-37.1331]
+Fire I
+
+[dat-37.1332]
+Fire
+
+[dat-37.1333]
+Flood Insurance
+
+[dat-37.1334]
+FloodI
+
+[dat-37.1335]
+Flod
+
+[dat-37.1336]
+Damage Insurance
+
+[dat-37.1337]
+Dmg. I
+
+[dat-37.1338]
+Dmg.
+
+[dat-37.1339]
+SGrav.Wall
+
+[dat-37.1340]
+S.Grav
+
+[dat-37.1341]
+SGrv
+
+[dat-37.1342]
+Movement Auxiliary
+
+[dat-37.1343]
+Move
+
+[dat-37.1344]
+Acc/Dec.
+
+[dat-37.1345]
+AccDec
+
+[dat-37.1346]
+AcDe
+
+[dat-37.1347]
+Bow Thruster
+
+[dat-37.1348]
+Bow Th
+
+[dat-37.1349]
+BowT
+
+[dat-37.1350]
+New Helm
+
+[dat-37.1351]
+N.Helm
+
+[dat-37.1352]
+NHlm
+
+[dat-37.1353]
+Rapid Accel. I
+
+[dat-37.1354]
+Accl 1
+
+[dat-37.1355]
+Rapid Accel. II
+
+[dat-37.1356]
+Accl 2
+
+[dat-37.1357]
+Rapid Reverse I
+
+[dat-37.1358]
+Rev. 1
+
+[dat-37.1359]
+Rapid Reverse II
+
+[dat-37.1360]
+Rev. 2
+
+[dat-37.1361]
+Rapid Turning I
+
+[dat-37.1362]
+Turn 1
+
+[dat-37.1363]
+Rapid Turning II
+
+[dat-37.1364]
+Turn 2
+
+[dat-37.1365]
+Enigma Auxiliary
+
+[dat-37.1366]
+Mystry
+
+[dat-37.1367]
+Ms
+
+[dat-37.1368]
+Propuls.
+
+[dat-37.1369]
+Prop
+
+[dat-37.1370]
+Propuls. 2
+
+[dat-37.1371]
+Prop 2
+
+[dat-37.1372]
+Pr 2
+
+[dat-37.1373]
+Enigmatech α
+
+[dat-37.1374]
+Ms α
+
+[dat-37.1375]
+Enigmatech β
+
+[dat-37.1376]
+Ms β
+
+[dat-37.1377]
+Enigmatech γ
+
+[dat-37.1378]
+Ms γ
+
+[dat-37.1379]
+Enigmatech δ
+
+[dat-37.1380]
+Ms δ
+
+[dat-37.1381]
+Enigmatech ε
+
+[dat-37.1382]
+Ms ε
+
+[dat-37.1383]
+Enigmatech ζ
+
+[dat-37.1384]
+Ms ζ
+
+[dat-37.1385]
+Enigmatech η
+
+[dat-37.1386]
+Ms η
+
+[dat-37.1387]
+Enigmatech Θ
+
+[dat-37.1388]
+Ms Θ
+
+[dat-37.1389]
+Enigmatech ι
+
+[dat-37.1390]
+Ms ι
+
+[dat-37.1391]
+Enigmatech κ
+
+[dat-37.1392]
+Ms κ
+
+[dat-37.1393]
+Attacker
+
+[dat-37.1394]
+Seiran
+
+[dat-37.1395]
+Seiran Kai
+
+[dat-37.1396]
+SeiK
+
+[dat-37.1397]
+G4M Type 1
+
+[dat-37.1398]
+Typ1
+
+[dat-37.1399]
+G3M Type 96
+
+[dat-37.1400]
+Type96
+
+[dat-37.1401]
+Ty96
+
+[dat-37.1402]
+B5N Type 97
+
+[dat-37.1403]
+Type97
+
+[dat-37.1404]
+Ty97
+
+[dat-37.1405]
+Tenzan
+
+[dat-37.1406]
+Ryusei Kai
+
+[dat-37.1407]
+Ryus
+
+[dat-37.1408]
+Kikka
+
+[dat-37.1409]
+Kikka Kai
+
+[dat-37.1410]
+KikK
+
+[dat-37.1415]
+Type 97 Model 12
+
+[dat-37.1416]
+Ty97 K
+
+[dat-37.1417]
+Tenzan Model 11
+
+[dat-37.1418]
+TenzK
+
+[dat-37.1419]
+Jinden
+
+[dat-37.1442]
+Swordfish F
+
+[dat-37.1443]
+Swordfish
+
+[dat-37.1444]
+Albacore
+
+[dat-37.1445]
+Albacr
+
+[dat-37.1446]
+Barracuda
+
+[dat-37.1447]
+Barrac
+
+[dat-37.1448]
+Avenger
+
+[dat-37.1449]
+Aveng
+
+[dat-37.1450]
+Walrus
+
+[dat-37.1451]
+Walrus
+
+[dat-37.1452]
+Wellington
+
+[dat-37.1453]
+Wellin
+
+[dat-37.1454]
+Beaufort Mk1
+
+[dat-37.1455]
+Beaufort
+
+[dat-37.1456]
+Beaufighter
+
+[dat-37.1457]
+Beaufigh
+
+[dat-37.1458]
+Sea Mosquito
+
+[dat-37.1459]
+Sea M.
+
+[dat-37.1460]
+Spearfish
+
+[dat-37.1461]
+Buccaneer
+
+[dat-37.1462]
+Buccan
+
+[dat-37.1463]
+Jaguar
+
+[dat-37.1464]
+Jaguar
+
+[dat-37.1465]
+Tornado GR1
+
+[dat-37.1467]
+Tornado GR4
+
+[dat-37.1469]
+Barracuda Mk2
+
+[dat-37.1470]
+Barrac2
+
+[dat-37.1471]
+Beaufort Mk2
+
+[dat-37.1472]
+Beaufort2
+
+[dat-37.1473]
+Mosquito NF
+
+[dat-37.1475]
+Mihawk
+
+[dat-37.1488]
+Rafale M
+
+[dat-37.1489]
+RafaleM
+
+[dat-37.1490]
+RafM
+
+[dat-37.1493]
+Soten
+
+[dat-37.1494]
+Fighter
+
+[dat-37.1495]
+Figh
+
+[dat-37.1496]
+A6M2-N Type 2
+
+[dat-37.1497]
+Typ2
+
+[dat-37.1498]
+Kyofu
+
+[dat-37.1499]
+A5M Type 96
+
+[dat-37.1500]
+Zero Model 21
+
+[dat-37.1501]
+Zero21
+
+[dat-37.1502]
+Zr21
+
+[dat-37.1503]
+Zero Model 22
+
+[dat-37.1504]
+Zero22
+
+[dat-37.1505]
+Zr22
+
+[dat-37.1506]
+Zero Model 32
+
+[dat-37.1507]
+Zero32
+
+[dat-37.1508]
+Zr32
+
+[dat-37.1509]
+Raiden
+
+[dat-37.1510]
+Shiden
+
+[dat-37.1511]
+Zero Model 52
+
+[dat-37.1512]
+Zero52
+
+[dat-37.1513]
+Zr52
+
+[dat-37.1514]
+Zero Model 54
+
+[dat-37.1515]
+Zero54
+
+[dat-37.1516]
+Zr54
+
+[dat-37.1517]
+Shiden Kai
+
+[dat-37.1518]
+ShiK
+
+[dat-37.1519]
+Reppu
+
+[dat-37.1520]
+Shusui
+
+[dat-37.1521]
+Jinpu
+
+[dat-37.1522]
+Shinden
+
+[dat-37.1525]
+Raiden Model 11
+
+[dat-37.1526]
+RaidnK
+
+[dat-37.1527]
+RaiK
+
+[dat-37.1528]
+Zero Model 52b
+
+[dat-37.1529]
+Zr52b
+
+[dat-37.1530]
+Z52b
+
+[dat-37.1531]
+Reppu Model 11
+
+[dat-37.1532]
+ReppuK
+
+[dat-37.1533]
+RepK
+
+[dat-37.1534]
+Shinden Kai
+
+[dat-37.1535]
+ShnK
+
+[dat-37.1591]
+Walr
+
+[dat-37.1592]
+Roc Mk1
+
+[dat-37.1593]
+Roc
+
+[dat-37.1594]
+Roc
+
+[dat-37.1595]
+Sea Hurricane
+
+[dat-37.1596]
+Hurric
+
+[dat-37.1597]
+Hurr
+
+[dat-37.1598]
+Blenheim
+
+[dat-37.1599]
+Blenhm
+
+[dat-37.1600]
+Blen
+
+[dat-37.1601]
+Sea Fire
+
+[dat-37.1602]
+S.Fire
+
+[dat-37.1603]
+S.Fr
+
+[dat-37.1604]
+Fulmar
+
+[dat-37.1605]
+Fulmar
+
+[dat-37.1606]
+Fulm
+
+[dat-37.1607]
+Beau
+
+[dat-37.1608]
+Firefly
+
+[dat-37.1609]
+Firefl
+
+[dat-37.1610]
+Fire
+
+[dat-37.1611]
+Martlet
+
+[dat-37.1612]
+Martlt
+
+[dat-37.1613]
+Mart
+
+[dat-37.1617]
+Typhoon
+
+[dat-37.1618]
+Typhn
+
+[dat-37.1619]
+Typh
+
+[dat-37.1620]
+Tempest
+
+[dat-37.1621]
+Tempst
+
+[dat-37.1622]
+Temp
+
+[dat-37.1626]
+Seafire
+
+[dat-37.1627]
+Seafir
+
+[dat-37.1628]
+SeaF
+
+[dat-37.1629]
+Corsair
+
+[dat-37.1630]
+Corsr
+
+[dat-37.1631]
+Cors
+
+[dat-37.1632]
+Meteor
+
+[dat-37.1633]
+Meteor
+
+[dat-37.1634]
+Mete
+
+[dat-37.1635]
+Sea Fury
+
+[dat-37.1636]
+Sea Fury
+
+[dat-37.1637]
+Harrier GR1
+
+[dat-37.1643]
+Sea Hornet II
+
+[dat-37.1644]
+S.Hrn2
+
+[dat-37.1645]
+Hurricane
+
+[dat-37.1646]
+Hurr2
+
+[dat-37.1647]
+Sea Hurrican 2
+
+[dat-37.1648]
+S.Hr2B
+
+[dat-37.1649]
+SHur2
+
+[dat-37.1650]
+Wildcat
+
+[dat-37.1651]
+Wildct
+
+[dat-37.1652]
+Wild
+
+[dat-37.1653]
+Firefly F
+
+[dat-37.1654]
+FireflF
+
+[dat-37.1655]
+FireF
+
+[dat-37.1658]
+Typhoon 1A
+
+[dat-37.1659]
+Typ 1A
+
+[dat-37.1660]
+Typ 1
+
+[dat-37.1661]
+Hellcat
+
+[dat-37.1662]
+Hell1
+
+[dat-37.1663]
+Seafire b
+
+[dat-37.1664]
+SeaF1b
+
+[dat-37.1665]
+SeaF1
+
+[dat-37.1666]
+Meteor F
+
+[dat-37.1667]
+Sea HarrierFRS
+
+[dat-37.1669]
+Harrier GR5
+
+[dat-37.1673]
+Sea HarrierFA2
+
+[dat-37.1693]
+Haunebu I
+
+[dat-37.1694]
+Haun 1
+
+[dat-37.1695]
+Hn 1
+
+[dat-37.1696]
+Haunebu III
+
+[dat-37.1697]
+Haun 3
+
+[dat-37.1698]
+Hn 3
+
+[dat-37.1708]
+Me262HG III
+
+[dat-37.1711]
+Triebflugel
+
+[dat-37.1712]
+Flueg
+
+[dat-37.1717]
+Rafale C
+
+[dat-37.1718]
+RafaleC
+
+[dat-37.1719]
+Mirage C
+
+[dat-37.1720]
+Mirage
+
+[dat-37.1721]
+MirC
+
+[dat-37.1726]
+Bomber
+
+[dat-37.1727]
+Bomb
+
+[dat-37.1728]
+H6K Type 97
+
+[dat-37.1729]
+F1M Type 0
+
+[dat-37.1730]
+Z. Obs
+
+[dat-37.1731]
+Zero
+
+[dat-37.1732]
+D3A Type 99
+
+[dat-37.1733]
+Type99
+
+[dat-37.1734]
+Ty99
+
+[dat-37.1735]
+Suisei Model 12
+
+[dat-37.1736]
+Suis
+
+[dat-37.1737]
+H8K Type 2
+
+[dat-37.1738]
+Ginga Model 11
+
+[dat-37.1739]
+Ging
+
+[dat-37.1740]
+Karyu
+
+[dat-37.1743]
+Type 99 Model 21
+
+[dat-37.1744]
+Suisei Model 33
+
+[dat-37.1745]
+Suisei33
+
+[dat-37.1746]
+Su33
+
+[dat-37.1747]
+Suisei Model 43
+
+[dat-37.1748]
+Suisei43
+
+[dat-37.1749]
+Su43
+
+[dat-37.1750]
+Suisei Model 54
+
+[dat-37.1751]
+Suisei54
+
+[dat-37.1752]
+Su54
+
+[dat-37.1781]
+Battle
+
+[dat-37.1782]
+Batt
+
+[dat-37.1783]
+Skua
+
+[dat-37.1784]
+Skua
+
+[dat-37.1785]
+Skua
+
+[dat-37.1786]
+Lancaster
+
+[dat-37.1787]
+Lancst
+
+[dat-37.1788]
+Lanc
+
+[dat-37.1789]
+Vampire
+
+[dat-37.1790]
+Vampir
+
+[dat-37.1791]
+Vamp
+
+[dat-37.1792]
+Harrier
+
+[dat-37.1793]
+Harrir
+
+[dat-37.1807]
+Ho IXB
+
+[dat-37.1808]
+Ho9
+
+[dat-37.1811]
+Haunebu II
+
+[dat-37.1812]
+Haun 2
+
+[dat-37.1813]
+Hn 2
+
+[dat-37.1814]
+Haunebu IV
+
+[dat-37.1815]
+Haun 4
+
+[dat-37.1816]
+Hn 4
+
+[dat-37.1821]
+Ho XVIIIA
+
+[dat-37.1823]
+Ho XVIIIB
+
+[dat-37.1827]
+Mirage D
+
+[dat-37.1828]
+Mir.D
+
+[dat-37.1830]
+Recon
+
+[dat-37.1831]
+Reco
+
+[dat-37.1832]
+E13A Type 0
+
+[dat-37.1833]
+Zuiun
+
+[dat-37.1834]
+C3N Type 97
+
+[dat-37.1835]
+D4Y1-C Type 2
+
+[dat-37.1836]
+Saiun
+
+[dat-37.1837]
+E13A Type 0a
+
+[dat-37.1838]
+ZRec
+
+[dat-37.1852]
+Sea Otter
+
+[dat-37.1853]
+SeaOttr
+
+[dat-37.1854]
+Spitfire PR
+
+[dat-37.1855]
+S.FirePR
+
+[dat-37.1856]
+Mosquito Mk16
+
+[dat-37.1857]
+Mosq M16
+
+[dat-37.1858]
+Mosquito Mk32
+
+[dat-37.1859]
+MosM32
+
+[dat-37.1862]
+Fledermaus
+
+[dat-37.1863]
+Fledermaus II
+
+[dat-37.1864]
+Blen 2
+
+[dat-37.1865]
+Windig
+
+[dat-37.1866]
+Windig
+
+[dat-37.1869]
+Helicopters
+
+[dat-37.1870]
+Helicopters
+
+[dat-37.1901]
+Special
+
+[dat-37.1902]
+Duck Recon
+
+[dat-37.1903]
+Duck Fighter
+
+[dat-37.1904]
+Duck Attacker
+
+[dat-37.1905]
+Duck Bomber
+
