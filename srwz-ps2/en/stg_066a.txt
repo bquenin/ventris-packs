@@ -1,0 +1,808 @@
+[stg_066a.10240]
+Charles
+"Welcome to our love nest. This is the Hakucho-Go."
+
+[stg_066a.10304]
+Renton
+"Wow... It's a warship, but you keep it so nice."
+
+[stg_066a.10368]
+Ray
+"Thank you. I'm glad you came, Renton."
+
+[stg_066a.10432]
+Renton
+"No, not at all... It's a world of difference from a certain ship I know."
+
+[stg_066a.10496]
+Charles
+"We don't need any flattery, boy."
+
+[stg_066a.10544]
+Renton
+"No... That's not what I meant..."
+
+[stg_066a.10592]
+Charles
+"A kid should act like a kid. Don't say things to be considerate of the grown-ups."
+
+[stg_066a.10672]
+Charles
+"You only get to be a kid while you still are one, you know."
+
+[stg_066a.10736]
+Renton
+(In the end... I went and let those words spoil me...)
+
+[stg_066a.10800]
+Renton
+(I'm a kid who can't do anything. Maybe I can only live by leaning on somebody after all...)
+
+[stg_066a.10912]
+Ray
+"The food's almost ready. Eat plenty, Renton."
+
+[stg_066a.10992]
+Renton
+"...Thank you very much."
+
+[stg_066a.11040]
+Charles
+"No need to hold back. You can stay on the Hakucho-Go forever, for all I care."
+
+[stg_066a.11120]
+Renton
+"Yes, sir..."
+
+[stg_066a.11152]
+Charles
+"When we've eaten, let's have a talk, man to man. I'll show you something good later."
+
+[stg_066a.11264]
+Athena
+"...Mother... Why don't I have a father?"
+
+[stg_066a.11344]
+Tina
+"Your father is away on a journey. To a place far, far away..."
+
+[stg_066a.11408]
+Athena
+"And he left you and me behind?"
+
+[stg_066a.11456]
+Tina
+"...Your father is a free man. So maybe he can't stay in one place..."
+
+[stg_066a.11552]
+Athena
+"What kind of a person was Father? Tell me more."
+
+[stg_066a.11616]
+Tina
+"His name is Kei Katsuragi... He is a very wonderful person..."
+
+[stg_066a.11680]
+Athena
+"Kei Katsuragi..."
+
+[stg_066a.11728]
+{HERO}
+"Aaah, bein' free feels great! Nobody yells at ya even if ya oversleep. Now that's freedom!"
+
+[stg_066a.11824]
+Garrod
+"In {SQUAD}, if you lounged around, you'd get an earful from Sara or old man Ken-Goh."
+
+[stg_066a.11920]
+Jiron
+"For a bunch of outsiders, {SQUAD}'s got a surprising number of naggers."
+
+[stg_066a.12016]
+{HERO}
+"That's right. The other day I broke a flower vase in the infirmary, an' Mischa told me off."
+
+[stg_066a.12112]
+Chill
+"I hid the sheets I'd wet, and Hilda spanked me."
+
+[stg_066a.12192]
+Jiron
+"Apollo and I got caught snitching food, and Mimsy yelled at us."
+
+[stg_066a.12272]
+Kei
+"In your case, it's not at a level you'd call snitching, though."
+
+[stg_066a.12336]
+Lowen
+"You call it nagging, but I think that it is only natural to be cautioned for those things..."
+
+[stg_066a.12432]
+{HERO}
+"...Well, don't be so stiff. We're strays from a bunch of outsiders right now, y'know?"
+
+[stg_066a.12544]
+Lowen
+"...General Edel... Where was it that I strayed from the path...?"
+
+[stg_066a.12624]
+Mel
+"Captain Lowen, don't make such a sad face. Let's think about what we'll play today!"
+
+[stg_066a.12720]
+Garrod
+"I'm sick of doing the rounds of the arcades. Shall we go and take a look at some market?"
+
+[stg_066a.12816]
+Jiron
+"Hmmm... That's not quite it. How about hunting lizards in the wasteland?"
+
+[stg_066a.12896]
+Pala
+"Is it any fun to hunt things like that?"
+
+[stg_066a.12944]
+Chill
+"They're really yummy!"
+
+[stg_066a.12992]
+Pala
+"You eat them?!"
+
+[stg_066a.13024]
+Jiron
+"Yeah, sure. They're good if you roast them whole with salt and pepper!"
+
+[stg_066a.13088]
+Pala
+"I-I'll... pass! That sort of thing's a bit too much for me!"
+
+[stg_066a.13152]
+Kei
+"You did plenty of that on Zora, didn't you? Let's go and pick up some girls instead."
+
+[stg_066a.13232]
+Gain
+"That's what you've been doing plenty of, wherever you go."
+
+[stg_066a.13296]
+Kei
+"What are you talking about? Every land's got its own girls, so I can only pick up the girls here while I'm here."
+
+[stg_066a.13408]
+Kei
+"Let's go, Captain Lowen. I'll put together a rehab program for your fear of women."
+
+[stg_066a.13504]
+Lowen
+"N-no, thank you! I am quite all right the way I am!"
+
+[stg_066a.13568]
+Garrod
+"It's fine to enjoy our freedom to the full, but... Now that we're doing it, it's surprisingly hard to play."
+
+[stg_066a.13680]
+Ennil
+"That can't be helped, can it? In our world, it took everything we had just to live."
+
+[stg_066a.13776]
+{HERO}
+"Well... that's a whole lot o' fun in itself. So I guess it's no wonder that amusements never got anywhere."
+
+[stg_066a.13872]
+Jiron
+"Elchi says that's no good... and works hard for culture, culture, though."
+
+[stg_066a.13952]
+Mel
+"If everybody from Gekkostate were here at a time like this, they'd give us ideas for killing time..."
+
+[stg_066a.14064]
+{HERO}
+"Then allow me to think up a groovy new pastime for ya, in place o' the charisma of the young!"
+
+[stg_066a.14160]
+Chill
+"You're sweltering!"
+
+[stg_066a.14192]
+Mel
+"Groovy? What year is that word from?"
+
+[stg_066a.14240]
+Ennil
+"I bet it's tearing down a building, or getting rid of bandits, isn't it?"
+
+[stg_066a.14304]
+Pala
+"For a charisma, you're not cool at all!"
+
+[stg_066a.14352]
+{HERO}
+"You guys are harsh... I'm used to it by now, though..."
+
+[stg_066a.14400]
+Lowen
+"...But I wonder if this is all right... I think that it is dangerous to wander around town like this."
+
+[stg_066a.14512]
+Gain
+"You mean because of Kei?"
+
+[stg_066a.14544]
+Lowen
+"As long as there are sensors that can detect the Singularity, I think that the Chiram must know exactly where he is, but..."
+
+[stg_066a.14656]
+Gain
+"But now that we're away from the main force, this should be their chance to strike, and yet I see no sign of it."
+
+[stg_066a.14768]
+Kei
+"I guess they've got reasons of their own, too. Well... If the Chiram come, we'll just run."
+
+[stg_066a.14848]
+Roger
+"I suppose I should call that remarkable courage, Mr. Katsuragi."
+
+[stg_066a.14912]
+Kei
+"It's you...!"
+
+[stg_066a.14944]
+Roger
+"It has been a long time. I am glad to see you well."
+
+[stg_066a.15008]
+Kei
+"Roger Smith! So you've come to South Ameria too?!"
+
+[stg_066a.15072]
+Lowen
+"Roger Smith... The freelance Negotiator... I hear that the success rate of his negotiations is barely 50 percent..."
+
+[stg_066a.15184]
+Roger
+"The gossip of the world is an irresponsible thing. The truth is lost in the darkness, it seems..."
+
+[stg_066a.15264]
+Gain
+"So what do you want, Negotiator? I don't suppose you saw a familiar face, and just spoke to us for old times' sake."
+
+[stg_066a.15376]
+Roger
+"You are as quick on the uptake as I expected. Then allow me to talk business."
+
+[stg_066a.15456]
+Kei
+"So you did come to negotiate..."
+
+[stg_066a.15504]
+Roger
+"It is nothing that one would call a negotiation. Kei Katsuragi... I have been asked to guide you to a certain place."
+
+[stg_066a.15600]
+Kei
+"Is that an invitation to a date? Which cute girl is it from?"
+
+[stg_066a.15680]
+Roger
+"I cannot reveal anything about the client. And I am also forbidden to let anyone else accompany you, or to tell you the destination in advance."
+
+[stg_066a.15808]
+Gain
+"What on earth is this person after?"
+
+[stg_066a.15856]
+Roger
+"I am told that it is a matter of great importance to Kei Katsuragi personally. Needless to say, they also say that they guarantee his safety."
+
+[stg_066a.15968]
+Kei
+"Even so, it's too much to ask that I go along with such a shady story."
+
+[stg_066a.16048]
+Roger
+"That is a natural response. The client said that in that case, I was to mention the following name."
+
+[stg_066a.16144]
+Roger
+"Tina Henderson."
+
+[stg_066a.16184]
+Kei
+"!"
+
+[stg_066a.16208]
+Roger
+"That look on your face... May I take it that you will accompany me?"
+
+[stg_066a.16272]
+Kei
+"If you bring up that name..."
+
+[stg_066a.16304]
+Roger
+"Then I will come to this park to pick you up at 22:00 today. Please be sure not to be late for our appointment."
+
+[stg_066a.16416]
+Roger
+"I will say it once more: come alone. ...Now, if you will excuse me."
+
+[stg_066a.16496]
+Kei
+"......"
+
+[stg_066a.16512]
+Lowen
+"Who is she, this Tina Henderson?"
+
+[stg_066a.16576]
+Kei
+"She's my girlfriend... From before Break the World happened..."
+
+[stg_066a.16640]
+Gain
+"Then the person who called for you is somebody you used to know?"
+
+[stg_066a.16704]
+Kei
+"I don't know... But one thing's for sure, this isn't just a simple prank."
+
+[stg_066a.16784]
+Kei
+"Gain... I'm going with Roger. No thank you to being tailed or guarded."
+
+[stg_066a.16864]
+Gain
+"...All right. But be very careful."
+
+[stg_066a.16928]
+Gain
+"If they put somebody in between, it means that they've got their reasons for it."
+
+[stg_066a.17008]
+Kei
+(Tina... Are you the one who called for me...?)
+
+[stg_066a.17072]
+Roger
+"...This is a surprise. It seems that today I am fated to meet familiar faces."
+
+[stg_066a.17152]
+Angel
+"It's been a long time, Roger Smith. We haven't met since Bellforest."
+
+[stg_066a.17232]
+Roger
+"To think that I should run into you at the factory where I stopped to have the Big O serviced."
+
+[stg_066a.17312]
+Angel
+"I had something to look into, about that old man's son and grandchild."
+
+[stg_066a.17408]
+Roger
+"Are you still working as the secretary to the President of the Siberian Railway?"
+
+[stg_066a.17472]
+Angel
+"He's a fascinating man. Every bit as much as Alex Rosewater."
+
+[stg_066a.17568]
+Roger
+"I would like to have tea with you, but unfortunately I am busy too."
+
+[stg_066a.17648]
+Angel
+"I see... That's a pity. Then you'll treat me the next time we meet."
+
+[stg_066a.17728]
+Roger
+"Though there is no guarantee that we can meet again."
+
+[stg_066a.17776]
+Angel
+"We can. That's the way it's destined to be between you and me."
+
+[stg_066a.17872]
+Roger
+"I am no fatalist, but those are words that I might believe, and that I want to believe, too."
+
+[stg_066a.17968]
+Angel
+"...I'm sure that we'll meet again soon. Because I'm at one end of the truth that you want to know."
+
+[stg_066a.18080]
+Roger
+"Is that a riddle...?"
+
+[stg_066a.18112]
+Angel
+"Soon the legacy of the Black History will awaken... And that's where the truth is..."
+
+[stg_066a.18208]
+Roger
+"Angel... You..."
+
+[stg_066a.18240]
+Angel
+"Let's meet again, Roger... Say hello to that doll who doesn't smile, too."
+
+[stg_066a.18320]
+Roger
+"The Black History... The past of one of the worlds that make up the Multiverse... An age full of mysteries..."
+
+[stg_066a.18400]
+Roger
+"Its legacy will awaken...? And the truth is there...?"
+
+[stg_066a.18464]
+Roger
+"Angel... Does what you speak of mean the same thing as the 'truth' that Schwarzwald seeks...?"
+
+[stg_066a.18576]
+Vera
+"...So that is Roger Smith... The Dominus of the black Megadeus."
+
+[stg_066a.18656]
+Alan
+"He looks like a man worth slicing up. He really does."
+
+[stg_066a.18720]
+Vera
+"Wait, Number 271. Since that man is the Dominus of a Big, he has his uses."
+
+[stg_066a.18816]
+Vera
+"It is Number 340 who we should see as the problem. She shows signs of deviating from her mission."
+
+[stg_066a.18912]
+Alan
+"That woman... Is she weighing Kizz Munt and Alex Rosewater against us?"
+
+[stg_066a.19024]
+Vera
+"We will have to make sure."
+
+[stg_066a.19072]
+Alan
+"And if she's betrayed us?"
+
+[stg_066a.19120]
+Vera
+"Then we will only have to dispose of her. All for the sake of getting hold of the truth of this world."
+
+[stg_066a.19200]
+Alan
+"Roger... Then I'll head for the Paradigm Corporation too, and carry on with my mission."
+
+[stg_066a.19280]
+Kei
+"...Is this it? The place where we meet that client?"
+
+[stg_066a.19344]
+Roger
+"That is correct. Then I will take my leave here."
+
+[stg_066a.19408]
+Kei
+"So this is as far as your job goes."
+
+[stg_066a.19472]
+Roger
+"I hear that from here on it is a complicated matter. It is only polite that I should absent myself."
+
+[stg_066a.19552]
+Kei
+"See you, Roger. Tell Dorothy that our Mome wants to see her."
+
+[stg_066a.19648]
+Roger
+"Understood. I promise that I will tell her without fail."
+
+[stg_066a.19712]
+Kei
+"Now then... Will it be a demon that comes out, or a snake...?"
+
+[stg_066a.19760]
+Kei
+"I'd like it to be a girl... And if it's a cute one, I've got no complaints, but..."
+
+[stg_066a.19840]
+???
+"......"
+
+[stg_066a.19872]
+Kei
+"You're... from the Chiram?!"
+
+[stg_066a.19920]
+Athena
+"Kei Katsuragi... You're coming with me."
+
+[stg_066a.19968]
+Kei
+"Tch! And here I thought you were keeping quiet. So you mean to catch me with a trap like this!"
+
+[stg_066a.20064]
+Kei
+"You call this guaranteeing my safety?! That's a dirty way to do it!"
+
+[stg_066a.20128]
+Athena
+"Silence! I won't forgive your existence!"
+
+[stg_066a.20176]
+Athena
+"If you resist, then with these hands..."
+
+[stg_066a.20224]
+Kei
+"Not a chance!"
+
+[stg_066a.20256]
+Athena
+"Aah!"
+
+[stg_066a.20288]
+Kei
+"It's not my style to be rough with girls, but don't think badly of me! I've got my reasons too..."
+
+[stg_066a.20384]
+Kei
+"What?!"
+
+[stg_066a.20400]
+Kei
+"It's a photo of Tina...! Why have you got that?!"
+
+[stg_066a.20464]
+Athena
+"Don't touch it!"
+
+[stg_066a.20496]
+Athena
+"I won't forgive you...! I won't forgive you, Singularity!"
+
+[stg_066a.20544]
+???
+"Stop it, Athena..."
+
+[stg_066a.20576]
+Kei
+(That voice... I've heard it somewhere before...)
+
+[stg_066a.20624]
+Athena
+"Uncle..."
+
+[stg_066a.20656]
+???
+"Athena... If you are here, it means that you were listening in on my conversation with the Negotiator."
+
+[stg_066a.20752]
+Athena
+"That's..."
+
+[stg_066a.20784]
+???
+"I don't need excuses. Stand back."
+
+[stg_066a.20832]
+Athena
+"But this man is..."
+
+[stg_066a.20864]
+???
+"This is an order from your superior. I'll hear no objections...!"
+
+[stg_066a.20928]
+Athena
+"Yes, sir... I'm very sorry..."
+
+[stg_066a.20976]
+Kei
+"It looks like you're the real client..."
+
+[stg_066a.21024]
+Kei
+"It's a pity that you're not a cute girl, but I'll tell myself that it's better than having somebody after my life."
+
+[stg_066a.21120]
+???
+"You haven't changed, Kei... It's a relief, and I can't believe it, both at once."
+
+[stg_066a.21184]
+Kei
+"You...! After you sneaked around and used such a roundabout way, don't act like we're friends!"
+
+[stg_066a.21280]
+???
+"Hey, hey, no need to be so short-tempered. ...Well, it's no wonder that you don't know who I am..."
+
+[stg_066a.21376]
+Olson
+"It's me... It's Olson. Olson D. Verne."
+
+[stg_066a.21440]
+Kei
+"Olson...?! Are you really my partner Olson?!"
+
+[stg_066a.21504]
+Olson
+"Yeah... It's been a long time, Kei. Not since the battle at the orbital elevator."
+
+[stg_066a.21584]
+Kei
+"Now it makes sense! If it's you, it's no wonder that you brought up Tina's name!"
+
+[stg_066a.21664]
+Kei
+"But how come you only get in touch with me now, as if it were nothing?! If you were alive, then you should've turned up sooner!"
+
+[stg_066a.21776]
+Olson
+"I had my reasons too."
+
+[stg_066a.21824]
+Kei
+"You mean that you belong to the Chiram?"
+
+[stg_066a.21872]
+Olson
+"I guess so. My title now is Special Major General of the Chiram forces..."
+
+[stg_066a.21936]
+Olson
+"My mission is to capture the Singularity... The other day, capture was changed to elimination, though."
+
+[stg_066a.22016]
+Kei
+"What?!"
+
+[stg_066a.22032]
+Olson
+"Calm down, Kei. If I meant to kill you, I'd have done it long ago."
+
+[stg_066a.22112]
+Olson
+"I've also used my authority to stop them from pursuing you for a while."
+
+[stg_066a.22192]
+Kei
+"I see... So that's why the Chiram have been so quiet lately..."
+
+[stg_066a.22256]
+Kei
+"Then what did you call me here for? Tell me that."
+
+[stg_066a.22320]
+Olson
+"Don't be so impatient. For that, I've got to tell you about my last five years."
+
+[stg_066a.22400]
+Kei
+"Five years? Hey, hey... It hasn't even been one year since the battle at the orbital elevator."
+
+[stg_066a.22496]
+Olson
+"...I was thrown five years further into the past than you were. I've already spent five years in this Multiverse."
+
+[stg_066a.22608]
+Kei
+"Then..."
+
+[stg_066a.22624]
+Olson
+"You and I used to be the same age. But now I'm five years older than you. ...Didn't it strike you as odd, how I look?"
+
+[stg_066a.22752]
+Kei
+"Well... You always did look a bit old for your age..."
+
+[stg_066a.22816]
+Olson
+"Good grief... You're as much of a clown as ever."
+
+[stg_066a.22864]
+Kei
+"Don't say that. You're my best friend, so you must have given up on that long ago, right?"
+
+[stg_066a.22944]
+Olson
+"Quite so. Otherwise I'd never have been able to put up with you."
+
+[stg_066a.23024]
+Olson
+"Now then, Kei... Do you know why the Chiram are after you?"
+
+[stg_066a.23120]
+Kei
+"That's because I'm this thing called a Singularity, and the key to repairing space-time, right?"
+
+[stg_066a.23200]
+Olson
+"It looks like you had it explained to you by the Emaan."
+
+[stg_066a.23264]
+Kei
+"I also know that the Chiram are what became of our country."
+
+[stg_066a.23344]
+Olson
+"Then it won't take long. Kei... Come to the Chiram with me. That's the best thing to do."
+
+[stg_066a.23440]
+Kei
+"And then I'm supposed to repair space-time so that the Chiram are left? No way!"
+
+[stg_066a.23520]
+Kei
+"I can't accept the idea of making some country or somebody vanish, just to protect one country or one group of people!"
+
+[stg_066a.23616]
+Olson
+"Kei...!"
+
+[stg_066a.23648]
+Kei
+"And besides, I don't feel that I owe the Chiram anything right now."
+
+[stg_066a.23712]
+Olson
+"Chiram isn't a homeland to just you and me."
+
+[stg_066a.23776]
+Olson
+"It's your daughter's country, too."
+
+[stg_066a.23824]
+Kei
+"My daughter...? Wait a second! What do you mean?!"
+
+[stg_066a.23888]
+Kei
+"That's right! What about Tina?! What happened to Tina Henderson? Is she in this world too?!"
+
+[stg_066a.24000]
+Olson
+"......"
+
+[stg_066a.24032]
+Olson
+"...Kei... Stay calm and listen. When the Space/Time Oscillation Bomb went off, she was thrown into this world, twenty years ago..."
+
+[stg_066a.24144]
+Olson
+"She lived as a citizen of Chiram, and passed away some years ago... And left behind a child she had with you."
+
+[stg_066a.24256]
+Kei
+"Tina's... dead...? And she was pregnant with my child...?"
+
+[stg_066a.24320]
+Kei
+"Wait! If Tina came to the Multiverse twenty years ago, then how old is that child now?!"
+
+[stg_066a.24416]
+Olson
+"...The woman who was about to shoot you just now... Her name is Athena Henderson."
+
+[stg_066a.24496]
+Kei
+"It can't be...?!"
+
+[stg_066a.24528]
+Olson
+"That's right. She's your daughter."
+
+[stg_066a.24576]
+Olson
+"Something on the radar...?! It's..."
+
+[stg_066a.24624]
+Kei
+"Olson! Look at that!!"
+

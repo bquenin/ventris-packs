@@ -1,0 +1,2392 @@
+[stg_064.43136]
+Setsuko
+"Ngh...!"
+
+[stg_064.43168]
+Asakim
+"What is wrong, Setsuko Ohara? Is that the end of it?"
+
+[stg_064.43232]
+Asakim
+"It seems that The Heat, your one hope, did not make it in time."
+
+[stg_064.43296]
+Setsuko
+"......"
+
+[stg_064.43328]
+Asakim
+"Savor your own powerlessness, and offer those tears up to me."
+
+[stg_064.43392]
+Setsuko
+"I will never become what you want me to be...! Never!"
+
+[stg_064.43456]
+Asakim
+"I see. Then..."
+
+[stg_064.43488]
+Setsuko
+"...!"
+
+[stg_064.43504]
+{HERO}
+"Hold it right there!!"
+
+[stg_064.43536]
+{HERO}
+"That's as far as ya go, Asakim! I ain't gonna let ya have your way any longer!!"
+
+[stg_064.43616]
+Setsuko
+"{HERO}...! What happened to the Gunleon?!"
+
+[stg_064.43680]
+{HERO}
+"I left it behind for now!"
+
+[stg_064.43712]
+Setsuko
+"F-for now...?"
+
+[stg_064.43744]
+{HERO}
+"If what that bastard's after is the Gunleon..."
+
+[stg_064.43808]
+{HERO}
+"then comin' out here ridin' in it like an idiot'd be playin' right into his hands!"
+
+[stg_064.43872]
+{HERO}
+"Well... I didn't count on there bein' nothin' to ride in but a Dugger, though."
+
+[stg_064.43952]
+Asakim
+"You read the situation well, The Heat..."
+
+[stg_064.44016]
+Asakim
+"But it will be the death of you."
+
+[stg_064.44064]
+{HERO}
+"Heh... Ya quit actin' like a pal, an' the next minute ya turn into a killer! You've got no principles at all, ya bastard!"
+
+[stg_064.44160]
+Asakim
+"I have any number of masks."
+
+[stg_064.44208]
+{HERO}
+"If that's the kind of guy ya are, then I can beat ya up without holdin' back either!"
+
+[stg_064.44288]
+{HERO}
+"Get ready, Asakim! Today I'm gonna do this as The Crusher!!"
+
+[stg_064.44384]
+{HERO}
+"Uwaaaaaaaaah!!"
+
+[stg_064.44416]
+Setsuko
+"{HERO}!"
+
+[stg_064.44448]
+{HERO}
+"Tch... This is no good...! I've gone an' gotten into the habit of screamin'!"
+
+[stg_064.44512]
+Asakim
+"That is the proof that something in your heart has broken."
+
+[stg_064.44576]
+Asakim
+"You can no longer endure as you did before. You can only scream in pain..."
+
+[stg_064.44672]
+{HERO}
+"You bastard...!"
+
+[stg_064.44704]
+Asakim
+"But as long as the Gunleon is not here, your scream will not reach it."
+
+[stg_064.44768]
+Asakim
+"It is a pity, but the erasure of the Wounded Lion is put off until the next opportunity."
+
+[stg_064.44848]
+{HERO}
+"Damn iiiiit!! Before ya get me, you're gonna tell me about Mel's body, if nothin' else!"
+
+[stg_064.44944]
+Asakim
+"Heh heh heh... No."
+
+[stg_064.44976]
+{HERO}
+"You bastaaaard!!"
+
+[stg_064.45008]
+Setsuko
+"Ngh!"
+
+[stg_064.45040]
+{HERO}
+"What are ya doin', Setsuko?! D'ya wanna die together with me?!"
+
+[stg_064.45104]
+Setsuko
+"I will not let you be killed...! I stake my pride on it!"
+
+[stg_064.45168]
+{HERO}
+"You..."
+
+[stg_064.45184]
+Asakim
+"So this reincarnation has been a failure too..."
+
+[stg_064.45232]
+Asakim
+"Then, for the sake of the next life, I shall devour your souls. With this Shurouga."
+
+[stg_064.45328]
+Asakim
+"Oh...? The Heat, it seems that your friends have come."
+
+[stg_064.45392]
+{HERO}
+"Y-you guys! What are ya doin' here?!"
+
+[stg_064.45440]
+Garrod
+"What do you think we're doing?! You went charging off by yourself again, at your age!"
+
+[stg_064.45536]
+Jiron
+"We heard about it from Captain Lowen! If that Asakim guy's been found, then we're going to fight too!"
+
+[stg_064.45648]
+Apollo
+"He's the bastard who hurt our buddies with his filthy tricks...! I'm gonna send him flyin'!"
+
+[stg_064.45744]
+{HERO}
+"You guys..."
+
+[stg_064.45760]
+Lowen
+"I'm sorry, {HERO}... I broke my promise to you to keep quiet about it to everyone..."
+
+[stg_064.45856]
+Lowen
+"But I don't want you to do anything reckless either!"
+
+[stg_064.45936]
+{HERO}
+"You've got some nerve! After ya went an' palmed a beat-up Dugger off on me!"
+
+[stg_064.46016]
+Lowen
+"Th-that is..."
+
+[stg_064.46048]
+Schlan
+"Then let me ask you. Can you pilot a Mobile Suit?"
+
+[stg_064.46128]
+{HERO}
+"Nope!"
+
+[stg_064.46160]
+Sara
+"He says it straight out, without a bit of shame!"
+
+[stg_064.46208]
+Bello
+"What's with that old man?! He's not down in the dumps at all!"
+
+[stg_064.46272]
+Schlan
+"Then it is wrong of you to blame Lowen, who was kind enough to prepare a Walker Machine for you. Is it not?"
+
+[stg_064.46384]
+{HERO}
+"You're absolutely right..."
+
+[stg_064.46416]
+Jamil
+"If you understand, then return to base for now. We'll deal with that man."
+
+[stg_064.46496]
+{HERO}
+"Roger! Setsuko! You come along too!"
+
+[stg_064.46544]
+Setsuko
+"Y-yes!"
+
+[stg_064.46576]
+Gain
+"Now then, brother. We'll be the ones to take you on."
+
+[stg_064.46640]
+Gainer
+"It wasn't just {HERO}, you tricked us too...!"
+
+[stg_064.46720]
+Ryoma
+"You're going to talk! About who you really are, and what you're after!"
+
+[stg_064.46784]
+Asakim
+"Heh heh heh... I wonder."
+
+[stg_064.46816]
+Ziene
+"Sorry to keep you waiting, Asakim."
+
+[stg_064.46848]
+Adette
+"That woman! So she's come again!"
+
+[stg_064.46896]
+Asakim
+"Ziene... Entertain them for me."
+
+[stg_064.46960]
+Benkei
+"That bastard! Does he mean to sit back and watch the show?!"
+
+[stg_064.47008]
+Hayato
+"Tch...! He's as sure of himself as he can be."
+
+[stg_064.47072]
+Marin
+"In that case, we'll just have to crush his underlings, and drag him out!"
+
+[stg_064.47152]
+Asakim
+"Can you do it, I wonder?"
+
+[stg_064.47200]
+Kei
+"We'll do it, all right...! With everything we've got!"
+
+[stg_064.47248]
+Garrod
+"......"
+
+[stg_064.47280]
+Witz
+"What's wrong, Garrod? Is something bothering you?!"
+
+[stg_064.47360]
+Garrod
+"N-no... It's just that I don't see Renton..."
+
+[stg_064.47424]
+Roybea
+"He must be at Eureka's side. He's not much use in a battle anyway."
+
+[stg_064.47520]
+Holland
+"That brat...! Looks like he still hasn't learned his lesson!"
+
+[stg_064.47584]
+Jamil
+"Concentrate on the enemy in front of you for now, Holland."
+
+[stg_064.47632]
+Holland
+"Tch..."
+
+[stg_064.47664]
+Talho
+"......"
+
+[stg_064.47696]
+Schlan
+"Be careful, Lowen. It seems that the enemy is controlling New Federation machines by autopilot."
+
+[stg_064.47792]
+Lowen
+"Roger...! Whatever it takes, I will expose that man's scheme!"
+
+[stg_064.47872]
+Asakim
+"{SQUAD}... Can you stop me with your own hands? Me, who am on my way to the Great Ultimate?"
+
+[stg_064.47952]
+Asakim
+"...And if Mel Beater is here in this place too..."
+
+[stg_064.48016]
+Asakim
+"I shall give her a little greeting."
+
+[stg_064.48064]
+Gainer
+"Here he comes...!"
+
+[stg_064.48096]
+Asakim
+"Now, Shurouga... Show them your power!"
+
+[stg_064.48160]
+Raita
+"Damn it! So that cool attitude of his isn't just for show!"
+
+[stg_064.48224]
+Oliver
+"It looks like this one's going to be hard work!"
+
+[stg_064.48272]
+Setsuko
+"Asakim Dowen...!"
+
+[stg_064.48320]
+Gain
+"Is that {HERO}?!"
+
+[stg_064.48352]
+Garrod
+"Is Mel in there too?!"
+
+[stg_064.48400]
+Mel
+"......"
+
+[stg_064.48432]
+Asakim
+"{HERO_FULL}, Mel Beater, and the Gunleon..."
+
+[stg_064.48496]
+Asakim
+"For the time being, the factors are all in place."
+
+[stg_064.48544]
+Asakim
+"Now, {HERO}. Let me hear your roar of anguish!"
+
+[stg_064.48608]
+{HERO}
+"Guuuh!"
+
+[stg_064.48624]
+Asakim
+"Ahahahaha! You can feel it, can't you?! The unbearable pain! Inside that heart of yours!"
+
+[stg_064.48720]
+Asakim
+"The Wounded Lion responds to the Sphere, and awakens! You are the finest of sacrifices!!"
+
+[stg_064.48816]
+{HERO}
+"Shut up... You rotten lowdown coward...!"
+
+[stg_064.48880]
+{HERO}
+"I ain't ever gonna give in to pain again...! That's what I swore!"
+
+[stg_064.48944]
+Asakim
+"Ahahahahaha! What can you do, when the core of your heart has been broken?!"
+
+[stg_064.49008]
+{HERO}
+"...It's true, somethin' important inside me's gone an' got broken... That's why my voice came out that time..."
+
+[stg_064.49104]
+{HERO}
+"But I'm a Repairman! I'm The Heat of Beater Service!"
+
+[stg_064.49184]
+{HERO}
+"I fix what's broken! People, machines an' hearts too!! That's how a Repairman lives!!"
+
+[stg_064.49272]
+Mel
+"!"
+
+[stg_064.49296]
+{HERO}
+"There ain't nothin' ya can do about what ya've already done... Ya can't turn that fact around..."
+
+[stg_064.49376]
+{HERO}
+"But a Repairman, y'see...! His job's to fix it like his life depended on it, an' make it like it was... no, better than it was!"
+
+[stg_064.49488]
+Mel
+"That's... what Papa used to say..."
+
+[stg_064.49520]
+{HERO}
+"So I ain't gonna gloss over the things I did!"
+
+[stg_064.49600]
+{HERO}
+"If I've done somethin', then I do somethin' about it with my own strength. That's my..."
+
+[stg_064.49664]
+{HERO}
+"That's The Heat's way!!"
+
+[stg_064.49696]
+Jiron
+"He's burning...! {HERO} and the Gunleon are burning!"
+
+[stg_064.49760]
+Sara
+"That man... He really wasn't down in the dumps at all..."
+
+[stg_064.49824]
+Gainer
+"No...!"
+
+[stg_064.49856]
+Gainer
+"{HERO} was hurt too... But that man took that, and..."
+
+[stg_064.49920]
+{HERO}
+"Spare me the commentary, boy! It makes my ass itch!!"
+
+[stg_064.49984]
+Mel
+"You're sweltering!"
+
+[stg_064.50016]
+{HERO}
+"Mel..."
+
+[stg_064.50032]
+Mel
+"...A lot of things have happened, since Papa went away too... Hard things, sad things, painful things..."
+
+[stg_064.50128]
+Mel
+"But I got through all of them with that Heat Smile... With how hot and stuffy you are, Darling..."
+
+[stg_064.50224]
+{HERO}
+"If I lose my heat, I ain't me... I always wanna be me."
+
+[stg_064.50304]
+{HERO}
+"An' Mel's Mel. No matter what."
+
+[stg_064.50368]
+Mel
+"Yeah!"
+
+[stg_064.50400]
+{HERO}
+"Then here it comes, for the very first time! This is the super-duper raring-to-go mode of the Gunleon an' us!!"
+
+[stg_064.50496]
+{HERO}
+"Gun-Gun! Gunleon!!"
+
+[stg_064.50544]
+{HERO}
+"Heh... Looks like the Gunleon's Gun-Gun Mode's got ya scared!"
+
+[stg_064.50608]
+Mel
+"That's super lame!!"
+
+[stg_064.50640]
+Mel
+"The name of that thing's going to be Magna Mode! I'm not taking any objections!"
+
+[stg_064.50720]
+{HERO}
+"Fine! I'll give in to ya, just this once!"
+
+[stg_064.50768]
+{HERO}
+"Let's go! First off, I'm gonna beat up Asakim, who tricked us, till he cries an' says he's sorry!"
+
+[stg_064.50848]
+Mel
+"Yeah!"
+
+[stg_064.50880]
+Chill
+"Yaaay! {HERO} and Mel have made up!"
+
+[stg_064.50944]
+Jiron
+"I wasn't worried one bit!"
+
+[stg_064.50992]
+Gain
+"Hmph... A lovers' quarrel is something not even a dog will touch, as they say."
+
+[stg_064.51056]
+Asakim
+"The Heat... So you have recovered your bond with Mel Beater."
+
+[stg_064.51136]
+{HERO}
+"Didn't I tell ya? A Repairman can fix anythin'!"
+
+[stg_064.51184]
+Asakim
+"Then I shall give you this. Pain enough to reach the climax... A past that you cannot escape, and your sins."
+
+[stg_064.51280]
+Mel
+"Just try it, if you can! My love for you's turned into hate, a thousand times over!"
+
+[stg_064.51376]
+{HERO}
+"Anybody hurts when they get punched! I'm gonna teach ya that too!!"
+
+[stg_064.51456]
+Asakim
+"I underestimated you, {HERO_FULL}."
+
+[stg_064.51504]
+{HERO}
+"Ya only figured that out now, ya blockhead?!"
+
+[stg_064.51568]
+Asakim
+"The Wounded Lion is surprised by you as well. And he remembers a time gone by, and weeps..."
+
+[stg_064.51664]
+{HERO}
+"Asakim! So ya do know about the Gunleon, ya bastard!"
+
+[stg_064.51744]
+{HERO}
+"Answer me! What the hell is this thing?! Has it got somethin' to do with the Chief gettin' thrown, an' with Mel?!"
+
+[stg_064.51856]
+Asakim
+"Let us leave that for the next opportunity. For it is your fate and mine to be drawn to each other."
+
+[stg_064.51936]
+{HERO}
+"Wait, Asakim!"
+
+[stg_064.51968]
+Asakim
+"Let us meet again, The Heat."
+
+[stg_064.52016]
+{HERO}
+"That bastard..."
+
+[stg_064.52048]
+Jiron
+"He's gone..."
+
+[stg_064.52080]
+Lowen
+"That man Asakim... So he has no eyes for anyone but {HERO}..."
+
+[stg_064.52160]
+Mel
+"...Asakim..."
+
+[stg_064.52192]
+{HERO}
+"Say... Mel... So are ya sad after all...? That Asakim turned out to be a guy like that..."
+
+[stg_064.52272]
+Mel
+"Well, sure I am... Because Asakim was the prince of my heart..."
+
+[stg_064.52352]
+Mel
+"But I'm all right. Because I've got you, Darling."
+
+[stg_064.52416]
+{HERO}
+"Oh? So I'm... back to bein' Darling?"
+
+[stg_064.52464]
+Mel
+"I've got no choice! It'd feel funny to call you {HERO} at this point...!"
+
+[stg_064.52528]
+{HERO}
+"That's OK! It just doesn't sit right with me either, if ya call me by any other name!"
+
+[stg_064.52608]
+Kei
+"So is that one problem settled, for the time being?"
+
+[stg_064.52640]
+Mimsy
+"It looks like it."
+
+[stg_064.52672]
+Jamil
+"The time that the two of them have built up won't be broken that easily."
+
+[stg_064.52752]
+Gain
+"Even if it's broken, he'll go and fix it. He's a Repairman, after all."
+
+[stg_064.52832]
+{HERO}
+"Heh... Ya can't hang out a Repairman's sign if ya can't even wipe your own ass."
+
+[stg_064.52912]
+{HERO}
+"Come on... let's go home. We've gotta say hello to the beauty an' the rare beast who're waitin' at Salta Base, too."
+
+[stg_064.53008]
+Ziene
+"Tch... How annoying! To think that you'd drive me this far!"
+
+[stg_064.53072]
+Asakim
+"Stand back, Ziene. I will do the rest."
+
+[stg_064.53136]
+Ziene
+"Understood, Asakim. ...Since it's you, I think you'll be all right, but..."
+
+[stg_064.53232]
+Ziene
+"take care..."
+
+[stg_064.53264]
+Lowen
+"That woman... It seems that she has sworn loyalty to Asakim from the bottom of her heart."
+
+[stg_064.53344]
+Kei
+"Is it the devotion of a woman in love? How scary..."
+
+[stg_064.53392]
+Asakim
+"You move well... It is the movement of a trained warrior."
+
+[stg_064.53456]
+Jamil
+"This man's got considerable skill as a pilot, too...!"
+
+[stg_064.53536]
+Jamil
+"This man and this machine, what on earth are they...?!"
+
+[stg_064.53600]
+Garrod
+"You bastard, pulling the strings from the shadows! I'll beat you, and get everything out in the open!"
+
+[stg_064.53680]
+Asakim
+"Can you defeat me, I wonder?"
+
+[stg_064.53728]
+Garrod
+"Whether I can or not, we'll talk about that once I've tried!"
+
+[stg_064.53792]
+Asakim
+"Heh heh heh... I shall look forward to it."
+
+[stg_064.53840]
+Jiron
+"You're not getting away today, no matter what! I'll catch you, and make you apologize to {HERO} and Mel!"
+
+[stg_064.53936]
+Asakim
+"There is no need for me to apologize to you..."
+
+[stg_064.53984]
+Asakim
+"I did what was right. You will understand that too... after you have fallen into the underworld."
+
+[stg_064.54080]
+Jiron
+"Covering it up with arguments like that is the proof of a villain!"
+
+[stg_064.54144]
+Jiron
+"I don't mean to forgive a coward like you!"
+
+[stg_064.54208]
+Gainer
+"You're going to talk! About why you went so far as to trick us, just to do a thing like this!"
+
+[stg_064.54304]
+Asakim
+"Even if you were to learn the truth, there is nothing that you could do."
+
+[stg_064.54368]
+Gainer
+"You're looking down on people again! What on earth are you?!"
+
+[stg_064.54448]
+Asakim
+"Well... I wonder what I am."
+
+[stg_064.54496]
+Gain
+"That's quite something. To build up a plan as carefully as all that, for your own ends."
+
+[stg_064.54592]
+Asakim
+"To me, time is an infinite prison... This was a fine way of killing it."
+
+[stg_064.54672]
+Gain
+"What a nuisance to other people... You'd better believe that playfulness and confidence of yours will be the death of you...!"
+
+[stg_064.54752]
+Ryoma
+"What is this machine...?! Even in power it's a match for the Getter!"
+
+[stg_064.54832]
+Asakim
+"Your machine and my Shurouga are of different attributes..."
+
+[stg_064.54896]
+Asakim
+"If you wander through eternity, then you will understand it too."
+
+[stg_064.54944]
+Asakim
+"Your heart is the blue of sadness... It is a good color."
+
+[stg_064.55008]
+Marin
+"Nobody with a heart would forgive what you did! That's all there is to it!"
+
+[stg_064.55088]
+Asakim
+"One with a heart, you say? But one who carries a grave sin..."
+
+[stg_064.55152]
+Asakim
+"is caught in the infinite prison, and wanders through times and spaces without number."
+
+[stg_064.55200]
+Apollo
+"What the hell are ya...?! Ya don't have any smell at all!"
+
+[stg_064.55264]
+Asakim
+"......"
+
+[stg_064.55296]
+Apollo
+"Are ya... really there? You ain't some kinda phantom, are ya?!"
+
+[stg_064.55360]
+Asakim
+"A phantom...? No, I am a prisoner of time and causality."
+
+[stg_064.55424]
+Asakim
+"Singularity... Do you understand your own mission?"
+
+[stg_064.55488]
+Kei
+"You don't need to tell me! It's our job to save this world from Space-Time Collapse!"
+
+[stg_064.55568]
+Asakim
+"But you cannot save my soul."
+
+[stg_064.55616]
+Kei
+"What do you mean...?!"
+
+[stg_064.55648]
+Asakim
+"I wonder."
+
+[stg_064.55680]
+Holland
+"When somebody shows you what it's like to use other people, it pisses you off so much it makes you wanna puke!"
+
+[stg_064.55792]
+Asakim
+"Do you have the right to condemn me, I wonder?"
+
+[stg_064.55840]
+Holland
+"You bastard...! Talkin' down to people like that is just pourin' oil on the fire!"
+
+[stg_064.55936]
+{HERO}
+"Even if it was all a trap ya worked out when ya helped us, it's a fact that I owe ya!"
+
+[stg_064.56032]
+{HERO}
+"So here's a little somethin' in return! I'm gonna finish ya with a single blow!!"
+
+[stg_064.56096]
+Asakim
+"You are a man with a strong sense of duty. That is precisely why the trap that I set took effect."
+
+[stg_064.56192]
+{HERO}
+"Bull's-eye! I'll give ya that much, too!"
+
+[stg_064.56240]
+{HERO}
+"But right now I'm boilin' mad! I'm gonna twist that cool face o' yours with my heat!"
+
+[stg_064.56320]
+Asakim
+"You really are good, {HERO_FULL}..."
+
+[stg_064.56368]
+Ziene
+"You're a tough man... If we hadn't met like this, I might have fallen for you."
+
+[stg_064.56464]
+{HERO}
+"Well, thanks for that. But women with a nasty character ain't my type!"
+
+[stg_064.56544]
+Mel
+"Nobody's got any use for a bad woman who comes up to you pretending to be on your side!"
+
+[stg_064.56624]
+Ziene
+"You've got a mouth on you, little lady. You're not human, but when it comes to insults you're as good as anyone, eh?"
+
+[stg_064.56720]
+Mel
+"Y-you're the one who's not human, with those giant boobs!"
+
+[stg_064.56800]
+{HERO}
+"That's no good, Mel! That just sounds like you're jealous!!"
+
+[stg_064.56864]
+Mel
+"Eeeek! I-it's so frustrating!!"
+
+[stg_064.56912]
+Ziene
+"Thank you, little lady! In return, I'll let you hear plenty more of your beloved Darling's screams!"
+
+[stg_064.57024]
+Mel
+"The power's welling up in me and the Gunleon...!"
+
+[stg_064.57088]
+{HERO}
+"Let's go, Mel! Now's the time!!"
+
+[stg_064.57136]
+Asakim
+"!"
+
+[stg_064.57152]
+{HERO}
+"How d'ya like that, Asakim?! This is the power of us an' the Gunleon!"
+
+[stg_064.57216]
+Asakim
+"So you have brought the Wounded Lion under control."
+
+[stg_064.57264]
+Asakim
+"You are more than I imagined, The Heat."
+
+[stg_064.57328]
+ 
+                             - Salta Base - Infirmary -
+
+[stg_064.57376]
+Vodarac Monk
+"......"
+
+[stg_064.57408]
+Mischa
+"It looks like it's over..."
+
+[stg_064.57440]
+Hap
+"I can't believe it... He just poured water on her while he chanted a spell, and the Scub on Eureka's surface came off..."
+
+[stg_064.57552]
+Vodarac Monk
+"This is the holy water of the Vodarac. It is no ordinary water."
+
+[stg_064.57632]
+Holland
+"How's Eureka? Is she okay now...?!"
+
+[stg_064.57696]
+Vodarac Monk
+"It is said that when one who has gone as far as the end of the eighth realm is pulled back to the third, which is this world, they come to look like that."
+
+[stg_064.57824]
+Holland
+"So Eureka touched the end of the world?"
+
+[stg_064.57888]
+Vodarac Monk
+"...I have performed the rite of Nagarjuna, which was handed down to me by Master Norb."
+
+[stg_064.57968]
+Vodarac Monk
+"The rest depends on what guidance Vodarac shows to the soul of this child..."
+
+[stg_064.58064]
+Schlan
+"...Then we of Chimera will take you into our custody."
+
+[stg_064.58144]
+Schlan
+"There is no need to worry. We belong to the New Federation, but we object to its ways."
+
+[stg_064.58256]
+Schlan
+"After you have told us about the Vodarac, we will take you to a safe place."
+
+[stg_064.58352]
+Vodarac Monk
+"I understand."
+
+[stg_064.58384]
+Holland
+"Thanks for all you've done."
+
+[stg_064.58432]
+Vodarac Monk
+"It is I who was saved by you."
+
+[stg_064.58480]
+Vodarac Monk
+"That child... Eureka should be all right now, but do not let her go near what caused it."
+
+[stg_064.58592]
+Holland
+"All right..."
+
+[stg_064.58624]
+Vodarac Monk
+"All is as Vodarac guides it..."
+
+[stg_064.58688]
+Schlan
+"Then, Holland... I would like you to attend the meeting with Brigadier General Edel, as the leader of Gekkostate."
+
+[stg_064.58816]
+Holland
+"Yeah... After what you've done for us this time, I don't mean to refuse."
+
+[stg_064.58896]
+Mischa
+"We'll look after Eureka. Go, and don't worry."
+
+[stg_064.58976]
+Holland
+"But don't you let the cause anywhere near her."
+
+[stg_064.59024]
+Mischa
+"The cause?"
+
+[stg_064.59056]
+Holland
+"It's obvious... That brat Renton..."
+
+[stg_064.59104]
+Mischa
+"......"
+
+[stg_064.59168]
+ 
+                        - Salta Base - Meeting Room -
+
+[stg_064.59216]
+Lowen
+"Excuse me, General Edel. I have brought the members of {SQUAD}."
+
+[stg_064.59296]
+Edel
+"Thank you, Captain Lowen. You may withdraw."
+
+[stg_064.59360]
+Lowen
+"Yes, ma'am... Now, if you will excuse me."
+
+[stg_064.59408]
+Jamil
+"Jamil Neate and four others... We're coming in."
+
+[stg_064.59488]
+Edel
+"How do you do, members of {SQUAD}? I am Brigadier General Edel Bernal, of the New Earth Federation Forces General Headquarters."
+
+[stg_064.59584]
+Edel
+"I have already heard of all that you have done. Please, be seated."
+
+[stg_064.59664]
+Elchi
+"Th-then...! Please excuse us!"
+
+[stg_064.59728]
+Edel
+"There is no need to be so nervous, Miss Elchi Cargo."
+
+[stg_064.59808]
+Elchi
+"How do you know my name?"
+
+[stg_064.59856]
+Edel
+"I am asking you for your cooperation, so it is the least of courtesies that I should know your faces and your names."
+
+[stg_064.59968]
+Elchi
+"I'm so moved...! To think that such a great person would take notice of my name!"
+
+[stg_064.60064]
+Holland
+"I wonder about that...! Maybe you mean to put us off our guard, and then round us all up."
+
+[stg_064.60160]
+Shaya
+"H-hey...! Holland!"
+
+[stg_064.60208]
+Edel
+"I would expect no less of the leader of Gekkostate... The tales of your exploits against the government in the Promised Land are no mere rumors, it seems."
+
+[stg_064.60336]
+Holland
+"......"
+
+[stg_064.60368]
+Edel
+"But there is no need to worry..."
+
+[stg_064.60416]
+Edel
+"There is not a single guard in this room now. Please think of that as the proof of my sincerity and my resolve."
+
+[stg_064.60528]
+Holland
+"...That's true. You're the one who's takin' the bigger risk."
+
+[stg_064.60608]
+Jamil
+"We're being pursued by nations and organizations all over the world."
+
+[stg_064.60688]
+Jamil
+"If it merely became known that you are in contact with us, it would be fatal for you, a Brigadier General of the Federation Forces."
+
+[stg_064.60800]
+Edel
+"That is why I came here to Salta. For it is a facility for the exclusive use of Chimera, which is under my direct command."
+
+[stg_064.60896]
+Edel
+"The fact that I am meeting you here will never leak to the outside."
+
+[stg_064.60976]
+Holland
+"So you're well prepared. You don't get to be Brigadier General at that age for nothin'."
+
+[stg_064.61072]
+Edel
+"And I wanted to meet you, even if it meant running that much danger."
+
+[stg_064.61168]
+Shaya
+"Has that got something to do with Kei by any chance... with the so-called Singularity?"
+
+[stg_064.61248]
+Edel
+"The New Federation too is aware of the danger of Space-Time Collapse, and we at Chimera are carrying on our own research."
+
+[stg_064.61360]
+Edel
+"And so I respect your will, and have no intention of interfering with Kei Katsuragi either."
+
+[stg_064.61456]
+Jamil
+"Then for what purpose did you contact us?"
+
+[stg_064.61504]
+Edel
+"Because I wanted to see with my own eyes whether or not you would become our comrades."
+
+[stg_064.61616]
+Jamil
+"For the sake of your goal of reforming the New Federation from within?"
+
+[stg_064.61696]
+Edel
+"...I think that you have already heard it from Captain Lowen, but I am anxious about the future of this Multiverse."
+
+[stg_064.61808]
+Edel
+"A world where various nations, and people of various positions, came to live together in a way they did not wish for... It is true that conflict cannot be avoided."
+
+[stg_064.61936]
+Edel
+"But the world is now being unified, half by force, by the New Federation, which is its greatest power."
+
+[stg_064.62032]
+Holland
+"And you belong to the New Federation, but you don't like that. Is that it?"
+
+[stg_064.62128]
+Edel
+"I am in favor of the ideals of the New Earth Federation themselves."
+
+[stg_064.62192]
+Edel
+"It is an undeniable fact that strength is born when people join together, and one can say that it is needed to overcome all kinds of hardships."
+
+[stg_064.62320]
+Edel
+"But the present New Earth Federation has sunk to being a private group, run by the self-righteousness of a few."
+
+[stg_064.62432]
+Elchi
+"Captain Bright told us about it. It's the doing of those people called the Titans and Blue Cosmos, isn't it?"
+
+[stg_064.62544]
+Edel
+"That is right. I mean to stake my life on fighting to put this situation right from the inside."
+
+[stg_064.62640]
+Jamil
+"And that is also why you're in secret contact with PLANT."
+
+[stg_064.62720]
+Shaya
+"But it seems that ZAFT, and the other {SQUAD} who are cooperating with them, are doing awful things..."
+
+[stg_064.62816]
+Edel
+"So you have seen the UN too..."
+
+[stg_064.62864]
+Edel
+"I too find it hard to say what ZAFT's intention is in doing such things..."
+
+[stg_064.62976]
+Edel
+"And so, after my meeting with you, I intend to go to West Gallia, and ask Chairman Dullindal for the truth of the matter."
+
+[stg_064.63104]
+Jamil
+"And if, as a result... your cooperation with the Chairman should break down..."
+
+[stg_064.63184]
+Edel
+"Then I will resolve to fight against ZAFT... No, against Gilbert Dullindal as well."
+
+[stg_064.63296]
+Holland
+"I get it... So you want to bring us in as part of your strength for that."
+
+[stg_064.63376]
+Edel
+"Let me state this clearly: I have no intention of making you a part of Chimera's fighting strength."
+
+[stg_064.63488]
+Edel
+"It is your very existence that will be a strength to us."
+
+[stg_064.63568]
+Shaya
+"Our existence...?"
+
+[stg_064.63616]
+Edel
+"That is right. You are bound by nothing, and follow the path that you believe in. You are a symbol of freedom."
+
+[stg_064.63712]
+Edel
+"And you have with you Kei Katsuragi, who is the Singularity, and Tiffa Adill, who is a Newtype, and Eureka besides..."
+
+[stg_064.63840]
+Edel
+"You will throw all manner of organizations into confusion."
+
+[stg_064.63904]
+Jamil
+"So you'll use our existence as a decoy?"
+
+[stg_064.63952]
+Edel
+"You may take it that way. Of course, I will give you support that is worth it."
+
+[stg_064.64048]
+Holland
+"I like you. If we're gonna use each other, I can trust that a whole lot better than volunteers."
+
+[stg_064.64160]
+Edel
+"...But even if it is for the sake of this world, it still pains my heart to be using you."
+
+[stg_064.64272]
+Edel
+"For that, allow me to apologize from the bottom of my heart."
+
+[stg_064.64336]
+Shaya
+"Oh, no...! Please raise your head, General!"
+
+[stg_064.64400]
+Elchi
+"That's right. From today on we're... working together, after all."
+
+[stg_064.64480]
+Edel
+"Thank you very much. I am glad to hear you say so."
+
+[stg_064.64576]
+Jamil
+(For the sake of the world... To think that there's somebody in the New Federation who can say such a thing to your face...)
+
+[stg_064.64672]
+Jamil
+(Eyes without a single lie or hesitation... Edel Bernal... She's the real thing...)
+
+[stg_064.64800]
+Silvia
+"Mel... I brought you your dinner."
+
+[stg_064.64848]
+Rag
+"Today's meal's your favorite, macaroni au gratin."
+
+[stg_064.64912]
+Mel
+"I don't want any..."
+
+[stg_064.64944]
+Maaie
+"But you won't get your spirits back if you don't eat."
+
+[stg_064.64992]
+Lieea
+"That's right. You have to put at least a little in your stomach."
+
+[stg_064.65056]
+Mel
+"But..."
+
+[stg_064.65088]
+Chill
+"Mel! Your tummy's rumbling!"
+
+[stg_064.65136]
+Ana
+"So you are hungry after all."
+
+[stg_064.65200]
+Mel
+"...It's strange, isn't it...? That you get... hungry, even if you're not human..."
+
+[stg_064.65280]
+Mimsy
+"That's... um..."
+
+[stg_064.65312]
+Mel
+"Um... Well... I might as well tell you now, but..."
+
+[stg_064.65376]
+Mel
+"I was thinking too... that there was something wrong. With my body..."
+
+[stg_064.65472]
+Rag
+"Mel..."
+
+[stg_064.65504]
+Mel
+"I mean, I'm sixteen, and I've got this flat chest and this round tummy, you know? Of course I'd think it's funny..."
+
+[stg_064.65616]
+Mel
+"I thought that maybe I had some kind of disease... but I never thought that I wasn't human anymore..."
+
+[stg_064.65712]
+Garrod
+"W-well... We... don't really know what we should say to you, but..."
+
+[stg_064.65792]
+Gainer
+"Cheer up. Because Mel is still Mel..."
+
+[stg_064.65856]
+Mel
+"Oh, come on. Don't say something so obvious with such a serious face!"
+
+[stg_064.65936]
+Sara
+"Huh...?"
+
+[stg_064.65952]
+Mel
+"It's a shock if somebody tells me I'm not human, but neither I nor anybody around me ever noticed until now, right?"
+
+[stg_064.66080]
+Mel
+"Then can't I go on living as a human, too? Am I wrong?"
+
+[stg_064.66160]
+Tiffa
+"You aren't wrong."
+
+[stg_064.66192]
+Mel
+"So I'm going to go on just as I always have, as Mel Beater! I'm counting on you all!"
+
+[stg_064.66304]
+Mome
+"That's wonderful, Miss Mel!"
+
+[stg_064.66336]
+Kei
+"It's part of your charm that you look on the bright side, Mel. I've fallen for you all over again."
+
+[stg_064.66400]
+Mel
+"Oooh, Kei. Right now I'm a girl with a broken heart, so you might be able to win me over easily, you know?"
+
+[stg_064.66496]
+Mimsy
+"A broken heart...?"
+
+[stg_064.66528]
+Mel
+"...I can't... forgive Darling after all... I can't forgive {HERO}..."
+
+[stg_064.66608]
+Mel
+"All those things that happened to us, he was the cause of every one of them, and he hid it all this time..."
+
+[stg_064.66720]
+Mel
+"And on top of that he took over Beater Service and the Gunleon, and went on living without a care. When I think of that..."
+
+[stg_064.66832]
+Gainer
+"That's not true, Mel...! {HERO} isn't that kind of man!"
+
+[stg_064.66912]
+Ryoma
+"He means to take all of the responsibility himself."
+
+[stg_064.66976]
+Garrod
+"When you went missing, too, he was searching for you all over the world like a madman!"
+
+[stg_064.67072]
+Mel
+"Even so, that doesn't change the fact that Papa disappeared, and that he's been tricking me...!"
+
+[stg_064.67168]
+Gain
+"That's enough, Mel."
+
+[stg_064.67200]
+Mel
+"Gain! I bet you mean to take {HERO}'s side too!"
+
+[stg_064.67280]
+Gain
+"First eat your meal. That fine gratin has gone cold."
+
+[stg_064.67360]
+Toniya
+"You're right! Wait there, Mel. I'll go and warm it up again."
+
+[stg_064.67440]
+Mel
+"It's fine, Toniya! I don't mind if it's a bit cold..."
+
+[stg_064.67504]
+Toniya
+"No, no! A cold gratin isn't a gratin!"
+
+[stg_064.67584]
+Mel
+"...You're right... Then please do."
+
+[stg_064.67632]
+Gain
+"A cold gratin isn't a gratin..."
+
+[stg_064.67680]
+Gain
+"And The Heat, once he's gone cold, isn't {HERO_FULL}..."
+
+[stg_064.67744]
+Mel
+"What's that supposed to mean?"
+
+[stg_064.67792]
+Gain
+"Who knows...? Eat your meal, and then try and think about it yourself."
+
+[stg_064.67856]
+Gain
+"Your body's one thing, but it's not as if your brain has stopped growing too, is it?"
+
+[stg_064.67936]
+Mel
+"Hmph..."
+
+[stg_064.68000]
+ 
+                               - Salta Base - Hangar -
+
+[stg_064.68048]
+{HERO}
+"Phew... Sorry about that, gramps. Ya ended up helpin' me out after all."
+
+[stg_064.68128]
+Jie
+"But are you really sure about this? If you left it to me, I'd make you ruler of the world with the Gunleon, yessiree."
+
+[stg_064.68224]
+{HERO}
+"I mean, those remodelin' plans o' yours were crazy, gramps!"
+
+[stg_064.68304]
+Jie
+"Which part?! The 1000 mm cannon?! The Giza Beam Rifle?! Or do you mean the City-Cleaving Blade?!"
+
+[stg_064.68400]
+{HERO}
+"Sorry. I don't mean to turn the Gunleon into a tool of war."
+
+[stg_064.68480]
+Jie
+"If you're going to pick fights and unify the world, then you need at least that much in the way of weapons!"
+
+[stg_064.68560]
+{HERO}
+"I'm a Repairman. I ain't The Crusher."
+
+[stg_064.68624]
+{HERO}
+"...No... Maybe now's the time for that, though..."
+
+[stg_064.68672]
+Jie
+"And what time is that?"
+
+[stg_064.68704]
+{HERO}
+"It's what the Chief told me. ...Fixin' things an' bustin' 'em up are two sides of the same coin. You've been livin' with only one of the two..."
+
+[stg_064.68816]
+{HERO}
+"The other half, the fixin', I'll teach ya that. But to repair a thing, there are times when ya need to bust somethin' up..."
+
+[stg_064.68944]
+{HERO}
+"When that time comes, don't you mind what anybody says. Go back to bein' The Crusher... That's what he said."
+
+[stg_064.69024]
+Jie
+"Hmm... Hmm..."
+
+[stg_064.69056]
+{HERO}
+"I've gone an' talked about borin' stuff. Forget it, gramps."
+
+[stg_064.69120]
+{HERO}
+"Anyway, the Gunleon of Beater Service is a machine for repairs."
+
+[stg_064.69200]
+{HERO}
+"I did take off that 'seal' the Chief talked about way back, but that's just a temporary thing."
+
+[stg_064.69312]
+Jie
+"You're a funny man, meow. To turn down my super-dreadnought-class remodeling plan, and stick to your own sense of beauty..."
+
+[stg_064.69408]
+{HERO}
+"If I'm funny, then ya ain't losin' to me either, gramps."
+
+[stg_064.69472]
+Jie
+"Thank you very macho!"
+
+[stg_064.69520]
+{HERO}
+"So, are ya sure ya should be doin' this, gramps? I guess you're a mechanic at this base, but you're playin' around with me..."
+
+[stg_064.69616]
+Jie
+"But I was so bored. That difficult talk about politics... I don't understand it, meow..."
+
+[stg_064.69712]
+Jie
+"There's just one thing that I can do! Number one's research, number two's research, no three or four, and number five's research, meow!"
+
+[stg_064.69824]
+{HERO}
+"I don't really get it, but you sure love your work."
+
+[stg_064.69872]
+Lowen
+"So this is where you were, Dr. Jie!"
+
+[stg_064.69936]
+Jie
+"Yo, Lowen! Has it been 20 hours?"
+
+[stg_064.69984]
+Lowen
+"This is no time for jokes! Walking around on your own like this..."
+
+[stg_064.70048]
+{HERO}
+"What's this, Lowen? Ya... know this old man?"
+
+[stg_064.70112]
+Lowen
+"This is Dr. Jie Babel, the technical officer attached to Chimera."
+
+[stg_064.70192]
+Lowen
+"There are some slight problems with his character, but he is the owner of a wonderful brain."
+
+[stg_064.70272]
+Lowen
+"It is no wonder that you are surprised. In spite of his many achievements, the doctor is a very friendly person..."
+
+[stg_064.70384]
+{HERO}
+"With this guy, ya call the problems with his character 'slight'?!"
+
+[stg_064.70432]
+Jie
+"Are you making fun of me, Lowen?!"
+
+[stg_064.70480]
+Lowen
+"I-I'm sorry, let me correct that! There are enormous problems with Dr. Jie's character!"
+
+[stg_064.70576]
+Jie
+"Okay!"
+
+[stg_064.70608]
+{HERO}
+"No objection!"
+
+[stg_064.70640]
+Lowen
+"These two together... I can't take it..."
+
+[stg_064.70688]
+???
+"Captain Lowen... Have you captured Dr. Jie?"
+
+[stg_064.70752]
+Lowen
+"Y-yes, ma'am!"
+
+[stg_064.70784]
+Edel
+"Thank you, Lowen. I am always giving you trouble."
+
+[stg_064.70864]
+Lowen
+"No, ma'am! It is all that I could wish for!"
+
+[stg_064.70928]
+{HERO}
+"Who's this beauty?"
+
+[stg_064.70960]
+Jie
+"How dare you hold your head so high, Repairman!"
+
+[stg_064.71008]
+Jie
+"The lady who stands before you is none other than the head of Chimera, renowned throughout the land, Brigadier General Edel Bernal!"
+
+[stg_064.71120]
+{HERO}
+"Haaah! I-I didn't know, but how terribly rude o' me!"
+
+[stg_064.71184]
+Edel
+"P-please raise your head! You do not have to do such a thing..."
+
+[stg_064.71264]
+{HERO}
+"Nah... I was just playin' along with the old man's game."
+
+[stg_064.71328]
+Edel
+"Is that so? You are a kind person."
+
+[stg_064.71392]
+{HERO}
+(She answered my Heat Smile with a Madonna smile... Not bad at all, Miss General...)
+
+[stg_064.71488]
+Lowen
+"General Edel, this is Mr. {HERO_FULL} of {SQUAD}."
+
+[stg_064.71552]
+{HERO}
+"Sorry about this, Miss General. I went an' made the old man help me with my work."
+
+[stg_064.71632]
+Edel
+"Not at all...! Dr. Jie has gone and tinkered with someone else's machine without asking again, hasn't he...?!"
+
+[stg_064.71728]
+Jie
+"But I was so lonely... Lady Edel... You left me all by myself, and went off somewhere..."
+
+[stg_064.71840]
+Edel
+"Even so, that is no reason to cause trouble for other people...!"
+
+[stg_064.71936]
+Jie
+"I love yuuu! Please punish this pitiful old geezer!"
+
+[stg_064.72000]
+Edel
+"Ah...! M-my hand just..."
+
+[stg_064.72048]
+Jie
+"Extreme, intense, burst, explode! Let's go to heaven!"
+
+[stg_064.72128]
+{HERO}
+"H-hey...! Are ya all right, gramps...? In all kinds o' ways!"
+
+[stg_064.72192]
+Jie
+"More... More, meow! Harder, fiercer, rougher, wilder! I want you to hit me, meow!!"
+
+[stg_064.72304]
+{HERO}
+(Oh, hell... This old man... He's the genuine article...)
+
+[stg_064.72352]
+Edel
+"I-I am very sorry. I have let you see something unsightly..."
+
+[stg_064.72432]
+{HERO}
+"Don't let it bother ya. There are times when ya need corporal punishment for discipline, too."
+
+[stg_064.72496]
+Lowen
+"D-discipline...?"
+
+[stg_064.72528]
+{HERO}
+"Heh... I figured you for a prim an' proper soldier, Miss General, but you're a lot more human than I thought."
+
+[stg_064.72624]
+{HERO}
+"I don't dislike that sort o' thing."
+
+[stg_064.72672]
+Edel
+"Thank you very much."
+
+[stg_064.72720]
+Lowen
+"......"
+
+[stg_064.72752]
+Jie
+"Hm? Hmmm? Does it bother you, Lowen? The Repairman and Lady Edel are getting awfully close, you know?"
+
+[stg_064.72848]
+Lowen
+"I-I do not serve the General for that sort of purpose..."
+
+[stg_064.72928]
+Jie
+"Beauty and the beast is a pairing that fits surprisingly well, you know."
+
+[stg_064.73008]
+Jie
+"No, no... How about beauty and the rare beast? Such as me, and me, and me?"
+
+[stg_064.73104]
+Lowen
+"Doctor... Please be quiet now..."
+
+[stg_064.73152]
+Schlan
+"General Edel... I am sorry to interrupt you. ...Is {HERO_FULL} here?"
+
+[stg_064.73232]
+{HERO}
+"Yo! D'ya need me for somethin'?"
+
+[stg_064.73264]
+Schlan
+"An urgent message has come in for you, from a person by the name of Setsuko Ohara."
+
+[stg_064.73344]
+{HERO}
+"What?!"
+
+[stg_064.73392]
+{HERO}
+"Damn it! If it's come to this, it's no time to be fussin' about this an' that! I'm takin' the Gunleon out!"
+
+[stg_064.73488]
+Mel
+"No!"
+
+[stg_064.73520]
+{HERO}
+"Mel... You..."
+
+[stg_064.73552]
+Mel
+"The Gunleon belongs to Beater Service... It belongs to me and Papa...!"
+
+[stg_064.73632]
+Mel
+"I won't let the likes of you do as you please with it, {HERO}!"
+
+[stg_064.73696]
+{HERO}
+"It's been a while since I've heard that... You callin' me... by my name..."
+
+[stg_064.73760]
+Mel
+"Don't mess with me! You're The Crusher, who broke the life that Papa and I had!"
+
+[stg_064.73848]
+{HERO}
+"......"
+
+[stg_064.73872]
+Mel
+"If Papa hadn't picked you up when you were a thug, then our home would never have gotten broken!"
+
+[stg_064.73984]
+Mel
+"You were The Crusher after all!"
+
+[stg_064.74048]
+{HERO}
+"...Is that all ya wanted to say?"
+
+[stg_064.74096]
+{HERO}
+"It was wrong of me to keep quiet about that day..."
+
+[stg_064.74144]
+{HERO}
+"I'd thought it over with what little brains I've got, but it looks like it backfired in the end. For that, I'm sorry..."
+
+[stg_064.74240]
+{HERO}
+"But I've gotta go... No... We're the ones who've gotta go...!"
+
+[stg_064.74336]
+Mel
+"Are you telling me to ride in the Gunleon?!"
+
+[stg_064.74400]
+{HERO}
+"Right now, the two of us are Beater Service...! Let's go, Mel!"
+
+[stg_064.74464]
+{HERO}
+"I'm gonna beat up that bastard Asakim! And for that, lend me your strength too!!"
+
+[stg_064.74544]
+Ziene
+"You look happy, Asakim... Even though you failed to make The Heat raise a scream of pain..."
+
+[stg_064.74656]
+Asakim
+"There is no need to hurry... I wish to enjoy myself with him a little longer."
+
+[stg_064.74720]
+Ziene
+"A part of the power that the Wounded Lion showed... So that is what you're searching for."
+
+[stg_064.74816]
+Asakim
+"It is ironic. In order to release this cursed body from the chains of cause and effect..."
+
+[stg_064.74896]
+Asakim
+"I have no choice but to get hold of that very power myself..."
+
+[stg_064.74960]
+Ziene
+"Asakim Dowen..."
+
+[stg_064.75008]
+Asakim
+"This matter... Will you report it to your master?"
+
+[stg_064.75056]
+Ziene
+"You alone are my master... I offer you my body, my heart and my fate."
+
+[stg_064.75136]
+Ziene
+"On the day that the world was destroyed... I too was caught in the chains of cause and effect, and lost everything..."
+
+[stg_064.75216]
+Ziene
+"Only you, who have the same pain, will save my soul."
+
+[stg_064.75296]
+Asakim
+"Heh... How sweet you are, Ziene..."
+
+[stg_064.75344]
+Ziene
+"For the sake of that too, please let me go after that man. I'll make him raise a scream of pain, without fail."
+
+[stg_064.75456]
+Asakim
+"Ziene, have you too been fascinated by that man...?"
+
+[stg_064.75520]
+Asakim
+"You are wonderful, The Heat... You are worthy to be the wielder of the Wounded Lion."
+
+[stg_064.75600]
+Ziene
+"While you're making your preparations, I'll set about my other mission."
+
+[stg_064.75680]
+Asakim
+"The Chiram...? They are foolishly trying to open the way to the Great Ultimate with human hands."
+
+[stg_064.75776]
+Ziene
+"Please don't worry. It seems that preparations to stop their shallow schemes are already going ahead inside the New Federation too."
+
+[stg_064.75872]
+Ziene
+"If we let them know about the Chiram's Space-Time Repair plan... Project D, or whatever it is, then the New Federation will move at once."
+
+[stg_064.75984]
+Asakim
+(Then chaos will spread through the world once more... And in the midst of it, I shall go on walking my cursed path.)
+
+[stg_064.76080]
+Asakim
+(And so that I may be myself... I shall erase every existence that resembles me, and arrive at the Great Ultimate.)
+
+[stg_064.76192]
+{HERO}
+"...So, Setsuko... Why is it that you're after Asakim?"
+
+[stg_064.76272]
+Setsuko
+"...I'm sorry... That is..."
+
+[stg_064.76320]
+{HERO}
+"If ya don't wanna talk about it, that's fine. Sorry, it looks like I made ya remember somethin' ya didn't want to."
+
+[stg_064.76416]
+Setsuko
+"I do not know either who that man, Asakim Dowen, is, or what it is that he is after..."
+
+[stg_064.76528]
+Setsuko
+"But I have to defeat that man. For the sake of our pride as well..."
+
+[stg_064.76624]
+{HERO}
+"I believe ya... Anybody would, if they saw your eyes."
+
+[stg_064.76688]
+Setsuko
+"Thank you very much..."
+
+[stg_064.76736]
+Jamil
+(Eyes full of sadness... Something terrible must have happened to her...)
+
+[stg_064.76816]
+Mel
+"What are you going to do now, Setsuko?"
+
+[stg_064.76880]
+Setsuko
+"I will go after Asakim again..."
+
+[stg_064.76928]
+{HERO}
+"Say... We'll come with..."
+
+[stg_064.76960]
+Setsuko
+"No, {HERO}... There must be other things that you have to do."
+
+[stg_064.77040]
+Setsuko
+"For me, there is nothing but going after Asakim... So I will be the one to go..."
+
+[stg_064.77120]
+{HERO}
+"Sorry... For not bein' any help to ya..."
+
+[stg_064.77168]
+Setsuko
+"No... You helped me today, too. I was able to be of one heart with you all... That alone is enough for me."
+
+[stg_064.77296]
+{HERO}
+"I see..."
+
+[stg_064.77312]
+Setsuko
+"When I have found out something about Asakim, I will contact you as well, {HERO}."
+
+[stg_064.77376]
+Setsuko
+"If you hear the call sign Glory Star, please take it to be from me."
+
+[stg_064.77456]
+{HERO}
+"Glory Star?"
+
+[stg_064.77488]
+Setsuko
+"It is something very dear to me..."
+
+[stg_064.77520]
+Setsuko
+"Then I will be going. I pray that you will all be safe."
+
+[stg_064.77584]
+Mel
+"Please take care of yourself too, Setsuko."
+
+[stg_064.77632]
+Setsuko
+"Thank you, Mel... I believe in you all."
+
+[stg_064.77696]
+{HERO}
+(So long, Setsuko... Don't push yourself...)
+
+[stg_064.77744]
+Jie
+"So you're safe, Darling!"
+
+[stg_064.77792]
+{HERO}
+"Hey, hey, gramps! What's with the Darling?!"
+
+[stg_064.77856]
+Jie
+"I heard it from your friends, meow. That it makes your skin crawl if you're called anything but Darling."
+
+[stg_064.77952]
+Gain
+"That's how it is, Darling."
+
+[stg_064.78000]
+Garrod
+"I'm sorry about before, Darling. For calling you {HERO} and all."
+
+[stg_064.78064]
+Captain
+"If that is the case, then we too shall change the way we call you, Darling."
+
+[stg_064.78144]
+{HERO}
+"Why ain't it Shaya, or Miss Adette, or Talho or Hilda or Sara or Toniya sayin' it?!"
+
+[stg_064.78256]
+Tsugumi
+"That's a biased selection!"
+
+[stg_064.78288]
+Gidget
+"Why aren't Silvia and I in there?!"
+
+[stg_064.78368]
+Mel
+"That's not the problem! I'm the only one who's allowed to call Darling Darling!"
+
+[stg_064.78480]
+Jie
+"And who's this cutie?"
+
+[stg_064.78528]
+Mel
+"How do you do! I'm Darling's fiancee, Mel Beater!"
+
+[stg_064.78608]
+Jie
+"Uhyooo, Darling! So you've got a Lolita complex?!"
+
+[stg_064.78688]
+{HERO}
+"It'd be a long story, so I'll skip it, but for now I'm gonna deny it!"
+
+[stg_064.78752]
+Jie
+"That's too bad... And I thought that I'd found a kindred spirit..."
+
+[stg_064.78816]
+Silvia
+"Th-then... This grandpa's a..."
+
+[stg_064.78880]
+Elchi
+"Chill, Princess Ana... Don't go near him!"
+
+[stg_064.78928]
+Jie
+"Don't you worry, little lady! I'm OK with anything from minus 50 years for younger to plus 50 years for older, meow!"
+
+[stg_064.79040]
+Pierre
+"That's a wide strike zone!"
+
+[stg_064.79072]
+Roybea
+"But leaving aside the lower end, there can't be anybody at the upper end..."
+
+[stg_064.79120]
+Jie
+"But, you know... But the one that I love the very most..."
+
+[stg_064.79168]
+Jie
+"is Lady Edel, meow!"
+
+[stg_064.79200]
+Edel
+"Th-thank you very much, Doctor..."
+
+[stg_064.79248]
+Ryoma
+"Then this person is..."
+
+[stg_064.79280]
+Lowen
+"That is right. This is Brigadier General Edel Bernal."
+
+[stg_064.79344]
+Edel
+"How do you do, members of {SQUAD}?"
+
+[stg_064.79392]
+Jiron
+"If you're here in the hangar... did you come to see us?"
+
+[stg_064.79456]
+Gainer
+"No way...! A Brigadier General's a really important person, even in the Federation Forces!"
+
+[stg_064.79536]
+Edel
+"I did, as a matter of fact."
+
+[stg_064.79568]
+Sara
+"D-did you really come here to see us?!"
+
+[stg_064.79632]
+Edel
+"The rank of Brigadier General goes with my duties. Once I am away from them, I too am just one human being."
+
+[stg_064.79728]
+Edel
+"And as that one human being, I wanted to meet you directly and speak with you, for it is your cooperation that I am asking for."
+
+[stg_064.79840]
+Ryoma
+"So that's how it was."
+
+[stg_064.79872]
+Kei
+"What a lovely smile... It makes my head spin."
+
+[stg_064.79920]
+Edel
+"You are all overflowing with the strength to live in this Multiverse with nothing but your own bodies."
+
+[stg_064.80016]
+Edel
+"The sight of you seems to give me courage and strength."
+
+[stg_064.80080]
+Apollo
+"Heh... When people praise me, I get all itchy from my back down to my ass."
+
+[stg_064.80160]
+Sirius
+"How vulgar... Know some shame in front of the General."
+
+[stg_064.80208]
+Edel
+"Please do not mind. This is a place where neither rank nor honor matters."
+
+[stg_064.80288]
+{HERO}
+"That's how it is. Miss General here's a person who doesn't care about that stuff."
+
+[stg_064.80368]
+Edel
+"{HERO}... I have heard from Lowen and Schlan of all that you have done."
+
+[stg_064.80448]
+{HERO}
+"It ain't anythin' as fine as that. I was just wipin' my own ass."
+
+[stg_064.80512]
+Garrod
+(Pfft... He's getting all bashful, and it doesn't suit him...)
+
+[stg_064.80560]
+Mel
+(C-could it be... that a serious rival's turned up...?!)
+
+[stg_064.80640]
+Edel
+"I too intend to fight on as a Repairman, just like you. To put this world right."
+
+[stg_064.80736]
+{HERO}
+"Do your best. I'll be rootin' for ya, too."
+
+[stg_064.80800]
+Edel
+"The free way in which you fight will surely be a help to me."
+
+[stg_064.80880]
+Edel
+"It is not exactly in return for that, but I will provide you with funds and supplies, and at the same time leave Captain Lowen in your care."
+
+[stg_064.81008]
+Mel
+"Then Captain Lowen's going to travel with us from now on?"
+
+[stg_064.81088]
+Lowen
+"Yes. I look forward to working with you, everyone."
+
+[stg_064.81152]
+Kei
+"This is great! Let's cure Captain Lowen of his fear of women ourselves!"
+
+[stg_064.81232]
+Jie
+"M-me too! I'm scared of girls! I'm scared of sweets! I'm scared of Lady Edel!"
+
+[stg_064.81328]
+Schlan
+"Dr. Jie... Please do not ask for the impossible."
+
+[stg_064.81392]
+Schlan
+"There are a great many things that we need you to do, Doctor."
+
+[stg_064.81472]
+Jie
+"Aw... You're so stiff, Schlan... Lowen... I'll be looking forward to your travel stories and some treasure photos, yessiree."
+
+[stg_064.81568]
+Lowen
+"Understood, Dr. Jie."
+
+[stg_064.81616]
+Mel
+"...Hey, Darling... Do you remember what you said that time?"
+
+[stg_064.81680]
+{HERO}
+"Hm?"
+
+[stg_064.81696]
+Mel
+"You promised that you'd tell me about Papa when I'd grown taller than you."
+
+[stg_064.81776]
+{HERO}
+"...I figured that a day like that'd come, once your body was cured..."
+
+[stg_064.81856]
+Mel
+"You're so stupid, Darling! No matter how much she grows, there's no way that a girl would get that big!"
+
+[stg_064.81952]
+{HERO}
+"All right, all right. I'll lower the bar a little."
+
+[stg_064.82032]
+{HERO}
+"Then when your hair's grown down to your shoulders..."
+
+[stg_064.82080]
+Mel
+"Let's get married!"
+
+[stg_064.82112]
+{HERO}
+"Bwaah!!"
+
+[stg_064.82144]
+Mel
+"I mean, I've already heard about Papa, so that's the only thing left."
+
+[stg_064.82240]
+{HERO}
+"Even so..."
+
+[stg_064.82272]
+Mel
+"What?! If you've got a complaint, then I'll declare it in front of everybody!"
+
+[stg_064.82352]
+Mel
+"When my hair's grown down to my shoulders..."
+
+[stg_064.82400]
+{HERO}
+"Uoaaaaaaaaaah!!"
+
+[stg_064.82448]
+Sara
+"He ran away..."
+
+[stg_064.82480]
+Toniya
+"Men are such a mess at times like this."
+
+[stg_064.82528]
+Gain
+(One trouble goes, and another one comes... There's no end to your hardships, The Heat...)
+
+[stg_064.82608]
+Mel
+"Gain... I'm going to try my best."
+
+[stg_064.82656]
+Mel
+"I'll get so I can carry half of Darling's load, like you said before."
+
+[stg_064.82752]
+Mel
+"Because gratin tastes better when it's hot, after all!"
+
+[stg_064.82816]
+Gain
+"Do your best, Mel. Everybody's rooting for the two of you."
+
+[stg_064.82880]
+Mel
+"Yeah...! I'll invite you all to the wedding, too!"
+
+[stg_064.82944]
+Gain
+({HERO}... It looks like you're going to have to do your best, too...)
+
+[stg_064.83008]
+Eureka
+"......"
+
+[stg_064.83040]
+Eureka
+"Renton..."
+
+[stg_064.83072]
+Renton
+"......"
+
+[stg_064.83104]
+Eureka
+"What did you come here for...? Nobody but Mischa's supposed to be able to come in here..."
+
+[stg_064.83200]
+Renton
+"Mischa and everybody else are at the hangar... Something seems to have happened over there..."
+
+[stg_064.83296]
+Eureka
+"I... was told that I mustn't see you."
+
+[stg_064.83360]
+Renton
+"...They said that to me too... That if I'm near you, you get unstable..."
+
+[stg_064.83440]
+Eureka
+"That's true..."
+
+[stg_064.83472]
+Renton
+"!"
+
+[stg_064.83488]
+Eureka
+"Because... my heart rate goes up..."
+
+[stg_064.83536]
+Renton
+"But I want you to know this, if nothing else... That I mean to do anything, if it's to protect you..."
+
+[stg_064.83648]
+Renton
+"Maybe I'm no match for Holland and the grown-ups, but I'll do it too...!"
+
+[stg_064.83744]
+Renton
+"Because I... you... I l...!"
+
+[stg_064.83792]
+Eureka
+"No!"
+
+[stg_064.83824]
+Renton
+"Eureka..."
+
+[stg_064.83856]
+Eureka
+"Please... Don't come near me..."
+
+[stg_064.83904]
+Renton
+"...Ngh..."
+
+[stg_064.83936]
+Eureka
+"...But... it's because you... change me, Renton..."
+
+[stg_064.84000]
+Eureka
+"So..."
+

@@ -1,0 +1,312 @@
+[stg_039b.06912]
+Talia
+"And Mr. Roger Smith?"
+
+[stg_039b.06960]
+Arthur
+"He left early this morning. He said that there was no need for a grand send-off..."
+
+[stg_039b.07040]
+Meyrin
+"That man is particular about things in a slightly odd way, isn't he?"
+
+[stg_039b.07120]
+Talia
+"I suppose that's his own kind of aesthetics."
+
+[stg_039b.07168]
+Mome
+"Aaah... I finally got to meet Miss Dorothy again, and now it's goodbye already..."
+
+[stg_039b.07248]
+Captain
+"What are you saying, Mome? If it is a fellow robot you want, do you not have me?"
+
+[stg_039b.07328]
+Mome
+"Then, Captain...! Will you help me with the washing and the cleaning?"
+
+[stg_039b.07408]
+Captain
+"Th-that is..."
+
+[stg_039b.07440]
+Mome
+"It's goodbye to Brigitta and the others too, so we're short of hands. You're going to do it, whether you like it or not!"
+
+[stg_039b.07552]
+Shaya
+"All right, all right, no more fighting. It's almost time to leave."
+
+[stg_039b.07616]
+Mimsy
+(If the ZAFT unit draws the Chiram off for us, we can travel to Emaan in safety...)
+
+[stg_039b.07712]
+Shaya
+(I feel bad for Captain Gladys, but let's use them as a decoy here.)
+
+[stg_039b.07792]
+Kotsett
+"But is this really all right, Miss?"
+
+[stg_039b.07856]
+Elchi
+"If we stayed with ZAFT like that, we'd have to fight the Federation Forces for real."
+
+[stg_039b.07952]
+Elchi
+"But if we part here, I'm sure that the Federation Forces will chase after them, and let us go."
+
+[stg_039b.08064]
+Kotsett
+"Well... As far as we're concerned, it makes no difference whether the Federation wins or ZAFT wins..."
+
+[stg_039b.08160]
+Elchi
+"From now on, we'll take a lesson from the Glomar and work properly as carriers! There won't be any more pay from ZAFT!"
+
+[stg_039b.08272]
+Tiffa
+"......"
+
+[stg_039b.08304]
+Jamil
+"There's no need to worry, Tiffa. We'll just go on in our own way."
+
+[stg_039b.08384]
+Toniya
+"But wouldn't we be sure of our safety if we were with ZAFT?"
+
+[stg_039b.08464]
+Jamil
+"...Maybe so. But in a world where we can't see even as far as tomorrow... let's decide for ourselves which way to go."
+
+[stg_039b.08560]
+Shingo
+"If we acted together with ZAFT, we wouldn't have that kind of freedom."
+
+[stg_039b.08640]
+Jamil
+(Captain Amuro... I too mean to look for the answer myself. Together with Tiffa, and with my crew...)
+
+[stg_039b.08736]
+Hap
+"I agree with what that captain with the sunglasses thinks."
+
+[stg_039b.08800]
+Holland
+"That's a former Newtype for you. Well... My gut's telling me that nothing good'll come of it if we go on like this, too."
+
+[stg_039b.08912]
+Jamil
+"Is that why Gekkostate is leaving?"
+
+[stg_039b.08976]
+Holland
+"I don't like things being decided somewhere where I know nothing about it."
+
+[stg_039b.09056]
+Holland
+"I've had enough of jumping at the orders of somebody I've never even met."
+
+[stg_039b.09136]
+Elchi
+"I agree! We've got to decide for ourselves which way we walk!"
+
+[stg_039b.09216]
+Holland
+"That's right. ...Don't beg for it, win it! Then it shall be given!!"
+
+[stg_039b.09296]
+Talho
+"Well then, let's go!"
+
+[stg_039b.09328]
+Jamil
+"All ships of {SQUAD}, move out!"
+
+[stg_039b.09360]
+{HERO}
+(So long, pal... Let's meet again, if fate wills it...)
+
+[stg_039b.09424]
+Bright
+"They're gone..."
+
+[stg_039b.09456]
+Heizaemon
+"They have their own way of living... And we have our own battle."
+
+[stg_039b.09536]
+Talia
+"Yes... Let's move out too. ...All ships of {SQUAD}, start up! Our destination is the Gallia Continent... Hong Kong!"
+
+[stg_039b.09632]
+Arthur
+"Roger! All ships, start up!"
+
+[stg_039b.09680]
+{HERO}
+(My battle... It is for the world, and also for myself...)
+
+[stg_039b.09744]
+{HERO}
+(Chief, Toby... I will fight on, carrying Glory Star on my back...)
+
+[stg_039b.09824]
+Shiro
+"Big brotheeer! Everybodyyy! Do your beeest!"
+
+[stg_039b.09888]
+Genki
+"Siiis! Everybodyyy! Take caaare!"
+
+[stg_039b.09952]
+Sandman
+"The warriors set out on their journey... Though the places they aim for may differ, spread your wings boldly..."
+
+[stg_039b.10048]
+Fudo
+"Rena... Can you see it?"
+
+[stg_039b.10080]
+Rena
+"Dark clouds hang over the path of both {SQUAD}s."
+
+[stg_039b.10144]
+Jerome
+"No...! If you could foresee an accident, you should have given them some advice!"
+
+[stg_039b.10240]
+Sandman
+"...Dark clouds call the storm, and bring the rain..."
+
+[stg_039b.10288]
+Fudo
+"But the wind clears the air, and the rain waters the earth..."
+
+[stg_039b.10352]
+Jerome
+"Oh..."
+
+[stg_039b.10384]
+Raven
+"In other words, it does not necessarily point to misfortune."
+
+[stg_039b.10464]
+Fudo
+"Of course, one cannot say that it is good fortune either."
+
+[stg_039b.10512]
+Rena
+"Now, I wonder..."
+
+[stg_039b.10544]
+Sandman
+"Dance beautifully, warriors... Just as your hearts lead you..."
+
+[stg_039b.10640]
+ 
+    - New Earth Federation Forces, high officials' office -
+
+[stg_039b.10688]
+Djibril
+"...That is all I had to convey, Brigadier General Edel Bernal."
+
+[stg_039b.10752]
+Edel
+"I am to be a member of the Sage Council?"
+
+[stg_039b.10800]
+Djibril
+"It means that Jamitov and the Three Sages of the Promised Land both value your achievements."
+
+[stg_039b.10896]
+Edel
+"...I understand. I humbly accept."
+
+[stg_039b.10960]
+Djibril
+"With this, from today you too are one of those who decide the course of this Multiverse."
+
+[stg_039b.11056]
+Djibril
+"Though sooner or later, we'll be asking the old men to leave the stage."
+
+[stg_039b.11136]
+Edel
+"......"
+
+[stg_039b.11168]
+Djibril
+"When that time comes, I shall be expecting much of your power too. Now then..."
+
+[stg_039b.11248]
+Edel
+"The Sage Council, the shadow rulers of the New Earth Federation... And I am to be a member of it..."
+
+[stg_039b.11328]
+Edel
+"This may be a chance, but it is also possible that they will get wind of what we do..."
+
+[stg_039b.11424]
+Jie
+"I love yuuu! Lady Edel, let's go with some positive thinking here, yessiree!"
+
+[stg_039b.11520]
+Edel
+"...Dr. Jie, what is the situation?"
+
+[stg_039b.11568]
+Jie
+"Ho-ho-hoy! A report's come in from Lowen and Schlan. They say that the tidying up in Japan's all going smoothly, meow."
+
+[stg_039b.11680]
+Edel
+"And {SQUAD}?"
+
+[stg_039b.11712]
+Jie
+"Uhyo hyo! That bunch split up with each other, meow! Now that I didn't expect, mm-hm-hm!"
+
+[stg_039b.11824]
+Jie
+"Jamitov and Djibril are going to set Phantom Pain on one of 'em and the Ageha Squad on the other, so they say, yessiree."
+
+[stg_039b.11936]
+Edel
+"Have Lowen send the information on both of those units to both of the {SQUAD}s at once...!"
+
+[stg_039b.12016]
+Jie
+"Whaaat?! I think it'd be more fun if we kept quiet about it..."
+
+[stg_039b.12080]
+Edel
+"We are not fighting for fun! Both we and they are doing it for world peace..."
+
+[stg_039b.12176]
+Jie
+"I love yuuu! Please don't get so angry, Brigadier General Edel Bernal."
+
+[stg_039b.12272]
+Edel
+"!"
+
+[stg_039b.12288]
+Edel
+"...I understand. Then please go on with your own research, Doctor."
+
+[stg_039b.12368]
+Jie
+"Uhyo hyo! Then that's just what I'll do, meow. If you'll excuse me, uho-ho-hoy!"
+
+[stg_039b.12464]
+Edel
+"...I am counting on you, Dr. Jie. And..."
+
+[stg_039b.12528]
+Edel
+"you must not lose, {SQUAD}. For you are the power that will change this world of chaos..."
+

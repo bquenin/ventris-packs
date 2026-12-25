@@ -1,0 +1,1532 @@
+[stg_050.29440]
+Heizaemon
+"Umee, how is the evacuation going?"
+
+[stg_050.29488]
+Umee
+"Everyone's been taken on board the King Beal."
+
+[stg_050.29552]
+Umee
+"There are so many of them that we had to split them between the storerooms of the Beal II and the Beal III, though."
+
+[stg_050.29632]
+Ichitaro
+"An alien unit is coming!"
+
+[stg_050.29680]
+Gengoro
+"{SQUAD}, all machines launch! Engage the enemy!"
+
+[stg_050.29728]
+Eiji
+"The Zeravire, huh! They've even got types that we've never seen before!"
+
+[stg_050.29792]
+Mizuki
+"They're showing up more often too. It looks like they mean to attack the Earth in earnest."
+
+[stg_050.29888]
+Lowen
+"Yes. I hear that it is the same all over."
+
+[stg_050.29952]
+Kappei
+"Hah! I don't care who we're up against, there's no way we're losing!"
+
+[stg_050.30016]
+Kappei
+"Just watch, Hamamoto! The great Kappei and Zambot 3'll take care of guys like that!"
+
+[stg_050.30112]
+Hamamoto
+"R-right..."
+
+[stg_050.30144]
+Boy
+"Go for it, Zambot 3!"
+
+[stg_050.30176]
+Citizen
+"We're counting on you! Beat the aliens!"
+
+[stg_050.30224]
+Uchuta
+"I bet some of them in there were griping about the Jin family. Talk about changing your tune."
+
+[stg_050.30320]
+{HERO}
+"Isn't it a good thing, Uchuta? It means that more and more people are coming to understand our fight."
+
+[stg_050.30432]
+Toshiya
+"It's just like {HERO} says. Think back to when we nearly got lynched in Suruga, and it's real progress."
+
+[stg_050.30528]
+Uchuta
+"Well... Even I don't feel bad when people cheer us on."
+
+[stg_050.30592]
+Keiko
+"That's right. It makes you feel like doing your best."
+
+[stg_050.30656]
+Gengoro
+"The King Beal has refugees on board, so it'll stay in this position and stick to defense! We leave the intercepting to you!"
+
+[stg_050.30768]
+Toga
+"Let's go! We'll defeat the Zeravire, for those people's sake too!"
+
+[stg_050.30832]
+Luna
+"Roger! Let's do our best, everyone!!"
+
+[stg_050.30880]
+Ichitaro
+"New units approaching! It's the Gaizok and Vega!"
+
+[stg_050.30944]
+Boss
+"Here they come, here they come!"
+
+[stg_050.30992]
+Maria
+"They're all aliens, so did they come to rescue the Zeravire?"
+
+[stg_050.31072]
+Jun
+"But going by the data so far, the Zeravire don't seem to work together with any other group."
+
+[stg_050.31184]
+Tetsuya
+"They probably just want to crush us in the confusion."
+
+[stg_050.31264]
+Kappei
+"Who cares about that?! The Gaizok and the Zeravire, I'll take you all on together!"
+
+[stg_050.31376]
+Boy
+"Go for it, {SQUAD}! Get 'em! Beat 'em up!!"
+
+[stg_050.31440]
+Kiraken
+"It's a fine thing, isn't it, fightin' with folks cheerin' ye on."
+
+[stg_050.31504]
+Toshiya
+"All right! For those kids' sake too, let's finish this in one go!"
+
+[stg_050.31584]
+Girl
+"Do your beeest! Beat the bad..."
+
+[stg_050.31624]
+Girl
+"!"
+
+[stg_050.31648]
+Hanae
+"Wh-what is it?!"
+
+[stg_050.31680]
+Gengoro
+"What happened?! Report, Ichitaro!"
+
+[stg_050.31728]
+Ichitaro
+"Th-the second storeroom of the Beal III, where the refugees were, has exploded!"
+
+[stg_050.31808]
+Minako
+"Did the enemy hit us?!"
+
+[stg_050.31856]
+Rie
+"No! We haven't been hit! And that storeroom should've been empty!"
+
+[stg_050.31952]
+Heizaemon
+"It can't be...?!"
+
+[stg_050.31984]
+Keiko
+"Grandfather! The Gaizok's base is coming!"
+
+[stg_050.32048]
+Butcher
+"Hoooh ho ho ho, what lovely fireworks! So it was worth my while to come down to the Earth."
+
+[stg_050.32144]
+Heizaemon
+"Killer the Butcher!"
+
+[stg_050.32192]
+Kappei
+"The boss of the Gaizok's come down himself?!"
+
+[stg_050.32256]
+Butcher
+"The Human Bombs have turned out splendidly."
+
+[stg_050.32304]
+Baretta
+"Gyoi, Butcher. It seems that the timers on the first batch of humans that we put down in this town have gone off."
+
+[stg_050.32416]
+Kappei
+"H-Human Bombs?!"
+
+[stg_050.32448]
+Kazami
+"Those people who had lost their memories... The Gaizok had planted bombs inside their bodies?!"
+
+[stg_050.32544]
+Heizaemon
+"Then the mysterious explosions around here were the work of Human Bombs too?!"
+
+[stg_050.32608]
+Butcher
+"That's right. Did you enjoy my little present?"
+
+[stg_050.32688]
+Eiji
+"Screw you! What do you mean, a present?!"
+
+[stg_050.32736]
+Lowen
+"Does he think that human lives are toys?!"
+
+[stg_050.32800]
+Hamamoto
+"N-no...! We're... bombs?!"
+
+[stg_050.32848]
+Ichitaro
+"What do we do, Grandfather?! Half of those people are still on board the Beal II!"
+
+[stg_050.32944]
+Gengoro
+"And there's no telling when they'll explode too...!"
+
+[stg_050.33008]
+Heizaemon
+"...We carry on with the battle! Concentrate our attacks on the Gaizok's ship!"
+
+[stg_050.33088]
+Ichitaro
+"B-but...!"
+
+[stg_050.33120]
+Heizaemon
+"Don't lose your head!"
+
+[stg_050.33152]
+Heizaemon
+"If we let those people off here, we'd only be a sittin' duck for the enemy! King Beal, stick to defense!"
+
+[stg_050.33264]
+Kappei
+"Got it, Grandpa! I'll smash the boss of the Gaizok right away!"
+
+[stg_050.33360]
+{HERO}
+"To turn human beings... into weapons themselves...!"
+
+[stg_050.33408]
+{HERO}
+"How could anyone... Ngh..."
+
+[stg_050.33440]
+Gengoro
+"To all machines! There's no telling when the King Beal will explode!"
+
+[stg_050.33520]
+Gengoro
+"Shoot down the enemy ship as fast as you possibly can!!"
+
+[stg_050.33584]
+Kazami
+"Rie! We're going to try to disarm the bombs! Get ready to operate at once!"
+
+[stg_050.33648]
+Rie
+"D-Doctor... But..."
+
+[stg_050.33680]
+Kazami
+"Pull yourself together! The people with those bombs planted in them are fighting a worse fear than we are!"
+
+[stg_050.33776]
+Rie
+"Y-yes, sir!"
+
+[stg_050.33808]
+Koji
+"The Gaizok...! How rotten can you get?!"
+
+[stg_050.33872]
+Toshiya
+"I won't forgive this! You're lower than scum!"
+
+[stg_050.33920]
+Kappei
+"Here we come, Butcher!! Get ready for it!!"
+
+[stg_050.33984]
+Butcher
+"Hoooh ho ho ho, the howling of a beaten monkey, is it? How it grates on the ears."
+
+[stg_050.34048]
+Butcher
+"I'm getting tired of you too. This is a good chance... I'll crush you with this Bandock!"
+
+[stg_050.34144]
+Kappei
+"How's that, Butcher?! We win!"
+
+[stg_050.34192]
+Butcher
+"Hoooh ho ho ho, how touching. You can't think that this is the Gaizok being serious."
+
+[stg_050.34288]
+Uchuta
+"What?!"
+
+[stg_050.34320]
+Keiko
+"It can still move?!"
+
+[stg_050.34352]
+Butcher
+"Then let's start by crushing that ship of theirs. All abooooard!"
+
+[stg_050.34416]
+Gizzar
+"Gyoi, Butcher."
+
+[stg_050.34448]
+Kappei
+"Like I'd let you get the Beal!!"
+
+[stg_050.34496]
+Kappei
+"Daaamn iiit!!"
+
+[stg_050.34528]
+Luna
+"Kappei! Uchuta, Keiko!"
+
+[stg_050.34560]
+Toga
+"It's too much for you! Fall back, Zambot 3!"
+
+[stg_050.34608]
+Kappei
+"No way!!"
+
+[stg_050.34640]
+Toshiya
+"Kappei... You..."
+
+[stg_050.34672]
+Kappei
+"I told Hamamoto! That I'd protect him! So... like hell I'm running away!"
+
+[stg_050.34752]
+Hamamoto
+"Kappei..."
+
+[stg_050.34768]
+Kappei
+"Uchuta, Keiko! It's the Zambot Moon Attack! We're gonna slam it into that big hunk of junk!"
+
+[stg_050.34864]
+Keiko
+"I-it's no good, Kappei! With something that huge, even the Moon Attack...!"
+
+[stg_050.34960]
+Kappei
+"We're doing it anyway! I... We can't lose!"
+
+[stg_050.35040]
+Ichitaro
+"Kappei! The Ion Cannon! Use the King Beal's Ion Cannon!"
+
+[stg_050.35120]
+Kappei
+"Ichitaro!"
+
+[stg_050.35152]
+Ichitaro
+"Put Zambot 3's energy on top of the Beal's Ion Cannon, and fire it!"
+
+[stg_050.35248]
+Kappei
+"Got it!"
+
+[stg_050.35280]
+Butcher
+"What do you mean to do?!"
+
+[stg_050.35312]
+Kappei
+"Gaizok! Feel our anger!!"
+
+[stg_050.35376]
+Gizzar
+"L-Lord Butcher! We can't fight any longer!"
+
+[stg_050.35440]
+Butcher
+"Eeeh, how annoying! If it's come to this, set off the rest of the Human Bombs!"
+
+[stg_050.35536]
+Baretta
+"It's no good! They only go off by their timers!"
+
+[stg_050.35600]
+Butcher
+"What did you saaay?!"
+
+[stg_050.35632]
+Baretta
+"Y-you said yourself, Lord Butcher, that it'd be more fun that way, because of the suspense..."
+
+[stg_050.35712]
+Butcher
+"Hmmm... Can't be helped! We're leaving for today!"
+
+[stg_050.35776]
+Butcher
+"There are still Human Bombs left. And the game can go on."
+
+[stg_050.35856]
+Julie
+"So the Gaizok and the Zeravire have both fallen back..."
+
+[stg_050.35904]
+Toshiya
+"But, y'know... There's no way that we can say we won...!"
+
+[stg_050.35984]
+Lowen
+"Human Bombs... To think that such a thing exists..."
+
+[stg_050.36048]
+{HERO}
+"...War or no war... a thing like this... cannot be forgiven..."
+
+[stg_050.36112]
+Kappei
+"Dr. Kazami! What about Hamamoto and the others' bombs?!"
+
+[stg_050.36160]
+Kazami
+"...I'm sorry to say that it's impossible to disarm them..."
+
+[stg_050.36208]
+Keiko
+"Then the people who were made into Human Bombs..."
+
+[stg_050.36256]
+Uchuta
+"...There's nothing we can do for them, you're saying...?"
+
+[stg_050.36304]
+Kappei
+"No..."
+
+[stg_050.36336]
+Kappei
+"That can't be riiight!!"
+
+[stg_050.36384]
+Hamamoto
+"Ah...!"
+
+[stg_050.36400]
+Kappei
+"Hamamotooo!!"
+
+[stg_050.36432]
+Ichitaro
+"G-Grandfather! The King Beal's Ion Engine is going up with it!"
+
+[stg_050.36512]
+Heizaemon
+"So this is as far as we go...!"
+
+[stg_050.36544]
+Koji
+"So the mysterious explosions all over were your doing too!"
+
+[stg_050.36608]
+Butcher
+"Hoooh ho ho ho. It's a present that I prepared for you. Enjoy it to your heart's content."
+
+[stg_050.36704]
+Koji
+"Don't screw with me! I've got no mercy for a bastard who toys with people's lives!"
+
+[stg_050.36784]
+Koji
+"Get ready for it! I'll make you regret what you've done, in hell!!"
+
+[stg_050.36864]
+Tetsuya
+"I've seen a lot of villains, but I've never seen one as low as you...!"
+
+[stg_050.36960]
+Butcher
+"Hmmm... It seems that my game was too refined for the monkeys of the Earth to understand."
+
+[stg_050.37072]
+Tetsuya
+"Shut up...!"
+
+[stg_050.37104]
+Tetsuya
+"I'm not listening to your worthless talk! I'll take you down, even one second sooner!!"
+
+[stg_050.37184]
+Toshiya
+"So the reason the Gaizok were carrying people off was to make them into bombs?!"
+
+[stg_050.37264]
+Butcher
+"That's the big prize! It was cheaper than sending in Mecha Boosts, and more effective too."
+
+[stg_050.37360]
+Julie
+"What do you mean, cheaper?! A person's life isn't something you can buy with money!"
+
+[stg_050.37440]
+Kiraken
+"I'll not forgive ye, ye devil! Take our anger, and the regrets o' the folk who died!"
+
+[stg_050.37520]
+Toshiya
+"Damn it! I thought that there were people like Teral even among the aliens, but..."
+
+[stg_050.37600]
+Toshiya
+"you're the worst there is! We're gonna crush you with these hands of ours, no matter what!"
+
+[stg_050.37664]
+Toga
+"Sandman gave us Gravion to be the fangs of those who have no fangs...!"
+
+[stg_050.37760]
+Eiji
+"But you went and turned people who were just living their lives, who hadn't done a thing wrong, into weapons!"
+
+[stg_050.37856]
+Butcher
+"And what of it? There are plenty of humans, so you might let me use a few."
+
+[stg_050.37952]
+Eina
+"That's not the problem!"
+
+[stg_050.38000]
+Mizuki
+"The Gaizok...! Their mentality really is alien to us Earthlings...!"
+
+[stg_050.38080]
+Leele
+"I can't... forgive this person...!"
+
+[stg_050.38128]
+Luna
+"Let's go, Toga! We can't ever lose to somebody like this!"
+
+[stg_050.38192]
+Toga
+"Gaizok! We of the Gran Knights are the sword that protects the people, and we will never forgive you!"
+
+[stg_050.38288]
+{HERO}
+"......"
+
+[stg_050.38304]
+Butcher
+"Hmmm? What's wrong? Are you awestruck by the power of this Bandock?"
+
+[stg_050.38384]
+{HERO}
+"...Sorrow freezes my heart... But if that will become my strength..."
+
+[stg_050.38464]
+{HERO}
+"then I will not hesitate...! I will fight, in this Virgola!"
+
+[stg_050.38544]
+ 
+    - New Earth Federation headquarters, Sage Council -
+
+[stg_050.38592]
+Braya
+"...The Chiram refused to provide their space-time control technology?"
+
+[stg_050.38656]
+Jamitov
+"Mm... It seems that they mean to go ahead with that Project D of theirs, and repair space-time by their own power."
+
+[stg_050.38752]
+Kuzemi
+"In other words, they mean to remake the world as the Chiram see fit..."
+
+[stg_050.38832]
+Jamitov
+"Damn the Chiram... Still dragging along their old system from before Break the World?"
+
+[stg_050.38928]
+Kuzemi
+"That country was built by the people thrown into the Multiverse 20 years earlier, by the shift in the time axis from the Dimension Crash."
+
+[stg_050.39040]
+Kuzemi
+"I hear that at its core is a nation that was at odds with the Atlantic Federation, the center of the old Earth Alliance."
+
+[stg_050.39136]
+Jamitov
+"And with their advantage of 20 years, they have space-time control technology that we do not."
+
+[stg_050.39248]
+Djibril
+"Jamitov Hymem! This is a blunder of yours, as the negotiator!"
+
+[stg_050.39328]
+Djibril
+"The Chiram may use Project D as a shield, and force us to obey them!"
+
+[stg_050.39408]
+Jamitov
+"Calm down, Djibril. Even the Chiram have not completed their Space-Time Control System yet."
+
+[stg_050.39520]
+Jamitov
+"Nor, I imagine, are they certain that it will work perfectly."
+
+[stg_050.39600]
+Coda
+"According to a report from Dewey, both the Chiram and Emaan are still pursuing the Singularities."
+
+[stg_050.39696]
+Coda
+"In other words, they must be considering Space-Time Repair by means of them, as insurance in case Project D should fail."
+
+[stg_050.39792]
+Djibril
+"Then we should capture those Singularities before they do!"
+
+[stg_050.39872]
+Kuzemi
+"We have set the Ageha Squad to work on that. ...Besides, once the Ageha Plan is complete, there will be no need even for those Singularities."
+
+[stg_050.39984]
+Coda
+"The Limit of Questions... That which would destroy the laws of this Multiverse must be prevented at any cost."
+
+[stg_050.40096]
+Coda
+"It is for that purpose that we had Dewey Novac reinstated."
+
+[stg_050.40160]
+Edel
+"......"
+
+[stg_050.40192]
+Jamitov
+"And the Chiram, who will not cooperate with the Earth Federation, are nothing but a nuisance."
+
+[stg_050.40272]
+Djibril
+"This is a good opportunity. Let us send that machine against the Chiram."
+
+[stg_050.40336]
+Edel
+"Please wait. There is nothing whatsoever to be gained by invading the Chiram at this time."
+
+[stg_050.40432]
+Edel
+"If they have their own plan for Space-Time Repair, we should bring them together, and look for the best way to stop the world's collapse."
+
+[stg_050.40576]
+Jamitov
+"General Edel... That can be achieved by means of the Singularities, or of the Ageha Squad."
+
+[stg_050.40672]
+Jamitov
+"What we should be thinking about is already the next stage."
+
+[stg_050.40736]
+Edel
+"But... If the world should collapse, everything will come to nothing."
+
+[stg_050.40816]
+Jamitov
+"Mind your tongue, Edel Bernal...!"
+
+[stg_050.40864]
+Kuzemi
+"It is just as Commander-in-Chief Jamitov says. ...This Sage Council exists in order to rule the Multiverse."
+
+[stg_050.40960]
+Coda
+"It was in recognition of your work on the UN that we let you take part, if only in the lowest seat. You had better know your place."
+
+[stg_050.41072]
+Edel
+"...Yes, sir."
+
+[stg_050.41104]
+Djibril
+(Heh... A Sage Council that has the economic power of Logos at its back is only for show, after all...)
+
+[stg_050.41184]
+Djibril
+(I'll make these old men realize that too, one day...)
+
+[stg_050.41264]
+Jamitov
+"This world will not perish. And it is our role to rule the world, and to guide people in a better direction."
+
+[stg_050.41376]
+Jamitov
+"This world must not be handed over to the likes of Dullindal."
+
+[stg_050.41456]
+Edel
+(People who are caught up in immediate gain do not have the power to see into the future...)
+
+[stg_050.41520]
+Edel
+(It may be the very people here who will shut the world up in darkness...)
+
+[stg_050.41632]
+Kappei
+"...But hey, what are we actually supposed to do to investigate the aliens' movements?"
+
+[stg_050.41712]
+Tetsuya
+"I don't think that we need to do anything in particular."
+
+[stg_050.41760]
+Kappei
+"Huh... Is that really okay?"
+
+[stg_050.41792]
+Tetsuya
+"We're a bunch of Super Robots. We stand out, one way or another."
+
+[stg_050.41872]
+Tetsuya
+"Even if we keep quiet, the enemy'll come to us."
+
+[stg_050.41936]
+Kappei
+"Hmmm... So it's like, 'even a dog gets a bonus when it goes for a walk'?"
+
+[stg_050.42000]
+Koji
+"It's 'even a dog runs into a stick when it goes for a walk'!"
+
+[stg_050.42064]
+Kappei
+"I was just playing dumb a little! You don't have to jump on me like that, Koji!"
+
+[stg_050.42144]
+Ichitaro
+"No, he really got it wrong just now."
+
+[stg_050.42208]
+Kappei
+"Who cares about a little thing like that?! It's enough if I can pilot Zambot!"
+
+[stg_050.42304]
+Hanae
+"It certainly is not enough, Kappei! ...I know that now's no time to think about school, but..."
+
+[stg_050.42400]
+Hanae
+"one day when the fighting's over, you're going to get down from Zambot and go back to a normal life!"
+
+[stg_050.42496]
+Umee
+"Now, now, Hanae. If a boy's healthy, does it matter if he's a little slow in the head?"
+
+[stg_050.42592]
+Hanae
+"...If it were only a little, I wouldn't mind..."
+
+[stg_050.42656]
+Uchuta
+"Well... No offense to Aunt Hanae, but if you want to make Kappei study, you'll have to use the Sleep-Learning Device."
+
+[stg_050.42768]
+Kappei
+"What'd you say, Uchuta?! Even I could do studying easy as pie, if I felt like it!"
+
+[stg_050.42864]
+Uchuta
+"Then let's see it. This 'easy as pie' of yours."
+
+[stg_050.42960]
+Kappei
+"R-right... When I get the chance."
+
+[stg_050.43008]
+Rie
+"Then shall we ask Julie if he'd be your tutor?"
+
+[stg_050.43088]
+Minako
+"No way, no way! Julie's such a miser, he'd never do anything for free!"
+
+[stg_050.43184]
+Minako
+"If he's got to teach Kappei, that guy'd charge at least 100 G an hour!"
+
+[stg_050.43264]
+Hanae
+"We can't pay that much, whatever happens!"
+
+[stg_050.43328]
+Minako
+"Then it's impossible. The word 'free' isn't in Julie's dictionary."
+
+[stg_050.43408]
+Sayaka
+"Besides, starting right off with Julie as a teacher, the level would be too high."
+
+[stg_050.43488]
+Koji
+"All right... Then shall I be his tutor? For nothing, of course."
+
+[stg_050.43568]
+Kappei
+"You, Koji?!"
+
+[stg_050.43600]
+Koji
+"What's so surprising about that? My grandpa and my dad were both scientists..."
+
+[stg_050.43680]
+Koji
+"And I may not look it, but I even went abroad to study aerospace science."
+
+[stg_050.43760]
+Hanae
+"My... You can't tell a person by their looks, can you?"
+
+[stg_050.43808]
+Kappei
+"You sure can't!"
+
+[stg_050.43840]
+Sayaka
+"But it's true that before he went abroad, Koji hated studying as much as Kappei does."
+
+[stg_050.43936]
+Tetsuya
+"But now he's grown so much that he's offering to be a tutor."
+
+[stg_050.44000]
+Tetsuya
+"If Kappei gets his lessons from that same Koji, he'll manage somehow too..."
+
+[stg_050.44080]
+Tetsuya
+"...maybe."
+
+[stg_050.44112]
+Hanae
+"Really, Tetsuya?!"
+
+[stg_050.44144]
+Tetsuya
+"......"
+
+[stg_050.44160]
+Tetsuya
+"...There's a chance, ma'am..."
+
+[stg_050.44192]
+Kappei
+"If you ask me, I'd rather have you teach me martial arts, Tetsuya."
+
+[stg_050.44288]
+Tetsuya
+"Listen to him, always an answer ready... The truth is that you just want to skip studying, isn't it?"
+
+[stg_050.44368]
+Kappei
+"Heh heh... You got me...!"
+
+[stg_050.44400]
+Kappei
+"But hey, how come Koji went all the way abroad, when he was famous for hating to study?"
+
+[stg_050.44480]
+Koji
+"Because I had a dream."
+
+[stg_050.44512]
+Kappei
+"A dream?"
+
+[stg_050.44528]
+Koji
+"Yeah, that's right. One day I want to build a spaceship myself, and go out into deep space."
+
+[stg_050.44624]
+Koji
+"I want to make friends with people from all kinds of planets out there, and make the Earth a member of the universe."
+
+[stg_050.44704]
+Minako
+"Hmm, that's overflowing with romance, isn't it?"
+
+[stg_050.44752]
+Rie
+"It really is... How wonderful."
+
+[stg_050.44784]
+Ichitaro
+"So for the sake of that magnificent dream, you made up your mind and studied."
+
+[stg_050.44848]
+Koji
+"That's right. Once people have a goal, they can do pretty much anything."
+
+[stg_050.44928]
+Tetsuya
+"That's true. Looking at {HERO} and you, Koji, I believe it."
+
+[stg_050.44992]
+Minako
+"Hey, is there something you want to be when you grow up, Kappei?"
+
+[stg_050.45056]
+Kappei
+"What I want to be when I grow up..."
+
+[stg_050.45088]
+Rie
+"Will you be a fisherman, like Captain Gengoro?"
+
+[stg_050.45152]
+Kappei
+"That'd be good too."
+
+[stg_050.45184]
+Sayaka
+"You're great at sports, so how about becoming an athlete?"
+
+[stg_050.45264]
+Kappei
+"That'd be good too! Baseball, soccer, bring on anything!"
+
+[stg_050.45328]
+Hanae
+"What are you saying? Go and work for a big company, bring home a salary, and put our minds at rest."
+
+[stg_050.45424]
+Kappei
+"A Japanese businessman, striding all over the world! That's cool too!"
+
+[stg_050.45520]
+Uchuta
+"What the... So in the end you haven't thought about it at all."
+
+[stg_050.45584]
+Kappei
+"I can't help it! I'm only 12!"
+
+[stg_050.45648]
+Kappei
+"In other words, my possibilities are infinite! I can do anything, if I set my mind to it!"
+
+[stg_050.45728]
+Gengoro
+"That's the spirit. Dream big, Kappei."
+
+[stg_050.45792]
+Hanae
+"And for that, study, study! ...Koji, about that tutoring... I'm counting on you, seriously."
+
+[stg_050.45888]
+Koji
+"Yes, ma'am! Anytime Kappei feels like it!"
+
+[stg_050.45968]
+Umee
+"It's nice, isn't it, being young? Eh, dear?"
+
+[stg_050.46032]
+Heizaemon
+"That it is. And for that too, we've got to protect this world's future."
+
+[stg_050.46112]
+Ichitaro
+"Grandfather. There's a transmission from Keiko and the others, who are out scouting."
+
+[stg_050.46176]
+Ichitaro
+"They say they've found some strange people in a town up ahead."
+
+[stg_050.46240]
+Heizaemon
+"Strange people?"
+
+[stg_050.46272]
+Ichitaro
+"Yes. They seem to be a group of refugees, but it seems that every one of them has a gap in their memory."
+
+[stg_050.46368]
+Heizaemon
+"People who've lost their memories... We can't just leave them be. Gengoro, let's go."
+
+[stg_050.46464]
+Gengoro
+"Ichitaro, we're setting off. Tell the scouting party to wait in that town."
+
+[stg_050.46544]
+Ichitaro
+"Roger. King Beal... starting the Ion Engine."
+
+[stg_050.46624]
+Citizen
+"......"
+
+[stg_050.46640]
+Boy
+"......"
+
+[stg_050.46656]
+Heizaemon
+"What do you think, Dr. Kazami?"
+
+[stg_050.46704]
+Kazami
+"Mm... It's as the report said, a considerable number of people have lost their memory of the same period."
+
+[stg_050.46784]
+Kazami
+"Medicine isn't my field, but for them all to be gathered in one place can only be called unnatural."
+
+[stg_050.46896]
+Julie
+"Then it would be the result of somebody having done something to them?"
+
+[stg_050.46992]
+Kazami
+"Probably."
+
+[stg_050.47024]
+Citizen
+"N-no...! What's happened to us?!"
+
+[stg_050.47088]
+Kazami
+"Please calm down. We'll be looking into that in detail."
+
+[stg_050.47168]
+Heizaemon
+"Can ye remember anything from before or after the gap in your memory?"
+
+[stg_050.47248]
+Citizen
+"Ah... aah..."
+
+[stg_050.47280]
+Citizen
+"I feel like... something... something very terrible happened..."
+
+[stg_050.47360]
+Kazami
+"Something terrible..."
+
+[stg_050.47392]
+Julie
+"So they've only been left with fragments of memory after all... and abstract impressions, at that."
+
+[stg_050.47504]
+Kazami
+"We need every bit of information that we can get now. If we piece together everyone's fragments of memory, we may learn something."
+
+[stg_050.47616]
+Julie
+"Understood, Doctor. Let's have Rie and the others help too, and gather everyone's data."
+
+[stg_050.47712]
+Eiji
+"But this town... It doesn't look like anybody's living here now."
+
+[stg_050.47776]
+Mizuki
+"That's right. I hear that the Conflict Zone's thin around here, so it looks like the whole town evacuated."
+
+[stg_050.47872]
+Toshiya
+"If the Conflict Zone's thin, it means it's easy for the aliens to come down from space."
+
+[stg_050.47952]
+Kiraken
+"Then those folk with no memory, the aliens did somethin' to 'em too?"
+
+[stg_050.48032]
+Mizuki
+"It's possible. People who get carried off by UFOs and come back always have no memory, that's how the story goes."
+
+[stg_050.48128]
+Eiji
+"Come to think of it! The Gaizok were on a manhunt a while back!"
+
+[stg_050.48208]
+Kappei
+"Yeah! When you ran away from home, Eiji!"
+
+[stg_050.48272]
+Eiji
+"That's a nasty way to remember it."
+
+[stg_050.48320]
+Toga
+"That's right. It was really tough back then, thanks to you not being there, Eiji."
+
+[stg_050.48400]
+Eiji
+"Don't you go slipping in digs like that either!"
+
+[stg_050.48464]
+Luna
+"Tell him more, Toga. We've got to have Eiji do plenty of regretting."
+
+[stg_050.48560]
+Kappei
+"In that case I've got something to say too. It was awful for Chiyonishiki that time too."
+
+[stg_050.48656]
+{HERO}
+"What do you mean, awful?"
+
+[stg_050.48688]
+Kappei
+"To look for Eiji, we had Brigitta get out something with his smell on it, right?"
+
+[stg_050.48800]
+Kappei
+"And when we had Chiyonishiki sniff at his unwashed socks, he foamed at the mouth and keeled over."
+
+[stg_050.48880]
+Eiji
+"S-seriously?!"
+
+[stg_050.48912]
+Chiyonishiki
+"......"
+
+[stg_050.48944]
+Lowen
+"That was a disaster for you, Chiyonishiki. To be made to smell something like that..."
+
+[stg_050.49024]
+Leele
+"Lolotte... Be careful when you go near Eiji."
+
+[stg_050.49088]
+Lolotte
+"......"
+
+[stg_050.49120]
+Eiji
+"W-wait a minute... Hey!"
+
+[stg_050.49168]
+Kiraken
+"Eiji! Ye've got to be grateful to Brigitta and Eina and the others."
+
+[stg_050.49248]
+Kiraken
+"They're washin' those man-killin'... no, dog-killin' socks for ye."
+
+[stg_050.49328]
+Toshiya
+"Look who's talking, Kiraken. Your socks pack quite a punch too."
+
+[stg_050.49408]
+Toshiya
+"If Eiji's socks are the Super Heavy Sword, yours are the Matchless Sword."
+
+[stg_050.49472]
+Kiraken
+"Hmmm, so we're an even match?"
+
+[stg_050.49520]
+Leele
+"Ah..."
+
+[stg_050.49536]
+Luna
+"Hey! Don't make us imagine weird things! You're going to make Leele faint!"
+
+[stg_050.49624]
+Chiyonishiki
+"!"
+
+[stg_050.49648]
+{HERO}
+"What is it, Chiyonishiki?"
+
+[stg_050.49680]
+Kappei
+"Th-that's...?!"
+
+[stg_050.49704]
+Hamamoto
+"Ah..."
+
+[stg_050.49728]
+Kappei
+"Hamamoto! It's Hamamoto, Kozuki's sidekick!"
+
+[stg_050.49776]
+Hamamoto
+"Kappei...! Is it you, Kappei?!"
+
+[stg_050.49808]
+Kappei
+"That's right! The one and only Kappei Jin! I haven't seen you since Katez in Siberia, man!"
+
+[stg_050.49904]
+Kappei
+"...So, are you alone? What happened to Kozuki, and Aki, and Michi?"
+
+[stg_050.49968]
+Hamamoto
+"......"
+
+[stg_050.49984]
+Kappei
+"What's the matter, hey?! Pull yourself together, Hamamoto!"
+
+[stg_050.50048]
+{HERO}
+"Kappei...! Could it be that he..."
+
+[stg_050.50096]
+Kappei
+"You... You don't mean that... you've lost your memory...?"
+
+[stg_050.50144]
+Hamamoto
+"I don't know... I... We... were gathered in one place somewhere, and then... I... U... uwa..."
+
+[stg_050.50240]
+Hamamoto
+"Uwaaaaaah!!"
+
+[stg_050.50272]
+{HERO}
+"Please calm down... It is all right... You are all right..."
+
+[stg_050.50336]
+Hamamoto
+"Ah... aah..."
+
+[stg_050.50368]
+Mizuki
+"The state he's in... It looks like he went through something really frightening."
+
+[stg_050.50416]
+Luna
+"The poor thing... He's so scared..."
+
+[stg_050.50464]
+Toshiya
+"That guy... He's Kappei's friend, and he was angry, saying it was the Jin family's fault that the Gaizok attacked, but..."
+
+[stg_050.50576]
+Toshiya
+"I didn't want to see him... like that..."
+
+[stg_050.50624]
+Mizuki
+"This signal is...?!"
+
+[stg_050.50656]
+Lowen
+"Oh, no! It is an enemy attack!"
+
+[stg_050.50704]
+Toshiya
+"Kappei, {HERO}! We're going back to the King Beal!"
+
+[stg_050.50768]
+Kappei
+"Yeah! Got it!"
+
+[stg_050.50800]
+Hamamoto
+"I-I'm..."
+
+[stg_050.50832]
+{HERO}
+"You do not have to worry. If you take shelter in the King Beal, you will be safe."
+
+[stg_050.50912]
+Hamamoto
+"But I... I said awful things to the Jin family..."
+
+[stg_050.50976]
+Kappei
+"What are you talking about?! That's ages ago, I forgot all about it already!"
+
+[stg_050.51048]
+Hamamoto
+"Huh...?"
+
+[stg_050.51072]
+Kappei
+"Never mind that! We've met up here, so it must be fate or something!"
+
+[stg_050.51136]
+Kappei
+"I'm gonna protect you, no matter what! So relax, and leave it all to me!"
+
+[stg_050.51216]
+Hamamoto
+"Kappei... You..."
+
+[stg_050.51248]
+Kappei
+"Don't dawdle! Now that that's settled, let's hurry back to the Beal!"
+
+[stg_050.51328]
+Kappei
+"Are you going, Hamamoto...?"
+
+[stg_050.51360]
+Hamamoto
+"...Even I don't know when I'm going to explode..."
+
+[stg_050.51440]
+Hamamoto
+"As long as we don't know how to disarm it, I've got no choice but to go somewhere where there's nobody around..."
+
+[stg_050.51520]
+Kappei
+"I'm sorry, Hamamoto... I... I..."
+
+[stg_050.51568]
+Hamamoto
+"I'm the one who's got to apologize..."
+
+[stg_050.51632]
+Hamamoto
+"The truth is, Kozuki and I both knew... Ever since you protected us in Siberia with everything you had..."
+
+[stg_050.51744]
+Hamamoto
+"That it wasn't the Jin family that was bad, but the Gaizok..."
+
+[stg_050.51824]
+Kappei
+"......"
+
+[stg_050.51840]
+Hamamoto
+"...And also, is Toshiya Dan here?"
+
+[stg_050.51888]
+Toshiya
+"You need me for something?"
+
+[stg_050.51920]
+Hamamoto
+"I wanted to apologize to you too, for getting rough with you that time..."
+
+[stg_050.52000]
+Hamamoto
+"And also... do you know somebody called Taichiro Dan?"
+
+[stg_050.52064]
+Toshiya
+"Taichiro is my dad's name, but..."
+
+[stg_050.52112]
+Hamamoto
+"I knew it... Your dad's been caught by the Gaizok."
+
+[stg_050.52192]
+Toshiya
+"What?!"
+
+[stg_050.52224]
+Hamamoto
+"I don't know how it happened, but he was taken prisoner by the Eldar on Jupiter's moon Io, and then handed over to the Gaizok."
+
+[stg_050.52336]
+Kiraken
+"Who else?! D'ye know any other folk from Io?!"
+
+[stg_050.52400]
+Hamamoto
+"I also met a woman called Jane."
+
+[stg_050.52464]
+Julie
+"!"
+
+[stg_050.52480]
+{HERO}
+"...Julie?"
+
+[stg_050.52512]
+Julie
+"No... It's nothing... Don't mind me..."
+
+[stg_050.52576]
+Julie
+(Jane... my sister should be living on Earth with our mother... There must've been someone with the same name...)
+
+[stg_050.52688]
+Hamamoto
+"I'm counting on you, Kappei, Toshiya. Kozuki, and Aki, and your dad, they're all still prisoners of the Gaizok..."
+
+[stg_050.52800]
+Kappei
+"Aki too...!"
+
+[stg_050.52832]
+Hamamoto
+"Before they end up like me, save Kozuki... save everyone..."
+
+[stg_050.52912]
+Kappei
+"I got it, Hamamoto. I'll do my best... I'll do my best, okay?"
+
+[stg_050.52976]
+Toshiya
+"Thanks..."
+
+[stg_050.53008]
+Hamamoto
+"Then I'm... going now. It'd be no good if I exploded while we're talking like this..."
+
+[stg_050.53088]
+Kappei
+"Hamamoto..."
+
+[stg_050.53104]
+Hamamoto
+"Let me look cool at the end, at least."
+
+[stg_050.53168]
+{HERO}
+"...There is nothing... that we can do for them... I do not even have... any words for them..."
+
+[stg_050.53248]
+Koji
+"Damn it... Daaamn iiit!! Is seeing them off all that we can do?!"
+
+[stg_050.53328]
+Luna
+"...This is... just too cruel... When we've been fighting with all we've got..."
+
+[stg_050.53408]
+Toga
+"...We're... powerless..."
+
+[stg_050.53440]
+Ichitaro
+"I-isn't there anything that we can do...?! Dr. Kazami...! Th-those people... When the time comes, they'll..."
+
+[stg_050.53552]
+Kazami
+"Those bombs are linked to their vital signs. As long as they go on living, the timers will keep on running..."
+
+[stg_050.53664]
+Kazami
+"And the people who've had a bomb planted in them are left with a star-shaped mark, as a trace of the operation..."
+
+[stg_050.53760]
+Julie
+"A star-shaped mark... The proof of death, which never fades... is it?"
+
+[stg_050.53824]
+Uchuta
+"......"
+
+[stg_050.53856]
+Keiko
+"Uh... uuh..."
+
+[stg_050.53888]
+{HERO}
+"...I am... so sorry... I am so sorry..."
+
+[stg_050.53936]
+Kappei
+"Uh... uuh, aaah... Uuh... Damn it... Damn it! Daaamn iiit!!"
+
+[stg_050.54032]
+Kappei
+"I'm sorry... I'm so sorryyy... I'm so sorryyy... U... uuuh...!"
+
+[stg_050.54112]
+Boy
+"...Mom... where are we... going now...?"
+
+[stg_050.54176]
+Citizen
+"...We've no choice but to go far away... Somewhere where nobody knows us..."
+
+[stg_050.54240]
+Boy
+"Oh..."
+
+[stg_050.54256]
+Citizen
+"...But, you know... Mom will be with you, all the way... So... there's nothing... to be scared of... okay?"
+
+[stg_050.54336]
+Boy
+"Okay..."
+
+[stg_050.54352]
+Hamamoto
+"...I-it doesn't matter... Dad and Mom are both gone, because of the fighting... ...I'll be going to Mom soon too..."
+
+[stg_050.54464]
+Hamamoto
+"I... I... don't want this... To die in a place where neither Mom nor Dad is..."
+
+[stg_050.54544]
+Hamamoto
+"To die all alone... I... I don't want to!!"
+
+[stg_050.54592]
+Citizen
+"No! You mustn't turn back! We're already...!"
+
+[stg_050.54656]
+Hamamoto
+"I don't want tooo!! I'm scared...! I'm scareeed!! Dad, Mom!!"
+
+[stg_050.54736]
+Hamamoto
+"I-I'm scareeed!! Somebody! Somebody help meee!! Daaad! Mooom!!"
+
+[stg_050.54848]
+Hamamoto
+"I haven't done anything yet... I haven't even lived! And I'm going to die... to die! I...! I...!!"
+
+[stg_050.54960]
+Kappei
+"Hamamotooooo!!"
+

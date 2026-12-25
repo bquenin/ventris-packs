@@ -1,0 +1,2736 @@
+[stg_044.058880]
+Ichitaro
+"What was that facility in the end?"
+
+[stg_044.058944]
+Gengoro
+"A laboratory for raising human ability to the utmost limit, to make soldiers of people."
+
+[stg_044.059024]
+Gengoro
+"For that, they say, it went as far as giving them drugs, controlling their minds, and altering their bodies."
+
+[stg_044.059120]
+Hanae
+"How horrible... Even if it's to win a war, to go as far as that..."
+
+[stg_044.059200]
+Heizaemon
+"......"
+
+[stg_044.059232]
+Umee
+"Grandfather..."
+
+[stg_044.059264]
+Heizaemon
+"I know... That we've got no right at all to condemn 'em..."
+
+[stg_044.059344]
+Heizaemon
+"Keiko an' Uchuta will probably feel somethin' over this."
+
+[stg_044.059424]
+Umee
+"...It couldn't be helped, but we did a cruel thing..."
+
+[stg_044.059488]
+Ichitaro
+"They say that Captain Gladys and the others have arrived at the lab. They'll go on to investigate the inside."
+
+[stg_044.059584]
+Gengoro
+"Until the crews of the Minerva and the Argama finish their mission, we'll keep watch on the area!"
+
+[stg_044.059680]
+Rey
+"......"
+
+[stg_044.059696]
+Shinn
+"Are you all right, Rey?"
+
+[stg_044.059728]
+Rey
+"I am sorry to have worried you... I was only a little shaken."
+
+[stg_044.059792]
+Shinn
+"It's no wonder. Anybody'd feel sick, being shown a sight like that."
+
+[stg_044.059872]
+Shinn
+"If you like, go and rest in our room."
+
+[stg_044.059920]
+Rey
+"Never mind that, there is something I want to ask you."
+
+[stg_044.059960]
+Shinn
+"Huh...?"
+
+[stg_044.059984]
+Rey
+"Who is Stellar?"
+
+[stg_044.060016]
+Shinn
+"That's..."
+
+[stg_044.060048]
+Gengoro
+"All units, launch! We're going to intercept Phantom Pain!"
+
+[stg_044.060112]
+Amuro
+"Athrun, do you mean to fight alone?"
+
+[stg_044.060160]
+Athrun
+"It's possible that the Archangel will step in on the battle line again."
+
+[stg_044.060240]
+Athrun
+"If that happens, I intend to stop them."
+
+[stg_044.060304]
+Lunamaria
+(Captain Athrun... He seemed angry too, when he was in contact with Kira Yamato...)
+
+[stg_044.060400]
+Lunamaria
+(I turned my report and the photos in to Captain Gladys, but it doesn't look like he's a spy.)
+
+[stg_044.060512]
+Joseph
+(But not all of the doubts have been cleared away. I don't mean to stir up needless suspicion, but his movements still need watching.)
+
+[stg_044.060640]
+Joseph
+(I must say, though, that reporter woman... She had such honest eyes...)
+
+[stg_044.060720]
+Kappei
+"Those Phantom Pain guys! We beat them to a pulp, and they still haven't learned?!"
+
+[stg_044.060816]
+Kappei
+"Uchuta, Keiko! This time let's beat them for good!"
+
+[stg_044.060896]
+Keiko
+"......"
+
+[stg_044.060912]
+Kappei
+"What's the matter, Keiko? Got a stomachache or something?!"
+
+[stg_044.060960]
+Uchuta
+"Tch... You simple-minded...! Keiko's..."
+
+[stg_044.061008]
+Keiko
+"It's all right, Uchuta... Don't tell Kappei..."
+
+[stg_044.061072]
+Uchuta
+"If you say so..."
+
+[stg_044.061120]
+Kappei
+"I don't know what that's about, but here they come!"
+
+[stg_044.061184]
+Boss
+"The Argama and the Minerva aren't even here, and they came out in droves!"
+
+[stg_044.061264]
+Koji
+"That's how guilty they feel about that lab!"
+
+[stg_044.061328]
+Rey
+"Shinn... That girl Stellar is the one riding in the Gaia, is she not?"
+
+[stg_044.061408]
+Shinn
+"She should be."
+
+[stg_044.061440]
+Rey
+"Because of what happened at Armory One, we cannot get everyone's cooperation. We will stop her by ourselves."
+
+[stg_044.061536]
+Shinn
+"Rey... Why are you helping me?"
+
+[stg_044.061600]
+Rey
+"Do you need a reason?"
+
+[stg_044.061632]
+Shinn
+"No... Thanks, Rey..."
+
+[stg_044.061680]
+Lunamaria
+"What are you two talking about?"
+
+[stg_044.061728]
+Shinn
+"It's man-to-man talk."
+
+[stg_044.061760]
+Lunamaria
+"What's that supposed to mean?!"
+
+[stg_044.061792]
+Rey
+"We will intercept the Second Stage Series ourselves... That is all we were talking about."
+
+[stg_044.061888]
+Lunamaria
+"Roger...! Our history with those guys ends here, too!"
+
+[stg_044.061984]
+Shinn
+(Stellar... I'll stop you...!)
+
+[stg_044.062032]
+Sting
+"Are you ready, Auel, Stellar? We're going to do it in coordination, the way Major Buran drilled into us...!"
+
+[stg_044.062128]
+Stellar
+"Okay...!"
+
+[stg_044.062160]
+Auel
+"......"
+
+[stg_044.062192]
+Neo
+"To all units. Our mission is to annihilate {SQUAD}, and at the same time to take control of the lab."
+
+[stg_044.062272]
+Neo
+"If it proves impossible to take control, the lab is to be incinerated."
+
+[stg_044.062336]
+Auel
+"No...!"
+
+[stg_044.062368]
+Sting
+"What's the matter, Auel? Got a problem with the operation?"
+
+[stg_044.062432]
+Auel
+"That lab's... It's where we used to be!"
+
+[stg_044.062496]
+Auel
+"Mom's... Mom's there...!"
+
+[stg_044.062560]
+Sting
+"Auel...!"
+
+[stg_044.062592]
+Auel
+"ZAFT's gonna... kill my mom...! I've gotta save her... I've gotta save her!!"
+
+[stg_044.062672]
+Four
+"Colonel! Something's wrong with Auel!"
+
+[stg_044.062720]
+Neo
+"...Auel and the others are from that lab... And I hear that there was a woman on the staff there who doted on Auel."
+
+[stg_044.062832]
+Four
+"Then by 'Mom,' he means..."
+
+[stg_044.062864]
+Neo
+"Auel loved that staff member like a mother."
+
+[stg_044.062928]
+Neo
+"I suppose that memory's making his mind unstable."
+
+[stg_044.062992]
+Four
+"Auel can't fight! Please pull him back!"
+
+[stg_044.063056]
+Neo
+"Auel! If you want to protect your mom, fight! Smash {SQUAD}!"
+
+[stg_044.063128]
+Auel
+"!"
+
+[stg_044.063152]
+Auel
+"Protect... my mom... I'm going to... protect my mom!"
+
+[stg_044.063216]
+Sting
+"Let's go, Stellar! We're going to protect Auel's mom!"
+
+[stg_044.063280]
+Stellar
+"Yeah! Dying's no good...! Protect... Stellar will protect them!"
+
+[stg_044.063344]
+Four
+"No..."
+
+[stg_044.063376]
+Neo
+"They have no choice but to fight and win... And for that, I'll use any means..."
+
+[stg_044.063472]
+Neo
+"Four... This is how the military does things. If you despair of it, then stand down."
+
+[stg_044.063536]
+Four
+"......"
+
+[stg_044.063568]
+Four
+"...No, I'll fight too. To protect Auel's memories, even if they're an illusion...!"
+
+[stg_044.063664]
+Neo
+"I see... I'll be relying on you."
+
+[stg_044.063712]
+Kamille
+"Four... So you're going to fight after all...!"
+
+[stg_044.063760]
+Four
+(Farewell, Kamille... But I don't think that I wish we'd never met...)
+
+[stg_044.063856]
+Four
+(Because the time I spent with you is one of the few precious memories that I have...)
+
+[stg_044.063952]
+Kamille
+"If you've shaken off your doubts... then I'll brace myself too...!"
+
+[stg_044.064016]
+Gengoro
+"To all units! The enemy's aim is to recapture the lab!"
+
+[stg_044.064064]
+Gengoro
+"If they break through our defense line, Captain Gladys and the others in the lab will be in danger!"
+
+[stg_044.064160]
+Eiji
+"Roger! In short, we just don't let the enemy through!"
+
+[stg_044.064224]
+Toga
+"We will settle things with Phantom Pain too, before we reach Gibraltar...!"
+
+[stg_044.064304]
+Neo
+"All units, begin the attack! We're going to avenge Major Buran and Lieutenant Rosamia!"
+
+[stg_044.064384]
+Miashei
+"There's a transport coming from the northeast!"
+
+[stg_044.064432]
+Gavane
+"Damn it! The Mobile Suit unit was a decoy!"
+
+[stg_044.064496]
+Yuna
+"The Colonel can be quite admirable. To let me have the glory like this..."
+
+[stg_044.064576]
+Todaka
+"And that is why we must be sure to make this mission succeed."
+
+[stg_044.064640]
+Ben
+"This plane will charge the lab! We'll bury the facility and {SQUAD}'s leaders together!"
+
+[stg_044.064720]
+Ben
+"This battle is to avenge Major Buran! All hands, do your utmost!"
+
+[stg_044.064784]
+Todaka
+"MURASAME unit, support the Garuda-class!"
+
+[stg_044.064848]
+Toshiya
+"They're gonna charge?!"
+
+[stg_044.064896]
+Athrun
+"All units, stop the Garuda-class! Don't let it break through!"
+
+[stg_044.064960]
+Yuna
+"Heh heh heh... If we defeat the world-famous {SQUAD}, Orb's standing within the Earth Federation will rise too."
+
+[stg_044.065056]
+Yuna
+"Now, everyone, do your best! For the sake of Orb, and of this world!"
+
+[stg_044.065136]
+Todaka
+"......"
+
+[stg_044.065168]
+Leele
+"Something on the radar! It's the Archangel!"
+
+[stg_044.065232]
+Luna
+"What?! At a time like this?!"
+
+[stg_044.065280]
+Athrun
+"Kira...!"
+
+[stg_044.065312]
+Koji
+"So those guys are here again!"
+
+[stg_044.065360]
+Cagalli
+"Orb forces! Cease fighting immediately, and withdraw your troops!"
+
+[stg_044.065424]
+Todaka
+"Lady Cagalli...!"
+
+[stg_044.065456]
+Cagalli
+"Orb must not fight a battle like this!"
+
+[stg_044.065504]
+Baba
+"Nngh...!"
+
+[stg_044.065536]
+Shinn
+"Those guys...! They don't even understand the situation!"
+
+[stg_044.065600]
+Cagalli
+"You can't protect anything like this! Don't do whatever the Federation Forces say! Remember Orb's ideals!"
+
+[stg_044.065696]
+Cagalli
+"Without them, what is this army for?!"
+
+[stg_044.065744]
+Shinn
+"Why do you... always come out with those pretty words...?!"
+
+[stg_044.065808]
+Waltfeld
+"So they won't accept it after all..."
+
+[stg_044.065856]
+Ben
+"Representative Seiran, are they...?!"
+
+[stg_044.065904]
+Yuna
+"Th-they have nothing to do with us! But hurry, while they're holding {SQUAD} down!"
+
+[stg_044.066000]
+Waltfeld
+"What do we do, Captain Ramius?"
+
+[stg_044.066048]
+Murrue
+"We have no choice. We'll fight ZAFT here."
+
+[stg_044.066112]
+Miriallia
+"Mr. Chandra, I'll help you with the control."
+
+[stg_044.066176]
+Chandra
+"That's a big help! ...So, what happened to Elthman?"
+
+[stg_044.066240]
+Miriallia
+"I dumped him."
+
+[stg_044.066272]
+Chandra
+(Dearka Elthman... He's unlucky in all sorts of ways...)
+
+[stg_044.066336]
+Amuro
+"All units, be careful! The Archangel and the Freedom will be coming for us!"
+
+[stg_044.066432]
+Toshiya
+"I get that they want to protect the Orb forces, but think about the situation!"
+
+[stg_044.066512]
+Kamille
+"Athrun! Can't you stop them?!"
+
+[stg_044.066576]
+Athrun
+"...If words aren't enough, then we have no choice but to stop them by force...!"
+
+[stg_044.066656]
+Quattro
+"All units, give priority to shooting down the Garuda! Don't bother with them more than you have to!"
+
+[stg_044.066736]
+Athrun
+"Don't you understand, Kira...?! Your power only throws the battlefield into confusion!"
+
+[stg_044.066832]
+Kira
+"Athrun!"
+
+[stg_044.066864]
+Shinn
+"How far do those guys mean to go to get in our way?!"
+
+[stg_044.066928]
+Loran
+"If you insist on fighting... then we have no choice but to face you...!"
+
+[stg_044.066992]
+Tetsuya
+"We're up against the heroes of the last great war...! Don't let your guard down!"
+
+[stg_044.067056]
+Kira
+"......"
+
+[stg_044.067072]
+Ben
+"Not yet! The Garuda won't fall yet!!"
+
+[stg_044.067120]
+Yuna
+"What are you saying?! Any way you look at it, it's hopeless now! Hurry up and break away!"
+
+[stg_044.067200]
+Ben
+"Silence! Someone who doesn't understand a soldier's pride and honor should keep his mouth shut!"
+
+[stg_044.067264]
+Yuna
+"Wh-what?! What a way to speak to me, the Representative of Orb!"
+
+[stg_044.067360]
+Yuna
+"Colonel Todaka, we're escaping! I'll have this man demoted, whatever it takes!"
+
+[stg_044.067456]
+Todaka
+"If you wish to flee, then please do so by yourself."
+
+[stg_044.067504]
+Yuna
+"Wh-what?!"
+
+[stg_044.067536]
+Todaka
+"I too shall carry out the order to defeat {SQUAD} to the last. As a soldier of Orb, which has sided with the Federation!"
+
+[stg_044.067632]
+Todaka
+"With this, the valor of Orb will resound throughout the world!"
+
+[stg_044.067712]
+Yuna
+"Y-you've got to be joking! I'm not going along with that! If you die, it's all over!"
+
+[stg_044.067824]
+Todaka
+"Now that we have sold off what must be protected even in death, we have to stake our lives!"
+
+[stg_044.067920]
+Todaka
+"If you too are a leader, then you should know that!"
+
+[stg_044.067984]
+Yuna
+"I-I don't care! Do as you like! I'm escaping!"
+
+[stg_044.068048]
+Ben
+"Colonel Todaka..."
+
+[stg_044.068080]
+Todaka
+"Captain Wooder, I do not believe that the Federation's way of doing things is right."
+
+[stg_044.068160]
+Todaka
+"Nor Orb's way of pandering to it."
+
+[stg_044.068208]
+Ben
+"......"
+
+[stg_044.068224]
+Todaka
+"But to protect my homeland, Orb, I will fulfill my duty as a soldier."
+
+[stg_044.068304]
+Ben
+"I thank you for your cooperation."
+
+[stg_044.068336]
+Emma
+"That Garuda, does it mean to crash into the lab?!"
+
+[stg_044.068384]
+Quattro
+"This is bad! Captain Bright and the others are still in there!"
+
+[stg_044.068448]
+Ben
+"I'll destroy the lab, and the core members of {SQUAD}, with my own hands!"
+
+[stg_044.068512]
+Kamille
+"Four!"
+
+[stg_044.068544]
+Ben
+"Out of the way, Lieutenant Murasame! You leave the front without permission, and now you get in my way?!"
+
+[stg_044.068624]
+Four
+"I won't let you have... that lab!"
+
+[stg_044.068664]
+Rey
+"!"
+
+[stg_044.068688]
+Four
+"So that a tragedy like that will never be repeated again...!"
+
+[stg_044.068752]
+Four
+"And so that Auel's and everyone's memories won't be erased!"
+
+[stg_044.068816]
+Kamille
+"Stop it, Four! Not even the Psycho Gundam can do it!"
+
+[stg_044.068880]
+Shinn
+"Uoooooooh!"
+
+[stg_044.068912]
+Shinn
+"If I just smash the bridge!!"
+
+[stg_044.068944]
+Todaka
+"!"
+
+[stg_044.068960]
+Cagalli
+"Todakaaaaa!"
+
+[stg_044.068992]
+Luna
+"Did he get it?!"
+
+[stg_044.069024]
+Mizuki
+"It's no good! The Garuda won't stop now!"
+
+[stg_044.069072]
+Four
+"!"
+
+[stg_044.069088]
+Kamille
+"Stop it, Four! Don't do iiit!!"
+
+[stg_044.069152]
+Four
+"Farewell, Kamille... I'm glad that I could have a memory with you, at the end..."
+
+[stg_044.069232]
+Kamille
+"Fooour!!"
+
+[stg_044.069264]
+Amuro
+"No..."
+
+[stg_044.069296]
+Quattro
+"Does history... repeat itself...?"
+
+[stg_044.069344]
+Baba
+"Colonel Todaka...!"
+
+[stg_044.069376]
+Cagalli
+"Stop this now, Orb forces! What reason does Orb have to fight?!"
+
+[stg_044.069456]
+Baba
+"Ngh...!"
+
+[stg_044.069472]
+Cagalli
+"You mustn't strike them! Orb mustn't strike down those who aren't its enemies!"
+
+[stg_044.069568]
+Baba
+"...We are not permitted to stop fighting! This is an order...!"
+
+[stg_044.069632]
+Baba
+"From the leader our country has now, Yuna Roma Seiran!"
+
+[stg_044.069696]
+Cagalli
+"...!"
+
+[stg_044.069712]
+Baba
+"Then that is the will of the nation! And if so, it is the duty of us soldiers of Orb to obey it!"
+
+[stg_044.069808]
+Baba
+"Colonel Todaka showed us that with his own life!"
+
+[stg_044.069872]
+Cagalli
+"You...!"
+
+[stg_044.069904]
+Baba
+"No matter how wrong that path may be, no matter how hard, that alone we must keep! Do you understaaand?!"
+
+[stg_044.070016]
+Ichitaro
+"An Orb machine's coming!"
+
+[stg_044.070048]
+Baba
+"From the time that we left our country, we have long been prepared for this to be the place where we die...!"
+
+[stg_044.070128]
+Cagalli
+"All of you!"
+
+[stg_044.070160]
+Baba
+"Behold well our tears and our pride!!"
+
+[stg_044.070208]
+Heizaemon
+"...So ye'd give yer life for what ye believe in!"
+
+[stg_044.070256]
+Cagalli
+"Stooooop!"
+
+[stg_044.070288]
+Baba
+"Uoooooooooooh!!"
+
+[stg_044.070336]
+Hanae
+"Aaaaaagh!"
+
+[stg_044.070368]
+Ichitaro
+"Th-those people... I can't believe they'd ram us...!"
+
+[stg_044.070432]
+Gengoro
+"Don't falter! Check the damage, hurry!!"
+
+[stg_044.070496]
+Cagalli
+"Like this... A thing as senseless as this...!"
+
+[stg_044.070544]
+Athrun
+"Ngh...!"
+
+[stg_044.070576]
+Athrun
+"It was the Federation Forces that attacked! Are you saying it'd be fine if {SQUAD} lost?!"
+
+[stg_044.070672]
+Kira
+"Why do you...?!"
+
+[stg_044.070704]
+Athrun
+"That's why I told you to go back! You say that you don't want to strike, and then look at you!!"
+
+[stg_044.070784]
+Kira
+"I understand, but... I understand what you're saying too, but...!"
+
+[stg_044.070848]
+Kira
+"But Cagalli's... crying right now!"
+
+[stg_044.070912]
+Athrun
+"...!"
+
+[stg_044.070944]
+Kira
+"She's crying now because she didn't want it to turn out like this! Why don't you understand that?!"
+
+[stg_044.071040]
+Kira
+"And yet you say that this battle, and this sacrifice, can't be helped..."
+
+[stg_044.071104]
+Kira
+"That it's all the fault of Orb and Cagalli... And saying that, you'd strike it down?! What Cagalli's trying to protect!"
+
+[stg_044.071216]
+Athrun
+"...Kira..."
+
+[stg_044.071248]
+Kira
+"Then I'll... strike you down!"
+
+[stg_044.071280]
+Athrun
+"!"
+
+[stg_044.071296]
+Athrun
+"Kiraaaaaa!!"
+
+[stg_044.071328]
+Lunamaria
+"Captain Athrun!!"
+
+[stg_044.071360]
+Gengoro
+"Anyone who's free, go and rescue Athrun! Hurry!!"
+
+[stg_044.071440]
+Eiji
+"That guy Kira... He shot down his own buddy...?!"
+
+[stg_044.071504]
+Tetsuya
+"What is he...?!"
+
+[stg_044.071536]
+Miriallia
+"The end of the battle is confirmed. The Federation Forces machines have all been shot down, or have fallen back."
+
+[stg_044.071616]
+Waltfeld
+"So in the end, we got no results at all..."
+
+[stg_044.071680]
+Murrue
+"Kira, Captain Waltfeld, fall back too! The Archangel will break away as well!"
+
+[stg_044.071776]
+Koji
+"Damn it! They run riot as they please again, and then it's just goodbye?!"
+
+[stg_044.071856]
+Loran
+"What is it with those people...?!"
+
+[stg_044.071920]
+Heizaemon
+"...Some give their lives for their mission, an' some go forward for what they believe in... An' they'll use any means to do it, eh...?"
+
+[stg_044.072032]
+Gengoro
+"It's the same with us... With the Jin family, and with {SQUAD} too..."
+
+[stg_044.072096]
+Heizaemon
+"That both of us have things that we can't give up, today's battle made that plain..."
+
+[stg_044.072176]
+Heizaemon
+"As long as we can't join hands... Archangel, next time we'll have to take ye on in earnest."
+
+[stg_044.072272]
+Kamille
+"Four..."
+
+[stg_044.072304]
+Amuro
+"If we go on fighting like this... what will become of us, and of the world...?"
+
+[stg_044.072368]
+Quattro
+"But we have to go forward... For that Kira Yamato chose that too, and appeared before us."
+
+[stg_044.072480]
+Shinn
+"Kira Yamato... The Freedom..."
+
+[stg_044.072528]
+Ichitaro
+"There's a transmission from Captain Bright. He says that Captain Lowen of Chimera has appeared at the lab..."
+
+[stg_044.072624]
+Heizaemon
+"Him...? What on earth does he want in a place like this?"
+
+[stg_044.072688]
+Neo
+"Tch! So I've got no choice but to leave the rest to Yuna Roma and Captain Wooder!"
+
+[stg_044.072768]
+Neo
+(Though whether the operation succeeds or fails, I'll probably be fired...)
+
+[stg_044.072848]
+Sting
+"Damn iiit! Is this all my power amounts to?!"
+
+[stg_044.072912]
+Sting
+"Have I got no choice but to pull back, without even protecting Auel's memories?!"
+
+[stg_044.072992]
+Auel
+"It's all right, Sting...! I'll protect my mom... I'll protect the lab...!"
+
+[stg_044.073072]
+Sting
+"Have I got no choice but to pull back, without even avenging Auel?!"
+
+[stg_044.073136]
+Four
+"Sting..."
+
+[stg_044.073168]
+Auel
+"Mom... I'll... protect... you... Mom..."
+
+[stg_044.073216]
+Sting
+"You're kidding, right, Auel...? That joke's... going way too far..."
+
+[stg_044.073280]
+Sting
+"Auel... Aueeel!!"
+
+[stg_044.073328]
+Stellar
+"Ah... ahh... Auel...! Auel!!"
+
+[stg_044.073376]
+Four
+(Auel... I'll protect your memories...)
+
+[stg_044.073440]
+Neo
+(Forgive me, Auel... We'll avenge you...!)
+
+[stg_044.073504]
+Stellar
+"Ah... aah!"
+
+[stg_044.073536]
+Shinn
+"Stellar!!"
+
+[stg_044.073568]
+Rey
+"It is all right, Shinn. The area around the cockpit is intact. She is probably unconscious."
+
+[stg_044.073664]
+Rey
+"Vino, Yolant. I have found the pilot of an enemy machine that was shot down. Take the pilot into custody."
+
+[stg_044.073760]
+Shinn
+"Rey..."
+
+[stg_044.073776]
+Rey
+"Leave that pilot to Vino and Yolant. Now concentrate on the enemy in front of you."
+
+[stg_044.073856]
+Shinn
+"Yeah...! Thanks, Rey...!"
+
+[stg_044.073904]
+Four
+"Ngh...! Aah!"
+
+[stg_044.073936]
+Quattro
+"The pressure from the Psycho Gundam has stopped!"
+
+[stg_044.074000]
+Kamille
+"Four! It's me, Kamille! Can you hear my voice?!"
+
+[stg_044.074080]
+Four
+"Ah... aah...!"
+
+[stg_044.074112]
+Amuro
+"Keep calling to her, Kamille! Set Four's mind free!"
+
+[stg_044.074192]
+Kamille
+"Hang in there, Four! Remember me! It's Kamille!"
+
+[stg_044.074272]
+Kamille
+"Fooour!"
+
+[stg_044.074304]
+Four
+"Kamille...?"
+
+[stg_044.074336]
+Kamille
+"Do you know me, Four...?!"
+
+[stg_044.074384]
+Four
+"Y-yeah..."
+
+[stg_044.074416]
+Kamille
+"Fall back, Four! You mustn't fight anymore!"
+
+[stg_044.074496]
+Four
+"But..."
+
+[stg_044.074528]
+Kamille
+"I'll look for your memories together with you! And I'll make the memories to come together with you!"
+
+[stg_044.074624]
+Kamille
+"So, Four! Stop fighting!!"
+
+[stg_044.074688]
+Sting
+"Go, Four."
+
+[stg_044.074720]
+Four
+"Sting...!"
+
+[stg_044.074752]
+Sting
+"I'll protect the lab. I've got memories there too."
+
+[stg_044.074848]
+Sting
+"So you go. Go and make new memories."
+
+[stg_044.074928]
+Stellar
+"Thank you, Four... You protected Stellar."
+
+[stg_044.075008]
+Stellar
+"So, Four... Go."
+
+[stg_044.075056]
+Four
+"Thank you, Stellar..."
+
+[stg_044.075088]
+Kamille
+"Come on, Four!"
+
+[stg_044.075120]
+Four
+"Kamille..."
+
+[stg_044.075152]
+Four
+"I'll be waiting. For you to come and get me."
+
+[stg_044.075216]
+Shinn
+"You did it, Kamille...!"
+
+[stg_044.075248]
+Eiji
+"Your guts won the day! You lucky son of a gun!"
+
+[stg_044.075312]
+Kamille
+"But the battle isn't over yet...! Let's do it!"
+
+[stg_044.075376]
+Amuro
+"That's right. Let's be sure to get back alive, Kamille."
+
+[stg_044.075440]
+Kamille
+"Yes, sir!"
+
+[stg_044.075472]
+Baba
+"Ngh...! Not yet! We cannot retreat here!"
+
+[stg_044.075536]
+Gengoro
+"Don't falter! Check the damage, hurry!"
+
+[stg_044.075600]
+Murrue
+"We've always managed to get through something like this...! She won't go down yet!"
+
+[stg_044.075680]
+Gengoro
+"They still mean to fight...?!"
+
+[stg_044.075728]
+Heizaemon
+"They've got their own reasons why they can't back down, just like us...!"
+
+[stg_044.075792]
+Kira
+"Not yet...! I have a reason why I can't back down!"
+
+[stg_044.075856]
+Athrun
+"Kira! Do you still not understand?!"
+
+[stg_044.075904]
+Kira
+"The ones who don't understand are you! Athrun!"
+
+[stg_044.075968]
+Waltfeld
+"Tch! We knew from the very start that we'd be at a disadvantage in this battle!"
+
+[stg_044.076048]
+Waltfeld
+"I'll fight for as long as my spirit holds out...! Though I don't know how far I'll get!"
+
+[stg_044.076144]
+Gengoro
+"This is bad! Captain Gladys and the others are in the lab!"
+
+[stg_044.076208]
+Heizaemon
+"...It's too late now... We've been defeated..."
+
+[stg_044.076272]
+Sting
+(Wait for me, Auel...! I'll beat these guys, and protect your memories of your mom!)
+
+[stg_044.076384]
+Auel
+"Mom...! Mom! I'll protect you!"
+
+[stg_044.076448]
+Auel
+"I'll protect you no matter what, Mom! That's what I got strong for!!"
+
+[stg_044.076528]
+Stellar
+"Protect...! Stellar will protect them...! Auel and Sting and Four and Neo and Shinn!!"
+
+[stg_044.076624]
+Shinn
+"Stop it, Stellar! Don't you know me?!"
+
+[stg_044.076688]
+Stellar
+"{SQUAD}! Our enemy! I'll defeat you, no matter what!!"
+
+[stg_044.076736]
+Rey
+"Shinn! She is delirious! Destroy her machine, and stop her from fighting!"
+
+[stg_044.076816]
+Shinn
+"But..."
+
+[stg_044.076832]
+Rey
+"If we get her out of the machine, something can be done! Concentrate on that alone for now!"
+
+[stg_044.076912]
+Shinn
+"All right...! I've got no choice but to do it!"
+
+[stg_044.076960]
+Four
+(Memories... The past... They're tormenting Rosamia and Auel...)
+
+[stg_044.077040]
+Four
+"But not all memories are sad...! So, Auel... I'll protect your memories!"
+
+[stg_044.077136]
+Four
+"You who bring on my headaches, disappear!"
+
+[stg_044.077184]
+Kamille
+"Four... And it was only a few hours ago that we met..."
+
+[stg_044.077248]
+Kamille
+"Four...! I won't look away anymore! If you say that you'll fight..."
+
+[stg_044.077328]
+Kamille
+"then I'll face it head-on! With my life at stake!"
+
+[stg_044.077392]
+Neo
+"Here I am, playing the decoy. I'm counting on you, Yuna Roma."
+
+[stg_044.077456]
+Neo
+"If I fail any more than this, my own neck really will be on the line!"
+
+[stg_044.077536]
+Baba
+"Archangel! Lady Cagalli! Watch us fight!"
+
+[stg_044.077616]
+Baba
+"This is the duty of Orb's soldiers, and our very lives!"
+
+[stg_044.077696]
+Ben
+"This is the battle to avenge Major Buran! On the name of Phantom Pain, we'll win, no matter what!"
+
+[stg_044.077792]
+Yuna
+"That's the spirit, Captain Wooder. Do carry on like that."
+
+[stg_044.077856]
+Todaka
+(...I thought that he had come to the front to raise the soldiers' morale, but...)
+
+[stg_044.077936]
+Todaka
+(does he have nothing in his head but his own glory in battle...?)
+
+[stg_044.078000]
+Ben
+"Orb forces, follow us! This plane will charge the lab!"
+
+[stg_044.078064]
+Kappei
+"Here we go!! Like we'd lose to people who turn human beings into weapons!"
+
+[stg_044.078144]
+Uchuta
+(Kappei... Haven't you noticed...?)
+
+[stg_044.078192]
+Keiko
+(We were taught to fight by Sleep-Learning, and we're the same as them...)
+
+[stg_044.078272]
+Kappei
+"You bastard! Don't think you can do as you please forever!"
+
+[stg_044.078336]
+Kappei
+"I'm gonna pull those wings off, and make you apologize in front of everybody!!"
+
+[stg_044.078400]
+Koji
+"He's fast...! He wasn't the ace pilot of the last war for nothing!"
+
+[stg_044.078480]
+Koji
+"But if we let you do as you like any longer, there'll only be more needless victims!"
+
+[stg_044.078576]
+Tetsuya
+"Tch! What's with this guy?! Is he missing the cockpits and engines on purpose?!"
+
+[stg_044.078672]
+Tetsuya
+"I don't know what you're thinking, but I can't be bothered with such half-baked self-satisfaction!"
+
+[stg_044.078768]
+Kamille
+"What are you thinking?! If you want to stop the war, crush the Federation Forces or us one at a time!"
+
+[stg_044.078880]
+Kamille
+"But no, you go out of your way to throw the battle line into confusion! We're not doing this for fun!"
+
+[stg_044.078976]
+Quattro
+"Does that half-hearted way of fighting come from confidence in your own skill...?!"
+
+[stg_044.079040]
+Quattro
+"Then show me how you'll fight when an opponent appears who can shatter it!"
+
+[stg_044.079120]
+Amuro
+"He's fast, all right...! But as long as there's no intent to kill in his movements, there's nothing to fear!"
+
+[stg_044.079200]
+Amuro
+"I can't be bothered with childish idealism that persuades nobody! Be gone!"
+
+[stg_044.079296]
+Loran
+"Do you understand what you're doing?!"
+
+[stg_044.079376]
+Loran
+"If you say that you'll stop battles in a way like this, then I'll fight you!"
+
+[stg_044.079456]
+Loran
+"I'll never accept people who don't understand what it means to shed blood!!"
+
+[stg_044.079536]
+Shinn
+"What are you supposed to be?! It's because of your selfish fighting that Heine died!"
+
+[stg_044.079624]
+Kira
+"!"
+
+[stg_044.079648]
+Shinn
+"If it's war, I can accept that it can't be helped! But how can I forgive you people, who just do as you like?!"
+
+[stg_044.079744]
+Athrun
+"Do you still not understand, Kira?! If you say that you're going to fight, then make it clear who you're fighting!"
+
+[stg_044.079840]
+Athrun
+"All that you're doing is throwing the battlefield into confusion!"
+
+[stg_044.079920]
+Athrun
+"You say that you want to stop the war, and yet what you're doing makes for needless victims!"
+
+[stg_044.080032]
+Kira
+"Then what are you fighting for? Is it for Chairman Dullindal?!"
+
+[stg_044.080112]
+Athrun
+"It's for the world that Chairman Dullindal's trying to make!"
+
+[stg_044.080192]
+Athrun
+"I believe in the Chairman, who's working to change the world in reality, not with idealism like yours!"
+
+[stg_044.080304]
+Athrun
+"And for that, Kira, I'll fight even you and Cagalli!"
+
+[stg_044.080384]
+Toga
+"The way this pilot moves is not normal...!"
+
+[stg_044.080448]
+Eiji
+"Don't be scared, Toga! If we leave a guy like this alone, there'll be more damage!"
+
+[stg_044.080544]
+Eiji
+"Let's go! We're going to beat him with our own hands!!"
+
+[stg_044.080608]
+Toga
+"Yeah! I know!"
+
+[stg_044.080640]
+Toshiya
+"I get what you're trying to say! But your way of doing it is insane!"
+
+[stg_044.080704]
+Toshiya
+"Do you mean to smash both the Federation Forces and ZAFT, and become the ruler of the world?!"
+
+[stg_044.080800]
+{HERO}
+"This pilot is good...! But I am not afraid...!"
+
+[stg_044.080864]
+{HERO}
+"...I cannot explain it well, but... is it like... the way I fight...?"
+
+[stg_044.081344]
+ 
+                              - Garuda-class, bridge -
+
+[stg_044.081392]
+Todaka
+"Colonel Todaka, commander of the Orb forces, reporting in."
+
+[stg_044.081456]
+Neo
+"Welcome to Phantom Pain. I'm Colonel Neo Lorrnoke, the field commander of this unit."
+
+[stg_044.081552]
+Todaka
+"And this is Representative Yuna Roma Seiran, Orb's head of state."
+
+[stg_044.081648]
+Yuna
+"Pleased to meet you, Colonel Lorrnoke."
+
+[stg_044.081696]
+Neo
+"The pleasure is mine. But for the Representative to come to the front himself..."
+
+[stg_044.081760]
+Yuna
+"As I'm lending you Orb's forces, it's only natural that I, as Representative, should want to see the results with my own eyes."
+
+[stg_044.081872]
+Yuna
+"But I'd heard that Phantom Pain was the elite of the Federation Forces, and yet you seem to be having a hard time of it."
+
+[stg_044.081984]
+Neo
+"It is embarrassing. ...Though in the case of the other day, it was the fault of an unexpected guest."
+
+[stg_044.082080]
+Yuna
+"If you mean the Archangel, I'm sorry to say that we know nothing about it."
+
+[stg_044.082176]
+Yuna
+"It has nothing to do with Orb... Or rather, it's a hateful enemy that kidnapped our former Representative."
+
+[stg_044.082272]
+Ben
+(Look who's talking...! As if it weren't his own people's blunder!)
+
+[stg_044.082336]
+Yuna
+"In any case, I've gone to the trouble of dispatching our country's forces."
+
+[stg_044.082416]
+Yuna
+"I'm looking forward to your winning glory in battle, whether it's against {SQUAD} or the Archangel."
+
+[stg_044.082528]
+Neo
+"I understand, sir."
+
+[stg_044.082560]
+Ben
+"Colonel, word from headquarters. They say that there's been movement from {SQUAD}."
+
+[stg_044.082624]
+Neo
+"Have they started out for Gibraltar?"
+
+[stg_044.082672]
+Ben
+"No... It seems that they've sent a small unit to Lodonia. It's probably reconnaissance, or an investigation of some sort."
+
+[stg_044.082784]
+Neo
+"Lodonia...? That place... It can't be..."
+
+[stg_044.082864]
+ 
+                        - Inside the research facility -
+
+[stg_044.082912]
+Julie
+"So this is that suspicious facility..."
+
+[stg_044.082960]
+Kazami
+"Mm... It does seem to be a laboratory of some kind."
+
+[stg_044.083024]
+Rey
+"I am sorry, Dr. Kazami. That we have you accompany us on our mission."
+
+[stg_044.083104]
+Kazami
+"I don't mind. It turned out to be a research facility, as expected, so it seems that a scientist like me will be of some use."
+
+[stg_044.083200]
+Julie
+"Be careful, Shinn, Rey. Any way you look at it, this facility can only have been wrecked in some sort of battle."
+
+[stg_044.083312]
+Shinn
+"A battle inside the facility... So people fought each other..."
+
+[stg_044.083376]
+Rey
+"Let us go on, anyway. Depending on what we find, we may have to have the Minerva come too..."
+
+[stg_044.083504]
+ 
+                           - Port Tarkius, in the city -
+
+[stg_044.083552]
+Kihel
+"...Loran... The Moonrace unit of the other day were Ghingnham's men."
+
+[stg_044.083632]
+Loran
+"By Ghingnham, you mean... the supreme commander of the Moonrace's fleet...?"
+
+[stg_044.083712]
+Kihel
+"While the Dianna Counter is a gathering of citizens who volunteered, the Ghingnham Fleet can be called a regular army."
+
+[stg_044.083824]
+Loran
+"Then why would they come down to the Earth, and attack ZAFT, when we're supposed to be forming an alliance...?"
+
+[stg_044.083904]
+Kihel
+"That man is probably dissatisfied that we are trying to join hands with PLANT."
+
+[stg_044.084000]
+Kihel
+"That man Gym Ghingnham..."
+
+[stg_044.084048]
+Lacus
+"Um..."
+
+[stg_044.084080]
+Loran
+"Who are you...?!"
+
+[stg_044.084128]
+Lacus
+"I am sorry if I startled you. ...I seem to have lost my way..."
+
+[stg_044.084224]
+Loran
+"You're... lost?"
+
+[stg_044.084272]
+Lacus
+"Yes... I was taking a walk while my friends saw to some business..."
+
+[stg_044.084352]
+Kihel
+"You must be in difficulty. We are not from this place either, but we shall help you as much as we can."
+
+[stg_044.084464]
+Lacus
+"Thank you very much."
+
+[stg_044.084496]
+Loran
+(There's something mysterious about her... But... I feel like I've seen her somewhere...)
+
+[stg_044.084592]
+???
+(I've found you, Dianna Soriel...)
+
+[stg_044.084640]
+???
+(I don't know if you're traveling incognito or what, but going off apart from the others will cost you your life.)
+
+[stg_044.084736]
+???
+(You people around her... If you want to hate somebody, hate Dianna. That woman brings misfortune to those around her.)
+
+[stg_044.084832]
+Four
+"What are you up to, Sting? Bringing me out to a place like this..."
+
+[stg_044.084912]
+Sting
+"It's a date."
+
+[stg_044.084944]
+Four
+"Huh...?"
+
+[stg_044.084976]
+Sting
+"Though I'm not the one you're going out with."
+
+[stg_044.085040]
+Four
+"What are you trying to say...?"
+
+[stg_044.085072]
+Sting
+"Don't look so scary. Believe it or not, we're... grateful to you."
+
+[stg_044.085152]
+Sting
+"This is our thanks for being good to Stellar."
+
+[stg_044.085216]
+Sting
+"Major Buran and Rosamia died right in front of her, and Stellar's gone to pieces..."
+
+[stg_044.085312]
+Sting
+"It's a ridiculous story... Stellar's a soldier, and her 《Block Word》 is 'death'..."
+
+[stg_044.085408]
+Four
+"It is, isn't it...?"
+
+[stg_044.085440]
+Sting
+"For us, there're only two ways it can go. Either we die in battle, or we stop being useful and get thrown away..."
+
+[stg_044.085552]
+Sting
+"And in the middle of all that, you and Rosamia taught her for the first time what a friend is, and I'm grateful for that."
+
+[stg_044.085664]
+Four
+"No, Sting... It's the same for me..."
+
+[stg_044.085728]
+Four
+"I'm grateful to Stellar... For becoming my friend..."
+
+[stg_044.085792]
+Sting
+"But, Four... You've got somebody else you want to see, besides Stellar and Rosamia, right?"
+
+[stg_044.085888]
+Sting
+"{SQUAD}'s people are in this city... So instead of thanks, we've gone and stuck our noses in."
+
+[stg_044.085984]
+Auel
+"You'd better be grateful. It was a real pain to drag this guy out."
+
+[stg_044.086064]
+Sting
+"Don't spoil the mood, Auel. We're going back."
+
+[stg_044.086128]
+Four
+"Thank you, Sting, Auel..."
+
+[stg_044.086176]
+Sting
+"I'll tell Neo that you're out scouting the area, or something."
+
+[stg_044.086240]
+Auel
+"But there's a limit to how long we can cover for you! Be back within 2 hours!"
+
+[stg_044.086320]
+Four
+"Yeah..."
+
+[stg_044.086352]
+Sting
+"See you, lover boy. Take good care of Four."
+
+[stg_044.086416]
+Kamille
+"Y-yeah..."
+
+[stg_044.086448]
+Kamille
+"Are those two also...?"
+
+[stg_044.086480]
+Four
+"Yes... The same as Stellar and Rosamia..."
+
+[stg_044.086528]
+Four
+"They're my friends."
+
+[stg_044.086560]
+Kamille
+"I see..."
+
+[stg_044.086592]
+Athrun
+"I was surprised, Miriallia... When word came to the Minerva from you."
+
+[stg_044.086672]
+Miriallia
+"It's the first time we've met since the last great war, so it's been about 2 years, hasn't it...?"
+
+[stg_044.086752]
+Athrun
+"But how did you know that I was on that ship?"
+
+[stg_044.086832]
+Miriallia
+"You see, Athrun... The very reason I'm in this city is that somebody asked me to come..."
+
+[stg_044.086928]
+Athrun
+"Asked you...?"
+
+[stg_044.086960]
+Miriallia
+"That's right... That person wanted me to call you out... Look... Here they come."
+
+[stg_044.087056]
+Cagalli
+"Athrun..."
+
+[stg_044.087088]
+Athrun
+"Cagalli... And Kira too..."
+
+[stg_044.087136]
+Kira
+"I was surprised, Miriallia. To hear from you all of a sudden..."
+
+[stg_044.087216]
+Miriallia
+"I'm a photographer too now, in my small way. I really wanted to hear about the Archangel kidnapping Representative Athha firsthand, too."
+
+[stg_044.087344]
+Kira
+"But thank you... Because you acted as go-between, I was able to meet Athrun too."
+
+[stg_044.087440]
+Athrun
+"Cagalli..."
+
+[stg_044.087472]
+Cagalli
+"What's the meaning of this, Athrun?! You...!"
+
+[stg_044.087520]
+Athrun
+"......"
+
+[stg_044.087552]
+Cagalli
+"I was worried... I was worried the whole time! And then it came to that... to a wedding, and I couldn't get in touch with you, but..."
+
+[stg_044.087664]
+Cagalli
+"But... why?! Why did you go back to ZAFT, of all things?!"
+
+[stg_044.087744]
+Athrun
+"Because I thought that it'd be for the best, at the time. For my own sake, and for Orb's..."
+
+[stg_044.087840]
+Cagalli
+"No... How is that for Orb's sake...?!"
+
+[stg_044.087888]
+Kira
+"Cagalli..."
+
+[stg_044.087920]
+Athrun
+"Kira... What was that battle the other day? Why did you do a thing like that? Something so... stupid..."
+
+[stg_044.088016]
+Athrun
+"Because of that, the battlefield fell into confusion... and because of you, there were needless casualties too..."
+
+[stg_044.088096]
+Cagalli
+"Stupid...?! The ones you were about to fight were the Orb forces!"
+
+[stg_044.088192]
+Cagalli
+"That's why we...!"
+
+[stg_044.088224]
+Athrun
+"Did you think that Orb would meekly withdraw if you showed up there?!"
+
+[stg_044.088304]
+Athrun
+"That's not what you need to be doing, is it?!"
+
+[stg_044.088384]
+Athrun
+"Before you go out on a battlefield and say things like that, you should never have let Orb join in an alliance with the Federation!"
+
+[stg_044.088496]
+Cagalli
+"That's...!"
+
+[stg_044.088528]
+Kira
+"But then..."
+
+[stg_044.088560]
+Kira
+"If you say that you're with the ZAFT forces now... what are you going to do from here on?"
+
+[stg_044.088640]
+Athrun
+"I intend to fight in order to bring this world's confusion under control, of course."
+
+[stg_044.088704]
+Athrun
+"The present Earth Federation is having its very existence twisted by the egos of a few people."
+
+[stg_044.088800]
+Athrun
+"They think of not only the Coordinators, but all of the space settlers as their enemies!"
+
+[stg_044.088912]
+Athrun
+"And that's not all. Everywhere, aliens and Shadow Angels are attacking the cities."
+
+[stg_044.089008]
+Athrun
+"Chairman Dullindal is working hard to bring a situation like this to an end, even one day sooner."
+
+[stg_044.089104]
+Athrun
+"And all you people are doing is throwing the situation into confusion!"
+
+[stg_044.089184]
+Kira
+"Is that really so...?"
+
+[stg_044.089216]
+Athrun
+"Oh..."
+
+[stg_044.089248]
+Kira
+"I know too that you... that {SQUAD} is fighting the enemies of humanity..."
+
+[stg_044.089328]
+Kira
+"But what about PLANT? Does that Chairman Dullindal really want to make this a peaceful world?"
+
+[stg_044.089440]
+Athrun
+"You've seen what the Chairman's doing too, haven't you?! And heard what he says! The Chairman really does..."
+
+[stg_044.089552]
+Kira
+"Then what about that Lacus Clyne?"
+
+[stg_044.089600]
+Kira
+"Lacus was in Orb... What is that Lacus who's at the Chairman's side?"
+
+[stg_044.089680]
+Kira
+"And why was the real Lacus almost killed by Coordinators?"
+
+[stg_044.089760]
+Athrun
+"Lacus was almost killed...? What do you mean by that...?!"
+
+[stg_044.089840]
+Kira
+"In Orb... We were attacked by Coordinators pretending to be Federation Forces."
+
+[stg_044.089920]
+Kira
+"That's why I fought in the Freedom. Because I didn't want to let her, or anyone, die anymore..."
+
+[stg_044.090032]
+Kira
+"By whom, and why, does she have to be targeted?"
+
+[stg_044.090096]
+Kira
+"As long as that isn't clear, I can't trust PLANT either."
+
+[stg_044.090176]
+Athrun
+"Even so, it's much too hasty to decide that the Chairman's the culprit...! If that's your reason, I can't accept it!"
+
+[stg_044.090288]
+Cagalli
+"Athrun...! Then you're not coming back to us...?!"
+
+[stg_044.090368]
+Athrun
+"I'm in FAITH now, and one of {SQUAD}."
+
+[stg_044.090432]
+Kira
+"Then are you going to go on fighting the Federation in ZAFT from here on, too?"
+
+[stg_044.090528]
+Athrun
+"It's not only the Federation that I fight. It's everyone who throws this world into confusion."
+
+[stg_044.090608]
+Kira
+"And Orb too, like the other day?"
+
+[stg_044.090656]
+Athrun
+"...I don't want to shoot at them either, if I can help it. But like that, we've got no choice but to fight!"
+
+[stg_044.090752]
+Athrun
+"You know what the Titans and Blue Cosmos have been doing too, don't you?!"
+
+[stg_044.090848]
+Athrun
+"We have to make them stop it!"
+
+[stg_044.090912]
+Cagalli
+"......"
+
+[stg_044.090944]
+Athrun
+"You two find some way to have Orb break off its alliance. Then there won't be any fighting between us either."
+
+[stg_044.091040]
+Kira
+"But, Athrun..."
+
+[stg_044.091072]
+Kira
+"I understand that too, but... even so, we don't want to let Orb be struck."
+
+[stg_044.091168]
+Kira
+"It's really not only Orb. You fight... and what's struck down and lost will never come back again..."
+
+[stg_044.091264]
+Athrun
+"Don't give me pretty words as if you're the only one who understands! Your hands have taken any number of lives already, too!"
+
+[stg_044.091376]
+Kira
+"That's why I... I really don't want this anymore..."
+
+[stg_044.091440]
+Athrun
+"Kira..."
+
+[stg_044.091472]
+Kira
+"I don't want to shoot... Don't make me shoot..."
+
+[stg_044.091520]
+Athrun
+"Then all the more reason. Stop doing things like that, and go back to Orb. All right?"
+
+[stg_044.091616]
+Joseph
+"H-hey... Lunamaria..."
+
+[stg_044.091664]
+Lunamaria
+"Quiet, Joseph... I'm confused too..."
+
+[stg_044.091744]
+Joseph
+"On Captain Gladys's orders, we tailed Athrun when he went out without permission, but..."
+
+[stg_044.091824]
+Joseph
+"I never thought that he'd make contact with Kira Yamato and Representative Athha of Orb..."
+
+[stg_044.091904]
+Lunamaria
+"Joseph... You mustn't ever tell anybody about this."
+
+[stg_044.091984]
+Joseph
+"It's ZAFT's problem. I don't mean to interfere, but for now, what are you going to do?"
+
+[stg_044.092080]
+Lunamaria
+"I don't know... But I've got to report it to Captain Gladys..."
+
+[stg_044.092160]
+Joseph
+"Wait...! ...Who's there?!"
+
+[stg_044.092224]
+Fran
+"D-don't shoot! I'm a journalist!"
+
+[stg_044.092288]
+Joseph
+"A journalist?"
+
+[stg_044.092320]
+Fran
+"That's right. I came here to report the truth."
+
+[stg_044.092384]
+Joseph
+"The truth...?"
+
+[stg_044.092416]
+Fran
+"That's right... To let people know the hidden truth of this world."
+
+[stg_044.092496]
+Four
+"...I'm happy that I could see you, Kamille..."
+
+[stg_044.092544]
+Kamille
+"Are you going, Four...?"
+
+[stg_044.092592]
+Four
+"...It's time for me to go now..."
+
+[stg_044.092624]
+Kamille
+"You mustn't go, Four... If you go back, we'll have to..."
+
+[stg_044.092688]
+Four
+"But I... want my memories..."
+
+[stg_044.092736]
+Four
+"I'm sure that they'll be nothing but sad ones, but I... want proof that I've lived..."
+
+[stg_044.092832]
+Four
+"You won't understand no matter how I explain it, but I..."
+
+[stg_044.092896]
+Kamille
+"Please wait, Four...!"
+
+[stg_044.092944]
+Kamille
+"An explosion...?! In the middle of the city?!"
+
+[stg_044.092992]
+Four
+"Farewell, Kamille... This is goodbye..."
+
+[stg_044.093056]
+Kamille
+"Four!!"
+
+[stg_044.093088]
+Loran
+"Are you all right, Miss Kihel?!"
+
+[stg_044.093120]
+Kihel
+"Y-yes... I think so...! Thanks to you, Loran, for shielding me."
+
+[stg_044.093200]
+Kihel
+"And you?!"
+
+[stg_044.093232]
+Lacus
+"I am all right too!"
+
+[stg_044.093264]
+Loran
+(Somebody used explosives... Were they after her...? Or else...)
+
+[stg_044.093344]
+Waltfeld
+"Are you all right, Lacus?!"
+
+[stg_044.093392]
+Kihel
+"Lacus...?"
+
+[stg_044.093424]
+Lacus
+"I am unharmed, Captain Waltfeld. What is the situation?"
+
+[stg_044.093504]
+Waltfeld
+"By the time I found you, the attacker was already running away."
+
+[stg_044.093584]
+Waltfeld
+"I only saw the back, but it was a red-haired woman with her hair tied up...!"
+
+[stg_044.093664]
+Loran
+"A red-haired woman...?"
+
+[stg_044.093696]
+Loran
+(It can't be... Miss Teteth...?)
+
+[stg_044.093744]
+Waltfeld
+"Thank you. It's thanks to you that my companion was saved, too. Let me express my gratitude."
+
+[stg_044.093840]
+Loran
+"N-no, it's nothing..."
+
+[stg_044.093872]
+Kihel
+"More importantly, there is something I would like to ask you. I believe you called your companion Lacus..."
+
+[stg_044.093968]
+Waltfeld
+"...I'm sorry to ask this when you've just helped us, but please forget that. For both your sake and ours."
+
+[stg_044.094080]
+Kihel
+"...I understand. We have only met by chance. We have no intention of prying."
+
+[stg_044.094192]
+Lacus
+"Thank you very much. ...If you do not mind, may I ask your names?"
+
+[stg_044.094304]
+Loran
+"I'm Loran Cehack."
+
+[stg_044.094352]
+Kihel
+"I am... called Kihel Heim."
+
+[stg_044.094400]
+Lacus
+"Then, Miss Kihel, Mr. Loran... we shall take our leave."
+
+[stg_044.094480]
+Waltfeld
+"We appreciate your cooperation."
+
+[stg_044.094528]
+Loran
+"Lady Dianna... By Lacus, he meant..."
+
+[stg_044.094576]
+Kihel
+"I had thought that I had seen her face somewhere..."
+
+[stg_044.094624]
+Kihel
+"That face... belongs to the one called Lacus Clyne, who is known as PLANT's songstress."
+
+[stg_044.094720]
+Loran
+"But isn't she at Gibraltar Base, together with Chairman Dullindal...?"
+
+[stg_044.094816]
+Kihel
+"I do not know the truth. But since her attendant asked us to forget it, we had best tell no one."
+
+[stg_044.094928]
+Loran
+(PLANT's songstress... In that case it'd be no wonder if somebody was after her...)
+
+[stg_044.095008]
+Loran
+(But that man with the scar said that he saw a red-haired woman... Then the one they were after is...)
+
+[stg_044.095104]
+Kamille
+"Are you all right, Loran?!"
+
+[stg_044.095136]
+Loran
+"Kamille! Captain Athrun! What are you doing here?!"
+
+[stg_044.095200]
+Athrun
+"We were somewhere else, but we heard the explosion and came here."
+
+[stg_044.095280]
+Kihel
+"It is all right, both of you. Neither Loran nor I am hurt."
+
+[stg_044.095360]
+Kamille
+"......"
+
+[stg_044.095392]
+Kamille
+"Loran... This is a good chance, so there's something I want to ask you."
+
+[stg_044.095456]
+Loran
+"Huh...?"
+
+[stg_044.095488]
+Kamille
+"What on earth are you and Miss Kihel hiding?"
+
+[stg_044.095552]
+Loran
+"!"
+
+[stg_044.095568]
+Kamille
+"You two often go off separately from us, but sometimes you turn up in situations that are just too unnatural. Sochie and the others say so too."
+
+[stg_044.095696]
+Kamille
+"If it's something private, I don't mind. But it seems to me that you're hiding something."
+
+[stg_044.095808]
+Loran
+"That's..."
+
+[stg_044.095840]
+Kamille
+"Is it something you can't tell us?"
+
+[stg_044.095888]
+Loran
+"I'm sorry..."
+
+[stg_044.095920]
+Athrun
+"That's enough, Kamille. This isn't something to talk about here and now."
+
+[stg_044.096000]
+Kihel
+(Athrun Zala... From the way he acts... Does he have something to hide too...?)
+
+[stg_044.096080]
+Athrun
+"Let's go back to the ship, anyway. Captain Gladys has ordered us back, too."
+
+[stg_044.096160]
+Kamille
+"Has Phantom Pain started to move?"
+
+[stg_044.096224]
+Athrun
+"It seems to be something else. They say that something happened at the facility that Shinn and the others went to search."
+
+[stg_044.096320]
+Rey
+"Ugh... aah... aaah...!"
+
+[stg_044.096352]
+Shinn
+"Rey! What's the matter, Rey?!"
+
+[stg_044.096400]
+Julie
+"Shinn! What's happened to Rey?!"
+
+[stg_044.096448]
+Shinn
+"I don't know...! We came into this block, and after a little while, all of a sudden..."
+
+[stg_044.096528]
+Julie
+"Is it because he saw the horrible sight here...?"
+
+[stg_044.096576]
+Shinn
+"What the hell is this place?! It's nothing but the bodies of children..."
+
+[stg_044.096640]
+Kazami
+"...This is a laboratory for creating weapons."
+
+[stg_044.096688]
+Shinn
+"By weapons, you mean...?!"
+
+[stg_044.096720]
+Kazami
+"You could call it a facility for remaking human beings into weapons..."
+
+[stg_044.096792]
+Shinn
+"...!"
+
+[stg_044.096816]
+Arthur
+"...It's eerie, even after we've had the full report..."
+
+[stg_044.096896]
+Talia
+"Calm down, Arthur. This place has already been abandoned."
+
+[stg_044.096976]
+Arthur
+"But to leave the bodies inside just as they are..."
+
+[stg_044.097056]
+Talia
+"I inquired at the ZAFT bases around here, and they say that this whole area came here through a Space-Time Shift a few days ago."
+
+[stg_044.097152]
+Kazami
+"In other words, it went to another world once in Break the World, and has now come back."
+
+[stg_044.097264]
+Arthur
+"I see... That would explain this situation."
+
+[stg_044.097328]
+Bright
+"There are no signs of an attack from outside, so it seems that the fighting took place among the people inside."
+
+[stg_044.097424]
+Talia
+"An internal revolt... I suppose..."
+
+[stg_044.097456]
+Kazami
+"It's likely that the children who were the test subjects rose in rebellion."
+
+[stg_044.097536]
+Rie
+"These children... They must have despaired of being made into tools for war..."
+
+[stg_044.097600]
+Bright
+"The old Alliance's Extended, and our world's Enhanced Humans... They think the same way everywhere..."
+
+[stg_044.097696]
+Talia
+"Living weapons, made with drugs and all sorts of other means by the Naturals, who loathe genetic manipulation..."
+
+[stg_044.097808]
+Talia
+"Human beings only for fighting... This is the facility where they were tested and manufactured..."
+
+[stg_044.097872]
+Kazami
+"They twisted human life with the power of science, so that it could stand against the Coordinators..."
+
+[stg_044.097968]
+Rie
+"There's a transmission from Captain Gengoro...! He says that a unit that looks like Phantom Pain is approaching us!"
+
+[stg_044.098080]
+Bright
+"Damn them...! To pick a fight in a place like this...!"
+
+[stg_044.098144]
+Talia
+"It may be that what they're after isn't us, but this facility."
+
+[stg_044.098224]
+Kazami
+"That's possible. For an inhumane facility like this to become known would be a great minus for the Federation Forces."
+
+[stg_044.098336]
+Talia
+"We'll leave the interception to the King Beal. Dr. Kazami, please collect as much data as you can."
+
+[stg_044.098448]
+Kazami
+"Roger. Let's hurry, Rie."
+
+[stg_044.098496]
+Rie
+"Y-yes, sir!"
+
+[stg_044.098560]
+Kappei
+"What the hell is with that Archangel thing and that Freedom thing?!"
+
+[stg_044.098656]
+Kiraken
+"Honestly! What on earth do those fellas want?!"
+
+[stg_044.098720]
+Julie
+"When it gets like that, it's the same as a natural disaster. You can't talk to them and it's all one-sided, so you can't let up for a moment."
+
+[stg_044.098816]
+Sochie
+"Are those people... fighting because they don't want Orb to take part in the battle?"
+
+[stg_044.098896]
+Reccoa
+"That's one of their goals. So they're fighting us, who end up as enemies of Orb, it seems."
+
+[stg_044.098992]
+Emma
+"At the same time, they seem to be fighting the Federation Forces too, who forced Orb into the alliance."
+
+[stg_044.099072]
+Emma
+"To them, it seems, the Earth Federation and the space settlers are equally evil, in that they're both fighting."
+
+[stg_044.099184]
+Toshiya
+"Well, they're not wrong, but... In their case, the way they do it is insane."
+
+[stg_044.099280]
+Loran
+"As long as people differ in what they want to say and what they stand for, maybe it can't be helped that there's fighting..."
+
+[stg_044.099376]
+Loran
+"But...! Those people attack without distinction whenever there's a battle in front of them, no matter what the situation...!"
+
+[stg_044.099488]
+Loran
+"I can't trust people like that."
+
+[stg_044.099552]
+Tetsuya
+"I feel the same as Loran. If they don't like us, then they should come at us..."
+
+[stg_044.099648]
+Tetsuya
+"But they go out of their way to attack where two forces are fighting each other."
+
+[stg_044.099728]
+Mizuki
+"And thanks to that, the front's in total confusion..."
+
+[stg_044.099776]
+Mizuki
+"Though that boy Kira in the Freedom does seem to be missing the cockpits on purpose, and stopping his blows short."
+
+[stg_044.099888]
+Sochie
+"I wonder if they feel at least a little bad about what they're doing."
+
+[stg_044.099968]
+Tetsuya
+"That's just running away from a sense of guilt. What happens, in fact, if you lose your fighting power on a battlefield in such confusion?"
+
+[stg_044.100080]
+Loran
+"...You'd only become a target for some other enemy..."
+
+[stg_044.100128]
+Luna
+"That's how Heine died too..."
+
+[stg_044.100192]
+Kappei
+"And anyway! Never mind the Phantom Pain guys, why do they attack us?!"
+
+[stg_044.100288]
+Kappei
+"And here we are, fighting for world peace!"
+
+[stg_044.100352]
+Julie
+"I'm sorry to say that's not quite so. What looks like justice from one side may look like evil from the other."
+
+[stg_044.100464]
+Julie
+"If we really were in the right, the Freeden and Gekkostate wouldn't have left us either."
+
+[stg_044.100576]
+Toshiya
+"Then are you saying that they're gonna end up fighting us too, like the Archangel?!"
+
+[stg_044.100672]
+Julie
+"I didn't say that. It's just an example."
+
+[stg_044.100736]
+Koji
+"But if we go on being half-hearted about it like we've been so far, we'll always be a step behind...!"
+
+[stg_044.100816]
+Mizuki
+"I agree. Blind idealists like that are strong."
+
+[stg_044.100896]
+Julie
+"We burn with ideals too. If they think that they've got right on their side, then we who face them can hold our heads up too."
+
+[stg_044.101024]
+Toshiya
+"That's right. We've been holding back till now, because he's a hero of the last great war and Athrun's friend."
+
+[stg_044.101120]
+Toga
+"Then...?"
+
+[stg_044.101152]
+Koji
+"We're fighting for what we believe in too. Next time we meet, we'll fight them with everything we've got!"
+
+[stg_044.101248]
+Eiji
+"Unlike Four, they're fighting because they think they're in the right..."
+
+[stg_044.101328]
+Eiji
+"Then we'll just face them head-on."
+
+[stg_044.101376]
+Loran
+"Yes... We can't let such a lawless presence go on any longer."
+
+[stg_044.101456]
+Luna
+"...But I wonder if Athrun's all right..."
+
+[stg_044.101504]
+Eina
+"Miss Lunamaria is with him now, and they say that his life is not in danger."
+
+[stg_044.101584]
+Eiji
+"Come to think of it, where are Shinn and Rey?"
+
+[stg_044.101632]
+Emma
+"They've gone to look in on that Phantom Pain prisoner."
+
+[stg_044.101712]
+Eiji
+"I don't suppose it's because she's a girl, not with those two, but..."
+
+[stg_044.101792]
+Mizuki
+(It bothers me a little... Those two... They seemed to be arranging something during the battle, too...)
+
+[stg_044.101888]
+Kappei
+"Good grief...! Julie's always arguing about everything."
+
+[stg_044.101952]
+Kappei
+"There's no way that people who use things like Enhanced Humans and Extended could be on the side of justice...!"
+
+[stg_044.102048]
+Kappei
+"What's wrong, Keiko?"
+
+[stg_044.102080]
+Keiko
+"Say, Kappei... Did you ever notice that we're no different from those people?"
+
+[stg_044.102160]
+Kappei
+"What do you mean?! Are you saying that we're the same as those Enhanced Humans?!"
+
+[stg_044.102256]
+Uchuta
+"Yeah, that's right. We were made to learn to pilot Zambot by Sleep-Learning too, to fight the Gaizok."
+
+[stg_044.102368]
+Uchuta
+"We were turned into pilots with no regard for what we wanted, so we're the same as them."
+
+[stg_044.102464]
+Kappei
+"That's...! That's because our ancestors were done in by the Gaizok...!"
+
+[stg_044.102544]
+Uchuta
+"I'm going to fight the Gaizok too! That was as good as decided when I was born into the Jin family!"
+
+[stg_044.102656]
+Uchuta
+"But...! When you hear about that lab, you can't help having some doubts about what you're doing!"
+
+[stg_044.102768]
+Kappei
+"Shut up! If you don't want to fight, then get off the Beal! I'll put Chiyonishiki in the Zambull!"
+
+[stg_044.102880]
+Uchuta
+"Like I'd take orders from you!"
+
+[stg_044.102928]
+Kappei
+"Shut up, you coward!"
+
+[stg_044.102960]
+Keiko
+"Stop it, both of you...!"
+
+[stg_044.102992]
+Kappei
+"You shut up too, Keiko! I'm... We're... not weapons!"
+
+[stg_044.103056]
+Kamille
+"That's right, Kappei."
+
+[stg_044.103088]
+Keiko
+"Kamille..."
+
+[stg_044.103120]
+Kappei
+"Are you all right, Kamille...? Um... I mean, about that Four..."
+
+[stg_044.103184]
+Kamille
+"...I can't go on crying forever. Besides, I have to fight for Four's sake too."
+
+[stg_044.103296]
+Uchuta
+"For her sake...?"
+
+[stg_044.103328]
+Kamille
+"So that a tragedy like Four's, and that of the children they were researching in that lab, won't be repeated..."
+
+[stg_044.103424]
+Kamille
+"It's for that, too, that I'll fight the Titans and Blue Cosmos."
+
+[stg_044.103504]
+Kamille
+"No matter what that Archangel and Kira Yamato may say."
+
+[stg_044.103584]
+Kappei
+"I feel the same way!"
+
+[stg_044.103632]
+Kappei
+"Sure, maybe... at first Grandpa and the others pushed this fight on us, but..."
+
+[stg_044.103712]
+Kappei
+"now I'm full of anger at guys like that, and at the ones who wrecked Aki's and Michi's and everybody's lives!"
+
+[stg_044.103824]
+Kamille
+"As long as you have that heart, you're not a weapon, Kappei."
+
+[stg_044.103888]
+Kappei
+"Oh..."
+
+[stg_044.103904]
+Kamille
+"Four fought by her own will too, at the end... Fighting for what's precious to you and what you believe in is something only people can do."
+
+[stg_044.104032]
+Uchuta
+"......"
+
+[stg_044.104064]
+Kamille
+"Uchuta... Do you fight because you're one of the Jin family? Is there no meaning for the fight inside yourself?"
+
+[stg_044.104176]
+Uchuta
+"It's not like there's none..."
+
+[stg_044.104208]
+Kamille
+"And you, Keiko...?"
+
+[stg_044.104240]
+Keiko
+"I... intend to fight in order to protect somebody's happiness."
+
+[stg_044.104304]
+Kamille
+"Mr. Heizaemon didn't push the fight on you... He gave you the power to fight."
+
+[stg_044.104400]
+Kappei
+"Yeah...!"
+
+[stg_044.104432]
+Keiko
+"Uchuta..."
+
+[stg_044.104464]
+Uchuta
+"I feel like you've talked me round, but..."
+
+[stg_044.104512]
+Uchuta
+"even so, it's taken a load off my mind. Thanks, Kamille..."
+
+[stg_044.104592]
+Kamille
+(Four... I couldn't save you... But at the end, you showed me the way...)
+
+[stg_044.104704]
+Kamille
+(So I'll fight... For what I believe in...)
+
+[stg_044.104768]
+{HERO}
+(...Kamille is strong... His heart is full of sorrow, and yet he faces forward...)
+
+[stg_044.104864]
+{HERO}
+(...I cannot do it... I am crushed by fear... I cannot go on...)
+
+[stg_044.104928]
+{HERO}
+(Someone like me... has no right to fight...)
+
+[stg_044.104976]
+Lowen
+"Miss {HERO}..."
+
+[stg_044.105008]
+{HERO}
+"Captain Lowen..."
+
+[stg_044.105040]
+Lowen
+"From the look of you, it seems that you have not yet overcome your wall."
+
+[stg_044.105120]
+{HERO}
+"......"
+
+[stg_044.105136]
+Lowen
+"...Miss {HERO}, there is someone whom I would like you to meet."
+
+[stg_044.105192]
+{HERO}
+"Oh..."
+
+[stg_044.105216]
+Lowen
+"Brigadier General Edel Bernal... Would you not like to meet the leader of us at Chimera?"
+
+[stg_044.105304]
+{HERO}
+"I...?"
+

@@ -1,0 +1,1568 @@
+[stg_057.42112]
+Federation Captain
+"All units have taken up their positions."
+
+[stg_057.42160]
+Federation Captain
+"Just to be on the safe side, we've also deployed three battalions in the surrounding area."
+
+[stg_057.42240]
+Bloodman
+"I'll direct the experiment in person. I can't let Dewey and Scirocco lord it over me forever."
+
+[stg_057.42368]
+Bloodman
+"After that, all we have to do is show that Chiram lot our power."
+
+[stg_057.42448]
+Titans
+"A fleet is approaching this area!"
+
+[stg_057.42496]
+Bloodman
+"So the Chiram have come... There's still time before the appointed hour. Do they mean to put pressure on us...?"
+
+[stg_057.42592]
+Federation Captain
+"No, sir! That's {SQUAD}!"
+
+[stg_057.42640]
+Bloodman
+"Grrr! So that's the special force I've heard about, the one that Dullindal keeps as his own!"
+
+[stg_057.42720]
+Bloodman
+"But why?! Why did they know about this experiment?!"
+
+[stg_057.42816]
+Boss
+"Hey, could that be the president of the New Federation?!"
+
+[stg_057.42880]
+Koji
+"If a big shot like that's here... then this really is no ordinary business!"
+
+[stg_057.42960]
+Bright
+"What will you do, Captain Gladys?"
+
+[stg_057.43008]
+Talia
+"The Space-Time Control Device is presumably on board that transport plane."
+
+[stg_057.43088]
+Heizaemon
+"If the New Federation completes that thing, the world'll be moved about just as they please."
+
+[stg_057.43184]
+Guin
+"That is something we must avoid at all costs."
+
+[stg_057.43248]
+Bright
+"Since it's still at the experimental stage, if we seize the device here, we may be able to delay their plan."
+
+[stg_057.43344]
+Sochie
+"If it's such a dangerous thing, why don't we just destroy it?!"
+
+[stg_057.43408]
+Loran
+"We can't do that. Whatever we think of the people using it, the device itself is a very important thing."
+
+[stg_057.43504]
+Banjo
+"It's just as Loran says. We've got to stop the New Federation from running wild, but the Space-Time Collapse is an even graver matter."
+
+[stg_057.43616]
+Toshiya
+"Then if we grab that device and have Dr. Kazami finish it, everything'll be just fine, right?!"
+
+[stg_057.43712]
+Lowen
+"We will have to consider very carefully how it is to be used, but that is probably the most reasonable plan."
+
+[stg_057.43824]
+Heizaemon
+"It mustn't be for the profit of one country. All humanity's got to think of a way to save the whole of this Multiverse."
+
+[stg_057.43936]
+Heizaemon
+"We call ourselves an independent mobile strike organization, so that's what we'll fight for too."
+
+[stg_057.44000]
+Heizaemon
+"Stop the Garuda-class in its tracks! And whatever ye do, don't shoot it down!"
+
+[stg_057.44080]
+Kappei
+"There aren't that many escorts either! This is gonna be a cinch!"
+
+[stg_057.44144]
+Bloodman
+"Call the units in the area! We'll smash them here, and show Dullindal the power of the Federation!"
+
+[stg_057.44256]
+Ichitaro
+"There's something on the radar! Something's coming from the sky!"
+
+[stg_057.44320]
+Meyrin
+"I've confirmed a reading here too! Something's coming from the north!"
+
+[stg_057.44384]
+Talia
+"Reinforcements from two directions?!"
+
+[stg_057.44416]
+Tetsuya
+"The Hyakki Empire?!"
+
+[stg_057.44448]
+Toshiya
+"And on top of that, the aliens' allied army has shown up too!"
+
+[stg_057.44512]
+Kappei
+"The Bandock...! Is it Killer the Butcher?!"
+
+[stg_057.44576]
+Keiko
+"Calm down, Kappei! It's dangerous to move carelessly!"
+
+[stg_057.44640]
+Kappei
+"Shut up! He's the one guy I'm gonna beat with my own two hands!!"
+
+[stg_057.44720]
+{HERO}
+"The Hyakki Empire and the aliens... What in the world are they after?"
+
+[stg_057.44784]
+Gura
+"The Space-Time Control Device... So it uses Dimensional Power in a limited way to cause a local Space/Time Oscillation."
+
+[stg_057.44880]
+Gura
+"To think that those humans had built such a thing."
+
+[stg_057.44960]
+Hidler
+"But Dr. Gura... This information... Can it be trusted?"
+
+[stg_057.45040]
+Gura
+"It's true that the story was brought to us by somebody we know nothing about. It never hurts to be careful."
+
+[stg_057.45136]
+Gura
+"But since {SQUAD} is on the move as well, there can be no mistake that it's a fact."
+
+[stg_057.45216]
+Hidler
+"But who is that fellow, who sends a message straight to our Science Fortress Island...?"
+
+[stg_057.45312]
+Butcher
+"Hoooh ho ho, what fun, what fun! To have such a lineup all together... It's a real party!"
+
+[stg_057.45408]
+Teral
+"To think that the head of the Earth's largest organization and {SQUAD}, who stand in our way, are in the same place..."
+
+[stg_057.45488]
+Aphrodia
+"The person who sent the message to Skullmoon Base seems to want them crushed."
+
+[stg_057.45600]
+Teral
+"Then that person... belongs to an organization that is hostile to them."
+
+[stg_057.45664]
+Butcher
+"That doesn't matter in the least. It's a party, after all... Let us enjoy it to the full."
+
+[stg_057.45760]
+Gizzar
+"Then, Lord Butcher... your orders on the target of the attack."
+
+[stg_057.45824]
+Butcher
+"All of them, of course! Smash the army of the Earth, and the demons, and {SQUAD} too!"
+
+[stg_057.45904]
+Gizzar
+"Gyoi, Butcher!"
+
+[stg_057.45952]
+Hidler
+"Damned aliens! So they mean to go for us as well!"
+
+[stg_057.46016]
+Gura
+"Marshal Hidler! Attack the aliens and {SQUAD}!"
+
+[stg_057.46080]
+Gura
+"It doesn't matter if we get our hands on the Space-Time Control Device after that!"
+
+[stg_057.46144]
+Lowen
+"The aliens attack everyone but themselves, and the Hyakki and New Federation are after us and the aliens!"
+
+[stg_057.46256]
+Toga
+"This situation... It is going to be a three-way battle!"
+
+[stg_057.46304]
+Eiji
+"I get that we can't make friends with any of 'em, but this is way too much of a mess!"
+
+[stg_057.46400]
+Shinn
+"If it's come to this, we've just got to take on whoever comes at us, one after another!"
+
+[stg_057.46480]
+Athrun
+"But our target is the Space-Time Control Device, and nothing else! Concentrate your attacks on the Garuda-class!"
+
+[stg_057.46576]
+Lunamaria
+"Roger!"
+
+[stg_057.46608]
+Kappei
+"Butcher! I'm gonna beat you with my own hands!!"
+
+[stg_057.46672]
+Kappei
+"This is for the people you turned into Human Bombs... for Hamamoto! You'd better be ready!!"
+
+[stg_057.46752]
+???
+(Now then...)
+
+[stg_057.46784]
+???
+(I wish you a good fight, {SQUAD}. For they are not the only guests I have invited, you see.)
+
+[stg_057.46880]
+Fa
+"What is this voice...?!"
+
+[stg_057.46912]
+Loran
+"It's the Shadow Angels' singing!"
+
+[stg_057.46944]
+Banjo
+"The Shadow Angels I've heard so much about...!"
+
+[stg_057.46976]
+Shinn
+"Why do even those guys have to show up?!"
+
+[stg_057.47040]
+Toma
+"...The abominable power that shut us away in the infinite prison..."
+
+[stg_057.47104]
+Toma
+"Ye wingless ones... If ye lay hands on even a part of that forbidden power, I shall give you the punishment that befits you."
+
+[stg_057.47200]
+Toma
+"And the demons who dog our steps as well."
+
+[stg_057.47248]
+Gura
+"The Shadow Angels...! So they too are after the Space-Time Control Device!"
+
+[stg_057.47312]
+Gura
+"Now I'm sure of it! There's some kind of connection between their existence and Dimensional Power, just as I thought!"
+
+[stg_057.47408]
+???
+(So you have come after all, Shadow Angels. It would not be interesting otherwise.)
+
+[stg_057.47488]
+Toma
+"...Someone is watching me...? Someone senses my being, though I am not present in this place...?"
+
+[stg_057.47584]
+Bloodman
+"What on earth is going on?! Why does one enemy after another keep coming?!"
+
+[stg_057.47680]
+Bloodman
+"Aren't the reinforcements here yet?!"
+
+[stg_057.47728]
+Federation Captain
+"About that...! The demons and the aliens have appeared in the surrounding area too, and there's fighting there as well!"
+
+[stg_057.47824]
+Bloodman
+"Y-you mean we're cut off?!"
+
+[stg_057.47872]
+???
+(Hmm... At this rate it is the Space-Time Control Device that is in a pinch. Then let us call in a counter.)
+
+[stg_057.47984]
+{HERO}
+"That machine... Ziene Espio!"
+
+[stg_057.48032]
+Ziene
+"Long time no see, {HERO}. By the look of you, you're still a human being, aren't you?"
+
+[stg_057.48112]
+Shinn
+"Still a human being...?!"
+
+[stg_057.48144]
+{HERO}
+"What have you come here for?! Tell me, Ziene!"
+
+[stg_057.48224]
+Ziene
+"There's only ever one thing I'm after... Fighting for him... That's all there is."
+
+[stg_057.48320]
+{HERO}
+"Is Asakim near here...?!"
+
+[stg_057.48368]
+Ziene
+"Heh heh heh... Are you scared? I bet you are..."
+
+[stg_057.48432]
+Ziene
+"However tough you act, the fear of Asakim has stuck fast in that heart of yours, hasn't it?"
+
+[stg_057.48528]
+{HERO}
+"I have overcome it, and that is why I am here! For the sake of the pride within me!"
+
+[stg_057.48608]
+Ziene
+"I'd love to make a mess of that tough face of yours with tears, but I've got no time to play with you today..."
+
+[stg_057.48720]
+Ziene
+"My playmates for today are the guests from space, and the fallen Angels, you see."
+
+[stg_057.48800]
+Koji
+"That woman... What does she think she's doing?!"
+
+[stg_057.48848]
+Lowen
+"I do not know what she intends, but it seems that she means to protect the Space-Time Control Device!"
+
+[stg_057.48928]
+Ziene
+"That's about it. And I'll tell you something while I'm at it."
+
+[stg_057.48992]
+Ziene
+"It looks like the Shadow Angels are after you, and the demons, and that device."
+
+[stg_057.49056]
+Eiji
+"How kind of you, thanks! And to show our thanks, we'll make you leave the stage too!"
+
+[stg_057.49136]
+Luna
+"We'll pay you back double for the pain that {HERO} went through!"
+
+[stg_057.49200]
+Bloodman
+"{SQUAD}, the aliens, the Hyakki Empire, the Shadow Angels, and now some mystery group?!"
+
+[stg_057.49280]
+Bloodman
+"Why?! Why do this many enemies gather in a place that's supposed to be top secret?!"
+
+[stg_057.49376]
+???
+(Pull yourself together, Bloodman. For you are the star of today's party.)
+
+[stg_057.49472]
+???
+(Now, please pop the cracker. For the sake of this world...)
+
+[stg_057.49552]
+Bloodman
+"Grrr...! If it's come to this, then I've got an idea of my own!"
+
+[stg_057.49632]
+Bloodman
+"At this rate the Space-Time Control Device will be stolen!"
+
+[stg_057.49696]
+Bloodman
+"If that's what is going to happen, then I'll cause a Space/Time Oscillation right here!"
+
+[stg_057.49776]
+Federation Captain
+"Mr. President! That's far too dangerous!"
+
+[stg_057.49840]
+Bloodman
+"There's no need to worry! This device is only a prototype, and can only cause a very small Space/Time Oscillation!"
+
+[stg_057.49952]
+Bloodman
+"Only this area will be thrown by the shift!"
+
+[stg_057.50016]
+Bloodman
+"Set the timer, and we escape! Hurry! This is an order!!"
+
+[stg_057.50096]
+Federation Captain
+"R-roger, sir!"
+
+[stg_057.50144]
+Meyrin
+"Something's happened to the Garuda-class! It looks like the crew's abandoning the plane and escaping!"
+
+[stg_057.50224]
+Talia
+"They're giving up the Space-Time Control Device?!"
+
+[stg_057.50272]
+Torres
+"There's something on the radar! It's the other force of {SQUAD}!"
+
+[stg_057.50336]
+Bright
+"What?!"
+
+[stg_057.50368]
+Olson
+"It seems that Athena's information was right."
+
+[stg_057.50416]
+Kei
+"Then the Space-Time Control Device's on that transport plane!"
+
+[stg_057.50480]
+Talia
+"Everyone in the other force, listen! We had misunderstood you!"
+
+[stg_057.50560]
+Bright
+"We have no intention of fighting you! Please help us to seize the Space-Time Control Device!"
+
+[stg_057.50640]
+Jamil
+"We'd misunderstood you too! We want to apologize for that!"
+
+[stg_057.50720]
+Holland
+"And while we're at it, we've heard that the device is bad news too!"
+
+[stg_057.50784]
+Jabby
+"Shaya...! Space-time's starting to distort around that transport plane!"
+
+[stg_057.50864]
+Shaya
+"What did you say?!"
+
+[stg_057.50896]
+Bloodman
+"You fools! It suits me fine that you've gathered here!"
+
+[stg_057.50960]
+Bloodman
+"The Space-Time Control Device has started up! Be blown away to the ends of the dimensions, the lot of you!"
+
+[stg_057.51056]
+Elchi
+"W-wait a minute! If the device has started up, does that mean this whole area's gonna shift?!"
+
+[stg_057.51152]
+Heizaemon
+"All machines, fall back! Get away as far as ye can!"
+
+[stg_057.51216]
+Jabby
+"I-it's no good! It's not a matter of distance!"
+
+[stg_057.51280]
+Kei
+"What do you mean, Jabby?!"
+
+[stg_057.51328]
+Jabby
+"This feeling...! It's the same as at the time of Break the World!"
+
+[stg_057.51408]
+Jabby
+"The whole world's going to be distorted!"
+
+[stg_057.51456]
+{HERO}
+"Aah!"
+
+[stg_057.51472]
+Amuro
+"What's wrong, {HERO}?!"
+
+[stg_057.51504]
+???
+"The Sphere of the Sorrowful Maiden is responding to the Power of the Origin."
+
+[stg_057.51584]
+Shinn
+"A person...?! There's somebody standing on the nose of the Garuda-class!"
+
+[stg_057.51648]
+???
+"Can you hear my voice...?"
+
+[stg_057.51696]
+???
+"Welcome, {SQUAD}. I am delighted that you have come to the party that I am hosting."
+
+[stg_057.51776]
+{HERO}
+"Ngh... Aaah! Aaaaah!"
+
+[stg_057.51824]
+Kamille
+"{HERO}! What's happening to you?!"
+
+[stg_057.51872]
+{HERO}
+"The dimensions... are twisting... The world... is being distorted...!"
+
+[stg_057.51920]
+{HERO}
+"What is this...?! Something is flowing into me...!"
+
+[stg_057.51984]
+???
+"Yes...! Once more the world will be wrapped in confusion! In a chaos where all things are mixed together!!"
+
+[stg_057.52080]
+Lowen
+"Who are you?!"
+
+[stg_057.52112]
+Black Charisma
+"The Black Charisma..."
+
+[stg_057.52144]
+{HERO}
+"The Black... Charisma...?"
+
+[stg_057.52176]
+Black Charisma
+"The world turns with you at its center. Let us meet again, {SQUAD}!"
+
+[stg_057.52256]
+{HERO}
+"Nooooooooooo!!"
+
+[stg_057.52288]
+Bloodman
+"Wh-what a disaster...! If the Space-Time Control Device is destroyed, how are we supposed to save the world?!"
+
+[stg_057.52384]
+Lowen
+"The Space-Time Control Device...!"
+
+[stg_057.52416]
+{HERO}
+"W-we have crushed the future with our own hands..."
+
+[stg_057.52480]
+Hidler
+"Curse it! To think that this {SQUAD} would get the better of us too!"
+
+[stg_057.52544]
+Gura
+"We have no choice! Let us fall back here, Marshal Hidler!"
+
+[stg_057.52608]
+Butcher
+"The Earthlings are getting to be not so bad, aren't they?"
+
+[stg_057.52688]
+Butcher
+"Perhaps I'll take them a little more seriously the next time I play with them."
+
+[stg_057.52768]
+Kappei
+"Wait, Butcher! You're the one guy I'm not letting get away!"
+
+[stg_057.52832]
+Gengoro
+"Hold it in, Kappei! The Space-Time Control Device comes first now!"
+
+[stg_057.52896]
+Kappei
+"Damn it... Damn it...! Hamamoto... One of these days I'll pay 'em back for you, no matter what...!"
+
+[stg_057.52992]
+Aphrodia
+"Curse you, Earthlings...!"
+
+[stg_057.53040]
+Aphrodia
+"If Baldios joins up with a force like this, it'll be a fearsome thing! We must work out a countermeasure at once!!"
+
+[stg_057.53152]
+Teral
+"The Earthlings' fighting strength is still growing...!"
+
+[stg_057.53216]
+Teral
+"At this rate the galaxy will be wrapped in the flames of war! Can I not change history?!"
+
+[stg_057.53312]
+Ziene
+"Heh heh heh... What a pointless fight you've gone and fought..."
+
+[stg_057.53376]
+Lowen
+"What do you mean?!"
+
+[stg_057.53408]
+Ziene
+"You'll understand it all one day. But you can't get off the palm of his hand anymore."
+
+[stg_057.53504]
+{HERO}
+"Wait, Ziene Espio!"
+
+[stg_057.53552]
+Ziene
+"Don't be so impatient, we'll meet again! That is, if you don't get thrown beyond the dimensions!"
+
+[stg_057.53664]
+Lowen
+"What is that woman...?"
+
+[stg_057.53712]
+{HERO}
+"Asakim Dowen... What in the world are you plotting...?"
+
+[stg_057.53776]
+Koji
+"So you were still alive, Marshal Hidler! I figured that Ryo and the guys had finished you off!"
+
+[stg_057.53872]
+Hidler
+"Silence, Koji Kabuto! I know, you see... that you and Getter Robo have had a falling out!"
+
+[stg_057.53968]
+Hidler
+"It galls me to do Getter Robo a favor, but I'll smash you to pieces here!"
+
+[stg_057.54080]
+Koji
+"Shut up! I've got to say I'm sorry to Ryo and the guys!"
+
+[stg_057.54160]
+Koji
+"And for that too, like I could lose to the likes of you!"
+
+[stg_057.54224]
+Hidler
+"Damn you, {SQUAD}! I'd heard that you crushed each other, but you were still alive!"
+
+[stg_057.54304]
+Tetsuya
+"Because of a misunderstanding, we forgot how to believe in each other... That battle was our punishment...!"
+
+[stg_057.54400]
+Tetsuya
+"Prepare yourself, Marshal Hidler! To make up for that too, we can't afford to lose to evil!"
+
+[stg_057.54512]
+Kappei
+"Gaizok! How dare you turn Hamamoto and the people you carried off into bombs!"
+
+[stg_057.54592]
+Butcher
+"Ohh... If it makes you as happy as that, then it was worth making them."
+
+[stg_057.54688]
+Kappei
+"Shut up! Don't use people's lives to play with!"
+
+[stg_057.54752]
+Kappei
+"You're the one guy I'll never forgive!! I'll never, ever forgive you!!"
+
+[stg_057.54816]
+Banjo
+"Gaizok...! You toyed with lives, and that is unforgivable!"
+
+[stg_057.54880]
+Butcher
+"Hoooh ho ho... It seems that the game I thought up was too refined for the monkeys of Earth to understand."
+
+[stg_057.54992]
+Banjo
+"You don't even think of evil as evil. How low can you be?! Your very existence is unforgivable!"
+
+[stg_057.55072]
+Banjo
+"If you don't even have the intelligence to regret what you've done, then I will judge you!!"
+
+[stg_057.55152]
+Toshiya
+"Teral, let me tell you something before we fight!"
+
+[stg_057.55200]
+Toshiya
+"Thanks for keepin' your promise to us!"
+
+[stg_057.55264]
+Teral
+"There is no need for thanks. I only did what is natural for a proud soldier of Eldar."
+
+[stg_057.55360]
+Teral
+"And to defeat you is my duty as a soldier! Here I come, God Sigma!!"
+
+[stg_057.55456]
+Toshiya
+"Teral! You're a man who's worth believin' in!"
+
+[stg_057.55520]
+Toshiya
+"So I'm gonna fight you head-on! As a warrior who protects the Earth, I'll smash Eldar's ambitions to bits!"
+
+[stg_057.55632]
+Aphrodia
+"We owe Eldar a debt for its support too! We, Aldebaran, will see to God Sigma!"
+
+[stg_057.55744]
+Toshiya
+"If that's how you want it, then I'll take you on in Marin's place!"
+
+[stg_057.55840]
+Toshiya
+"This is my apology to those guys for gettin' the wrong idea! Here I come, Aldebaran!!"
+
+[stg_057.55936]
+Ziene
+"So you've gotten to be a bit of a fighter, {HERO}!"
+
+[stg_057.56000]
+{HERO}
+"Sorrow gives me strength...! But I will not let this sorrow spread through the world!"
+
+[stg_057.56096]
+{HERO}
+"Ziene Espio! Whatever you and Asakim may be plotting, I will not lose!"
+
+[stg_057.56176]
+{HERO}
+"For as long as the pride of Glory Star is here in this heart!!"
+
+[stg_057.56272]
+ 
+                            - Aboard the Archangel -
+
+[stg_057.56320]
+Kira
+"......"
+
+[stg_057.56336]
+Cagalli
+"How are you feeling, Kira?"
+
+[stg_057.56368]
+Kira
+"I'm all right now... I'm sorry I worried you."
+
+[stg_057.56416]
+Cagalli
+"Thank goodness... They say that even you would've been in danger if we'd found you a little later."
+
+[stg_057.56512]
+Kira
+"But the Freedom..."
+
+[stg_057.56544]
+Cagalli
+"Oh..."
+
+[stg_057.56560]
+Kira
+"Now that I've gone and lost it, I..."
+
+[stg_057.56608]
+Cagalli
+"What are you saying, Kira?! Never mind that now..."
+
+[stg_057.56672]
+Neo
+"'Scuse me."
+
+[stg_057.56704]
+Kira
+"Mu..."
+
+[stg_057.56736]
+Neo
+"Hey, hey... How many times do I have to tell you? I'm Neo Lorrnoke."
+
+[stg_057.56800]
+Neo
+"Well... I am borrowing these clothes from you guys."
+
+[stg_057.56848]
+Cagalli
+(So his memory still hasn't come back...)
+
+[stg_057.56896]
+Neo
+"So, I hear the Impulse got you."
+
+[stg_057.56944]
+Neo
+"Serves you right."
+
+[stg_057.56968]
+Kira
+"Huh...?"
+
+[stg_057.56992]
+Neo
+"The pilot of the Impulse's a kid who looks like the straight, never-say-die type... He's getting better and better."
+
+[stg_057.57088]
+Kira
+"...Have you met him?"
+
+[stg_057.57136]
+Neo
+"Yeah, once."
+
+[stg_057.57168]
+Neo
+"But what's this ship up to? First you fight us, and now ZAFT's your enemy..."
+
+[stg_057.57264]
+Neo
+"On top of that, {SQUAD}'s split into friend and foe, and is having one big fight. I can't make head or tail of it..."
+
+[stg_057.57344]
+Kira
+"...I'm the same as you there..."
+
+[stg_057.57376]
+Neo
+"So, where's this ship headed next?"
+
+[stg_057.57424]
+Cagalli
+"Orb. We've got to repair the Archangel there."
+
+[stg_057.57504]
+Neo
+"Well, that's a surprise. You escaped from Orb, and now you're going back?"
+
+[stg_057.57584]
+Cagalli
+"Now that it's come out that the Seiran family is part of Logos and cooperated with the Sage Council, Orb has fallen into great confusion."
+
+[stg_057.57696]
+Cagalli
+"There's something I've got to do there..."
+
+[stg_057.57760]
+Neo
+"And what's that?"
+
+[stg_057.57792]
+Cagalli
+"Like I could tell you a thing like that...!"
+
+[stg_057.57840]
+Cagalli
+"You may be allowed to move freely aboard the ship, but if you insist that you're a Federation soldier, we'll have to treat you as one."
+
+[stg_057.57968]
+Neo
+"Oops, so you see right through me. I took you for a figurehead of a Representative, but you're better than I thought."
+
+[stg_057.58064]
+Cagalli
+"It's about time you left. There's an injured person in here."
+
+[stg_057.58128]
+Neo
+"Roger that. Now that I've put the princess in a bad mood, I'll make myself scarce."
+
+[stg_057.58208]
+Cagalli
+"Honestly... You can't let your guard down around him...! That side of him's just like Major Flaga!"
+
+[stg_057.58288]
+Cagalli
+"Kira... Are you bothered by what that man said?"
+
+[stg_057.58352]
+Kira
+"The pilot of that machine, the Impulse..."
+
+[stg_057.58416]
+Kira
+"It looks like he knew the pilot of the black machine that I fought at the Chiram's place..."
+
+[stg_057.58496]
+Cagalli
+"Stop thinking about it already...! You couldn't help beating that thing...!"
+
+[stg_057.58592]
+Kira
+"...But he couldn't forgive me... That feeling was giving him power..."
+
+[stg_057.58672]
+Kira
+"I thought that I mustn't fight like that, in a way where hatred calls up more hatred..."
+
+[stg_057.58768]
+Kira
+"But maybe the truth is... that I was only afraid of getting caught up in it myself..."
+
+[stg_057.58864]
+Cagalli
+"Kira..."
+
+[stg_057.58896]
+Kira
+"I take somebody's life, and then somebody bears a grudge against me, and I fight that person..."
+
+[stg_057.58976]
+Kira
+"Like the time when Athrun and I took the lives of each other's friends..."
+
+[stg_057.59056]
+Cagalli
+"......"
+
+[stg_057.59088]
+Kira
+"That's why I... fought without taking people's lives... or I meant to. But I couldn't do it after all..."
+
+[stg_057.59200]
+Kira
+"Even in the battles up to now, I think there were people who lost their lives indirectly, because of what I did..."
+
+[stg_057.59296]
+Kira
+"I'm sure that things like this will go on happening... What... should I do...?"
+
+[stg_057.59424]
+Murrue
+"Oh my... Did you come to visit Kira?"
+
+[stg_057.59472]
+Neo
+"That was the plan... But when I look at him, somehow... I can't help wanting to tease him..."
+
+[stg_057.59584]
+Murrue
+"And so you made Cagalli angry, and she threw you out. Is that about it?"
+
+[stg_057.59664]
+Neo
+"You see right through me... You're a captain, all right."
+
+[stg_057.59728]
+Neo
+"So, this Mu La Flaga..."
+
+[stg_057.59776]
+Murrue
+"Huh...?"
+
+[stg_057.59808]
+Neo
+"What is he to you?"
+
+[stg_057.59840]
+Murrue
+"......"
+
+[stg_057.59872]
+Murrue
+"...A comrade in arms... One who can't be replaced. But... he's gone now."
+
+[stg_057.59936]
+Neo
+"I see... I shouldn't have asked..."
+
+[stg_057.59984]
+Murrue
+"It's all right now..."
+
+[stg_057.60016]
+Neo
+(Mu La Flaga... huh...?)
+
+[stg_057.60080]
+ 
+              - New Federation HQ - President's office -
+
+[stg_057.60128]
+President
+"...Then you're saying that you'll formally apologize for the invasion of Chiram, as the representative of the New Earth Federation?"
+
+[stg_057.60224]
+Bloodman
+"On that matter, it's just as I've already stated in my inaugural speech."
+
+[stg_057.60288]
+Bloodman
+"The invasion of Chiram was the Sage Council's own decision, and the reorganized government means to build the same friendly relations with you as before."
+
+[stg_057.60416]
+President
+"And in return for that, you want our country's Space-Time Control Technology?"
+
+[stg_057.60480]
+Bloodman
+"Don't misunderstand me, please. It was also the old men's own decision to press your country to hand that over."
+
+[stg_057.60576]
+Bloodman
+"We, too, are going ahead with measures of our own against the danger of the Space-Time Collapse."
+
+[stg_057.60656]
+Bloodman
+"In fact, the New Federation too has completed a prototype of a device that causes a new Space/Time Oscillation to stabilize the Dimensional Boundary."
+
+[stg_057.60784]
+President
+"What...?"
+
+[stg_057.60800]
+Bloodman
+"I'll show you the experiment of running it. I'd like to raise the level of the device by exchanging our technologies."
+
+[stg_057.60928]
+President
+"You're saying that you'll provide Chiram with the Federation's Space-Time Control Technology?"
+
+[stg_057.60992]
+Bloodman
+"We owe Chiram something, too. And above all, if we're to save the world, this is no time to be concerned with a nation's face."
+
+[stg_057.61104]
+Bloodman
+"Am I wrong in what I say?"
+
+[stg_057.61168]
+President
+"......"
+
+[stg_057.61184]
+President
+"President Bloodman, we accept your proposal."
+
+[stg_057.61248]
+Bloodman
+"Then I formally invite Chiram to the experiment. We'll inform you of the date and time later."
+
+[stg_057.61360]
+President
+"Understood. Wishing for the prosperity of us both, I'll pray for the success of your country's experiment."
+
+[stg_057.61440]
+Bloodman
+"The prosperity of us both..."
+
+[stg_057.61472]
+Bloodman
+"Heh heh heh... I'll protect your future for you. As one country of our New Earth Federation."
+
+[stg_057.61568]
+Fitzgerald
+"But even if it's a prototype, isn't it dangerous to show it in public?"
+
+[stg_057.61664]
+Fitzgerald
+"It's quite possible that the Chiram will absorb that technology and get ahead of us."
+
+[stg_057.61760]
+Bloodman
+"There's no need to worry about that. They can't catch up with us anymore."
+
+[stg_057.61840]
+Bloodman
+"The President kept quiet about it, but I already have the information that the Chiram's Space-Time Control Device has been destroyed."
+
+[stg_057.61952]
+Fitzgerald
+"Then Project D is...?!"
+
+[stg_057.62000]
+Bloodman
+"It has as good as collapsed."
+
+[stg_057.62048]
+Bloodman
+"If we give our sincerity some form here, the apology is complete, and public opinion will be satisfied."
+
+[stg_057.62144]
+Bloodman
+"And if we show them the power of our device on top of that, they'll give up, bow their heads, and come under the New Federation's umbrella."
+
+[stg_057.62256]
+Fitzgerald
+"I too am in favor of unifying humanity, so as to meet the Coralian and the aliens."
+
+[stg_057.62368]
+Fitzgerald
+"But provoking others needlessly, and looking down on other countries, will sow the seeds of danger for later on."
+
+[stg_057.62480]
+Fitzgerald
+"What we need isn't scheming. We should join hands with each other here, and stand up to the crisis."
+
+[stg_057.62608]
+Bloodman
+"Vice President Fitzgerald, this has been decided at the request of the military. It can't be called off now."
+
+[stg_057.62736]
+Bloodman
+"Or are you one of the Sage Council faction?"
+
+[stg_057.62784]
+Fitzgerald
+"...!"
+
+[stg_057.62816]
+Bloodman
+"If you, the Vice President, are a survivor of their faction, then I'll have to punish you."
+
+[stg_057.62912]
+Bloodman
+"Devote yourself to your own duties, before any tiresome rumors start. As my assistant."
+
+[stg_057.63008]
+Fitzgerald
+(Damn it...! He's just a puppet with the military's backing...!)
+
+[stg_057.63088]
+Fitzgerald
+(This is no different at all from the Federation that the Sage Council ruled...)
+
+[stg_057.63168]
+Fitzgerald
+(No... With the confusion from the Logos crowd breaking away, it's actually gotten worse...!)
+
+[stg_057.63296]
+Fitzgerald
+"...I'm back."
+
+[stg_057.63344]
+Faye
+"Welcome back, Mr. Vice President."
+
+[stg_057.63392]
+Mizuki
+"You look tired. Shall I make you some coffee or something?"
+
+[stg_057.63472]
+Fitzgerald
+"Please do, Mizuki. Your coffee is superb, after all."
+
+[stg_057.63552]
+Mizuki
+"I was a spy for Logos, and you gave me shelter. This is the least I can do."
+
+[stg_057.63648]
+Fitzgerald
+"You're somebody that I sent out in the first place, to look into the movements of Logos."
+
+[stg_057.63744]
+Fitzgerald
+"As it turned out, on their orders you were put on the job of spying on Sandman, but I'd like to give you credit for what you did there too."
+
+[stg_057.63872]
+Mizuki
+"Thank you, sir."
+
+[stg_057.63904]
+Fitzgerald
+"But the New Federation is not in a good state..."
+
+[stg_057.63968]
+Fitzgerald
+"If it was going to come to this, wouldn't it have been better for you to be fighting as one of the Gran Knights?"
+
+[stg_057.64080]
+Mizuki
+"I'm only carrying out my own duty."
+
+[stg_057.64128]
+Faye
+"Mizuki..."
+
+[stg_057.64160]
+Fitzgerald
+"...But something troublesome has come up."
+
+[stg_057.64224]
+Fitzgerald
+"It seems that Bloodman means to show off the Federation's Space-Time Control Technology to the Chiram, and then press that country into a merger."
+
+[stg_057.64352]
+Mizuki
+"So another new battle will break out..."
+
+[stg_057.64400]
+Fitzgerald
+"To begin with, there's something suspicious about where that device came from. It's far too dangerous to test it without fully understanding the technology."
+
+[stg_057.64528]
+Mizuki
+"......"
+
+[stg_057.64560]
+Fitzgerald
+"The test is two days from now, starting at 1800 hours... The place is point X13Y24."
+
+[stg_057.64672]
+Fitzgerald
+"For the sake of the world to come, too, I hope that thing disappears."
+
+[stg_057.64752]
+Faye
+"Mr. Vice President...! Such important information, in a place like this..."
+
+[stg_057.64816]
+Fitzgerald
+"...I'm tired, so I'm going to get some rest. Have the coffee with Captain Faye."
+
+[stg_057.64912]
+Mizuki
+"...Understood, Vice President Fitzgerald."
+
+[stg_057.64976]
+Mizuki
+(It looks like the time has come for The Storm's parting present to be of use...)
+
+[stg_057.65056]
+Faye
+"Mizuki... You can't mean to take that information and..."
+
+[stg_057.65104]
+Mizuki
+"Well now, I wonder...? ...Faye... What do you think of the way things are now?"
+
+[stg_057.65200]
+Faye
+"What do I think...? What do you mean?"
+
+[stg_057.65248]
+Mizuki
+"Your Gran Trooper was built by stealing Gravion's technology..."
+
+[stg_057.65328]
+Mizuki
+"And Gravion is the shield and the spear that protect the Earth... the hope of humanity."
+
+[stg_057.65408]
+Faye
+"...Do you want to go back to the Gran Knights, Mizuki?"
+
+[stg_057.65472]
+Mizuki
+"What about you? About fighting as a member of Phantom Pain?"
+
+[stg_057.65552]
+Faye
+"I... mean to be fighting as a shield and a spear that protect the Earth, too..."
+
+[stg_057.65632]
+Mizuki
+"With the Earth Federation as it is now?"
+
+[stg_057.65664]
+Faye
+"That's..."
+
+[stg_057.65696]
+Mizuki
+"It's tiring to be stubborn, too. About the fighting, and about Toga and Sandman."
+
+[stg_057.65776]
+Faye
+"......"
+
+[stg_057.65840]
+Ichitaro
+"Grandfather... For a while now, a strange radio signal has been observed in this area."
+
+[stg_057.65936]
+Ichitaro
+"It isn't aimed at anyone in particular. The goal seems to be to have somebody pick it up, whoever it is."
+
+[stg_057.66048]
+Heizaemon
+"Maybe it's an SOS... Try an' receive it."
+
+[stg_057.66112]
+Hanae
+"The thing is... it uses a special code, so we can't receive it properly."
+
+[stg_057.66192]
+Luna
+"Isn't it some kind of trap, or a prank?"
+
+[stg_057.66240]
+Eiji
+"Yeah. If they're sending the signal around here, it might be a plan to lure us out."
+
+[stg_057.66336]
+Ichitaro
+"At any rate, if we can't make out what it says, there's nothing to be said about it..."
+
+[stg_057.66416]
+Banjo
+"Ichitaro, set the communication code to 333, and multiply it with the data on this disk."
+
+[stg_057.66512]
+Ichitaro
+"Y-yes..."
+
+[stg_057.66544]
+Hanae
+"We've received the signal! The coded message is being deciphered with the data on Banjo's disk."
+
+[stg_057.66640]
+Ichitaro
+"New Federation... Space-Time Control Device... experiment... Two days later... 1800... X13Y24... danger... danger... danger..."
+
+[stg_057.66752]
+Ichitaro
+"What could this be...?"
+
+[stg_057.66784]
+Banjo
+"The New Earth Federation is going to do an experiment with a Space-Time Control Device... I'd say it's the time and the place."
+
+[stg_057.66864]
+Kappei
+"What's that thing?"
+
+[stg_057.66896]
+Reika
+"Going by the name, something for controlling space-time... Isn't it some kind of measure against the Space-Time Collapse?"
+
+[stg_057.67008]
+Uchuta
+"So if they use that thing, something can be done about the world disappearing...!"
+
+[stg_057.67104]
+Reika
+"I'm surprised. I thought that they weren't very keen on capturing the Singularities, and here they had a thing like that ready."
+
+[stg_057.67200]
+Kappei
+"Singularities...? What the heck's that...?"
+
+[stg_057.67248]
+Keiko
+"I've heard that word before! I think the Chiram who were after Kei in Siberia said it."
+
+[stg_057.67360]
+Banjo
+"One of the means of stopping the Space-Time Collapse is Space-Time Repair by the Singularities."
+
+[stg_057.67440]
+Banjo
+"It's also a way of stabilizing the Dimensional Boundary by creating a new space-time."
+
+[stg_057.67536]
+Uchuta
+"Wow... So a Singularity can do a thing like that... That's really something."
+
+[stg_057.67616]
+Banjo
+"Yes... And those Singularities are Kei Katsuragi, whom you all know, and Captain Olson D. Verne of the Chiram."
+
+[stg_057.67728]
+Eiji
+"Seriously?!"
+
+[stg_057.67760]
+Luna
+"You mean that frivolous guy holds the fate of the world in his hands?!"
+
+[stg_057.67824]
+Banjo
+"His personality doesn't matter here. They were there when the Space/Time Oscillation Bomb caused the Dimension Crash, as they say, and became Singularities."
+
+[stg_057.67968]
+Banjo
+"It seems that Kei Katsuragi is being chased by all sorts of organizations, the Chiram, the Emaan and others, as the key to Space-Time Repair."
+
+[stg_057.68064]
+Ichitaro
+"But if we use the Federation's Space-Time Control Device, we can stop the collapse of the world without relying on Kei and the others, can't we?"
+
+[stg_057.68192]
+Banjo
+"That's if it works perfectly."
+
+[stg_057.68240]
+Heizaemon
+"I thought that the New Federation invaded the Chiram to get their Space-Time Control Technology, but to think that they had a device of their own..."
+
+[stg_057.68368]
+Gengoro
+"The goal of that attack must have been not to seize the Chiram's device, but to destroy it."
+
+[stg_057.68464]
+Beauty
+"But the one who sent the message says 'danger'!"
+
+[stg_057.68528]
+Banjo
+"If the device is completed, the Federation will have complete control over Space-Time Repair. That's probably what it refers to."
+
+[stg_057.68640]
+Luna
+"But that's not fair! They try to break the other country's device, and go ahead with their own research!"
+
+[stg_057.68752]
+Kappei
+"Like I could forgive dirty rats like that! Let's bust that device up!"
+
+[stg_057.68832]
+Keiko
+"But when it's something to save the world, to go and break it is..."
+
+[stg_057.68912]
+Heizaemon
+"It's true, ye can't call that the right way to do things. But we need to check on the situation."
+
+[stg_057.69008]
+Banjo
+"What shall we do, Heizaemon?"
+
+[stg_057.69056]
+Heizaemon
+"At any rate, let's head for the spot. Dependin' on how things are, we'll have to think of seizin' that device, or destroyin' it."
+
+[stg_057.69168]
+Eiji
+"Hold on a second! Can we believe shady information like that?!"
+
+[stg_057.69248]
+Banjo
+"It's all right, Eiji. The person who sent the message can be trusted."
+
+[stg_057.69328]
+Luna
+"Banjo, how did you know the communication code, and the way to break the cipher?"
+
+[stg_057.69408]
+Banjo
+"Because that code's the one I use to communicate with people who are close to me."
+
+[stg_057.69488]
+Eiji
+"So it's a message from a friend of yours."
+
+[stg_057.69552]
+Banjo
+"That's right."
+
+[stg_057.69584]
+Gengoro
+"Then I'll get in touch with the Minerva and the Argama too, Grandfather."
+
+[stg_057.69664]
+Heizaemon
+"The existence of a Space-Time Control Device will sway the course of the war from here on..."
+
+[stg_057.69744]
+Heizaemon
+"If the New Federation has completed it, will the world start movin' again...?"
+
+[stg_057.69824]
+Black Charisma
+"......"
+
+[stg_057.69856]
+Black Charisma
+"Schlan..."
+
+[stg_057.69888]
+Schlan
+"It appears that {SQUAD} has remained in this world."
+
+[stg_057.69936]
+Black Charisma
+"As I would expect of them. And so they have become new Singularities."
+
+[stg_057.70016]
+Schlan
+"Are you sure about this? In that force there are also the Singularities of the previous Dimension Crash."
+
+[stg_057.70112]
+Schlan
+"And so great a concentration of fighting strength will become a presence that cannot be taken lightly."
+
+[stg_057.70192]
+Black Charisma
+"Oh...?"
+
+[stg_057.70224]
+Schlan
+"...That was a presumptuous remark."
+
+[stg_057.70272]
+Black Charisma
+"No... I do not mind. Without an uncertain element of that degree, things would develop far too tediously."
+
+[stg_057.70384]
+Black Charisma
+"Yes... It would be no fun."
+
+[stg_057.70432]
+Schlan
+"......"
+
+[stg_057.70464]
+Black Charisma
+"And with this, the world has been wrapped in a new chaos. Now then... who will move next?"
+
+[stg_057.70544]
+Black Charisma
+"The aliens, the Hyakki, the Shadow Angels, the Chiram, the Emaan, the New Federation, PLANT..."
+
+[stg_057.70624]
+Black Charisma
+"And the Coralian..."
+
+[stg_057.70672]
+Schlan
+"But to leave that alone would invite the danger of the world's end."
+
+[stg_057.70752]
+Black Charisma
+"Let us leave that to Dewey Novac. As for the battle between the Earth and space, Paptimus Scirocco will surely see to it for us."
+
+[stg_057.70880]
+Black Charisma
+"And so I shall enjoy the world. This ugly, distorted, wonderful world..."
+
