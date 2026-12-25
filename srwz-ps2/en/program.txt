@@ -3499,10 +3499,10 @@ default?
 Comb. Attack
 
 [program.3417424]
-EVD
+Evd.
 
 [program.3417432]
-DEF
+Def.
 
 [program.3417440]
 Sup. Defend
@@ -3511,7 +3511,7 @@ Sup. Defend
 Disabled
 
 [program.3417472]
-Attack
+Atk.
 
 [program.3417480]
 ALL
@@ -3523,13 +3523,13 @@ TRI
 PLA
 
 [program.3417504]
-Combine
+Cmb.
 
 [program.3417512]
 Wait
 
 [program.3417520]
-Counter
+Ctr.
 
 [program.3417528]
 S.Def
@@ -6230,7 +6230,7 @@ The sorting table may be broken...
 Save
 
 [program.3438312]
-Lord
+Load
 
 [program.3438320]
 Choose Command~

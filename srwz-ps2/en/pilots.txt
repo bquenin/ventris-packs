@@ -104,7 +104,7 @@ Sewashi
 Tetsuya
 
 [pilots.0131]
-Sword
+Tsurugi
 
 [pilots.0132]
 Tetsuya
@@ -113,7 +113,7 @@ Tetsuya
 Tetsuya
 
 [pilots.0141]
-Sword
+Tsurugi
 
 [pilots.0142]
 Tetsuya
@@ -122,7 +122,7 @@ Tetsuya
 Tetsuya
 
 [pilots.0151]
-Sword
+Tsurugi
 
 [pilots.0152]
 Tetsuya
@@ -131,7 +131,7 @@ Tetsuya
 Tetsuya
 
 [pilots.0161]
-Sword
+Tsurugi
 
 [pilots.0162]
 Tetsuya
@@ -1667,7 +1667,7 @@ Quattro
 Amuro
 
 [pilots.2031]
-Rey
+Ray
 
 [pilots.2032]
 Amuro
@@ -1676,7 +1676,7 @@ Amuro
 Amuro
 
 [pilots.2041]
-Rey
+Ray
 
 [pilots.2042]
 Amuro
@@ -1685,7 +1685,7 @@ Amuro
 Amuro
 
 [pilots.2051]
-Rey
+Ray
 
 [pilots.2052]
 Amuro
@@ -1694,7 +1694,7 @@ Amuro
 Amuro
 
 [pilots.2061]
-Rey
+Ray
 
 [pilots.2062]
 Amuro
@@ -1703,7 +1703,7 @@ Amuro
 Amuro
 
 [pilots.2071]
-Rey
+Ray
 
 [pilots.2072]
 Amuro
@@ -1946,7 +1946,7 @@ Katz
 Jerid
 
 [pilots.2361]
-Mesa
+Messa
 
 [pilots.2362]
 Jerid
@@ -1955,7 +1955,7 @@ Jerid
 Jerid
 
 [pilots.2371]
-Mesa
+Messa
 
 [pilots.2372]
 Jerid
@@ -2522,7 +2522,7 @@ Guin
 Michael
 
 [pilots.3001]
-Gain
+Gern
 
 [pilots.3002]
 Michael
@@ -2618,7 +2618,7 @@ Phil
 Poe
 
 [pilots.3111]
-Eiji
+Aijee
 
 [pilots.3112]
 Poe
@@ -2627,7 +2627,7 @@ Poe
 Poe
 
 [pilots.3121]
-Eiji
+Aijee
 
 [pilots.3122]
 Poe
@@ -2786,31 +2786,31 @@ Neate
 Jamil
 
 [pilots.3300]
-Sarah
+Sara
 
 [pilots.3301]
 Tyrell
 
 [pilots.3302]
-Sarah
+Sara
 
 [pilots.3310]
-Sarah
+Sara
 
 [pilots.3311]
 Tyrell
 
 [pilots.3312]
-Sarah
+Sara
 
 [pilots.3320]
-Sarah
+Sara
 
 [pilots.3321]
 Tyrell
 
 [pilots.3322]
-Sarah
+Sara
 
 [pilots.3330]
 Toniya
@@ -3548,7 +3548,7 @@ Cagalli
 Maria
 
 [pilots.4151]
-Bernese
+Bernes
 
 [pilots.4152]
 Maria
@@ -4169,40 +4169,40 @@ Bijou
 Gain
 
 [pilots.4860]
-Sarah
+Sara
 
 [pilots.4861]
 Kodama
 
 [pilots.4862]
-Sarah
+Sara
 
 [pilots.4870]
-Sarah
+Sara
 
 [pilots.4871]
 Kodama
 
 [pilots.4872]
-Sarah
+Sara
 
 [pilots.4880]
-Sarah
+Sara
 
 [pilots.4881]
 Kodama
 
 [pilots.4882]
-Sarah
+Sara
 
 [pilots.4890]
-Sarah
+Sara
 
 [pilots.4891]
 Kodama
 
 [pilots.4892]
-Sarah
+Sara
 
 [pilots.4900]
 Bello
@@ -4895,7 +4895,7 @@ Sandman
 Sandman
 
 [pilots.5722]
-Clyne
+Klein
 
 [pilots.5730]
 Sandman
@@ -4904,7 +4904,7 @@ Sandman
 Sandman
 
 [pilots.5732]
-Clyne
+Klein
 
 [pilots.5740]
 Sandman
@@ -5165,7 +5165,7 @@ Sirius
 Reika
 
 [pilots.6091]
-Shigure
+Kou
 
 [pilots.6092]
 Reika
@@ -5174,7 +5174,7 @@ Reika
 Reika
 
 [pilots.6101]
-Shigure
+Kou
 
 [pilots.6102]
 Reika
@@ -5309,7 +5309,7 @@ Jean-Jerome
 Sophia
 
 [pilots.6251]
-Buran
+Belin
 
 [pilots.6252]
 Sophia
@@ -5648,7 +5648,7 @@ Jurgens
 Dominic
 
 [pilots.6751]
-Soriel
+Sorel
 
 [pilots.6752]
 Dominic
@@ -5657,7 +5657,7 @@ Dominic
 Dominic
 
 [pilots.6761]
-Soriel
+Sorel
 
 [pilots.6762]
 Dominic
@@ -5666,7 +5666,7 @@ Dominic
 Dominic
 
 [pilots.6771]
-Soriel
+Sorel
 
 [pilots.6772]
 Dominic
@@ -5726,31 +5726,31 @@ Beams
 Charles
 
 [pilots.6850]
-Rey
+Ray
 
 [pilots.6851]
 Beams
 
 [pilots.6852]
-Rey
+Ray
 
 [pilots.6860]
-Rey
+Ray
 
 [pilots.6861]
 Beams
 
 [pilots.6862]
-Rey
+Ray
 
 [pilots.6870]
-Rey
+Ray
 
 [pilots.6871]
 Beams
 
 [pilots.6872]
-Rey
+Ray
 
 [pilots.6880]
 Greg
