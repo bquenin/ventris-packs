@@ -1,0 +1,1772 @@
+[stg_059a.26496]
+Renton
+"Garrod! Isn't that a Federation base?!"
+
+[stg_059a.26560]
+Renton
+"A base in a place like this is as fishy as it gets!"
+
+[stg_059a.26624]
+Garrod
+"So that's where they're holding Tiffa!"
+
+[stg_059a.26688]
+Renton
+"What do we do, Garrod?! Do we rush in at once and save Tiffa?!"
+
+[stg_059a.26768]
+Garrod
+"No... We won't push our luck. We're only scouting for now."
+
+[stg_059a.26832]
+Renton
+"But...!"
+
+[stg_059a.26864]
+Garrod
+"It galls me, but... it's no good just charging ahead blindly."
+
+[stg_059a.26944]
+Renton
+"Garrod..."
+
+[stg_059a.26976]
+Garrod
+"We're going in a little closer. We'll collect as much data as we can before they notice us."
+
+[stg_059a.27072]
+Garrod
+"From behind?!"
+
+[stg_059a.27104]
+Renton
+"Damn it! They noticed us ages ago!"
+
+[stg_059a.27168]
+Garrod
+"Could it be that they were... lying in wait for us...?!"
+
+[stg_059a.27232]
+Abel
+"So they've shown up, just as the report said...! Moths to the flame! You won't get away!"
+
+[stg_059a.27312]
+Renton
+"Wh-what do we do, Garrod?!"
+
+[stg_059a.27360]
+Garrod
+"If it's come to this, we've just got to fight! Let's do it, Eureka!"
+
+[stg_059a.27424]
+Eureka
+"All right."
+
+[stg_059a.27456]
+Abel
+"Hmph... So you're resolved to die. Then I will show you my power..."
+
+[stg_059a.27536]
+Abel
+"The power of a special, chosen human being!"
+
+[stg_059a.27600]
+Shagia
+"So that is the pilot that Executive Aimzat has found."
+
+[stg_059a.27680]
+Aimzat
+"1st Lieutenant Abel Bauer. Though he has yet to awaken."
+
+[stg_059a.27776]
+Olba
+"So he can't start up the Flash System."
+
+[stg_059a.27856]
+Aimzat
+"Unfortunately not. But according to the records, many Newtypes awakened on the battlefield."
+
+[stg_059a.27952]
+Shagia
+"I see. So that is why you had him sortie."
+
+[stg_059a.28016]
+Aimzat
+"But if the girl you brought me succeeds in responding to that system, it's all settled."
+
+[stg_059a.28112]
+Aimzat
+"Depending on the result of the experiment, I'll have her sent to the moon at once."
+
+[stg_059a.28192]
+Tiffa
+"......"
+
+[stg_059a.28224]
+Shagia
+"Tiffa Adill. It seems that the Executive has high hopes for your power."
+
+[stg_059a.28304]
+Olba
+"Wake the ghosts of the fifteenth year for us."
+
+[stg_059a.28368]
+Tiffa
+(Garrod...)
+
+[stg_059a.28400]
+Abel
+"I-I can't afford to lose to people like these!"
+
+[stg_059a.28464]
+Aimzat
+"That's enough, Lieutenant Abel. Fall back."
+
+[stg_059a.28528]
+Abel
+"But...!"
+
+[stg_059a.28560]
+Aimzat
+"We can't afford to lose your machine. Fall back!"
+
+[stg_059a.28640]
+Abel
+"Roger..."
+
+[stg_059a.28672]
+Renton
+"The captain's machine has fallen back!"
+
+[stg_059a.28704]
+Garrod
+"All right! Let's get away while we can!"
+
+[stg_059a.28752]
+Shagia
+"Executive, they are getting away."
+
+[stg_059a.28800]
+Aimzat
+"I have no choice. We'll use the Flash System."
+
+[stg_059a.28864]
+Olba
+"It seems that Lieutenant Abel's awakening will have to wait, Executive."
+
+[stg_059a.28944]
+Aimzat
+"If we take any more time over this, it'll get troublesome. We're using the Flash System."
+
+[stg_059a.29040]
+Eureka
+"!"
+
+[stg_059a.29056]
+Garrod
+"What is this?!"
+
+[stg_059a.29104]
+Renton
+"Could it be the voice of the ghost they talk about...?!"
+
+[stg_059a.29152]
+Renton
+"What are those things?!"
+
+[stg_059a.29200]
+Garrod
+"Run for it, Renton! I don't know what's going on, but this looks bad!"
+
+[stg_059a.29280]
+Eureka
+"It's no good! I can't shake them off!!"
+
+[stg_059a.29328]
+Renton
+"Uwah! Uwaaaah!!"
+
+[stg_059a.29376]
+Garrod
+"Damn iiiit!!"
+
+[stg_059a.29408]
+Aimzat
+"Good, capture those two machines. It's a Gundam, and the first LFO in history... Handle them with care."
+
+[stg_059a.29504]
+Olba
+"Executive, it looks like the Freeden's come too."
+
+[stg_059a.29552]
+Shagia
+"Oh...? They did well to get here through the units around us."
+
+[stg_059a.29616]
+Aimzat
+"There's no need to worry. I've already taken steps."
+
+[stg_059a.29680]
+Katokk
+"Over there! There's the Mobile Suit you're lookin' for!"
+
+[stg_059a.29760]
+Jamil
+"Garrod! Eureka!!"
+
+[stg_059a.29808]
+Sara
+"Captain! It looks like the other force that's creating the diversion is having a hard time too!"
+
+[stg_059a.29888]
+Sara
+"The Iron Gear is badly damaged! The Gekko-Go and the Glomar seem to have taken considerable damage as well!"
+
+[stg_059a.29984]
+Jamil
+"Charge this ship into the Mobile Suit unit!"
+
+[stg_059a.30048]
+Jamil
+"Once we've rescued Garrod and the others, we'll break away at once!!"
+
+[stg_059a.30112]
+Shingo
+"Katokk! We're counting on you to guide us back too!"
+
+[stg_059a.30176]
+Katokk
+"...That ain't gonna happen."
+
+[stg_059a.30208]
+Toniya
+"What?!"
+
+[stg_059a.30240]
+Katokk
+"Nobody move! We're takin' over this ship! My men have already got the engine room!"
+
+[stg_059a.30336]
+Shingo
+"Y-you... You weren't a fisherman?!"
+
+[stg_059a.30400]
+Katokk
+"Sorry 'bout that. I may not look it, but I'm a Federation soldier too."
+
+[stg_059a.30464]
+Toniya
+"Then when you volunteered to guide us to that base, was that a trap?!"
+
+[stg_059a.30544]
+Katokk
+"...There are only two good things about me. My dead wife always used to say that."
+
+[stg_059a.30624]
+Katokk
+"One's that I never drink a drop, and the other's that I know when to give up."
+
+[stg_059a.30704]
+Toniya
+"And so what?!"
+
+[stg_059a.30752]
+Katokk
+"But there's somethin' bad about me, worse than those are good."
+
+[stg_059a.30816]
+Katokk
+"And that's that I'm a liar."
+
+[stg_059a.30864]
+Jamil
+"Ngh..."
+
+[stg_059a.30896]
+Katokk
+"Don't take it personally, Mr. Hero."
+
+[stg_059a.30944]
+Jamil
+"Hero...?"
+
+[stg_059a.30976]
+Katokk
+"That's what the army called you in the last war. The hero who brings victory."
+
+[stg_059a.31072]
+Katokk
+"A Newtype soldier, only fifteen years old. You were popular with us rank and file too, till the Colonies fell."
+
+[stg_059a.31184]
+Jamil
+"......"
+
+[stg_059a.31216]
+Sara
+"Captain..."
+
+[stg_059a.31264]
+Garrod
+"How did it go, Renton? Did you find any clues about Tiffa?"
+
+[stg_059a.31344]
+Renton
+"I asked all sorts of people, but nobody had anything like that to tell... What about you, big brother Gainer?"
+
+[stg_059a.31456]
+Gainer
+"No good here, either."
+
+[stg_059a.31488]
+Gainer
+"Mimsy's collecting information for us through the Emaan caravan's network, but she says that it isn't going well either."
+
+[stg_059a.31616]
+Bello
+"Tiffa was carried off in the place where we met that Coralian thing, right?"
+
+[stg_059a.31712]
+Bello
+"And we got thrown from there. Isn't it a bit impossible to track down the guys who did it, when they got away in the meantime?"
+
+[stg_059a.31840]
+Garrod
+"We've got to do it anyway! Those Frost brothers are part of the New Federation."
+
+[stg_059a.31920]
+Garrod
+"At this rate, the Federation's gonna use Tiffa's power!"
+
+[stg_059a.32000]
+Sara
+"But when you say use it, what is it that they'd do?"
+
+[stg_059a.32048]
+Garrod
+"That's..."
+
+[stg_059a.32080]
+Gainer
+"It's true that Tiffa seems to have a mysterious power, but how on earth would they use something that vague...?"
+
+[stg_059a.32192]
+Bello
+"That girl's power's the one they call Newtype, right?"
+
+[stg_059a.32272]
+Bello
+"Then wouldn't she make an amazing pilot, like Captain Amuro and Kamille?"
+
+[stg_059a.32368]
+Garrod
+"Tiffa can't pilot a Mobile Suit."
+
+[stg_059a.32432]
+Garrod
+"And according to Jamil, Tiffa's power's a bit different from Amuro's and theirs."
+
+[stg_059a.32544]
+Gainer
+"......"
+
+[stg_059a.32576]
+Renton
+"What is it, big brother Gainer?"
+
+[stg_059a.32624]
+Gainer
+"I saw it when I looked up Tiffa on the UN, but Captain Jamil's a Newtype too, isn't he?"
+
+[stg_059a.32736]
+Sara
+"He is?! That's the first I've heard of it!"
+
+[stg_059a.32784]
+Garrod
+"But they say he's lost that power."
+
+[stg_059a.32848]
+Gainer
+"I also heard that Captain Jamil used to be an ace pilot of the Central Government. Doesn't he get into a Mobile Suit anymore?"
+
+[stg_059a.32976]
+Garrod
+"It's not that he doesn't... Jamil can't get into a Mobile Suit."
+
+[stg_059a.33056]
+Gainer
+"Oh..."
+
+[stg_059a.33088]
+Garrod
+"Sorry... I can't tell you any more than that. And please don't ask Jamil about it either."
+
+[stg_059a.33168]
+Gainer
+"It looks like there's a story behind it..."
+
+[stg_059a.33216]
+Garrod
+(Gainer and the others came from the same world as us. I can't go and tell them about Jamil's past...)
+
+[stg_059a.33328]
+Renton
+"There's still time before we go back to the ship. Let's ask around a bit more."
+
+[stg_059a.33424]
+Garrod
+"Yeah...! No way am I giving up. Bello, I'm going to the Market, so come with me."
+
+[stg_059a.33536]
+Bello
+"Okay. I'll give it everything I've got too. It's for my buddy's girlfriend, after all."
+
+[stg_059a.33616]
+Garrod
+"Thanks."
+
+[stg_059a.33648]
+Sara
+"Then Gainer and I will try to collect information at the UN terminal center once more."
+
+[stg_059a.33744]
+Gainer
+"If we find any clues, we'll contact the Freeden."
+
+[stg_059a.33824]
+Garrod
+"Yeah! I'm counting on you, guys!"
+
+[stg_059a.33872]
+Renton
+"...They're all gone, Eureka."
+
+[stg_059a.33920]
+Eureka
+"Yeah..."
+
+[stg_059a.33952]
+Renton
+"What's wrong? Does your head hurt again?"
+
+[stg_059a.34000]
+Eureka
+"I'm all right... It'll go away if I rest a little."
+
+[stg_059a.34048]
+Renton
+"I'm sorry... It's because I dragged you around... Do you want to go back ahead of me after all? I'll be asking around here."
+
+[stg_059a.34160]
+Eureka
+"Yeah... I'll do that..."
+
+[stg_059a.34192]
+Renton
+(It looks like Eureka not feeling well has to do with the Nirvash, but...)
+
+[stg_059a.34272]
+Renton
+(to be honest, I don't really know what I should do...)
+
+[stg_059a.34336]
+Dominic
+"Huh...? Huh... That's odd... The motorcycle's engine won't start..."
+
+[stg_059a.34432]
+Anemone
+"What are you doing, Dominic?! You're so slow!"
+
+[stg_059a.34496]
+Dominic
+"W-wait just a moment. I'll fix it right away..."
+
+[stg_059a.34560]
+Anemone
+"Aaah... By the sea, the wind makes me all sticky. It's yucky..."
+
+[stg_059a.34640]
+Dominic
+"Huh...? But wasn't it you who said that the sea wind feels good, so you wanted to go for a drive...?"
+
+[stg_059a.34720]
+Anemone
+"You got a problem with that...?"
+
+[stg_059a.34752]
+Dominic
+"N-no... Not at all!"
+
+[stg_059a.34784]
+Anemone
+"I'll be in the shade of those trees over there, so hurry up and fix the bike."
+
+[stg_059a.34864]
+Dominic
+"...That's easy to say, but I don't know much about machines..."
+
+[stg_059a.34928]
+Renton
+"Excuse me... You look like you're in trouble... Can I help you, Mr. Soldier?"
+
+[stg_059a.35008]
+Dominic
+"You are...?!"
+
+[stg_059a.35040]
+Renton
+"Y-you don't have to be that surprised...!"
+
+[stg_059a.35104]
+Dominic
+(I've seen him in the files... He's the son of Adrock Thurston...)
+
+[stg_059a.35184]
+Anemone
+"What are you doing, Dominic?! Stop playing around, and do something about it already!"
+
+[stg_059a.35264]
+Renton
+"That girl's...?!"
+
+[stg_059a.35296]
+Dominic
+"Don't make a sound. ...If you do, I'll shoot."
+
+[stg_059a.35344]
+Renton
+"Who is she...?! Is that girl the rider of the black KLF?!"
+
+[stg_059a.35424]
+Dominic
+"Don't say anything needless."
+
+[stg_059a.35472]
+Renton
+"Why does that KLF look like the Nirvash?!"
+
+[stg_059a.35552]
+Renton
+"And that choker that girl's wearing, it's the same as Eureka's!"
+
+[stg_059a.35648]
+Dominic
+"I told you not to talk...!"
+
+[stg_059a.35696]
+Renton
+"But it's because of her that we...!"
+
+[stg_059a.35744]
+Dominic
+"You! Do you people understand what you were trying to do?!"
+
+[stg_059a.35824]
+Renton
+"What we were trying to do...? Could it be that the military knows about it... about that Coralian thing?!"
+
+[stg_059a.35920]
+Dominic
+"Where did you hear that name?!"
+
+[stg_059a.35968]
+Renton
+"It looks like I'm not supposed to know it... So, what's a Coralian?"
+
+[stg_059a.36064]
+Dominic
+"I'm the one with the right to ask questions! Answer me! If you don't answer..."
+
+[stg_059a.36144]
+Renton
+"Can you afford to be so tough? If you shoot me, who's going to fix your motorcycle?"
+
+[stg_059a.36224]
+Dominic
+"!"
+
+[stg_059a.36240]
+Renton
+"This motorcycle... By the look of it, it's a type that was built in our world, isn't it?"
+
+[stg_059a.36320]
+Renton
+"I don't think there are many people who can service it in a place like this."
+
+[stg_059a.36400]
+Dominic
+"You fix it...! That's an order!"
+
+[stg_059a.36448]
+Renton
+"Is that how soldiers ask people for a favor? By pointing a gun at them and giving orders?"
+
+[stg_059a.36544]
+Renton
+"If I don't repair it, you're going to get yelled at by that girl."
+
+[stg_059a.36624]
+Dominic
+"Ngh...! Please... fix it..."
+
+[stg_059a.36672]
+Renton
+"I can't hear you."
+
+[stg_059a.36704]
+Dominic
+"Please fix it! I'm asking you!"
+
+[stg_059a.36752]
+Renton
+"Thank you, come again!"
+
+[stg_059a.36784]
+Renton
+(I took a chance and said it, and it actually worked...)
+
+[stg_059a.36864]
+Renton
+(Could it be that this guy's a real...)
+
+[stg_059a.36928]
+Witz
+"...Listen, will ya... That's why I'm sayin' that if we're gonna collect information, the harbor's the place, with all those people coming and going!"
+
+[stg_059a.37040]
+Toniya
+"Garrod and Renton and the others are covering that. Let's go into town."
+
+[stg_059a.37136]
+Witz
+"I bet you just want to look at clothes and jewels in the shops while you're at it...!"
+
+[stg_059a.37232]
+Toniya
+"Now look! Do you even get that this is no time for that sort of thing?!"
+
+[stg_059a.37328]
+Witz
+"I've had enough...! I'm goin' to the harbor! If you wanna go to town, go by yourself!"
+
+[stg_059a.37424]
+Toniya
+"Honestly! You spiky-haired blockhead! If you want to go to the harbor that much, then fall in the sea and turn into a sea urchin!!"
+
+[stg_059a.37536]
+Ennil
+"Heh heh..."
+
+[stg_059a.37568]
+Toniya
+"What do you want? This isn't a show!"
+
+[stg_059a.37616]
+Ennil
+"I'm sorry. ...It's just that the way you told him off was so funny."
+
+[stg_059a.37696]
+Toniya
+"No, I'm the one who should be sorry... I went and took it out on you..."
+
+[stg_059a.37776]
+Toniya
+"...By the way, have I met you somewhere? I feel like I've heard your voice before..."
+
+[stg_059a.37888]
+Ennil
+"Not that I know of... I'm Ennil... Ennil El."
+
+[stg_059a.37952]
+Toniya
+"I'm Toniya Malme. Let me say it again, I'm sorry about before."
+
+[stg_059a.38016]
+Ennil
+"By the way... was that your boyfriend just now?"
+
+[stg_059a.38064]
+Toniya
+"Nope! It's nothing like that at all! We just work together!!"
+
+[stg_059a.38144]
+Ennil
+"I see... You just seemed to get along so well."
+
+[stg_059a.38192]
+Toniya
+"...So that's how it looks to other people..."
+
+[stg_059a.38256]
+Toniya
+"Are you from around here, Ennil?"
+
+[stg_059a.38304]
+Ennil
+"I live on the road. I only got here a few days ago."
+
+[stg_059a.38384]
+Toniya
+"Then you must have all sorts of information. If you don't mind, will you help us look for somebody?"
+
+[stg_059a.38480]
+Ennil
+"Sure. We've met here, so there must be a reason for it."
+
+[stg_059a.38544]
+Toniya
+"Yay! Now I can show that Witz!"
+
+[stg_059a.38608]
+Toniya
+"Anyway, hear me out. Lunch is on me."
+
+[stg_059a.38672]
+Ennil
+"All right, Toniya."
+
+[stg_059a.38704]
+Renton
+"That should do it for now..."
+
+[stg_059a.38752]
+Dominic
+"Thank you! Now Anemone will be in a better mood!"
+
+[stg_059a.38816]
+Renton
+"Heh heh... Who'd have thought that the mechanic skills Gramps drilled into me would come in handy in a place like this?"
+
+[stg_059a.38896]
+Renton
+"Now it's your turn to answer my question. What's a Coralian?"
+
+[stg_059a.38992]
+Dominic
+"That's... something I can't answer...!"
+
+[stg_059a.39040]
+Renton
+"It bothers me! As soon as we went into that cloud, I wasn't me anymore, and I saw all kinds of dreams, and something like a butterfly..."
+
+[stg_059a.39152]
+Dominic
+"I see... So you did... go into the zone..."
+
+[stg_059a.39216]
+Renton
+"I met that girl from just now in my dream, too. And I'd never met her before... Who is she?!"
+
+[stg_059a.39344]
+Dominic
+"......"
+
+[stg_059a.39376]
+Renton
+"So you can't answer after all?"
+
+[stg_059a.39424]
+Dominic
+"...Was she the only one you met in your dream?"
+
+[stg_059a.39488]
+Renton
+"Huh...? No... I also met... Eureka."
+
+[stg_059a.39536]
+Dominic
+"Heh... We've both fallen for difficult women. Right, Renton?"
+
+[stg_059a.39616]
+Renton
+"How do you know my name...?!"
+
+[stg_059a.39664]
+Dominic
+"This is my thanks for the motorcycle..."
+
+[stg_059a.39696]
+Dominic
+"I can't answer your question, but I'll tell you where the girl that you people are looking for has gone."
+
+[stg_059a.39792]
+Renton
+"You mean Tiffa?!"
+
+[stg_059a.39840]
+Dominic
+"Zonder Epta. That's where Tiffa Adill is."
+
+[stg_059a.39920]
+Renton
+"But why are you telling me...? Isn't that... totally against the rules of the military...?"
+
+[stg_059a.40016]
+Dominic
+"You're free to believe it or not. Do as you like."
+
+[stg_059a.40080]
+Renton
+"I'm... going to believe you! Thank you! ...Um..."
+
+[stg_059a.40144]
+Dominic
+"Dominic... Dominic Sorel."
+
+[stg_059a.40192]
+Renton
+"Thank you, Dominic. Well, I've... got to go! Please take good care of your motorcycle!"
+
+[stg_059a.40288]
+Dominic
+(...Colonel Dewey told me to keep an eye on what the Frost brothers are up to...)
+
+[stg_059a.40368]
+Dominic
+(This will do... If Gekkostate makes a move, we'll get a glimpse of what they're really after.)
+
+[stg_059a.40464]
+Anemone
+"How is it, Dominic? Did you fix the bike?"
+
+[stg_059a.40528]
+Dominic
+"...This world is full of things that I don't understand."
+
+[stg_059a.40576]
+Anemone
+"?"
+
+[stg_059a.40592]
+Dominic
+"But there's one thing I feel certain of, Anemone..."
+
+[stg_059a.40672]
+Dominic
+"It may be that we've met our real enemy... our real enemy..."
+
+[stg_059a.40752]
+Anemone
+"Stop saying things that make no sense, and get the bike going already!"
+
+[stg_059a.40832]
+Dominic
+"Oh... yeah!"
+
+[stg_059a.40864]
+Dominic
+"Uwaaaaaaaah!!"
+
+[stg_059a.40912]
+Dominic
+"I did tell him to fix it, but I never said a word about making it this touchy!!"
+
+[stg_059a.41008]
+Anemone
+"Ahahahaha, Dominic! A wheelie, right from the start! That's not bad, for you!!"
+
+[stg_059a.41120]
+Dominic
+(Sh-she likes it...?!)
+
+[stg_059a.41152]
+Toniya
+"Hmmm... So you're traveling to get revenge on the guy who turned you down, Ennil."
+
+[stg_059a.41232]
+Ennil
+"Revenge...? It isn't as clear as that..."
+
+[stg_059a.41312]
+Ennil
+"But when a guy turns you down, you wish he'd just vanish from this world, right?"
+
+[stg_059a.41408]
+Toniya
+"Oh, I know, I know!"
+
+[stg_059a.41440]
+Ennil
+"...But you know, sometimes I think... Is it all right, going on like this...?"
+
+[stg_059a.41520]
+Ennil
+"I'm sure that one day... I'm going to regret having traveled around like this..."
+
+[stg_059a.41616]
+Toniya
+"...What comes later comes later. I think that whether you grab happiness or end up unhappy, it's all down to yourself."
+
+[stg_059a.41712]
+Ennil
+"Oh...?"
+
+[stg_059a.41728]
+Toniya
+"So let's live the way we want to. You're walking the road that you chose, so if you fail you can't complain to anybody, but..."
+
+[stg_059a.41856]
+Toniya
+"if you make it, you get to keep all the happiness for yourself. And if you have regrets, I'm sure you can accept it if you think that it's all your own doing."
+
+[stg_059a.41968]
+Ennil
+"...I kind of envy you. So that's how you've lived, Toniya."
+
+[stg_059a.42048]
+Toniya
+"It's not so much me... It's my buddies who are all like that."
+
+[stg_059a.42128]
+Toniya
+"Say... If you're going to travel anyway, won't you come along with us?"
+
+[stg_059a.42192]
+Toniya
+"They're a bunch who drift around and do as they please, but they're all good guys. I'm sure that you'll like them too, Ennil."
+
+[stg_059a.42304]
+Ennil
+"...That's kind of you, but aren't you people looking for somebody?"
+
+[stg_059a.42384]
+Toniya
+"Oh... I forgot all about it, with all this talk. So... about the girl that we're looking for..."
+
+[stg_059a.42480]
+Toniya
+"Her name's Tiffa Adill."
+
+[stg_059a.42528]
+Ennil
+"!"
+
+[stg_059a.42544]
+Ennil
+(Then Toniya's on the crew of the Freeden... She's one of Garrod's buddies...)
+
+[stg_059a.42624]
+Toniya
+"What's wrong, Ennil?"
+
+[stg_059a.42656]
+Ennil
+"......"
+
+[stg_059a.42688]
+{HERO}
+"Oh, there ya are... Toniya!"
+
+[stg_059a.42720]
+Toniya
+"Oh, {HERO}... What's up?"
+
+[stg_059a.42768]
+{HERO}
+"Don't 'what's up' me. Witz was grumblin' that you won't work with him."
+
+[stg_059a.42864]
+Toniya
+"That's because he's being weirdly stubborn..."
+
+[stg_059a.42928]
+{HERO}
+"Never mind that, there's good news. They say Renton's found a clue about Tiffa."
+
+[stg_059a.43008]
+Toniya
+"Really?! I thought that he was only good for minding the store, but he's better than he looks!"
+
+[stg_059a.43104]
+Ennil
+"Toniya..."
+
+[stg_059a.43136]
+Toniya
+"Sorry, Ennil. It looks like we're leaving port right away."
+
+[stg_059a.43200]
+Toniya
+"If you feel like coming with us, contact a ship called the Freeden. If that's what you want, we'll come and get you."
+
+[stg_059a.43328]
+Ennil
+"Thank you..."
+
+[stg_059a.43360]
+{HERO}
+"Toniya, you go back ahead of me. I've got a little business to see to before I go back to the ship."
+
+[stg_059a.43440]
+Toniya
+"Roger. ...See you, Ennil. I'll be waiting for you..."
+
+[stg_059a.43520]
+Ennil
+"...Thank you, The Heat. For keeping quiet about who I am."
+
+[stg_059a.43600]
+{HERO}
+"It's my thanks for Fort Severn. Don't worry about it."
+
+[stg_059a.43664]
+{HERO}
+"But are you still chasin' after Garrod?"
+
+[stg_059a.43712]
+Ennil
+"I guess so..."
+
+[stg_059a.43744]
+{HERO}
+"Well... I'm with Toniya on this... If it's somethin' you've decided for yourself, then go all the way with it."
+
+[stg_059a.43840]
+{HERO}
+"...But y'know, there are things you can't take back."
+
+[stg_059a.43904]
+{HERO}
+"Once you've gone an' done 'em, you can't go back, however much you regret it... Just don't forget that."
+
+[stg_059a.44000]
+Ennil
+"Something you can't take back..."
+
+[stg_059a.44048]
+{HERO}
+"See ya, sister. For my part, I don't wanna fight you."
+
+[stg_059a.44128]
+{HERO}
+"And neither does Garrod."
+
+[stg_059a.44208]
+ 
+                         - Freeden, recreation room -
+
+[stg_059a.44256]
+Witz
+"The Lorelei Sea?"
+
+[stg_059a.44288]
+Gainer
+"That's what they call the area around Zonder Epta, the place where Tiffa's supposed to be held."
+
+[stg_059a.44384]
+Bello
+"What's this Lorelei? A girl's name?"
+
+[stg_059a.44448]
+Sara
+"It's an enchantress that a legend sings of."
+
+[stg_059a.44480]
+Sara
+"The beautiful Lorelei, who appears on the bank of a river, bewitches the sailors with her lovely voice, and sinks their ships..."
+
+[stg_059a.44576]
+Techs
+"A poet of our world has left us a poem about her."
+
+[stg_059a.44624]
+Techs
+"...Why is the legend of old so sad? The wind is cold, the dusk is falling, and the Rhine flows quietly on. The far-off mountains gleam in the setting sun..."
+
+[stg_059a.44768]
+Gain
+"High on a rock, there sits bewitchingly a maiden fair to see. Adorned with ornaments of gold, a golden comb in her hand, the maiden combs her hair..."
+
+[stg_059a.44896]
+Gain
+"She combs her golden hair..."
+
+[stg_059a.44944]
+Techs
+"Well done, Gain."
+
+[stg_059a.44976]
+Gain
+"It's part of a man's education, Doctor."
+
+[stg_059a.45024]
+Ana
+"That was lovely, both of you!"
+
+[stg_059a.45056]
+Gainer
+(There he goes, showing off again...!)
+
+[stg_059a.45104]
+Roybea
+"So, what's the cutie from that legend got to do with this business?"
+
+[stg_059a.45184]
+Gainer
+"From what I heard, there've been a lot of cases of ships passing near there that disappeared, after a last message saying that they'd heard a strange voice..."
+
+[stg_059a.45312]
+Gainer
+"The locals say that it's the voice of a ghost."
+
+[stg_059a.45376]
+Sara
+"You don't mean that there really is a Lorelei, and she's sinking the ships...?!"
+
+[stg_059a.45440]
+Witz
+"Gimme a break. This world may be a mess, but I can't see a ghost doin' a thing like that."
+
+[stg_059a.45552]
+Toniya
+"What's wrong, Witz? Isn't your voice shaking?"
+
+[stg_059a.45616]
+Witz
+"Tch! That's ridiculous! I don't believe in phony stories like that!"
+
+[stg_059a.45712]
+Roybea
+"I'm the same as Witz. How many people do you think died in the war fifteen years ago, and in Break the World?"
+
+[stg_059a.45840]
+Roybea
+"If there really were ghosts, we could end up with more of them than there are people alive."
+
+[stg_059a.45952]
+Silvia
+"There was a big war in the world where the people of the Freeden and Yapan's Ceiling lived, wasn't there?"
+
+[stg_059a.46048]
+Pierre
+"From what I heard, the southern half of the Earth got wiped out when Space Colonies fell on it."
+
+[stg_059a.46160]
+Sara
+"Yeah... We lived in the northern hemisphere, so I don't know much about it, but..."
+
+[stg_059a.46256]
+Sara
+"they say that the center of the Earth at the time was the southern hemisphere, and the heart of the government was there too."
+
+[stg_059a.46336]
+Techs
+"On the Earth at the time, Gallia and North Ameria in the northern hemisphere, and the continents of the southern hemisphere, each had a culture of their own."
+
+[stg_059a.46448]
+Techs
+"Gallia had Siberia in the north and Zora in the middle, and North Ameria had developed a culture of its own, which rejected machine civilization."
+
+[stg_059a.46560]
+Silvia
+"The culture of North Ameria, that's the area where Loran and the others lived, right?"
+
+[stg_059a.46640]
+Techs
+"But the southern hemisphere had inherited the machine civilization of the old world, and fought war after war with those who had emigrated to space."
+
+[stg_059a.46752]
+Jun
+"So the Gundams that Garrod and the others use are from the war of that time."
+
+[stg_059a.46848]
+Techs
+"And that war came to an end of sorts with the fall of the Colonies, which Pierre spoke of."
+
+[stg_059a.46960]
+Techs
+"It was fifteen years ago."
+
+[stg_059a.46992]
+Gainer
+"Doctor... Could it be that Captain Jamil hasn't been in a Mobile Suit since that war?"
+
+[stg_059a.47104]
+Techs
+"......"
+
+[stg_059a.47136]
+Techs
+"That war burned the land, took the lives of many people, and left wounds in the hearts of those who were left behind."
+
+[stg_059a.47248]
+Techs
+"He, too, is one of those who were left behind."
+
+[stg_059a.47296]
+Gainer
+"So that's how it was..."
+
+[stg_059a.47344]
+Ana
+"But, Gainer... you were well informed about the Lorelei Sea."
+
+[stg_059a.47424]
+Gainer
+"I read it on the UN. On a site called Mysterious Phenomena of the World..."
+
+[stg_059a.47488]
+Gain
+"You really can find anything on the UN."
+
+[stg_059a.47536]
+Kid
+"Are Garrod and Renton here?"
+
+[stg_059a.47584]
+Bello
+"Nope, they're not."
+
+[stg_059a.47616]
+Kid
+"Oh, man... Then it's just like I thought..."
+
+[stg_059a.47664]
+Sara
+"Is something wrong, Kid?"
+
+[stg_059a.47696]
+Kid
+"It looks like those two... went and sortied on their own."
+
+[stg_059a.47776]
+Silvia
+"Sortied?! Where to?!"
+
+[stg_059a.47824]
+Gain
+"There's only one place... Zonder Epta, of course."
+
+[stg_059a.47904]
+Pierre
+"Those guys! I know how they feel, but they're in too much of a hurry!"
+
+[stg_059a.47968]
+Gainer
+"Garrod, Renton..."
+
+[stg_059a.48016]
+Renton
+"Garrod... Wasn't it a bad idea after all, sortieing on our own?"
+
+[stg_059a.48112]
+Garrod
+"I wanna rescue Tiffa as soon as I can, even if it's by one minute or one second. We're scouting for that."
+
+[stg_059a.48208]
+Garrod
+"Sorry, Eureka. For making you come along."
+
+[stg_059a.48272]
+Eureka
+"Don't worry about it. I want to help Tiffa too."
+
+[stg_059a.48336]
+Garrod
+"Renton, you stay here. Eureka and I'll do the scouting."
+
+[stg_059a.48416]
+Renton
+"What are you saying?! I've come this far, so I've made up my mind too!"
+
+[stg_059a.48496]
+Renton
+"And I want to help Tiffa as well, and Eureka and the Nirvash need me."
+
+[stg_059a.48608]
+Garrod
+"Thanks, Renton. I'll be relying on you."
+
+[stg_059a.48672]
+Renton
+"Yeah!"
+
+[stg_059a.48704]
+Eureka
+"......"
+
+[stg_059a.48736]
+Garrod
+"Though with the speed of the GX and the Nirvash, the enemy won't catch us unless something really goes wrong."
+
+[stg_059a.48864]
+Katokk
+"...What are ya doin' in a place like this, boys?"
+
+[stg_059a.48912]
+Garrod
+"It's none of your business, old man."
+
+[stg_059a.48960]
+Katokk
+"Don't be like that. ...You guys ain't thinkin' of goin' out to sea, are ya?"
+
+[stg_059a.49056]
+Renton
+"Huh...? Um, well..."
+
+[stg_059a.49088]
+Katokk
+"I'm tellin' ya this for your own good. I'm a fisherman in these parts, an' that sea's cursed."
+
+[stg_059a.49184]
+Katokk
+"There are ghosts out there, just waitin' to make you their prisoners."
+
+[stg_059a.49248]
+Renton
+"Gh-ghosts...?!"
+
+[stg_059a.49280]
+Garrod
+"Thanks, old man. ...But we've got to go, whatever it takes."
+
+[stg_059a.49376]
+Garrod
+"I'll keep your warning in mind, but we're going."
+
+[stg_059a.49456]
+Katokk
+"I dunno what your reasons are, but it looks like you're serious."
+
+[stg_059a.49520]
+Garrod
+"Yeah... Well, we're off."
+
+[stg_059a.49568]
+Renton
+"Thank you, mister. We'll be careful."
+
+[stg_059a.49632]
+Katokk
+"...Those eyes... That's a brat with guts."
+
+[stg_059a.49680]
+Katokk
+"But I've got a job to do too. Don't take it personally, boys..."
+
+[stg_059a.49760]
+ 
+            - Zonder Epta - Inside the Federation base -
+
+[stg_059a.49808]
+Aimzat
+"Well done, Katokk. Thanks to your efforts, we've captured Jamil Neate without any trouble."
+
+[stg_059a.49920]
+Katokk
+"I wouldn't have minded puttin' a bullet in him with my own hands."
+
+[stg_059a.50000]
+Aimzat
+"It's reported that his Newtype ability is mostly gone, but he can still be of use."
+
+[stg_059a.50112]
+Katokk
+"Is that so...? Next to my dead wife and alcohol, Newtypes are what I can stand the least."
+
+[stg_059a.50208]
+Aimzat
+"What's your reason for disliking Newtypes?"
+
+[stg_059a.50256]
+Katokk
+"You... Did you fight in the war fifteen years ago?"
+
+[stg_059a.50320]
+Aimzat
+"No... I joined up after the war."
+
+[stg_059a.50384]
+Katokk
+"I figured. It's the guys who never saw that hell who take an interest in those things."
+
+[stg_059a.50480]
+Aimzat
+"Don't worry. I've no intention of explaining the true value of Newtypes to the likes of you."
+
+[stg_059a.50576]
+Aimzat
+"But there's what you achieved this time, too. I'll let you be present, and guard me at the same time."
+
+[stg_059a.50656]
+Katokk
+"Be present?"
+
+[stg_059a.50688]
+Aimzat
+"That's right. Even you, who dislike Newtypes, will understand of what use that thing can be."
+
+[stg_059a.50784]
+Shagia
+"Excuse me, Executive. We have brought the rider of that LFO."
+
+[stg_059a.50864]
+Aimzat
+"I've seen you in the files of the old Predgio Towers forces. So you're Eureka."
+
+[stg_059a.50944]
+Aimzat
+"About you, there's been an inquiry from Colonel Dewey Novac of the special unit."
+
+[stg_059a.51040]
+Eureka
+"......!"
+
+[stg_059a.51072]
+Aimzat
+"You needn't be so frightened. Until we hand you over to the Colonel, I don't mean to be rough with you."
+
+[stg_059a.51168]
+Shagia
+(Dewey Novac and this girl... It seems that there is some kind of history between them...)
+
+[stg_059a.51248]
+Shagia
+(Is this girl the reason why that man is after Gekkostate...?)
+
+[stg_059a.51328]
+Renton
+"Damn it! Let me out of here!! Give Eureka back!!"
+
+[stg_059a.51392]
+Kid
+"Stop it, Renton. It won't do any good."
+
+[stg_059a.51456]
+Renton
+"But... they took Eureka away...! At this rate, Eureka's going to...!"
+
+[stg_059a.51552]
+Toniya
+"What does the Federation mean to do with her?"
+
+[stg_059a.51600]
+Renton
+"...I don't know. But Eureka and Holland and the others deserted from the military, a long time ago..."
+
+[stg_059a.51696]
+Renton
+"So they might punish her for that...!"
+
+[stg_059a.51760]
+Techs
+"Calm down, Renton. All that we can do now is wait for everyone from {SQUAD} to come to our rescue."
+
+[stg_059a.51856]
+Renton
+"Yes, sir..."
+
+[stg_059a.51888]
+Garrod
+"Those Mobile Suits like Gundams that surrounded us... What the hell were they...?"
+
+[stg_059a.51984]
+Garrod
+"They attacked us in an exact formation, just like machines..."
+
+[stg_059a.52080]
+Jamil
+"It's the Flash System..."
+
+[stg_059a.52128]
+Garrod
+"The Flash System... Is that the thing from when we registered the GX to use the Satellite Cannon?"
+
+[stg_059a.52240]
+Jamil
+"The Flash System is a combat system that's exclusively for Newtypes."
+
+[stg_059a.52320]
+Jamil
+"Registering with the Satellite System is one part of it. It was made to control a number of unmanned Mobile Suits, the G-Bits, from afar."
+
+[stg_059a.52448]
+Garrod
+"Then those Mobile Suits were unmanned, and the Newtype who controls them is in this base?!"
+
+[stg_059a.52560]
+Jamil
+"That's right."
+
+[stg_059a.52592]
+Sara
+"It can't be Tiffa..."
+
+[stg_059a.52624]
+Garrod
+"No way! If it is, they've got to be forcing her to do it!"
+
+[stg_059a.52736]
+Katokk
+"...Hey. Looks like you're all right, boy."
+
+[stg_059a.52800]
+Garrod
+"You! How dare you set us up, old man!"
+
+[stg_059a.52864]
+Katokk
+"What are ya talkin' about?"
+
+[stg_059a.52896]
+Garrod
+"Don't play dumb! The base knew every move we made 'cause you tipped 'em off, didn't they?!"
+
+[stg_059a.52992]
+Katokk
+"Right on the nose... That's just how it was."
+
+[stg_059a.53024]
+Garrod
+"Damn it! Don't mess with me!!"
+
+[stg_059a.53072]
+Katokk
+"Whoa... I get that you're mad, but I've got no time to play with ya now. The one I've got business with is that hero over there."
+
+[stg_059a.53216]
+Jamil
+"...Why do you hate me?"
+
+[stg_059a.53264]
+Katokk
+"I never thought I'd hear that from your mouth. From the very man behind the Colony Drop of fifteen years ago...!"
+
+[stg_059a.53360]
+Renton
+"Oh..."
+
+[stg_059a.53392]
+Katokk
+"Fifteen years ago, the Space Revolutionary Army took over the Space Colonies on Earth's side, and carried out the Colony Drop operation..."
+
+[stg_059a.53504]
+Katokk
+"You tried to intercept 'em with the Satellite Cannon of the Gundam... But how did that turn out?"
+
+[stg_059a.53616]
+Katokk
+"The Colony Drop was meant as a threat. But because of your attack, the threat just slid into bein' carried out..."
+
+[stg_059a.53728]
+Katokk
+"and one Colony after another fell, and wiped out the southern hemisphere completely!"
+
+[stg_059a.53808]
+Jamil
+"I won't make excuses... Those are the facts."
+
+[stg_059a.53872]
+Garrod
+"Wait, old man! It's not like Jamil did it because he wanted to!"
+
+[stg_059a.53968]
+Katokk
+"I know that, without you tellin' me...!"
+
+[stg_059a.54048]
+Katokk
+"But y'see, I can't stop myself! 'Cause my wife and kid were in one of those Colonies!"
+
+[stg_059a.54160]
+Jamil
+"!"
+
+[stg_059a.54176]
+Katokk
+"I don't care when I die... No... These fifteen years, I've been as good as just lookin' for a place to die."
+
+[stg_059a.54288]
+Katokk
+"But before I do, I've gotta give the Newtypes a nasty shock, or I can't look my dead wife in the face in the next world."
+
+[stg_059a.54416]
+Katokk
+"I've heard about you. They say you're takin' Newtypes into your protection."
+
+[stg_059a.54496]
+Katokk
+"Is that how you atone for your sins?"
+
+[stg_059a.54544]
+Jamil
+"I don't deny it... It may be that I'm trying to close the wounds of my past by doing it..."
+
+[stg_059a.54640]
+Katokk
+"You're... a weaker man than I thought."
+
+[stg_059a.54688]
+Katokk
+"Can a man like that bear what's gonna happen next?"
+
+[stg_059a.54752]
+Jamil
+"What?!"
+
+[stg_059a.54784]
+Katokk
+"Come on... The commander of this base is waitin' for ya."
+
+[stg_059a.54848]
+Katokk
+"Together with the ghost of the fifteenth year."
+
+[stg_059a.54896]
+Aimzat
+"What's the meaning of this, Katokk? I told you to bring Jamil Neate..."
+
+[stg_059a.54992]
+Aimzat
+"Why have you made prisoners who have nothing to do with it attend as well?"
+
+[stg_059a.55056]
+Katokk
+"I thought it might be fun to show these guys, too, that power of the Newtypes that you speak of, sir."
+
+[stg_059a.55168]
+Aimzat
+"Well, it doesn't matter. It's nearly time for Lieutenant Abel's experiment, too."
+
+[stg_059a.55248]
+Renton
+"You! Where have you put Eureka?! What do you mean to do with her?!"
+
+[stg_059a.55328]
+Aimzat
+"I'll ask the audience to be quiet. You people have no right to speak."
+
+[stg_059a.55408]
+Garrod
+"The audience?!"
+
+[stg_059a.55440]
+Aimzat
+"That's right. The only ones I have business with are Jamil Neate and Tiffa Adill."
+
+[stg_059a.55536]
+Jamil
+"It's useless trying to make use of me. I have no power as a Newtype now."
+
+[stg_059a.55632]
+Aimzat
+"I've had a report on that. But as the absolute number of Newtypes is so small, you'll do as test material, at least."
+
+[stg_059a.55744]
+Aimzat
+"And besides, there are all sorts of things that I'd like to ask you about her, too."
+
+[stg_059a.55824]
+Jamil
+"Her...?"
+
+[stg_059a.55856]
+Aimzat
+"I hear that Newtypes can sense each other's minds, but don't you feel her?"
+
+[stg_059a.55936]
+Aimzat
+"I'm told that she was a special woman to you, fifteen years ago."
+
+[stg_059a.56016]
+Jamil
+"It can't be!"
+
+[stg_059a.56048]
+Aimzat
+"Now... let's have the touching reunion."
+
+[stg_059a.56096]
+Lucille
+"......"
+
+[stg_059a.56128]
+Jamil
+"Lucille...! Is that Lucille Liliant?!"
+
+[stg_059a.56192]
+Aimzat
+"She lost the functions of her body fifteen years ago, and now we have her serve as the control core of the Flash System."
+
+[stg_059a.56320]
+Jamil
+"Then those G-Bits were...!"
+
+[stg_059a.56368]
+Aimzat
+"That's right. She was the one who controlled them."
+
+[stg_059a.56432]
+Aimzat
+"Though all we do is have them attack the targets that we name, by way of the black box that is her."
+
+[stg_059a.56560]
+Sara
+"No...! To use a human being as a weapon..."
+
+[stg_059a.56624]
+Techs
+"It's a blasphemy against life... Nobody with a human heart would do such a thing."
+
+[stg_059a.56704]
+Aimzat
+"They did much the same in the other worlds. The Cyber-Newtypes of the old Earth Federation, the Extended of the Alliance..."
+
+[stg_059a.56816]
+Aimzat
+"It was that research that brought our project to success."
+
+[stg_059a.56896]
+Aimzat
+"Let me introduce her properly. Her name's Lucille Liliant..."
+
+[stg_059a.56976]
+Aimzat
+"She was Jamil Neate's superior officer, at the time of the war fifteen years ago."
+
+[stg_059a.57056]
+Garrod
+"Then she's a...?!"
+
+[stg_059a.57104]
+Aimzat
+"Yes... A Newtype. She was the forerunner of the old Government Army's Newtype unit."
+
+[stg_059a.57200]
+Aimzat
+"Jamil Neate, too, trained his Newtype ability under her command."
+
+[stg_059a.57296]
+Jamil
+"But I heard that at the end of the battle with the Revolutionary Army, her mind was utterly destroyed by the effects of the Flash System."
+
+[stg_059a.57408]
+Aimzat
+"But her ability hadn't disappeared. A Newtype research institute noticed that, and during the war it made her into a living unit..."
+
+[stg_059a.57552]
+Aimzat
+"so that her ability could be used systematically."
+
+[stg_059a.57632]
+Aimzat
+"We found her where she'd sunk to the bottom of the sea, and we're making new use of that ability."
+
+[stg_059a.57728]
+Garrod
+"How low can you get?! What do you take people's lives for?!"
+
+[stg_059a.57808]
+Jamil
+"Lucille... You hated fighting, and even after your death, they use your power..."
+
+[stg_059a.57904]
+Aimzat
+"And, Jamil Neate... there's one more thing that I want to show you."
+
+[stg_059a.58000]
+Garrod
+"What's that?!"
+

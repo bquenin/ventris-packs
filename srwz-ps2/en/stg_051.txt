@@ -1,0 +1,1732 @@
+[stg_051.33024]
+DC Soldier
+"Major Phil! There's a ship approaching this airspace!"
+
+[stg_051.33088]
+Phil
+"A ZAFT ship?! ...Damn that Dullindal, has he sent someone after us since we left Gibraltar?!"
+
+[stg_051.33184]
+DC Soldier
+"Here they come!"
+
+[stg_051.33216]
+Miran
+"That ship, is it the unit that uses the machine giants...?!"
+
+[stg_051.33264]
+Phil
+"They're a group that cooperates with ZAFT too! Send out the Mobile Suits! We're going to fight back!"
+
+[stg_051.33360]
+Poe
+"Major Phil! Most of our machines can't sortie because of the damage from the other day's battle!"
+
+[stg_051.33456]
+Phil
+"Tch! At a time like this!"
+
+[stg_051.33504]
+Heizaemon
+"To the Soleil, flagship of the Dianna Counter. I'm Heizaemon Kamikita, commander of the King Beal."
+
+[stg_051.33616]
+Heizaemon
+"We've tried to make contact with your ship in order to talk. I'd like ye to hear what we have to say."
+
+[stg_051.33712]
+Miran
+"To talk?"
+
+[stg_051.33744]
+Heizaemon
+"That's right. To overthrow the aliens, the common enemy of all humanity, we ask ye to give us information about the Moon."
+
+[stg_051.33840]
+Heizaemon
+"They're carryin' out a despicable operation: they plant bombs in the civilians they've abducted, and send 'em back to the Earth."
+
+[stg_051.33952]
+Phil
+"What?!"
+
+[stg_051.33984]
+Dianna
+"Human bombs... Is that what you mean...?!"
+
+[stg_051.34032]
+Heizaemon
+"We need information, so that we can strike 'em down even one moment sooner."
+
+[stg_051.34112]
+Phil
+"And once you have it, do you mean to invade the Moon...?!"
+
+[stg_051.34176]
+Heizaemon
+"No. Our goal is to overthrow the Alien Alliance."
+
+[stg_051.34256]
+Heizaemon
+"And for that we ask for the Dianna Counter's cooperation."
+
+[stg_051.34320]
+Heizaemon
+"Dianna Soriel, Queen of the Moon. I trust that ye, at least, will understand that we have no hidden motives."
+
+[stg_051.34416]
+Dianna
+"Major Phil, their words are worthy of belief."
+
+[stg_051.34480]
+Phil
+"Lady Dianna, please refrain from interfering. The command of the Dianna Counter now rests with me."
+
+[stg_051.34592]
+Dianna
+"I do not remember appointing you as commander."
+
+[stg_051.34656]
+Miran
+"Lady Dianna, I am very sorry, but what we need now is not ideals, but the strength to win our return to the Earth."
+
+[stg_051.34784]
+Dianna
+"What strength is there without ideals...?!"
+
+[stg_051.34832]
+Miran
+"We shall take advantage of the gap while PLANT and the Earth fight, and secure a place on this land to return to."
+
+[stg_051.34928]
+Miran
+"Until then, Lady Dianna, please watch over our work in silence."
+
+[stg_051.35008]
+Dianna
+(In the time that I spent as an Earthling, I was able to learn how things are in this world...)
+
+[stg_051.35088]
+Dianna
+(But Phil and Miran do not understand. This is no situation in which a naive plan to profit while others fight could work...)
+
+[stg_051.35216]
+Gengoro
+"It doesn't look like our intentions are getting through to them."
+
+[stg_051.35264]
+Heizaemon
+"So the distrust that was born of humans fighting each other has its effects even here..."
+
+[stg_051.35360]
+Ichitaro
+"Grandfather! There's a unit descending from above! This reading is aliens!"
+
+[stg_051.35456]
+Heizaemon
+"What?!"
+
+[stg_051.35488]
+Rie
+"It's the Eldar Army!"
+
+[stg_051.35520]
+Leats
+"I've found you, God Sigma! And the people from the Moon are with you too!"
+
+[stg_051.35600]
+Leats
+"This is a good chance! I'll crush you all together!"
+
+[stg_051.35664]
+Phil
+"Damn the aliens! Are they attacking us too?!"
+
+[stg_051.35728]
+Miran
+"This too must be because Gym Ghingnham is attacking the aliens on the Moon...!"
+
+[stg_051.35824]
+Phil
+"Ngh... To think that we can't send out the Mobile Suits at a time like this...! The Soleil will break away! Hurry!"
+
+[stg_051.35920]
+Kazami
+"Captain! They're after both us and the Moonrace!"
+
+[stg_051.36000]
+Gengoro
+"All machines, sortie! We're going to fight back!"
+
+[stg_051.36048]
+Maria
+"Koji! It looks like the Moonrace's battleship is going to run away!"
+
+[stg_051.36112]
+Koji
+"But the way it's going, the Eldar'll catch up with it in no time."
+
+[stg_051.36192]
+Heizaemon
+"All machines, intercept the Eldar, and defend the Dianna Counter's ship."
+
+[stg_051.36272]
+Kappei
+"How come, Grandpa?! They can take care of themselves over there!"
+
+[stg_051.36368]
+Gengoro
+"Don't you argue, Kappei! They're humans just like us, so it's only natural that we help each other here!"
+
+[stg_051.36464]
+Julie
+"I see. So we make them owe us, and then get them to accept our demands."
+
+[stg_051.36544]
+Toshiya
+"Like the Captain and Heizaemon'd think of something as petty as that."
+
+[stg_051.36624]
+Toshiya
+"Earthlings or Moonrace, there's no way that we can just leave people who are about to get killed right in front of us!"
+
+[stg_051.36736]
+Toga
+"Let's go, everyone. We will protect the Dianna Counter from the aliens."
+
+[stg_051.36816]
+Eiji
+"Roger! We can't let those guys run wild any more than they already have!"
+
+[stg_051.36912]
+Kiraken
+"Give it to 'em, Toshiya! These are the villains who attacked Io, and handed the folk o' Io over to the Gaizok!"
+
+[stg_051.37024]
+Toshiya
+"Here we go, Eldar! Today we're seriously angry!"
+
+[stg_051.37088]
+Leats
+"Nnngh! Not yet! I, Leats, will not fall yet!"
+
+[stg_051.37152]
+Phil
+"All right...! We break away while we can!"
+
+[stg_051.37200]
+Dianna
+"Wait, Major Phil!"
+
+[stg_051.37232]
+Phil
+"Lady Dianna! I am the one in command!"
+
+[stg_051.37296]
+Dianna
+"That is not what I mean. At the very least, show your gratitude to those who protected us."
+
+[stg_051.37376]
+Phil
+"......"
+
+[stg_051.37408]
+Phil
+"King Beal... I thank you for your cooperation..."
+
+[stg_051.37472]
+Boss
+"That stiff-necked soldier bowed his head to us!"
+
+[stg_051.37536]
+Sayaka
+"It looks like he isn't rotten to the core."
+
+[stg_051.37600]
+Heizaemon
+"Keiko, keep track o' the Dianna Counter's movements."
+
+[stg_051.37664]
+Keiko
+"Understood. I'll have the scout mecha Regon follow them."
+
+[stg_051.37728]
+Phil
+"All right...! We're breaking away from this airspace!"
+
+[stg_051.37776]
+Kappei
+"We're done babysitting the Moonrace! Let's crush the aliens in one go!"
+
+[stg_051.37856]
+Koji
+"Here we come, Eldar! Get ready for it!"
+
+[stg_051.37904]
+Leats
+"Nnngh! Damn God Sigma and those Earthlings, getting carried away!"
+
+[stg_051.37984]
+Toshiya
+"Julie, Kiraken! We're gonna bring down the enemy battleship, and settle this!"
+
+[stg_051.38064]
+Toshiya
+"We're going in! God Sigma, full power!"
+
+[stg_051.38128]
+Julie
+"Wait, Toshiya! Something's coming from above!"
+
+[stg_051.38192]
+Kiraken
+"Is it a new type o' Cosmosaurus?!"
+
+[stg_051.38240]
+Toshiya
+"Like I care! I'll cut it in two with the Matchless Sword!!"
+
+[stg_051.38304]
+Toshiya
+"Uwaaaaaah!!"
+
+[stg_051.38336]
+Rie
+"Toshiya!!"
+
+[stg_051.38368]
+Koji
+"What's going on?! It took the Matchless Sword head-on, and there isn't a scratch on it!"
+
+[stg_051.38448]
+Kazami
+"That Cosmosaurus, how did it ward off the Matchless Sword?!"
+
+[stg_051.38528]
+Leats
+"That is Lord Teral for you! So he has sent us a new type with the power to beat God Sigma!"
+
+[stg_051.38624]
+Leats
+"Do it, new Cosmosaurus! Finish off God Sigma!"
+
+[stg_051.38704]
+Rie
+"Run, Toshiya!!"
+
+[stg_051.38736]
+Toshiya
+"Ngh! It's no good! We're done for?!"
+
+[stg_051.38784]
+Duke
+"I will not let you!"
+
+[stg_051.38816]
+Koji
+"Grendizer!"
+
+[stg_051.38848]
+Maria
+"Brother...! Is that you, Brother?!"
+
+[stg_051.38896]
+Duke
+"Maria, Koji... I am sorry that I worried you. Hikaru and I are both safe."
+
+[stg_051.38992]
+Koji
+"Don't talk like we're strangers, Duke Fleed!"
+
+[stg_051.39056]
+Maria
+"That's right! As long as you and Hikaru are safe, we've got nothing to complain about!"
+
+[stg_051.39152]
+Hikaru
+"Koji, Maria..."
+
+[stg_051.39200]
+Duke
+"First, let us fight the Eldar. Can you move, Toshiya?"
+
+[stg_051.39264]
+Toshiya
+"Yeah, just about. You've got my thanks, Duke Fleed."
+
+[stg_051.39328]
+Julie
+"But be careful. That Cosmosaurus is in a whole different class from the ones up to now."
+
+[stg_051.39424]
+Julie
+"If even the Matchless Sword's no good, our attacks probably won't work on it."
+
+[stg_051.39504]
+Eiji
+"Damn it! Even so, like hell we're gonna get beaten in a place like this!"
+
+[stg_051.39584]
+Kappei
+"We won't lose to any aliens! I'm gonna beat 'em flat, no matter what!"
+
+[stg_051.39648]
+Duke
+"......"
+
+[stg_051.39680]
+Hikaru
+"Duke Fleed..."
+
+[stg_051.39712]
+Duke
+"...Getting through this crisis comes first now. Let us not think about unneeded things."
+
+[stg_051.39808]
+Hikaru
+"Yes...!"
+
+[stg_051.39840]
+Gengoro
+"To all machines! Dr. Kazami is analyzing that Cosmosaurus!"
+
+[stg_051.39920]
+Gengoro
+"First, concentrate your attacks on the enemy ship!"
+
+[stg_051.39968]
+Toshiya
+"We're counting on you, Doctor! We'll hold out somehow until then!"
+
+[stg_051.40048]
+Leats
+"Tch! Not yet! For the sake of the Eldar's future too, I cannot fall back here!"
+
+[stg_051.40128]
+Teral
+"Stand down, Leats! Leave the rest to me!"
+
+[stg_051.40192]
+Toshiya
+"That battleship, is it Teral?!"
+
+[stg_051.40224]
+Leats
+"Ohh, Lord Teral! That new Cosmosaurus, when did you develop it?!"
+
+[stg_051.40304]
+Teral
+"...We shall speak of that later. Leave this to me, and fall back."
+
+[stg_051.40368]
+Leats
+"Roger. Lord Teral, I leave the rest to you!"
+
+[stg_051.40432]
+Toshiya
+"Teral, you bastaaard!"
+
+[stg_051.40464]
+Teral
+"Toshiya Dan..."
+
+[stg_051.40496]
+Toshiya
+"You were my enemy, but I thought that you were a splendid man. And you went and trampled all over that!"
+
+[stg_051.40608]
+Duke
+"Toshiya..."
+
+[stg_051.40640]
+Toshiya
+"I won't forgive you, Teral! You're the commander of the Eldar, and I'll never forgive you!"
+
+[stg_051.40736]
+Teral
+"Eeeh, silence! You are an Earthling, how dare you say such a thing?!"
+
+[stg_051.40800]
+Teral
+"Go, Barirat! You have been treated against Trinity Energy, and you can beat God Sigma!"
+
+[stg_051.40912]
+Teral
+"Defeat them, and protect the Eldar's future!!"
+
+[stg_051.40976]
+Kiraken
+"Uoooh! Doctor, isn't there anythin' ye can do?!"
+
+[stg_051.41040]
+Kazami
+"I've got the result of the analysis! That Cosmosaurus's surface is covered with a special coating!"
+
+[stg_051.41136]
+Toshiya
+"So if we strip off that coating, our attacks'll work on it!"
+
+[stg_051.41216]
+Tetsuya
+"You make it sound easy, but how do we do that?!"
+
+[stg_051.41280]
+Julie
+"...There's a way...! It's the Sigma Breast!"
+
+[stg_051.41344]
+Toshiya
+"The Sigma Breast?!"
+
+[stg_051.41376]
+Kazami
+"No, Julie! We haven't finished testing that! It's only complete in theory!"
+
+[stg_051.41472]
+Julie
+"But Doctor! The only thing that can break this deadlock is the Sigma Breast!"
+
+[stg_051.41568]
+Julie
+"The Sigma Breast destroys the molecular bonds of matter, so it should be able to make the coating crumble!"
+
+[stg_051.41680]
+Kazami
+"But..."
+
+[stg_051.41712]
+Julie
+"I believe in you, Doctor! In your science, and the power of Trinity Energy!"
+
+[stg_051.41792]
+Kazami
+"Julie..."
+
+[stg_051.41824]
+Toshiya
+"Me too, Doctor! There's no way that our God Sigma, the one you built, is gonna lose!"
+
+[stg_051.41920]
+Kiraken
+"Just watch, Doctor! We'll prove that your science doesn't lose to the likes o' them!"
+
+[stg_051.42016]
+Kazami
+"Toshiya, Kiraken..."
+
+[stg_051.42048]
+Kazami
+"Julie...! Take control of the Trinity Energy! Switch the circuit to Sigma 1136!"
+
+[stg_051.42144]
+Julie
+"Roger, Doctor!"
+
+[stg_051.42176]
+Kazami
+"Toshiya! You only get one chance! Don't miss the timing!"
+
+[stg_051.42256]
+Toshiya
+"All right...! Here we go, Cosmosaurus! I'll show you what God Sigma's really made of!"
+
+[stg_051.42352]
+Teral
+"I will not let you! Barirat, get them, quickly!"
+
+[stg_051.42416]
+Julie
+"Energy release! Big-Wing, deploy!"
+
+[stg_051.42480]
+Kiraken
+"Goooo, Toshiyaaa!!"
+
+[stg_051.42528]
+Toshiya
+"Uoooooh!!"
+
+[stg_051.42560]
+Toshiya
+"How's that?!"
+
+[stg_051.42592]
+Teral
+"Impossible! Barirat, with its special coating, has been defeated?!"
+
+[stg_051.42672]
+Julie
+"We did it! We did it, Doctor! Your science has won!"
+
+[stg_051.42752]
+Kazami
+"Yes... Yes!"
+
+[stg_051.42784]
+Minako
+"Look at Julie... He's always so aloof, and now he's jumping for joy like that!"
+
+[stg_051.42880]
+Rie
+"That's because Julie truly respects the Doctor."
+
+[stg_051.42960]
+Kappei
+"Let's follow Toshiya! We're gonna wipe out the aliens!"
+
+[stg_051.43024]
+Eiji
+"Get ready for it! From here on, it's our counterattack!!"
+
+[stg_051.43088]
+Teral
+"Curse you, Earthlings! Curse you, God Sigma!!"
+
+[stg_051.43152]
+Toshiya
+"Here we go, Teral! We'll make you feel our anger!!"
+
+[stg_051.43216]
+Kappei
+"Serves you right, you aliens!"
+
+[stg_051.43264]
+Duke
+"Kappei...!"
+
+[stg_051.43296]
+Kappei
+"Wh-what is it, Duke?! What's with the scary voice all of a sudden?"
+
+[stg_051.43376]
+Koji
+"Duke Fleed..."
+
+[stg_051.43408]
+Duke
+"Koji... There is something that I want to ask you all..."
+
+[stg_051.43456]
+Kiraken
+"...Toshiya, look at that! On that island there!"
+
+[stg_051.43520]
+Toshiya
+"Is that...?!"
+
+[stg_051.43568]
+Teral
+"This ship cannot last any longer! Each of you, escape!"
+
+[stg_051.43632]
+Eldar Soldier
+"Lord Teral, please hurry too!"
+
+[stg_051.43680]
+Teral
+"I will be the last! That is a commander's duty!"
+
+[stg_051.43744]
+Kappei
+"Just watch, Hamamoto! I'm gonna avenge you, no matter what!"
+
+[stg_051.43808]
+Kappei
+"Here I come, aliens! Don't think you're getting home alive!!"
+
+[stg_051.43872]
+Leats
+"God Sigma! Acting apart from your main unit has cost you your lives!"
+
+[stg_051.43952]
+Julie
+"Damn the Eldar...! So they're after God Sigma!"
+
+[stg_051.44016]
+Toshiya
+"I don't care what they're after! We just crush any aliens who attack the Earth and its people!"
+
+[stg_051.44112]
+Koji
+"I... I've always wanted to get along with the people of the universe too, but..."
+
+[stg_051.44208]
+Koji
+"it looks like you're devils in human skin, just like the Vega Star Alliance!"
+
+[stg_051.44288]
+Teral
+"Do not put the proud Eldar on a level with those beasts!"
+
+[stg_051.44368]
+Koji
+"Shut up! Who'd listen to what you say, when you've joined hands with them?!"
+
+[stg_051.44464]
+Tetsuya
+"Get ready for it, commander of the Eldar! I show no mercy to villains!"
+
+[stg_051.44544]
+Teral
+"If we are evil, then what are the Earthlings?! It is you, who spread destruction and tragedy, who are the evil of this universe!"
+
+[stg_051.44640]
+Teral
+"I am here to tear it out by the root!!"
+
+[stg_051.44704]
+Tetsuya
+"I've had enough of your high-sounding logic! I'll clear away the regrets of those who died in despair and terror!"
+
+[stg_051.44800]
+Kappei
+"Damn it! This is for Hamamoto! Eat thiiis!!"
+
+[stg_051.44864]
+Teral
+"What spirit...! A child, and yet an Earthling after all... I cannot take him lightly!"
+
+[stg_051.44960]
+Kappei
+"Shut uuup!! I'll never forgive you! I won't ever forgive you!!"
+
+[stg_051.45040]
+Toshiya
+"I'm disappointed in you, Teral! You were my enemy, but I'd respected you!"
+
+[stg_051.45136]
+Teral
+"Toshiya Dan...!"
+
+[stg_051.45168]
+Toshiya
+"I'll crush cruel, inhuman bastards like you with my own hands!"
+
+[stg_051.45248]
+Teral
+"Silence! I will not have you speak to me like that, you, an Earthling!"
+
+[stg_051.45328]
+Teral
+"You are the blight of the universe, and I will defeat you! Whatever means I have to use!"
+
+[stg_051.45424]
+Eiji
+"Get ready for it! You dragged even ordinary people into the fighting, and I'll never forgive you for that!"
+
+[stg_051.45520]
+Teral
+"That is a false charge! We Eldar only ever fight fair and square!"
+
+[stg_051.45600]
+Toga
+"I have no intention of listening to excuses...! In the place of those who were sacrificed, the Gran Knights will strike you down!"
+
+[stg_051.45696]
+{HERO}
+"To do such a cruel thing... Have you people no human heart?!"
+
+[stg_051.45776]
+Teral
+"A heart, you say...?! For my homeland Eldar, I threw such a thing away!"
+
+[stg_051.45856]
+Teral
+"Call me a demon, call me a devil, I will go on fighting! That is the oath that I have sworn!"
+
+[stg_051.45952]
+{HERO}
+"...I will not back down either...! I cannot lose to people as despicable as this!"
+
+[stg_051.46032]
+Duke
+(Koji and the others are fighting as their hatred tells them to...)
+
+[stg_051.46096]
+Duke
+(At this rate, we and they will end up fighting until we have destroyed each other...!)
+
+[stg_051.46192]
+Duke
+"Stop fighting, Eldar! It is dangerous to join hands with the Gaizok and Vega!"
+
+[stg_051.46288]
+Teral
+"Are you Duke Fleed of Grendizer?!"
+
+[stg_051.46352]
+Duke
+"They are devils of destruction! If you have a human heart, stop cooperating with them!"
+
+[stg_051.46448]
+Teral
+"Silence! If it is to defeat God Sigma, I would make a pact even with the devils of hell!"
+
+[stg_051.46544]
+Teral
+"In order to save the Eldar's future!!"
+
+[stg_051.46624]
+ 
+                               - UN terminal center -
+
+[stg_051.46672]
+Umon
+"...I see, Daisuke. So that is the road you've chosen."
+
+[stg_051.46736]
+Daisuke
+"Yes, Father. ...It is true that the aliens' invasion of the Earth cannot be forgiven."
+
+[stg_051.46816]
+Daisuke
+"But I believe that hatred must not be allowed to burn away even the hope that is left."
+
+[stg_051.46928]
+Umon
+"Even in the fight against the Vega Star Alliance, there were enemy commanders with whom you came to understand each other..."
+
+[stg_051.47024]
+Daisuke
+"And there are those who repented of their own mistakes, like Rubina."
+
+[stg_051.47104]
+Daisuke
+"And so I mean to go on fighting for the Earth and the universe in my own way."
+
+[stg_051.47200]
+Umon
+"It's what you have decided... I have nothing to say about it. Do your best, Daisuke."
+
+[stg_051.47280]
+Daisuke
+"Thank you. To hear you say that gives me courage, Father."
+
+[stg_051.47376]
+Danbei
+"If ye're done talkin', switch over, Daisuke! Hurry up and put Hikaru on!"
+
+[stg_051.47456]
+Daisuke
+"It has been a long time, Danbei. Then, I will put Hikaru on."
+
+[stg_051.47536]
+Danbei
+"Hold on, Daisuke! ...Ye're travelin', just the two o' ye. Ye haven't laid a hand on Hikaru, have ye?"
+
+[stg_051.47648]
+Daisuke
+"Huh...?"
+
+[stg_051.47664]
+Danbei
+"I think highly o' ye as a man, but I haven't given my blessin' to ye and Hikaru!"
+
+[stg_051.47760]
+Hikaru
+"Honestly, Dad! Don't say things like that!"
+
+[stg_051.47824]
+Danbei
+"H-Hikaru... What d'ye mean, things like that?! And another thing! Can't ye get in touch with us more often?!"
+
+[stg_051.47936]
+Hikaru
+"I can't help it. Even Grendizer's communicator can't do long-distance calls right now."
+
+[stg_051.48032]
+Hikaru
+"The UN is the only way to call long-distance, so we can only get in touch when we stop at some town."
+
+[stg_051.48144]
+Danbei
+"But listen here..."
+
+[stg_051.48176]
+Hikaru
+"Daisuke and I are fighting to bring the Earthlings and the aliens together."
+
+[stg_051.48256]
+Hikaru
+"That comes first of all."
+
+[stg_051.48304]
+Danbei
+"A-all right... All right, so don't get so angry."
+
+[stg_051.48368]
+Goro
+"Come on, Sis. Dad complains out loud, but he's so worried about you that he can't stand it."
+
+[stg_051.48480]
+Goro
+"Every day he prays to every god and Buddha there is that you'll be safe."
+
+[stg_051.48560]
+Hikaru
+"Dad..."
+
+[stg_051.48592]
+Danbei
+"W-well, ye know...! As long as ye're keepin' well, never mind about us!"
+
+[stg_051.48688]
+Hikaru
+"Thank you, Dad..."
+
+[stg_051.48736]
+Danbei
+"Daisuke! If Hikaru so much as gets hurt, I won't forgive ye!"
+
+[stg_051.48816]
+Daisuke
+"Yes, sir. I will protect Hikaru."
+
+[stg_051.48880]
+Goro
+"Please do, Daisuke. And come back here one day, with my sister and Koji and Maria."
+
+[stg_051.48976]
+Daisuke
+"Yes... I promise, Goro."
+
+[stg_051.49024]
+Umon
+"Daisuke... I hear that Koji and the others are in the old African region now too."
+
+[stg_051.49088]
+Daisuke
+"Koji and the others are? I would very much like to see them."
+
+[stg_051.49136]
+Umon
+"Mm... News of what {SQUAD} is doing comes in on the UN too. But..."
+
+[stg_051.49216]
+Daisuke
+"What is it, Father?"
+
+[stg_051.49264]
+Umon
+"...They are now fighting with ZAFT's support. Please understand that."
+
+[stg_051.49360]
+Daisuke
+"I see..."
+
+[stg_051.49392]
+Umon
+"Then, Daisuke, Hikaru... I'm praying for your safety."
+
+[stg_051.49456]
+Daisuke
+(Those last words of Father's... What was he trying to tell me...?)
+
+[stg_051.49520]
+Hikaru
+"Daisuke, if we're going to join up with Koji and the others, let's look up some information on {SQUAD}."
+
+[stg_051.49600]
+Daisuke
+"Y-yes... Please do, Hikaru."
+
+[stg_051.49648]
+Hikaru
+"Let's see... Put in the search keyword..."
+
+[stg_051.49696]
+Hikaru
+"It's this article..."
+
+[stg_051.49728]
+Hikaru
+"Huh...?!"
+
+[stg_051.49760]
+Daisuke
+"{SQUAD} is... slaughtering its alien prisoners...?"
+
+[stg_051.49856]
+Kappei
+"Grandpa, Dad! Let's take the King Beal out into space right now, and crush the Gaizok!"
+
+[stg_051.49968]
+Heizaemon
+"Calm down, Kappei. With the strength we have now, we can't beat the Gaizok."
+
+[stg_051.50048]
+Tetsuya
+"The Gaizok have formed an alliance with Vega and the Eldar and the Aldebaran..."
+
+[stg_051.50128]
+Tetsuya
+"If we run head-on into that kind of force, even we would only be going to our deaths."
+
+[stg_051.50208]
+Eiji
+"But hey! We can't leave people who do a thing like that alone, not even for a minute, not even for a second!"
+
+[stg_051.50304]
+Luna
+"That's right! Even if we can't win, let's do it with everything we've got!"
+
+[stg_051.50368]
+Kappei
+"If the King Beal won't do it, then I'll go with just Zambot!"
+
+[stg_051.50448]
+Gengoro
+"Wait, Kappei...! I won't have you die for nothing!"
+
+[stg_051.50496]
+Kappei
+"!"
+
+[stg_051.50512]
+Gengoro
+"You should've learned it too, in the last battle. What the Gaizok's power is like when they get serious."
+
+[stg_051.50592]
+Uchuta
+"...It's true, that Butcher guy... Even with us in front of him, he still had the leisure to play around..."
+
+[stg_051.50688]
+Keiko
+"Are you saying that we... can't beat the Gaizok...?"
+
+[stg_051.50736]
+Gengoro
+"Admit that we're powerless now... And from there, we'll look for a way to win."
+
+[stg_051.50832]
+Kappei
+"......"
+
+[stg_051.50848]
+{HERO}
+"...Kappei..."
+
+[stg_051.50880]
+Kappei
+"{HERO}... I... I understand now how you feel..."
+
+[stg_051.50944]
+Kappei
+"I'm gonna get stronger too... I'm gonna get stronger, and crush the Gaizok with my own hands, no matter what...!"
+
+[stg_051.51040]
+{HERO}
+"Kappei... If you hold on to that feeling, I am sure that you can do it."
+
+[stg_051.51104]
+Toga
+"Let's do our best, Kappei. We feel the same as you do."
+
+[stg_051.51168]
+Kappei
+(Hamamoto... I'm gonna avenge you, no matter what...)
+
+[stg_051.51232]
+Mizuki
+"But what do we do about the Human Bombs? They've sent the people they altered back to the Earth, so we've got to deal with it somehow."
+
+[stg_051.51344]
+Lowen
+"I have reported the situation to Chairman Dullindal and to Brigadier General Edel."
+
+[stg_051.51424]
+Lowen
+"The Federation and ZAFT will both be searching, as far as they can, for people with the star-shaped mark."
+
+[stg_051.51520]
+Leele
+"But even if they find those people..."
+
+[stg_051.51568]
+Lowen
+"...All that they can do is to isolate them from the towns, and gather them in one place..."
+
+[stg_051.51648]
+Eina
+"Isn't there any way to disarm the bombs?"
+
+[stg_051.51696]
+Mizuki
+"If even Dr. Kazami couldn't do it, it isn't going to be that easy."
+
+[stg_051.51776]
+Leele
+"No..."
+
+[stg_051.51808]
+Lowen
+"In order not to let the damage spread any further, we must unite the power of humanity and drive out the aliens as soon as possible."
+
+[stg_051.51920]
+Heizaemon
+"Mm... Not only the Alien Alliance, but the Zeravire are growin' more active too..."
+
+[stg_051.52016]
+Heizaemon
+"Unless we deal with 'em soon, humanity will only go on bein' one step behind, as we were this time."
+
+[stg_051.52112]
+Tetsuya
+"...Heizaemon, why don't we go up into space once to scout?"
+
+[stg_051.52192]
+Tetsuya
+"I think that the Alien Alliance is probably using Skullmoon Base as its den, the one that the Vega Star Alliance used."
+
+[stg_051.52304]
+Heizaemon
+"It's true that I'd like information on their movements and their stronghold..."
+
+[stg_051.52368]
+Gengoro
+"But the AEUG and ZAFT both have their hands full defending the cities on the Moon, so they probably can't manage that."
+
+[stg_051.52480]
+Tetsuya
+"That's why we should go up to the Moon, and scout their base."
+
+[stg_051.52560]
+Mizuki
+"But they're on their guard against our movements. If we make a careless move, we'll run right into the enemy's main force."
+
+[stg_051.52672]
+Lowen
+"In that case, how about contacting someone who has information about the Moon?"
+
+[stg_051.52752]
+Toga
+"And that would be...?"
+
+[stg_051.52784]
+Heizaemon
+"Those who know the Moon... In other words, the Moonrace..."
+
+[stg_051.52880]
+ 
+                                 - King Beal, hangar -
+
+[stg_051.52928]
+Sayaka
+"Hey, did you hear?! About Miss Kihel!"
+
+[stg_051.52976]
+Minako
+"You mean the commotion in Gibraltar, right? I heard from Lunamaria by mail, but was I surprised..."
+
+[stg_051.53072]
+Minako
+"To think that the Miss Kihel who was with us was really Lady Dianna..."
+
+[stg_051.53152]
+Sayaka
+"They say that those two had traded places since before Break the World."
+
+[stg_051.53232]
+Jun
+"I hear that when Gibraltar Base was attacked by Phantom Pain, Queen Dianna went back to the Soleil in the commotion..."
+
+[stg_051.53360]
+Jun
+"The problem is the Dianna Counter's coup d'etat."
+
+[stg_051.53424]
+Minako
+"A coup d'etat...?!"
+
+[stg_051.53456]
+Jun
+"It seems that the military has put Queen Dianna under restraint, since she calls for coexistence with the Earthlings, so that it can do as it likes."
+
+[stg_051.53568]
+Maria
+"So the alliance between PLANT and the Moonrace fell through too, in the end."
+
+[stg_051.53648]
+Sayaka
+"They say that we're going to contact that Dianna Counter, to get information about the Moon."
+
+[stg_051.53744]
+Minako
+"While we're at it, how about we rescue that captive queen?"
+
+[stg_051.53824]
+Maria
+"I'm for it! Let's save her before the bad guys make use of her!"
+
+[stg_051.53920]
+Jun
+"No, you two."
+
+[stg_051.53952]
+Jun
+"I hear that Chairman Dullindal decided to watch and wait, because the coup is the Moonrace's problem."
+
+[stg_051.54064]
+Minako
+"That's got nothing to do with us. I mean, we're... {SQUAD}, not ZAFT."
+
+[stg_051.54160]
+Sayaka
+"Well... Now that you mention it, that's true..."
+
+[stg_051.54208]
+Julie
+"...Miss Minako's as much of a free spirit as ever. There's no stopping her."
+
+[stg_051.54288]
+Kiraken
+"Why's that? I don't think what she's sayin' is wrong."
+
+[stg_051.54368]
+Julie
+"It's true that we're not part of ZAFT."
+
+[stg_051.54416]
+Julie
+"The people on the Minerva and the Argama are one thing, but we cooperate out of goodwill, and Chairman Dullindal has no right to give us orders."
+
+[stg_051.54544]
+Julie
+"But as long as we get supplies and all the rest from them, if we make a careless move, it's PLANT that'll be blamed for it."
+
+[stg_051.54672]
+Kiraken
+"Hmmm... We can't cause trouble for the Chairman, when he's lookin' after us..."
+
+[stg_051.54752]
+Toshiya
+"To stand up to the aliens too, we've got to unite the power of humanity, no matter what."
+
+[stg_051.54848]
+Toshiya
+"And for that, we can't be the ones to sow the seeds of a fight."
+
+[stg_051.54928]
+Koji
+"Yeah... If we don't beat them as soon as we can, there'll be a second tragedy, and a third."
+
+[stg_051.55008]
+Kazami
+"......"
+
+[stg_051.55024]
+Julie
+"What is it, Dr. Kazami?"
+
+[stg_051.55072]
+Kazami
+"...It frustrates me... That humanity's science is no match for theirs... for the aliens'..."
+
+[stg_051.55152]
+Rie
+"Doctor..."
+
+[stg_051.55168]
+Kazami
+"If only we had a mightier power, we could drive out the aliens, and disarm the Human Bombs too, and yet..."
+
+[stg_051.55280]
+Koji
+"What are you saying, Doctor?! Earthling science is going to go on advancing and advancing!"
+
+[stg_051.55376]
+Julie
+"I think it's just as Koji says."
+
+[stg_051.55424]
+Julie
+"And the Trinity Energy that you discovered will be a paradigm shift for humanity."
+
+[stg_051.55536]
+Kazami
+"Will it really, I wonder...?"
+
+[stg_051.55568]
+Koji
+"Have some confidence, Doctor. I know a lot of scientists, my grandpa and my dad, and Professor Yumi..."
+
+[stg_051.55680]
+Koji
+"and when it comes to devotion to research, you're the very best, Dr. Kazami."
+
+[stg_051.55744]
+Julie
+"And isn't powering up God Sigma pretty much finished too?"
+
+[stg_051.55824]
+Toshiya
+"What?! That's the first I've heard of it!"
+
+[stg_051.55872]
+Julie
+"Whoops... That slipped out."
+
+[stg_051.55920]
+Toshiya
+"Don't keep us in suspense, tell us, Julie. What got powered up, and how?"
+
+[stg_051.56016]
+Julie
+"You'll have to hear that from the Doctor himself."
+
+[stg_051.56064]
+Kazami
+"...It's true that the work on the power-up is complete. But the tests aren't finished yet."
+
+[stg_051.56160]
+Kazami
+"Toshiya... I'll tell you all about God Sigma's new power when everything is complete."
+
+[stg_051.56240]
+Kiraken
+"What's this...? That's a shame."
+
+[stg_051.56272]
+Toshiya
+"Please hurry up and get those tests over with, Doctor."
+
+[stg_051.56352]
+Toshiya
+"I'm looking forward to God Sigma's power-up."
+
+[stg_051.56432]
+Kazami
+"Yes, leave it to me."
+
+[stg_051.56464]
+Rie
+"Let's do our best, Doctor."
+
+[stg_051.56512]
+Teral
+"Ngh...! I managed to escape, but I have been left behind...!"
+
+[stg_051.56576]
+Toshiya
+"Hold it!"
+
+[stg_051.56608]
+Teral
+"That voice... Is it Toshiya Dan?!"
+
+[stg_051.56656]
+Toshiya
+"That's right! Are you Teral, the commander of the Eldar?!"
+
+[stg_051.56720]
+Teral
+"...Kill me! Rather than suffer the shame of a prisoner, I choose to die here and now!"
+
+[stg_051.56816]
+Kappei
+"We're gonna do that without you telling us!"
+
+[stg_051.56880]
+Kappei
+"I'll make you feel the grudge of Hamamoto, who was made into a Human Bomb!"
+
+[stg_051.56944]
+Teral
+"A Human Bomb?! What is that?!"
+
+[stg_051.56992]
+Tetsuya
+"Don't play dumb...! We already know for a fact that the Gaizok are turning the people they carry off into bombs."
+
+[stg_051.57104]
+Kiraken
+"And we've heard that the folk the Eldar took prisoner on Io were handed over to the Gaizok too!"
+
+[stg_051.57200]
+Teral
+"What did you say?!"
+
+[stg_051.57232]
+Toshiya
+"Teral...! You stopped the Gaizok's manhunt, and I respected you as a man...!"
+
+[stg_051.57328]
+Toshiya
+"But you were only an alien after all! I won't forgive you... I won't forgive the Eldar!"
+
+[stg_051.57408]
+Teral
+"Wait, Toshiya! I do not remember giving any order to hand the people of Io over to the Gaizok!"
+
+[stg_051.57520]
+Teral
+"Nor have I heard of any such inhuman operation as Human Bombs!"
+
+[stg_051.57584]
+Kappei
+"You bastard! Are you gonna deny what you did because you're scared to die?!"
+
+[stg_051.57664]
+Teral
+"I will not ask you to believe me! But I swear...! The Eldar had no part in that operation!"
+
+[stg_051.57760]
+Kappei
+"Shut up! Shut up!! I'm not gonna forgive you, even if you beg for your life!"
+
+[stg_051.57824]
+Kappei
+"You're gonna pay for Hamamoto's life, and everybody's, with your own!!"
+
+[stg_051.57888]
+Daisuke
+"Stop it!"
+
+[stg_051.57920]
+Koji
+"Daisuke..."
+
+[stg_051.57952]
+Eiji
+"Are you gonna protect this guy?!"
+
+[stg_051.58000]
+Daisuke
+"Look at that man's eyes. They are not the eyes of a person who is telling a lie."
+
+[stg_051.58080]
+Tetsuya
+"Don't be fooled, Daisuke. For somebody who's used to deceiving people, an act like this is nothing."
+
+[stg_051.58176]
+Uchuta
+"You said it. He's got a pretty face, but I bet that deep down he thinks people's lives are no better than bugs too!"
+
+[stg_051.58288]
+Daisuke
+"Open your eyes, everyone! Do not lose yourselves in hatred!"
+
+[stg_051.58352]
+Kappei
+"Shut up! Just shut up!! Are you taking his side because you're an alien, Daisuke?!"
+
+[stg_051.58448]
+Daisuke
+"Kappei..."
+
+[stg_051.58480]
+Kappei
+"Thanks to these guys, my friend got made into a bomb and died!"
+
+[stg_051.58560]
+Kappei
+"He didn't want to die, but they made him into a bomb, and he died scared!"
+
+[stg_051.58656]
+Daisuke
+"......"
+
+[stg_051.58672]
+{HERO}
+"Daisuke... I understand what you want to say..."
+
+[stg_051.58736]
+{HERO}
+"And it may be that what that person called Teral is saying is the truth..."
+
+[stg_051.58832]
+{HERO}
+"But... my feelings will not settle so easily..."
+
+[stg_051.58880]
+Julie
+"Even we know that nothing'll come of killing Teral here."
+
+[stg_051.58976]
+Tetsuya
+"But that doesn't mean we can forgive this man."
+
+[stg_051.59040]
+Daisuke
+"But..."
+
+[stg_051.59072]
+Tetsuya
+"If it's pretty words, I don't mean to listen."
+
+[stg_051.59120]
+Daisuke
+"Will you let yourselves be driven by this anger and hatred, and..."
+
+[stg_051.59184]
+Teral
+(Damn the Gaizok...! To think that they carried out such an inhuman operation, and kept it secret from us...!)
+
+[stg_051.59280]
+Teral
+(No... This cannot be called an operation! For their own pleasure, they take human lives, and...!)
+
+[stg_051.59376]
+Toshiya
+"Teral... You're gonna come with us. We'll decide what to do with you later."
+
+[stg_051.59456]
+Teral
+"I beg you, Toshiya Dan...! Let me go!"
+
+[stg_051.59520]
+Toshiya
+"What?!"
+
+[stg_051.59552]
+Teral
+"I swear it...! We Eldar had no part whatsoever in such an inhuman operation!"
+
+[stg_051.59648]
+Teral
+"And upon my own honor and that of the Eldar, I will put a stop to the Gaizok's Human Bombs!"
+
+[stg_051.59744]
+Kiraken
+"Ye're goin' to break off the alliance with the Gaizok, and join the Earth's side?"
+
+[stg_051.59824]
+Teral
+"...That is another matter. But we Eldar do not use cowardly means. We will defeat the Earthlings head-on!"
+
+[stg_051.59936]
+Teral
+"And I will not forgive inhuman conduct, even from an ally!"
+
+[stg_051.60016]
+Toga
+"Is that a convenient story, to get out of this situation?"
+
+[stg_051.60064]
+Toshiya
+"Sorry, but we're not good-natured enough to fall for that."
+
+[stg_051.60144]
+Teral
+"...It cannot be helped if you think so..."
+
+[stg_051.60192]
+Teral
+"But, Toshiya Dan...! To be despised by a man whom I have respected is to me a humiliation worse than death!"
+
+[stg_051.60304]
+Toshiya
+"Teral..."
+
+[stg_051.60336]
+Teral
+"To clear away that dishonor, I must go, though I live on in shame...!"
+
+[stg_051.60416]
+Teral
+"For the pride of my homeland Eldar as well!"
+
+[stg_051.60464]
+Toshiya
+"......"
+
+[stg_051.60496]
+Toshiya
+"...Can I believe in you one more time?"
+
+[stg_051.60544]
+Teral
+"So you understand, Toshiya...!"
+
+[stg_051.60592]
+Toshiya
+"Go... In return, I'll have you do what you said just now."
+
+[stg_051.60672]
+Teral
+"The Human Bombs... I, Teral, will stop them, though it cost me my life."
+
+[stg_051.60736]
+Kappei
+"Toshiya! You can't just go and do that!"
+
+[stg_051.60800]
+Tetsuya
+"He's an enemy alien. Trust him, and you'll only be betrayed."
+
+[stg_051.60864]
+Toshiya
+"...If that happens, I'll take responsibility, and beat him myself. Even if I have to take him with me."
+
+[stg_051.60944]
+Daisuke
+"Toshiya..."
+
+[stg_051.60976]
+Kappei
+"You're an idiot...! You're a great big idiot, Toshiya!!"
+
+[stg_051.61040]
+{HERO}
+"...But if that person keeps his promise, any further tragedy can be stopped..."
+
+[stg_051.61120]
+Kappei
+"That doesn't mean we can believe him! He's an enemy alien! You idiot! You idiooot!!"
+
+[stg_051.61216]
+{HERO}
+"......"
+
+[stg_051.61232]
+Teral
+"Boy..."
+
+[stg_051.61264]
+Toshiya
+"Don't say anything. If Kappei's tears make you feel anything at all, then get going."
+
+[stg_051.61360]
+Teral
+"...I understand. Upon the pride of the Eldar, I shall keep my promise."
+
+[stg_051.61424]
+Julie
+"You're so soft, honestly..."
+
+[stg_051.61456]
+Kiraken
+"This time it's just as Julie says! Toshiya, d'ye know what ye've done?!"
+
+[stg_051.61568]
+Toshiya
+"I've bet on Teral...! Right now there's no other way to save the people caught by the Gaizok than to believe in him!"
+
+[stg_051.61680]
+Toshiya
+(Teral... I believe in you... So... So please...)
+
+[stg_051.61760]
+Kappei
+"Shut up! I don't even want to see your face!"
+
+[stg_051.61824]
+Tetsuya
+"Knowing you, you probably want to say that aliens have hearts too, and that we can understand each other..."
+
+[stg_051.61936]
+Tetsuya
+"but there's anger that won't settle with logic like that."
+
+[stg_051.62000]
+Eiji
+"I don't wanna hear any pretty words now... And not just Kappei, none of us do..."
+
+[stg_051.62080]
+Daisuke
+"Then do you mean to destroy all the aliens? Even the people who fight on their ruler's orders, without knowing anything?"
+
+[stg_051.62192]
+Toga
+"If it's necessary, that's what we mean to do."
+
+[stg_051.62240]
+Daisuke
+"...Koji, Maria. Do you feel the same?"
+
+[stg_051.62304]
+Maria
+"......"
+
+[stg_051.62336]
+Koji
+"...I don't think that all aliens are bad..."
+
+[stg_051.62400]
+Koji
+"But right now..."
+
+[stg_051.62432]
+Daisuke
+"I see... ...Let us go, Hikaru."
+
+[stg_051.62480]
+Hikaru
+"Daisuke..."
+
+[stg_051.62512]
+Maria
+"Wait, Brother! Fight together with us!"
+
+[stg_051.62576]
+Koji
+"Daisuke! We need your strength too, for peace on the Earth!"
+
+[stg_051.62656]
+Daisuke
+"I understand how Kappei and the rest of you feel... So for now, let us keep our distance, for each other's sake..."
+
+[stg_051.62752]
+Maria
+"Brother!"
+
+[stg_051.62784]
+Daisuke
+"Maria, you must not forget. Anger becomes the strength to fight... But hatred is the power of ruin."
+
+[stg_051.62880]
+Maria
+"Brother..."
+
+[stg_051.62912]
+Koji
+"......"
+
+[stg_051.62928]
+{HERO}
+(Duke Fleed... Where are you going...? And what is it that you fight for...?)
+
+[stg_051.63040]
+ 
+                            - Kazami's private room -
+
+[stg_051.63088]
+Kazami
+"...The power-up of God Sigma was a success. Trinity Energy did have the power that I'd conjectured, after all..."
+
+[stg_051.63216]
+Kazami
+"If I raise the efficiency of the energy refining, and then put that to use..."
+
+[stg_051.63296]
+Kazami
+"even a time warp should become possible."
+
+[stg_051.63344]
+Kazami
+"And if I can find the solution of this formula, my theory will be proven."
+
+[stg_051.63424]
+Kazami
+"I did it...! I did it! With Trinity Energy, a time warp does become possible, after all!"
+
+[stg_051.63536]
+Kazami
+"...This data... Interference with the Dimensional Boundary during a warp...?"
+
+[stg_051.63616]
+Kazami
+"If I multiply the present limit of the Multiverse's boundary region by the shock of a warp, what happens...?"
+
+[stg_051.63712]
+Kazami
+"No... The boundary has already begun to collapse? This is...?!"
+
+[stg_051.63776]
+Kazami
+"...It can't be..."
+
+[stg_051.63808]
+Kazami
+"At this rate, before long the Dimensional Boundary will collapse, and the world will come to nothing...?"
+

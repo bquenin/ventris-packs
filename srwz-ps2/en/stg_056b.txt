@@ -1,0 +1,808 @@
+[stg_056b.28032]
+Bright
+"Lieutenant Apolly, what is that...?!"
+
+[stg_056b.28080]
+Apolly
+"I-I don't know! There wasn't anything like that while I was scouting..."
+
+[stg_056b.28176]
+Apolly
+"All I can say is that it suddenly appeared when I took my eyes off it for a moment!"
+
+[stg_056b.28256]
+Gengoro
+"So that cloud appeared at the point where the bombs fell, the ones the Lieutenant saw..."
+
+[stg_056b.28336]
+Ichitaro
+"But I can't see any trace of an explosion around here."
+
+[stg_056b.28400]
+Heizaemon
+"Hmm... Then what was dropped wasn't a weapon...?"
+
+[stg_056b.28480]
+Umee
+"Dear, around that cloud... it looks like that dimen... sional boundary thing is bending."
+
+[stg_056b.28576]
+Heizaemon
+"What...?!"
+
+[stg_056b.28608]
+Meyrin
+"The Minerva's sensors confirm a bend in the boundary too."
+
+[stg_056b.28688]
+Arthur
+"That cloud... Did it get here by a Space-Time Shift...?!"
+
+[stg_056b.28752]
+Talia
+"It's very likely. We'll have to investigate this."
+
+[stg_056b.28832]
+Ichitaro
+"The bend in the Dimensional Boundary is growing! It's coming from the whole area around that cloud!"
+
+[stg_056b.28912]
+Gengoro
+"Is there going to be a shift?!"
+
+[stg_056b.28944]
+Hanae
+"S-something's coming out of the cloud!!"
+
+[stg_056b.28992]
+Arthur
+"The C-Coralian?! It's the monsters that were in the New Federation's broadcast!!"
+
+[stg_056b.29072]
+Talia
+"They came out of that cloud?!"
+
+[stg_056b.29120]
+Bright
+"They're coming toward us! All machines, launch!"
+
+[stg_056b.29184]
+Sochie
+"W-wait a minute! We've got to fight things like that?!"
+
+[stg_056b.29264]
+Loran
+"But those attack people! If we leave them alone, they'll head for the city behind us!"
+
+[stg_056b.29360]
+Banjo
+"They don't look like the kind you could talk to... There's no choice but to fight."
+
+[stg_056b.29456]
+Kappei
+"Let's do this! Like I'd let 'em do what they did in that speech's footage!"
+
+[stg_056b.29552]
+Koji
+"Yeah! I'm not letting even one of those monsters through!"
+
+[stg_056b.29616]
+Athrun
+"......"
+
+[stg_056b.29648]
+Lunamaria
+"Can you do it, Athrun?"
+
+[stg_056b.29696]
+Athrun
+"Of course I can. We can't leave monsters like that alone."
+
+[stg_056b.29776]
+Shinn
+"So you know that this is no time to be depressed."
+
+[stg_056b.29840]
+Athrun
+"What...?"
+
+[stg_056b.29872]
+Shinn
+"Pull yourself together. You're our captain, you know, Athrun."
+
+[stg_056b.29952]
+Kamille
+"That's a lousy way to cheer somebody up."
+
+[stg_056b.30000]
+Shinn
+"W-well, sorry about that!"
+
+[stg_056b.30032]
+Athrun
+"...I'm sorry, Shinn. I made you worry about me."
+
+[stg_056b.30096]
+Athrun
+"But I'm all right. We're going to beat those monsters...!"
+
+[stg_056b.30160]
+Shinn
+"Roger!"
+
+[stg_056b.30192]
+Shinn
+"I thought that you were depressed because I beat the Freedom."
+
+[stg_056b.30272]
+Shinn
+"Just so you know, I only did it as a member of {SQUAD}."
+
+[stg_056b.30352]
+Athrun
+"I know that too."
+
+[stg_056b.30400]
+Shinn
+"Then that's fine. I couldn't stand it if you held a grudge against me for nothing."
+
+[stg_056b.30480]
+Lunamaria
+"Shinn..."
+
+[stg_056b.30512]
+Kamille
+(Has the battle with the Freedom upset the balance of Shinn's mind...?)
+
+[stg_056b.30592]
+Heizaemon
+"To all machines! If we let the Coralian get behind us, the city'll be in danger!"
+
+[stg_056b.30688]
+Heizaemon
+"If they get over the defense line, count it as the end!"
+
+[stg_056b.30752]
+{HERO}
+"I will never let them through...! We will protect the city!"
+
+[stg_056b.30816]
+Toshiya
+"I'm no Dewey, but if they're coming with power, then I'll stand up to 'em with power!"
+
+[stg_056b.30896]
+Quattro
+"All machines, begin the attack. Cover each other's blind spots, and stop the Coralian's advance."
+
+[stg_056b.30992]
+Torres
+"The Federation Forces are approaching from the southeast! It's a KLF unit!"
+
+[stg_056b.31056]
+Bright
+"At a time like this?!"
+
+[stg_056b.31088]
+Anemone
+"We come to look into the Coralian, and there's a bunch of weirdos here...!"
+
+[stg_056b.31168]
+Dominic
+"Anemone, that's {SQUAD}."
+
+[stg_056b.31216]
+Anemone
+"But the one that looks just like theEND isn't there."
+
+[stg_056b.31296]
+Dominic
+"They're a different {SQUAD} from that {SQUAD}."
+
+[stg_056b.31344]
+Bright
+"Federation ship, please respond! This is Colonel Bright Noa, captain of the Argama, of {SQUAD}."
+
+[stg_056b.31440]
+Bright
+"As you can see, we are engaged with the Coralian. We have no intention of fighting you."
+
+[stg_056b.31536]
+Jurgens
+"This is Jurgens, captain of the Izumo Ship, of the Ageha Squad. I understand your intention."
+
+[stg_056b.31632]
+Jurgens
+"The situation being what it is, we too will help to intercept the Coralian."
+
+[stg_056b.31712]
+Federation Soldier
+"Are you sure, Captain? {SQUAD} is designated as a Class A target..."
+
+[stg_056b.31808]
+Jurgens
+"That's only as far as the war goes. There's something more dangerous than that right in front of us."
+
+[stg_056b.31904]
+Dominic
+"Captain..."
+
+[stg_056b.31936]
+Jurgens
+"Will you report it to your superior, Colonel Dewey, Special Captain Dominic?"
+
+[stg_056b.32016]
+Dominic
+"No, sir...! Allow me to express my respect for your wise decision!"
+
+[stg_056b.32096]
+Anemone
+"Whaaat?! You mean I can't fight them?!"
+
+[stg_056b.32160]
+Dominic
+"Our goal is to investigate the Coralian and exterminate them. You understand, don't you, Anemone?"
+
+[stg_056b.32256]
+Anemone
+"You left me all alone and went off to have fun in Bellforest, so don't act so high and mighty!"
+
+[stg_056b.32352]
+Dominic
+"That's... um..."
+
+[stg_056b.32384]
+Eiji
+"Hey, is that Anemone, the goddess of battle, in that black KLF?"
+
+[stg_056b.32480]
+Boss
+"Uhyo! She's a bit of a tough one, and that makes her even cuter!"
+
+[stg_056b.32544]
+Jun
+"Honestly! You go for anybody who's famous!"
+
+[stg_056b.32592]
+Dominic
+"Come on, Anemone... You're the hope of humanity, so you've got to show them a smile too."
+
+[stg_056b.32688]
+Anemone
+"W-well... I guess that's true."
+
+[stg_056b.32736]
+Heizaemon
+"You heard 'em. All machines, cooperate with the Ageha Squad, and strike the Coralian."
+
+[stg_056b.32816]
+Amuro
+"We're counting on you, Anemone."
+
+[stg_056b.32864]
+Anemone
+"I guess I've got no choice! I'll show you what I can do!"
+
+[stg_056b.32928]
+{HERO}
+"There is no end to them like this...!"
+
+[stg_056b.32976]
+Eina
+"I-if they come out without end, we're going to be beaten sooner or later!"
+
+[stg_056b.33056]
+Luna
+"But if we fall back, they'll get the city!!"
+
+[stg_056b.33120]
+Toga
+"That is the one thing that we cannot allow...!"
+
+[stg_056b.33168]
+Eiji
+"Fine by me! Then we'll just have to keep at it until we drop! Let's go, everyone!"
+
+[stg_056b.33264]
+Julie
+"Wait! Something's wrong with them!"
+
+[stg_056b.33312]
+Toshiya
+"What's this...?!"
+
+[stg_056b.33344]
+Kappei
+"They all exploded... What's going on...?"
+
+[stg_056b.33408]
+Uchuta
+"Did they blow themselves up?"
+
+[stg_056b.33440]
+Banjo
+"I don't think that's it. The way they looked... I think that their strength ran out."
+
+[stg_056b.33504]
+Kamille
+"Come to think of it, there was nothing in the speech to say or show that those Coralian had been beaten..."
+
+[stg_056b.33616]
+Shinn
+"So the ones in there didn't fall back or get beaten either, they exploded in the end..."
+
+[stg_056b.33712]
+Koji
+"It looks like there's a limit to how long they can be active..."
+
+[stg_056b.33776]
+{HERO}
+(Ngh...! Aah!)
+
+[stg_056b.33808]
+{HERO}
+(It hurts...! My body... It is as if it were burning...!)
+
+[stg_056b.33856]
+Ichitaro
+"I've confirmed a distortion in the Dimensional Boundary again! That giant cloud seems to be vanishing!"
+
+[stg_056b.33936]
+Julie
+"The state it's in... If things go wrong, there'll be a shift! It's dangerous here!"
+
+[stg_056b.34016]
+Bright
+"All machines, fall back! Get as far away as you can!"
+
+[stg_056b.34080]
+Jurgens
+"We're falling back too! Hurry!!"
+
+[stg_056b.34128]
+Anemone
+"You've got to be kidding! If we stay in a place like this, we'll be swallowed up by the Kute-class!"
+
+[stg_056b.34208]
+Roberto
+"Here come more of them!"
+
+[stg_056b.34240]
+Joseph
+"They're coming out of that cloud thing!"
+
+[stg_056b.34304]
+Miashei
+"What do we do?! Do we smash that cloud?!"
+
+[stg_056b.34368]
+Koji
+"It's dangerous to go near it when we don't know what it is...! For now we've got no choice but to beat the monsters!"
+
+[stg_056b.34464]
+Banjo
+"It looks like it's going to be a battle over whether they run out of strength, or we fall...!"
+
+[stg_056b.34560]
+Dominic
+"What are they doing?! We've got no intention of fighting them!"
+
+[stg_056b.34624]
+Jurgens
+"So in the end, those people don't understand how grave the danger in front of us is!"
+
+[stg_056b.34704]
+Jurgens
+"All machines, don't mind {SQUAD}! We will carry out our own mission!"
+
+[stg_056b.34784]
+Jurgens
+"This is as far as this ship can go! To my regret, we're falling back!"
+
+[stg_056b.34848]
+Anemone
+"And I'd gone and gotten new equipment, too!"
+
+[stg_056b.34912]
+Anemone
+"I'm off my game today! I'm going home!!"
+
+[stg_056b.34960]
+Bright
+"This is bad! The Coralian have broken through the defense line!"
+
+[stg_056b.35024]
+{HERO}
+"We... could not protect the city..."
+
+[stg_056b.35088]
+Koji
+"Here I come, monsters! If you're going to attack people, I'll show you no mercy!"
+
+[stg_056b.35168]
+Tetsuya
+"So this time the enemy's monsters that attack people by instinct!"
+
+[stg_056b.35232]
+Tetsuya
+"Then there's no need to hold back! Let's call it pest control!"
+
+[stg_056b.35312]
+Kiraken
+"Damn it! It makes my eyes swim to look at 'em!"
+
+[stg_056b.35392]
+Julie
+"Hurry, Toshiya! There's an overwhelming number of them! Let your guard down, and they'll break through in no time!"
+
+[stg_056b.35488]
+Toshiya
+"I don't need you to tell me! I'm gonna knock 'em down, every last one!"
+
+[stg_056b.35568]
+Keiko
+"What are they...?! These Coralian...!"
+
+[stg_056b.35632]
+Uchuta
+"How should I know?! But if they're monsters that attack people, then they're our enemies!"
+
+[stg_056b.35712]
+Kappei
+"Who cares what they are?! Let's just crush 'em!"
+
+[stg_056b.35792]
+Eina
+"C-could it be that those things came from space?!"
+
+[stg_056b.35872]
+Luna
+"I don't know, but they're our enemies, that's for sure!"
+
+[stg_056b.35936]
+Eiji
+"Don't lose to them in spirit, Toga! Let even one through, and we'll be beaten before we know it!"
+
+[stg_056b.36032]
+Toga
+"I know! We will protect the city, no matter what!"
+
+[stg_056b.36096]
+Kamille
+"What is... this feeling...?"
+
+[stg_056b.36128]
+Kamille
+"When I go near that cloud, it's like my mind's being sucked in...!"
+
+[stg_056b.36192]
+Quattro
+"To think that yet another new enemy would appear at this point...!"
+
+[stg_056b.36256]
+Quattro
+"It's as if they were responding to the New Federation's movements...!"
+
+[stg_056b.36320]
+Amuro
+"What...? This creature called the Coralian... Does it have a mind...?"
+
+[stg_056b.36400]
+Amuro
+"This feeling... It isn't an individual...? Is it a gathering of many minds...?!"
+
+[stg_056b.36480]
+Shinn
+"If they're monsters, there's no need to hold back!"
+
+[stg_056b.36544]
+Shinn
+"Let's do it! If we let them through, people are going to die again!"
+
+[stg_056b.36624]
+Athrun
+"Don't think about needless things now...! To protect the city, concentrate on the battle in front of you!"
+
+[stg_056b.36720]
+Loran
+"To think that even monsters like that would appear...!"
+
+[stg_056b.36768]
+Loran
+"We've still got the war and the aliens and the Space-Time Collapse to deal with, so what are we supposed to do?!"
+
+[stg_056b.36864]
+Banjo
+"The Coralian, whose existence the Sage Council had kept secret..."
+
+[stg_056b.36928]
+Banjo
+"Does that man Dewey have a plan that can exterminate this enemy...?"
+
+[stg_056b.37024]
+{HERO}
+"What is it...? The Virgola has been acting strangely for a while now..."
+
+[stg_056b.37088]
+{HERO}
+"Is it being affected by the presence of that giant cloud...?"
+
+[stg_056b.37152]
+Dominic
+(The operation that Colonel Dewey commands has made the antibodies appear in this world...)
+
+[stg_056b.37232]
+Dominic
+(It may be a plan to drive out the Coralian completely, but when the antibodies appear, there are sure to be victims...)
+
+[stg_056b.37328]
+Dominic
+(Is this the only way...? Can sacrifices not be helped, if it's to save the world...?)
+
+[stg_056b.37424]
+Anemone
+"Dewey said that I'm a goddess!"
+
+[stg_056b.37488]
+Anemone
+"I'm gonna do my best, okay? For you, Dewey, I'm gonna kill lots and lots of these things!"
+
+[stg_056b.37600]
+Kazami
+"Julie... Bring the data on the Coralian from the battle just now to my room."
+
+[stg_056b.37696]
+Julie
+"Understood, Doctor. But we've only just gotten back, so it looks like it'll take a little time."
+
+[stg_056b.37792]
+Kazami
+"Thirty minutes. Give it top priority."
+
+[stg_056b.37840]
+Julie
+"Is it for some research? Then I'll help too."
+
+[stg_056b.37904]
+Kazami
+"No... I'll go ahead with it by myself first. I leave God Sigma's maintenance to you."
+
+[stg_056b.37984]
+Julie
+"...Roger."
+
+[stg_056b.38016]
+Kazami
+"I'm counting on you..."
+
+[stg_056b.38048]
+Sayaka
+"I haven't seen Dr. Kazami in a while..."
+
+[stg_056b.38096]
+Maria
+"It looks like he's been shut up in his room ever since the Chairman's speech or so."
+
+[stg_056b.38176]
+Rie
+"The Doctor's studying the Space-Time Collapse. As a scientist, he wants to do something about it."
+
+[stg_056b.38272]
+Minako
+"But... They've all just barely escaped from a Space-Time Shift with their lives. He doesn't have to rush them like that..."
+
+[stg_056b.38384]
+Julie
+"It's all right, Miss Minako. When the Doctor's absorbed in his research, he doesn't see what's going on around him."
+
+[stg_056b.38496]
+Julie
+"When I see the Doctor like that, it makes me want to pull myself together too."
+
+[stg_056b.38592]
+Minako
+"Hmmm... The bond between teacher and pupil, is it? I don't really get it, but..."
+
+[stg_056b.38656]
+Koji
+"But hey... Why does the Doctor want data on the Coralian, when he's studying the Space-Time Collapse?"
+
+[stg_056b.38752]
+Julie
+"I don't know that either. But it must have something to do with the distortion of the dimensions that was observed around that cloud."
+
+[stg_056b.38864]
+Toshiya
+"For now, let's gather the data. I'll help, Julie."
+
+[stg_056b.38944]
+Kiraken
+"We want the Doctor to do his best too, the same as ye."
+
+[stg_056b.39024]
+Julie
+"That's true. I'm sure the Doctor'll find a way to save the world from the collapse of space-time."
+
+[stg_056b.39120]
+Koji
+"And while he's at it, he might come up with a countermeasure against the Coralian too."
+
+[stg_056b.39200]
+Toshiya
+"Rie, look after the Doctor's health, will you? If that Anemone's the Federation's trump card, then the Doctor's our hope."
+
+[stg_056b.39312]
+Rie
+"All right, Toshiya. But don't do anything too reckless either, all of you."
+
+[stg_056b.39392]
+Toshiya
+"Fighting's our specialty. You just leave that to us."
+
+[stg_056b.39472]
+Minako
+"W-wait a minute...! Aren't Toshiya and Rie... looking suspicious lately?!"
+
+[stg_056b.39552]
+Sayaka
+"What's wrong with that? Toshiya acts first and thinks later, and Rie's so ladylike, they suit each other."
+
+[stg_056b.39632]
+Minako
+"Sayaka! Are you on Rie's side?!"
+
+[stg_056b.39696]
+Sayaka
+"It's not like that. ...It's just that these things are for the two of them to settle. Right, Koji?"
+
+[stg_056b.39792]
+Koji
+"Y-yeah... I guess."
+
+[stg_056b.39824]
+Maria
+"Whoever Toshiya chooses, he's free to do it, right? Right, Koji?"
+
+[stg_056b.39904]
+Koji
+"Like I said, don't ask me!"
+
+[stg_056b.39936]
+Julie
+"It's tough to be popular."
+
+[stg_056b.39984]
+Kiraken
+"...I'm envious, to tell the truth..."
+
+[stg_056b.40032]
+Julie
+(But the world is heading in a dangerous direction, that much is certain...)
+
+[stg_056b.40096]
+Julie
+(I'm counting on you, Dr. Kazami... The future of humanity depends on that brain of yours...)
+
+[stg_056b.40224]
+Dullindal
+"...Then are you saying that Dewey Novac has used a small Space/Time Oscillation Bomb?"
+
+[stg_056b.40320]
+???
+"He calls it the Orange."
+
+[stg_056b.40368]
+???
+"It is not something that deserves to be called a Space/Time Oscillation Bomb, but it should do to provoke the Coralian on the other side of the wall."
+
+[stg_056b.40496]
+Dullindal
+"Even so, to think that the Earth Federation had the technology for controlling space-time too..."
+
+[stg_056b.40576]
+???
+"It is nothing to be surprised at. For the technology of that sort that they possess was given to them by me."
+
+[stg_056b.40672]
+Dullindal
+"Is that too for the sake of your grand plan?"
+
+[stg_056b.40736]
+???
+"...Let us say that it is."
+
+[stg_056b.40784]
+???
+"I am well aware, you know. That in your heart you do not approve of my existence..."
+
+[stg_056b.40864]
+Dullindal
+"......"
+
+[stg_056b.40896]
+???
+"and that you are carrying out your own plan behind my mischief."
+
+[stg_056b.40960]
+Dullindal
+"...I am grateful to you, for teaching me of the existence of parallel worlds, and of the twist in their boundaries."
+
+[stg_056b.41056]
+???
+"Not at all. I had my recompense, after all."
+
+[stg_056b.41120]
+???
+"PLANT's technology is splendid. I was surprised that you had completed such a thing, learning from the Bloody Valentine."
+
+[stg_056b.41232]
+???
+"The Neutron Stampeder... To forcibly accelerate nuclear fission, and make nuclear weapons blow themselves up..."
+
+[stg_056b.41344]
+???
+"I shall put it to good use. For it looks to become an interesting card."
+
+[stg_056b.41424]
+???
+"I too shall be getting down to business soon. I will show you a technology that is far more advanced than Colonel Dewey's Orange."
+
+[stg_056b.41552]
+Dullindal
+"And even that is not complete...?"
+
+[stg_056b.41600]
+???
+"Before success, one needs failure. Otherwise the world would be lacking in interest."
+
+[stg_056b.41680]
+Dullindal
+"Failure before success... Sacrifices for the sake of the goal... In the end, a leader has no choice but to swallow them..."
+
+[stg_056b.41808]
+???
+"There is no need to be so pessimistic. ...Soon all will go well..."
+
+[stg_056b.41888]
+???
+"And the world will be saved... The future will come for humanity."
+
+[stg_056b.41968]
+Dullindal
+"I too would like... to believe those words..."
+
+[stg_056b.42016]
+Dullindal
+"...By the way, what should I call you?"
+
+[stg_056b.42080]
+???
+"You do trouble yourself over small matters, at this late date."
+
+[stg_056b.42128]
+Dullindal
+"I did not think at first that I would be dealing with you for as long as this."
+
+[stg_056b.42224]
+Dullindal
+"I will not ask who you are, but you can hardly remain nameless forever."
+
+[stg_056b.42336]
+???
+"...Warrior of salvation... Traveler to the Great Ultimate... Guardian knight of the law... Keeper of causality... Accursed wanderer... Anything will do, but..."
+
+[stg_056b.42448]
+Black Charisma
+"Let me see... Let me have you call me the Black Charisma."
+
+[stg_056b.42528]
+Dullindal
+"That is a rather theatrical name... Very well."
+
+[stg_056b.42592]
+Black Charisma
+"Then, farewell... When next I meet you, the world will have made another great move."
+
+[stg_056b.42704]
+Black Charisma
+"This world... It will be a sight to see how far it goes tumbling..."
+

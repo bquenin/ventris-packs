@@ -1,0 +1,412 @@
+[stg_048a.07040]
+ZAFT Officer
+"I have a report, sir. The Minerva and the AEUG's ship have arrived."
+
+[stg_048a.07120]
+Dullindal
+"I see... First of all, see that they are thanked for their long journey and their hard battles."
+
+[stg_048a.07200]
+ZAFT Officer
+"Roger, sir."
+
+[stg_048a.07232]
+Phil
+"So the elite unit directly under the Chairman has arrived."
+
+[stg_048a.07280]
+Dullindal
+"I have them act separately from ZAFT's organization. Yes... with a wider view of things..."
+
+[stg_048a.07392]
+Dullindal
+"Your Excellency Dianna. Not only ZAFT, but they too will surely be a strength for us, and for the world."
+
+[stg_048a.07504]
+Dianna
+"I pray that it will be so..."
+
+[stg_048a.07552]
+Henken
+"Well then, Captain Bright. The Radish will be resupplied by Karaba, and return to space."
+
+[stg_048a.07648]
+Bright
+"Thank you for everything, Captain Henken. ...And, um... I'm sorry that I couldn't do as you wished."
+
+[stg_048a.07744]
+Henken
+"Don't let it bother you, brother. As for that, I'll try a little longer on my own."
+
+[stg_048a.07840]
+Bright
+"Roger. I look forward to our meeting again safely."
+
+[stg_048a.07888]
+Roberto
+"Are you sure about this, Lieutenant Emma? Captain Henken's leaving."
+
+[stg_048a.07968]
+Emma
+"It's not as if this is goodbye forever, is it?"
+
+[stg_048a.08032]
+Roberto
+"That's true. And so that it won't be, we've got to survive, no matter what."
+
+[stg_048a.08128]
+Emma
+"Yes, sir..."
+
+[stg_048a.08144]
+Reccoa
+"......"
+
+[stg_048a.08176]
+Sochie
+"Huh...? Come to think of it, where's Mr. Horace?"
+
+[stg_048a.08240]
+Miashei
+"He got off the Argama together with Colonel Michael."
+
+[stg_048a.08320]
+Sochie
+"Oh... Where did they go?"
+
+[stg_048a.08352]
+Joseph
+"Siberia, they say. On the young lord's instructions."
+
+[stg_048a.08416]
+Miashei
+"Come to think of it, isn't your boss, Mr. Sid, over there too, Joseph?"
+
+[stg_048a.08496]
+Joseph
+"Yeah... If the young lord sent Mr. Horace to Siberia, then maybe old man Sid's... found something..."
+
+[stg_048a.08640]
+ 
+    - New Earth Federation headquarters, Sage Council -
+
+[stg_048a.08688]
+Braya
+"...The Chiram refused to provide their space-time control technology?"
+
+[stg_048a.08752]
+Jamitov
+"Mm... It seems that they mean to go ahead with that Project D of theirs, and repair space-time by their own power."
+
+[stg_048a.08848]
+Kuzemi
+"In other words, they mean to remake the world as the Chiram see fit..."
+
+[stg_048a.08928]
+Jamitov
+"Damn the Chiram... Still dragging along their old system from before Break the World?"
+
+[stg_048a.09024]
+Kuzemi
+"That country was built by the people thrown into the Multiverse 20 years earlier, by the shift in the time axis from the Dimension Crash."
+
+[stg_048a.09136]
+Kuzemi
+"I hear that at its core is a nation that was at odds with the Atlantic Federation, the center of the old Earth Alliance."
+
+[stg_048a.09232]
+Jamitov
+"And with their advantage of 20 years, they have space-time control technology that we do not."
+
+[stg_048a.09344]
+Djibril
+"Jamitov Hymem! This is a blunder of yours, as the negotiator!"
+
+[stg_048a.09424]
+Djibril
+"The Chiram may use Project D as a shield, and force us to obey them!"
+
+[stg_048a.09504]
+Jamitov
+"Calm down, Djibril. Even the Chiram have not completed their Space-Time Control System yet."
+
+[stg_048a.09616]
+Jamitov
+"Nor, I imagine, are they certain that it will work perfectly."
+
+[stg_048a.09696]
+Coda
+"According to a report from Dewey, both the Chiram and Emaan are still pursuing the Singularities."
+
+[stg_048a.09792]
+Coda
+"In other words, they must be considering Space-Time Repair by means of them, as insurance in case Project D should fail."
+
+[stg_048a.09888]
+Djibril
+"Then we should capture those Singularities before they do!"
+
+[stg_048a.09968]
+Kuzemi
+"We have set the Ageha Squad to work on that. ...Besides, once the Ageha Plan is complete, there will be no need even for those Singularities."
+
+[stg_048a.10080]
+Coda
+"The Limit of Questions... That which would destroy the laws of this Multiverse must be prevented at any cost."
+
+[stg_048a.10176]
+Coda
+"It is for that purpose that we had Dewey Novac reinstated."
+
+[stg_048a.10240]
+Edel
+"......"
+
+[stg_048a.10272]
+Jamitov
+"And the Chiram, who will not cooperate with the Earth Federation, are nothing but a nuisance."
+
+[stg_048a.10352]
+Djibril
+"This is a good opportunity. Let us send that machine against the Chiram."
+
+[stg_048a.10416]
+Edel
+"Please wait. There is nothing whatsoever to be gained by invading the Chiram at this time."
+
+[stg_048a.10512]
+Edel
+"If they have their own plan for Space-Time Repair, we should bring them together, and look for the best way to stop the world's collapse."
+
+[stg_048a.10656]
+Jamitov
+"General Edel... That can be achieved by means of the Singularities, or of the Ageha Squad."
+
+[stg_048a.10752]
+Jamitov
+"What we should be thinking about is already the next stage."
+
+[stg_048a.10816]
+Edel
+"But... If the world should collapse, everything will come to nothing."
+
+[stg_048a.10896]
+Jamitov
+"Mind your tongue, Edel Bernal...!"
+
+[stg_048a.10944]
+Kuzemi
+"It is just as Commander-in-Chief Jamitov says. ...This Sage Council exists in order to rule the Multiverse."
+
+[stg_048a.11040]
+Coda
+"It was in recognition of your work on the UN that we let you take part, if only in the lowest seat. You had better know your place."
+
+[stg_048a.11152]
+Edel
+"...Yes, sir."
+
+[stg_048a.11184]
+Djibril
+(Heh... A Sage Council that has the economic power of Logos at its back is only for show, after all...)
+
+[stg_048a.11264]
+Djibril
+(I'll make these old men realize that too, one day...)
+
+[stg_048a.11344]
+Jamitov
+"This world will not perish. And it is our role to rule the world, and to guide people in a better direction."
+
+[stg_048a.11456]
+Jamitov
+"This world must not be handed over to the likes of Dullindal."
+
+[stg_048a.11536]
+Edel
+(People who are caught up in immediate gain do not have the power to see into the future...)
+
+[stg_048a.11600]
+Edel
+(It may be the very people here who will shut the world up in darkness...)
+
+[stg_048a.11696]
+ 
+                            - Argama, private room -
+
+[stg_048a.11744]
+{HERO}
+"...Excuse me, Lieutenant Reccoa. I have brought you your meal."
+
+[stg_048a.11808]
+Reccoa
+"I'm sorry to be a bother, {HERO}. And thank you for coming too, Fa."
+
+[stg_048a.11888]
+Fa
+"N-no, not at all..."
+
+[stg_048a.11920]
+Fa
+"I... You helped me in the last battle, and I hadn't even thanked you... So..."
+
+[stg_048a.12016]
+Reccoa
+"It's all right... Battle's the only thing I'm of any use in."
+
+[stg_048a.12080]
+{HERO}
+"Lieutenant Reccoa..."
+
+[stg_048a.12112]
+Reccoa
+"...I'm sorry, {HERO}... To complain like this in front of you two, when you're worried about me..."
+
+[stg_048a.12208]
+{HERO}
+"...I believe that at a time like this, it is easier on you to let it all out."
+
+[stg_048a.12272]
+Reccoa
+"...I mustn't... As you get older, there are times when your own words make you sink even deeper..."
+
+[stg_048a.12368]
+Fa
+"......"
+
+[stg_048a.12384]
+Reccoa
+"...Fa... May I ask you something? When you threw yourself in the way to save Kamille, what were you thinking?"
+
+[stg_048a.12480]
+Fa
+"Ah... I was too desperate then, I didn't have time to think of anything..."
+
+[stg_048a.12544]
+Reccoa
+"...That's just how it should be. Because wanting to protect Kamille is your fight."
+
+[stg_048a.12640]
+Fa
+"Huh...?"
+
+[stg_048a.12656]
+Reccoa
+"I've lost mine... The beginning of my own fight..."
+
+[stg_048a.12720]
+{HERO}
+"The beginning of your fight...?"
+
+[stg_048a.12752]
+Reccoa
+"For you, {HERO}, it's the pride of Glory Star... It's something like the meaning of your life."
+
+[stg_048a.12848]
+Reccoa
+"I had a reason to fight too, at first... When I joined the AEUG, I even had ideals..."
+
+[stg_048a.12944]
+Reccoa
+"But now I can't remember them... To fight without a goal, in a world where you can't see ahead, is like swimming in the sea at night..."
+
+[stg_048a.13072]
+Reccoa
+"Someday I'll lose everything, and sink..."
+
+[stg_048a.13120]
+{HERO}
+"You are tired, Lieutenant Reccoa. We will be arriving at Gibraltar soon, so please rest."
+
+[stg_048a.13232]
+Reccoa
+"...That's true... Maybe I'll feel better if I sleep..."
+
+[stg_048a.13312]
+Fa
+"I'll leave your meal here, so please eat it."
+
+[stg_048a.13376]
+Reccoa
+"Thank you, both of you..."
+
+[stg_048a.13424]
+{HERO}
+"Then, please excuse us..."
+
+[stg_048a.13456]
+Reccoa
+"...When I wake from my sleep, I'll have to fight again... What for...? To survive...?"
+
+[stg_048a.13552]
+Reccoa
+"...If I survive and come back here, what meaning does it have...?"
+
+[stg_048a.13632]
+Reccoa
+"It's a room that isn't waiting for anyone to come home, this place..."
+
+[stg_048a.13704]
+{HERO}
+"......"
+
+[stg_048a.13728]
+Kamille
+"How was she, {HERO}?"
+
+[stg_048a.13776]
+{HERO}
+"Lieutenant Reccoa seems to be tired, after all..."
+
+[stg_048a.13824]
+Fa
+"She wouldn't touch her food, either..."
+
+[stg_048a.13872]
+Kamille
+"I see... I was worried, because she wasn't herself..."
+
+[stg_048a.13952]
+{HERO}
+"Yes... I have never seen Lieutenant Reccoa like that before..."
+
+[stg_048a.14016]
+Quattro
+"......"
+
+[stg_048a.14048]
+Kamille
+"Captain Quattro..."
+
+[stg_048a.14080]
+Quattro
+"Is Lieutenant Reccoa in her room?"
+
+[stg_048a.14128]
+{HERO}
+"Y-yes, sir... She is resting now."
+
+[stg_048a.14176]
+Quattro
+"I see... Then I'll come back later."
+
+[stg_048a.14224]
+{HERO}
+"Please wait, Captain. If you do not mind, would you not look in on the Lieutenant?"
+
+[stg_048a.14320]
+{HERO}
+"I believe that the Lieutenant's fatigue is a matter of the heart. So..."
+
+[stg_048a.14384]
+Quattro
+"...To step into someone's heart, one needs the right to do so."
+
+[stg_048a.14448]
+Kamille
+"But I think that you have that right, Captain."
+
+[stg_048a.14512]
+Quattro
+"Do I...? However old you get, you hurt people without noticing that sort of thing..."
+

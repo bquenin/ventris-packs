@@ -1,0 +1,2520 @@
+[stg_063.50688]
+Vodarac Monk
+"......"
+
+[stg_063.50720]
+Chiram Captain
+"I apologize for having used a somewhat rough method to invite you."
+
+[stg_063.50816]
+Vodarac Monk
+"What do you mean to do by sending me to the Chiram homeland?"
+
+[stg_063.50896]
+Chiram Captain
+"When it comes to Space-Time Control, the Chiram have technology that's far more advanced than the New Federation's."
+
+[stg_063.50992]
+Chiram Captain
+"In the course of that research, we've sensed the existence of the Coralian as well."
+
+[stg_063.51088]
+Chiram Captain
+"The President of our country wishes to hear about that from you in person."
+
+[stg_063.51184]
+Vodarac Monk
+"Do you mean to draw the knowledge out of me, and destroy it?"
+
+[stg_063.51264]
+Chiram Captain
+"If we judge that we have no other choice..."
+
+[stg_063.51312]
+Chiram Soldier
+"I've confirmed a unit approaching! They aren't friendly forces!"
+
+[stg_063.51376]
+Chiram Captain
+"Damned New Federation... So they've sniffed us out! Prepare to intercept!"
+
+[stg_063.51440]
+Chiram Captain
+"It's not the New Federation...?! Is that the {SQUAD} that the special unit's after?!"
+
+[stg_063.51520]
+Hap
+"It looks like the Vodarac monk's being held on that carrier."
+
+[stg_063.51584]
+Holland
+"I'll take over its bridge! Cover me!"
+
+[stg_063.51648]
+Renton
+"......"
+
+[stg_063.51680]
+Garrod
+"Renton! You decided to sortie by yourself! So go and do it!"
+
+[stg_063.51760]
+Kei
+"You want to show Holland, right? Then try and take over that ship before he does."
+
+[stg_063.51856]
+Jiron
+"We're rooting for you! Do your best!"
+
+[stg_063.51920]
+Renton
+"Yes...!"
+
+[stg_063.51952]
+Renton
+(I'm going to do it...! I'm going to show Holland that I'm not all talk!)
+
+[stg_063.52048]
+Chiram Soldier
+"Captain! {SQUAD} seems to be targeting this ship!"
+
+[stg_063.52112]
+Chiram Captain
+"So they're after the Vodarac monk...! That lot... Have they been hired by the New Federation?!"
+
+[stg_063.52192]
+Chiram Captain
+"Intercept them! Don't let them get near this ship!"
+
+[stg_063.52256]
+Mel
+"Darling! Let's do our best too!"
+
+[stg_063.52304]
+{HERO}
+"Yeah! Let's get this job over with, an' go meet the Chief!"
+
+[stg_063.52368]
+Matthieu
+"These Chiram soldiers aren't half bad!"
+
+[stg_063.52432]
+Adette
+"I guess that Vodarac monk's pretty important to them, too."
+
+[stg_063.52528]
+Gauli
+"So it seems. It looks like this is going to be a bigger job than I thought."
+
+[stg_063.52608]
+Gidget
+"There's something on the radar! Somebody's approaching this area!"
+
+[stg_063.52672]
+Hap
+"This one's fast! Everybody, watch out!!"
+
+[stg_063.52736]
+Mel
+"Asakim!"
+
+[stg_063.52768]
+Sara
+"That machine... Is it that Asakim Dowen?"
+
+[stg_063.52832]
+Silvia
+"Mel's prince makes his entrance."
+
+[stg_063.52880]
+Asakim
+"It has been a long time, Mel. You seem to be having a hard time. Do you need cover?"
+
+[stg_063.52960]
+Mel
+"Are you going to help us?!"
+
+[stg_063.52992]
+Asakim
+"That is what I came for."
+
+[stg_063.53024]
+{HERO}
+"Sorry about this, brother! First that sister Ziene the other day, an' now you're helpin' us again!"
+
+[stg_063.53120]
+{HERO}
+"...So, if you're out here, does that mean the Chiram were chasin' ya again?"
+
+[stg_063.53200]
+Asakim
+"I suppose so. But I was able to meet you all again... I must thank chance for that."
+
+[stg_063.53280]
+Benkei
+"It's as hard as ever to get a hold on that guy."
+
+[stg_063.53344]
+Hayato
+"He's going to cover us. We've got no reason to complain."
+
+[stg_063.53408]
+{HERO}
+"Okay! Then it's give-and-take, so lend us your strength!"
+
+[stg_063.53488]
+Asakim
+"Very well."
+
+[stg_063.53520]
+Chiram Captain
+"Ngh! To think that they'd break through our interceptors!"
+
+[stg_063.53584]
+Holland
+"Don't move! You're gonna hand over the Vodarac monk!"
+
+[stg_063.53664]
+Chiram Captain
+"We can't do that...! We..."
+
+[stg_063.53712]
+Holland
+"I told you not to move...!"
+
+[stg_063.53744]
+Chiram Captain
+"Whoa!"
+
+[stg_063.53776]
+Holland
+"The next one goes into the bridge...! If you don't like that, then hand over the monk right now."
+
+[stg_063.53872]
+Chiram Captain
+"A-all right..."
+
+[stg_063.53904]
+Renton
+(This is robbery... If we do things like this because it's a job, then we're the same as the other {SQUAD}...)
+
+[stg_063.54000]
+Holland
+"Come on, you... Come over here."
+
+[stg_063.54048]
+Vodarac Monk
+"You are..."
+
+[stg_063.54080]
+Holland
+"Save Eureka. Please..."
+
+[stg_063.54144]
+Vodarac Monk
+"...Understood."
+
+[stg_063.54176]
+Chiram Soldier
+"Damn iiit! Rather than let the Federation have him, I'll do it here!"
+
+[stg_063.54240]
+Holland
+"Look out! Get down!!"
+
+[stg_063.54288]
+Vodarac Monk
+"!"
+
+[stg_063.54320]
+Chiram Soldier
+"Ugh... aah..."
+
+[stg_063.54352]
+Holland
+"Tch... Makin' me go to the trouble..."
+
+[stg_063.54400]
+Renton
+"He shot him... Holland... shot somebody..."
+
+[stg_063.54464]
+Chiram Captain
+"You bastaaard!!"
+
+[stg_063.54496]
+Holland
+"You're the ones who ignored the warnin'. ...Come on, let's go."
+
+[stg_063.54576]
+Vodarac Monk
+"Y-yes..."
+
+[stg_063.54608]
+Renton
+"I did it! I beat Holland!"
+
+[stg_063.54672]
+Holland
+"Tch...!"
+
+[stg_063.54704]
+Jiron
+"Renton! Don't get carried away! Get the monk out of there, quickly!"
+
+[stg_063.54784]
+Renton
+"G-get him out...? But how...?"
+
+[stg_063.54832]
+Chiram Captain
+"You idiot! Stopping dead on the battlefield!"
+
+[stg_063.54896]
+Renton
+"W-whoa!"
+
+[stg_063.54928]
+Holland
+"Brats stay out of this!!"
+
+[stg_063.54976]
+Renton
+"Uwaaaaaah!!"
+
+[stg_063.55024]
+Chiram Captain
+"That LFO...! It knocked one of its own flying?!"
+
+[stg_063.55088]
+Talho
+"Where are you going, Holland?!"
+
+[stg_063.55136]
+Holland
+"Back to Salta Base! I'm goin' to Eureka as fast as I can, even if it's by one minute or one second!"
+
+[stg_063.55216]
+Holland
+"This monk can cure Eureka, I'm sure of it...!"
+
+[stg_063.55296]
+Renton
+"Holland..."
+
+[stg_063.55328]
+Pierre
+"What the hell was that...?"
+
+[stg_063.55360]
+Sirius
+"It seems that he has eyes for nothing but Eureka."
+
+[stg_063.55424]
+Jamil
+"To the commander of the Chiram. We have no intention of fighting any longer. Leave this area without delay."
+
+[stg_063.55520]
+Chiram Captain
+"You wanted criminals! You abduct a dignitary, and then you say that?!"
+
+[stg_063.55600]
+Chiram Captain
+"Remember this! One day we'll catch you, and bring you to justice!"
+
+[stg_063.55680]
+Mome
+"The Chiram are falling back."
+
+[stg_063.55728]
+Mimsy
+"But... it leaves kind of a bad taste, doesn't it...?"
+
+[stg_063.55776]
+Gain
+"Well... as for abducting the monk, tell yourself that it's a job."
+
+[stg_063.55840]
+Kei
+"The Chiram were probably going to use him for something too, anyway..."
+
+[stg_063.55920]
+Ryoma
+"That much I'll accept, even if I have to force myself. But isn't the way Holland acts going too far?"
+
+[stg_063.56016]
+Ryoma
+"He doesn't explain a thing to us, and goes charging off by himself..."
+
+[stg_063.56080]
+Hayato
+"It looks like to him we're just so many pawns too, for getting what he wants."
+
+[stg_063.56176]
+Elchi
+"What have you got to say about that, Hap?!"
+
+[stg_063.56240]
+Hap
+"Hmmm... Well... How do I put it...? I mean... he's our leader, even if he's like that, so..."
+
+[stg_063.56336]
+Apollo
+"You're gonna stand up for that guy?"
+
+[stg_063.56384]
+Hap
+"Go easy on him just this once. He's a bit on edge because of Eureka."
+
+[stg_063.56480]
+Garrod
+"But...! He's not the only one who's worried about Eureka!"
+
+[stg_063.56576]
+Jiron
+"That's right...! And then he takes it out on Renton! Call that a leader?!"
+
+[stg_063.56672]
+Gainer
+"Are you all right, Renton...?"
+
+[stg_063.56720]
+Renton
+(Holland did it for Eureka after all, when he tried to save that monk...)
+
+[stg_063.56816]
+Renton
+(Holland understands about Eureka...)
+
+[stg_063.56880]
+Renton
+(And for that he can even shoot somebody... But I...)
+
+[stg_063.56960]
+Mel
+"Renton..."
+
+[stg_063.56992]
+Blume
+"What's that Dugger doing here?"
+
+[stg_063.57040]
+Daiku
+"If it's coming at a time like this, isn't it picking up junk from the battlefield?"
+
+[stg_063.57120]
+???
+"Hellooo, this is the wanderin' Repairman! Honest service, and the smiles of the staff!"
+
+[stg_063.57216]
+Mel
+"!"
+
+[stg_063.57232]
+Cielo
+"Beater Service, ladies and gentlemen!"
+
+[stg_063.57280]
+Mel
+"Papa!!"
+
+[stg_063.57312]
+Cielo
+"Whoa! Do my eyes deceive me, or is that the Gunleon?!"
+
+[stg_063.57376]
+Cielo
+"Mel! And is that you, {HERO}?!"
+
+[stg_063.57424]
+{HERO}
+"Chief!! So you were still alive, ya goddamn old fogey, ya!!"
+
+[stg_063.57504]
+Sara
+"Then that person must be...?!"
+
+[stg_063.57552]
+Kotsett
+"Look at that, miss! It's the president of Beater Service! It's Chief Cielo!"
+
+[stg_063.57648]
+Elchi
+"The legendary Repairman who helped out my papa too... and Mel's father, and {HERO}'s teacher!"
+
+[stg_063.57744]
+Jiron
+"You did it, Mel! You've finally found him!"
+
+[stg_063.57808]
+Mel
+"Papa...! You were alive after all!"
+
+[stg_063.57872]
+Cielo
+"Hey there, Mel! You've gotten... no bigger, by the look of it, but you seem to be doin' fine!"
+
+[stg_063.57952]
+{HERO}
+"Welcome home, Chief! Thank ya for all your hard work!"
+
+[stg_063.58016]
+Cielo
+"You haven't changed either, {HERO}. You haven't gone and forgotten the spirit of the smile that I taught ya, have ya?"
+
+[stg_063.58112]
+{HERO}
+"Of course not, sir!"
+
+[stg_063.58144]
+Cielo
+"You pass!"
+
+[stg_063.58176]
+Adette
+"It's double the hot and stuffy!!"
+
+[stg_063.58224]
+Asakim
+"Heh heh... I am glad for you, Mel. Now that your father has been found."
+
+[stg_063.58288]
+Mel
+"Thank you, Asakim!"
+
+[stg_063.58336]
+{HERO}
+"You've been a big help to us too, brother. ...Lemme introduce ya. My Chief, Cielo Beater!"
+
+[stg_063.58432]
+Cielo
+"Well, how d'ya do? It seems you've been lookin' after my daughter and this blockhead..."
+
+[stg_063.58512]
+Asakim
+"...Wait. Something is coming."
+
+[stg_063.58544]
+Asakim
+"!"
+
+[stg_063.58560]
+Setsuko
+"Asakim Dowen, prepare yourself!"
+
+[stg_063.58608]
+{HERO}
+"That sister! She's still after Asakim?!"
+
+[stg_063.58672]
+Cielo
+"This is no good!"
+
+[stg_063.58704]
+Cielo
+"Guoaah!!"
+
+[stg_063.58736]
+Mel
+"Papa!!"
+
+[stg_063.58768]
+Asakim
+"Why did you shield me...?!"
+
+[stg_063.58816]
+Cielo
+"You're the benefactor of my daughter and my apprentice...! Lemme do this much for ya!"
+
+[stg_063.58896]
+{HERO}
+"Eject, Chief! That machine won't hold out!"
+
+[stg_063.58960]
+Cielo
+"Aah!"
+
+[stg_063.58992]
+Mel
+"Papaaa!!"
+
+[stg_063.59024]
+Setsuko
+"No, it's..."
+
+[stg_063.59056]
+{HERO}
+"Mel! You go to the Chief! I'm goin' after that woman!!"
+
+[stg_063.59120]
+Mel
+"Yeah!"
+
+[stg_063.59152]
+{HERO}
+"You ain't gettin' away!!"
+
+[stg_063.59184]
+Setsuko
+"Wh-what have I... What have I done...?"
+
+[stg_063.59216]
+{HERO}
+"I don't wanna hear it! You went after my brother, an' hurt the Chief, an' I'll never forgive ya!!"
+
+[stg_063.59296]
+Kei
+"Rand! We'll give you a hand too!"
+
+[stg_063.59344]
+Rag
+"And just when Mel had finally met her old man!"
+
+[stg_063.59408]
+Jiron
+"If somebody's going to get in the way of that, then we'll take them on!"
+
+[stg_063.59472]
+Mel
+"Papa!"
+
+[stg_063.59504]
+Mel
+"I'm... not human... I'm... not human..."
+
+[stg_063.59568]
+{HERO}
+"Chief! What are ya sayin'?!"
+
+[stg_063.59616]
+Cielo
+"{HERO}! So you've been keepin' quiet to Mel about that time, you bastard!"
+
+[stg_063.59696]
+Cielo
+"You coward! Me gettin' thrown and all the rest of it, it was all your fault!"
+
+[stg_063.59808]
+Cielo
+"The root of it all is you! If I'd known it'd come to this, I'd never have picked up the likes of you!"
+
+[stg_063.59920]
+Cielo
+"You thug of a Crusher!!"
+
+[stg_063.59968]
+{HERO}
+"Chief..."
+
+[stg_063.59984]
+Asakim
+"Yes... That is the face."
+
+[stg_063.60016]
+{HERO}
+"Gaaaaaah!!"
+
+[stg_063.60048]
+Asakim
+"Not even you can bear that pain of the heart, can you?"
+
+[stg_063.60128]
+{HERO}
+"Asakim... You..."
+
+[stg_063.60160]
+Asakim
+"Now, let me hear it. The roar of despair."
+
+[stg_063.60224]
+{HERO}
+"Uooooooooh!!"
+
+[stg_063.60256]
+Garrod
+"This is... Is it the sign of a twist coming?!"
+
+[stg_063.60304]
+Jiron
+"What's going on, {HERO}?! Isn't that Asakim your friend?!"
+
+[stg_063.60400]
+{HERO}
+"Uaaaaaaaah!!"
+
+[stg_063.60432]
+Mel
+"D-Darling..."
+
+[stg_063.60464]
+Asakim
+"Heh heh heh... Mel, watch closely. How your beloved {HERO} yields to the supreme pain."
+
+[stg_063.60560]
+Cielo
+"And the Sphere inside ya responds to that."
+
+[stg_063.60624]
+Cielo
+"So that's the power you got, in exchange for not bein' human anymore."
+
+[stg_063.60688]
+{HERO}
+"Chief... You...!"
+
+[stg_063.60720]
+Cielo
+"Asakim's orders or not, to think that I'd have to pass myself off as a scruffy old guy like this..."
+
+[stg_063.60816]
+Ziene
+"Heh heh... Aaah, that's better."
+
+[stg_063.60864]
+Setsuko
+"Ziene Espio!"
+
+[stg_063.60896]
+Apollo
+"The woman who saved us from the Chiram?!"
+
+[stg_063.60944]
+Silvia
+"What's going on?! Mel's father suddenly turned into a woman!"
+
+[stg_063.61040]
+Asakim
+"By shifting the phase ever so slightly, one can change the form that meets the eye."
+
+[stg_063.61120]
+Asakim
+"The Shurouga and I are of a different attribute from you. We are ahead of you on the way to the Great Ultimate."
+
+[stg_063.61216]
+Gain
+"I don't know what kind of trick it is, but you've gone and put on an act like that just to set up {HERO} and Mel?!"
+
+[stg_063.61312]
+Garrod
+"Damn it! Even so, that's way too dirty!"
+
+[stg_063.61376]
+Garrod
+"{HERO} and Mel have been looking for the Chief all this time! And then you do this!!"
+
+[stg_063.61456]
+Asakim
+"And that is why it was effective."
+
+[stg_063.61504]
+Asakim
+"To give pain to a man as tough as he is, and make him raise a scream of supreme bliss, I first had to break him from the heart."
+
+[stg_063.61616]
+{HERO}
+"Ngh... Aaaaaaaah!!"
+
+[stg_063.61664]
+Setsuko
+"At this rate, it will be the same as it was with us...!"
+
+[stg_063.61728]
+Setsuko
+"To stop it, I...!"
+
+[stg_063.61776]
+{HERO}
+"Guuuh!"
+
+[stg_063.61792]
+Jiron
+"That woman...! Did she knock {HERO} out?!"
+
+[stg_063.61840]
+Setsuko
+"I will get him and the girl away from here! You people see to Asakim!"
+
+[stg_063.61920]
+Mel
+"......"
+
+[stg_063.61952]
+Setsuko
+"I am sorry... If only I had come a little sooner..."
+
+[stg_063.62016]
+Ziene
+"Shall we go after them, Asakim?"
+
+[stg_063.62064]
+Asakim
+"No... The Wounded Lion has already awakened..."
+
+[stg_063.62128]
+Asakim
+"And now that the balance between the two of them is broken, he no longer has the strength to bear the pain."
+
+[stg_063.62224]
+Apollo
+"Quit yappin' about stuff that makes no sense!"
+
+[stg_063.62288]
+Ryoma
+"{HERO} and Mel are our comrades. You're going to tell us what you tricked them for!"
+
+[stg_063.62384]
+Asakim
+"Call the Eliphas, Ziene."
+
+[stg_063.62432]
+Ziene
+"Heh heh... So you'll let me play."
+
+[stg_063.62480]
+Asakim
+"Ziene... I leave the rest to you."
+
+[stg_063.62528]
+Shaya
+"Is that crow one of that Asakim's friends too?!"
+
+[stg_063.62592]
+Talho
+"We've been attacked by that thing before, too...!"
+
+[stg_063.62640]
+Ken-Goh
+"It looks like they've had their eye on us for a long time."
+
+[stg_063.62720]
+Ziene
+"You people stand out, one way or another. And if you've got that man and the little girl with you on top of that, it can't be helped."
+
+[stg_063.62816]
+Ziene
+"Come on, I'll play with you. You don't mean to forgive me anyway, do you?"
+
+[stg_063.62896]
+Jiron
+"You didn't have to tell us that!!"
+
+[stg_063.62944]
+Kei
+"The way you people do things is dirty! Even I'm mad now!"
+
+[stg_063.63024]
+Ziene
+"Kei Katsuragi...! Have you got any right to blame me?!"
+
+[stg_063.63088]
+Kei
+"What...?!"
+
+[stg_063.63120]
+Jamil
+"All machines, concentrate your attacks on that Ziene woman! We're going to make her tell us what they're after!"
+
+[stg_063.63216]
+Ziene
+"Heh heh... Can you people do that?"
+
+[stg_063.63264]
+Lowen
+"Are you all safe?!"
+
+[stg_063.63312]
+Jamil
+"Captain Lowen...!"
+
+[stg_063.63344]
+Lowen
+"It took me some time to service my machine, but I will join you!"
+
+[stg_063.63408]
+Pierre
+"We're the ones who took the job, and he comes anyway? What a conscientious guy."
+
+[stg_063.63472]
+Jiron
+"I like it! I... like people like that!"
+
+[stg_063.63536]
+Chill
+"Thank you, Captain!"
+
+[stg_063.63568]
+Ziene
+"Tch...! I don't know where the hell you came from, but what can you do with just one machine?!"
+
+[stg_063.63648]
+Lowen
+"Do not underestimate this Chaos Leo...!"
+
+[stg_063.63712]
+Lowen
+"Taste it with your own body, the power of a machine built with the best of Chimera's technology!!"
+
+[stg_063.63808]
+Ziene
+"You're not bad. Is that the power of anger?"
+
+[stg_063.63872]
+Pierre
+"Don't mess with us! It's only natural, when you've done something so cruel to our friends!"
+
+[stg_063.63952]
+Ziene
+"I like that sort of thing. I'll be nice and pull out today, for the sake of that."
+
+[stg_063.64032]
+Maaie
+"Oh nooo! She's getting away!"
+
+[stg_063.64080]
+Lieea
+"Quickly, let's go after her!"
+
+[stg_063.64128]
+Shaya
+"Never mind that, I'm worried about {HERO} and Mel..."
+
+[stg_063.64192]
+Mimsy
+"That woman who took the two of them to safety... Where in the world did she go...?"
+
+[stg_063.64256]
+Lowen
+"{HERO}...!"
+
+[stg_063.64288]
+Rag
+"Is Mel all right?!"
+
+[stg_063.64336]
+{HERO}
+"She's sleepin' now..."
+
+[stg_063.64368]
+Gain
+"What happened to that woman?"
+
+[stg_063.64400]
+{HERO}
+"Setsuko went after Asakim... I never got to hear the details..."
+
+[stg_063.64480]
+Jamil
+"You and the Gunleon both seem to have taken considerable damage. Let's go back to the base for now."
+
+[stg_063.64576]
+Lowen
+"Yes... And it is about time for Brigadier General Edel to arrive, too..."
+
+[stg_063.64656]
+{HERO}
+"All right..."
+
+[stg_063.64688]
+Mel
+"Ugh... uuh..."
+
+[stg_063.64720]
+{HERO}
+"Mel! Are ya awake?!"
+
+[stg_063.64768]
+Mel
+"Don't touch me...!"
+
+[stg_063.64800]
+{HERO}
+"Mel..."
+
+[stg_063.64816]
+Mel
+"You were hiding it from me all this time, Darling..."
+
+[stg_063.64880]
+Mel
+"That I'm not human anymore... and about Papa..."
+
+[stg_063.64944]
+{HERO}
+"I won't make excuses..."
+
+[stg_063.64976]
+Mel
+"It was all... your fault, Darling... That Beater Service got broken..."
+
+[stg_063.65072]
+Mel
+"Give it back... Give me back Papa and my body..."
+
+[stg_063.65136]
+Mel
+"Give them back, you Crusher!!"
+
+[stg_063.65184]
+{HERO}
+"......"
+
+[stg_063.65200]
+{HERO}
+"The man we've been lookin' for these four years is waitin' for us!"
+
+[stg_063.65248]
+{HERO}
+"Sorry, but we're gonna finish this quick, an' have ourselves a touchin' reunion!"
+
+[stg_063.65328]
+Mel
+"You're wonderful, Darling! I'm falling for you all over again!!"
+
+[stg_063.65392]
+Renton
+"Wait for me, Eureka...! When this job's done, I'll take you to a doctor, I promise!"
+
+[stg_063.65488]
+Renton
+"And for that too, I'm going to prove here that I can do it, and shut Holland up!"
+
+[stg_063.65584]
+Holland
+(Eureka... Hang on just a little longer...)
+
+[stg_063.65648]
+Holland
+(I'll bring the Vodarac monk back for you, no matter what...!)
+
+[stg_063.65728]
+Jamil
+"What is it that you're after...?! Why do you target {HERO} and Mel, and go so far as to trick us for it?!"
+
+[stg_063.65824]
+Ziene
+"It's all as Asakim ordered. I'm a woman who moves just as he wishes... Something like his pet, you see."
+
+[stg_063.65936]
+Jamil
+"If you don't mean to talk, then we'll just shoot you down, and make that man come out...!"
+
+[stg_063.66016]
+Garrod
+"You'd better be ready! We'll make you feel the grudge we've got for tricking us and Mel!"
+
+[stg_063.66096]
+Ziene
+"You're naive, boy. You're a hundred years too young to talk about a grudge over something like that."
+
+[stg_063.66192]
+Ziene
+"Shall I teach you? What it is to curse fate, and the world, and everything except yourself...!"
+
+[stg_063.66288]
+Jiron
+"Coming up to us, pretending to be a good person! That's an underhanded way to do it!"
+
+[stg_063.66368]
+Ziene
+"But it was effective, wasn't it? That hot and stuffy man was screaming."
+
+[stg_063.66464]
+Jiron
+"{HERO} is a strong man! If you hadn't used dirty tricks, he'd never have screamed!"
+
+[stg_063.66560]
+Gainer
+"What is it with this person...?! It doesn't look like she was after {HERO}'s life, but..."
+
+[stg_063.66656]
+Ziene
+"We can kill him anytime. But what Asakim's after isn't anything as simple as that."
+
+[stg_063.66752]
+Ziene
+"But it was worth the trouble. We made that man scream, whose only strong point is being tough."
+
+[stg_063.66864]
+Gainer
+"And for that you passed yourself off as his Chief?! Haven't you got a human heart?!"
+
+[stg_063.66960]
+Gain
+"A well-laid trap, and an amazing conjuring trick... Nicely done, miss."
+
+[stg_063.67024]
+Ziene
+"I'm honored by your praise, Black Southern Cross."
+
+[stg_063.67088]
+Gain
+"If you know that name, then remember this while you're at it."
+
+[stg_063.67152]
+Gain
+"I don't like people who do things that way...!"
+
+[stg_063.67232]
+Ryoma
+"You're not getting away, you coward! We'll catch you, and make you tell us everything that you're after!"
+
+[stg_063.67328]
+Ziene
+"Do you think you're a champion of justice, little boy? How cool."
+
+[stg_063.67392]
+Ryoma
+"You...! Are you making fun of us?!"
+
+[stg_063.67440]
+Ziene
+"Learn a bit more about the world. In a mess of a world like this, there's no such thing as justice!"
+
+[stg_063.67552]
+Ziene
+"I know about you... You're from S-1, aren't you?"
+
+[stg_063.67616]
+Marin
+"!"
+
+[stg_063.67632]
+Ziene
+"I don't know what karma it is, but hanging around with people like these, don't you have nothing but trouble?"
+
+[stg_063.67744]
+Marin
+"This anger of mine has got nothing to do with Earth or S-1!"
+
+[stg_063.67808]
+Marin
+"Any human being with a heart would be unable to forgive a coward like you!!"
+
+[stg_063.67904]
+Apollo
+"You've had a nasty smell on ya ever since the last time we met..."
+
+[stg_063.67968]
+Apollo
+"If I'd shown ya up for what ya are back then, it'd never have come to this!"
+
+[stg_063.68048]
+Ziene
+"Is the stray dog having regrets, just like a grown man? What a performer you are."
+
+[stg_063.68112]
+Apollo
+"Quit makin' a fool o' me! I'm gonna punch that waggin' mouth o' yours shut!"
+
+[stg_063.68208]
+Ziene
+"Kei Katsuragi...! I've finally met you!"
+
+[stg_063.68272]
+Kei
+"What's this...?! She's openly hostile to me!"
+
+[stg_063.68336]
+Ziene
+"I've got a personal grudge against you! Even without Asakim's orders, you're the one I'll crush with my own hands!"
+
+[stg_063.68448]
+Kei
+"It doesn't look like you're a girl I used to go out with...!"
+
+[stg_063.68512]
+Kei
+"Then I'll meet you without holding back! I don't mean to die in a place like this either!"
+
+[stg_063.68608]
+Renton
+"I won't forgive you! How dare you trick us, and {HERO} and Mel!"
+
+[stg_063.68688]
+Ziene
+"Let me teach you a truth, boy. With this sort of thing, it's the one who's tricked who's to blame."
+
+[stg_063.68768]
+Ziene
+"If you've got a complaint, then shut me up by force. If a boy like you can do that."
+
+[stg_063.68864]
+Renton
+"I'm not a boy...! I'm not a braaat!!"
+
+[stg_063.69408]
+Lowen
+"It has been a long time, members of {SQUAD}. I am glad that you have accepted our invitation."
+
+[stg_063.69504]
+Holland
+"Spare me the greetings. I only came 'cause I've got a favor to ask of you."
+
+[stg_063.69568]
+Holland
+"The New Federation must have its eye on the Vodarac. If you've captured a man called Norb, I want you to let me meet him."
+
+[stg_063.69680]
+Lowen
+"Norb?"
+
+[stg_063.69712]
+Holland
+"He's a Vodarac monk. They say he's got a pretty high rank."
+
+[stg_063.69792]
+Lowen
+"Please wait. The section for Vodarac matters is under a different jurisdiction from us at Chimera."
+
+[stg_063.69904]
+Lowen
+"Even if I say that we will look into it, it is not so simple..."
+
+[stg_063.69968]
+Holland
+"I don't need your excuses! If you're gonna cooperate with us, then get movin'!"
+
+[stg_063.70064]
+Lowen
+"......"
+
+[stg_063.70096]
+Talho
+"Holland..."
+
+[stg_063.70128]
+Holland
+"Please... I'm beggin' you... Lend me your power..."
+
+[stg_063.70192]
+{HERO}
+"Seriously...?"
+
+[stg_063.70224]
+Gauli
+"To see that Holland bow his head..."
+
+[stg_063.70272]
+Adette
+"I don't really get it, but that Norb man... He must be pretty important to him."
+
+[stg_063.70368]
+Apollo
+"So... What's this 《Vodarac》 thing?"
+
+[stg_063.70416]
+Hap
+"It's something like a religion that people believed in in the Promised Land... in our world."
+
+[stg_063.70496]
+Hap
+"That group preaches that they should live together with nature."
+
+[stg_063.70560]
+Sirius
+"Why does the New Federation have its eye on such people?"
+
+[stg_063.70640]
+Stoner
+"They're considered an anti-government group. And some of the radicals do commit terrorism."
+
+[stg_063.70752]
+Sara
+"Are they an anti-government group because they commit terrorism? Or do they commit terrorism because the government oppresses them?"
+
+[stg_063.70880]
+Stoner
+"...That's gotten blurry by now. What matters is the fact that the government's after them."
+
+[stg_063.70992]
+Gain
+(Why would Holland need that Vodarac person...?)
+
+[stg_063.71072]
+Gain
+(If he's that desperate, I take it that it's got to do with Eureka, who was taken into the ground, but...)
+
+[stg_063.71184]
+Lowen
+"...Understood."
+
+[stg_063.71216]
+Holland
+"!"
+
+[stg_063.71232]
+Lowen
+"Schlan is here as well. I will have him break into the databases of the New Federation."
+
+[stg_063.71344]
+Holland
+"Please... If you can find Norb for me, I'll do anythin'..."
+
+[stg_063.71424]
+Lowen
+"Then, everyone... I apologize, when you have only just arrived, but please wait a little."
+
+[stg_063.71520]
+Lowen
+"This base is a facility for the exclusive use of Chimera. Please set your minds at rest, and make yourselves at home."
+
+[stg_063.71600]
+Shaya
+"We're in your care, Captain Lowen."
+
+[stg_063.71648]
+Lowen
+"No... It was we who called you here, after all..."
+
+[stg_063.71728]
+Jamil
+(I hear that Captain Lowen means to have us meet Brigadier General Edel, the leader of Chimera...)
+
+[stg_063.71840]
+Jamil
+(But what in the world for...? Are they after Kei, the Singularity...?)
+
+[stg_063.71936]
+ 
+                               - Gekko-Go, sick bay -
+
+[stg_063.71984]
+Garrod
+"Hey, Doctor... How's Eureka doing?"
+
+[stg_063.72048]
+Mischa
+"You don't need to worry. She only fell into a bog, deep inside the cave."
+
+[stg_063.72128]
+Mischa
+"She's been a bit worn out lately too, so I've put her to sleep with medicine for now."
+
+[stg_063.72208]
+Garrod
+"Tell me the truth...! What was covering Eureka's body wasn't mud, whichever way you look at it!"
+
+[stg_063.72320]
+Mischa
+"......"
+
+[stg_063.72352]
+Garrod
+"What the hell was that stuff...?! Renton's down in the dumps, and Holland's on edge..."
+
+[stg_063.72464]
+Garrod
+"What on earth has happened to Eureka?!"
+
+[stg_063.72528]
+Techs
+"Calm down, Garrod. What good will it do if you get worked up?"
+
+[stg_063.72592]
+Garrod
+"But...!"
+
+[stg_063.72624]
+Techs
+(Keep your voice down. Seeing you like that makes Maurice and the others uneasy.)
+
+[stg_063.72704]
+Garrod
+(Ah...)
+
+[stg_063.72736]
+Maeter
+"Hey, Tiffa... Is Mama hurt...?"
+
+[stg_063.72800]
+Tiffa
+"She's all right... Mischa says so too."
+
+[stg_063.72864]
+Linck
+"Then why can't we see Mama?"
+
+[stg_063.72912]
+Maurice
+"Does Mama hate us now? Is that why she tried to leave the Gekko-Go that time?"
+
+[stg_063.73008]
+Tiffa
+"That's..."
+
+[stg_063.73040]
+Rena
+"No... It isn't like that. Eureka only went home for a little while."
+
+[stg_063.73120]
+Maurice
+"Home?"
+
+[stg_063.73152]
+Rena
+"To the place where she was born... Just the way you run to Eureka when you're sad, or worried, or in trouble."
+
+[stg_063.73264]
+Rena
+"But it's all right. Renton brought her back, didn't he?"
+
+[stg_063.73344]
+Maeter
+"Whaaat?! But Mama got hurt because Barfy was so slow, right?!"
+
+[stg_063.73440]
+Tiffa
+"That isn't so... Renton did his best."
+
+[stg_063.73504]
+Maurice
+"But he can't protect Mama... It's got to be a strong grown-up like Holland..."
+
+[stg_063.73600]
+Maeter
+"Barfy can't do it, no way!"
+
+[stg_063.73648]
+Tiffa
+"That's not true. Renton will surely protect Eureka."
+
+[stg_063.73712]
+Rena
+"Yes... He may be running in circles now, but one day he will..."
+
+[stg_063.73792]
+ 
+                                 - Inside Salta Base -
+
+[stg_063.73840]
+Bello
+"What are you doing, Gainer?"
+
+[stg_063.73888]
+Gainer
+"Captain Lowen's been kind enough to let us use the base's UN."
+
+[stg_063.73968]
+Gainer
+"I thought I'd look up the Vodarac with it, and..."
+
+[stg_063.74032]
+Sara
+"Miss Tiptory, who we met in Siberia, was one of the Vodarac too, wasn't she?"
+
+[stg_063.74112]
+Jiron
+"I just can't believe that that lady's a bad person."
+
+[stg_063.74192]
+Chill
+"She was nice to me, and to Maurice and the others."
+
+[stg_063.74256]
+Gainer
+"Yeah... That's why I wanted to know more about the Vodarac, but..."
+
+[stg_063.74352]
+Gainer
+"it's no good... There's hardly any information going around."
+
+[stg_063.74416]
+Ryoma
+"Isn't it some trouble with the UN? They say that it still isn't perfect."
+
+[stg_063.74496]
+Michiru
+"You can't blame them. They laid it as a rush job, after Break the World."
+
+[stg_063.74592]
+Jamie
+"Come to think of it, wasn't Brigadier General Edel Bernal of Chimera at the head of the UN project?"
+
+[stg_063.74704]
+Lowen
+"That is right."
+
+[stg_063.74736]
+Mel
+"Captain Lowen...! Did you find that Mr. Norb?"
+
+[stg_063.74816]
+Lowen
+"I have left that to Schlan. I would not be of much use there."
+
+[stg_063.74912]
+Lowen
+"So I decided to wait here for the good news as well. ...You do not mind, do you, Holland?"
+
+[stg_063.75008]
+Holland
+"Yeah..."
+
+[stg_063.75040]
+Benkei
+"Captain Lowen, Brigadier General Edel Bernal's coming to this base too, isn't she?"
+
+[stg_063.75136]
+Lowen
+"Yes... She says that she will meet you in person."
+
+[stg_063.75200]
+Hayato
+"The young power in the Federation Forces... And she's going to meet us, who are wanted all over the world."
+
+[stg_063.75296]
+{HERO}
+"A young beauty's askin' us for a date. It'd be boorish to turn her down."
+
+[stg_063.75376]
+Silvia
+"Do you know Brigadier General Edel, {HERO}?"
+
+[stg_063.75440]
+{HERO}
+"Gainer showed me a photo. He picked it up on the UN, he said."
+
+[stg_063.75504]
+Mel
+"So the two of you were using the UN for things like that again!"
+
+[stg_063.75568]
+Gainer
+"B-but... the UN's an effective way to look up what you want to know, and..."
+
+[stg_063.75648]
+Sara
+"I'm not saying that there's anything wrong with the method! The problem's the character of the person who uses it!"
+
+[stg_063.75728]
+Lowen
+"W-well... Please let him off with that."
+
+[stg_063.75792]
+Lowen
+"And I am sure that the General would be pleased to hear Gainer's words."
+
+[stg_063.75888]
+Michiru
+"Because he's making good use of the UN system that the General created?"
+
+[stg_063.75968]
+Lowen
+"In order to stabilize people's lives, the General proposed that information in this Multiverse be unified and shared."
+
+[stg_063.76080]
+Lowen
+"As a result, the Universal Network... the UN, as it is called, was set up across the framework of nations."
+
+[stg_063.76192]
+Reika
+"It's true that what they don't know or don't understand makes people uneasy..."
+
+[stg_063.76272]
+Mimsy
+"And to take away that uneasiness, you give them information... It's a reasonable method, isn't it?"
+
+[stg_063.76352]
+Lowen
+"Y-yes, ma'am...! Th-that is why a system by which anyone can obtain information in this way..."
+
+[stg_063.76448]
+Lowen
+"i-is what the people living in this world need the most! That is what the General thought!"
+
+[stg_063.76544]
+Kei
+"What's this...? You're still scared of women, huh?"
+
+[stg_063.76608]
+Lowen
+"Y-yes... I guess..."
+
+[stg_063.76640]
+Kei
+"Shall I help you with the treatment? Let me see... For a start, I'll go and get some girls who are your type, Captain."
+
+[stg_063.76752]
+Pierre
+"In that case, I'll help too."
+
+[stg_063.76800]
+Roybea
+"That's right. We ought to do that much to thank you for looking after us here."
+
+[stg_063.76864]
+Witz
+"You guys... You just wanna go and pick up girls yourselves, don't ya...?"
+
+[stg_063.76944]
+Lowen
+"N-never mind that! How are the people of the Minerva and the King Beal?"
+
+[stg_063.77040]
+Renton
+"About that... We send them mail, but it doesn't seem to get through."
+
+[stg_063.77120]
+Lowen
+"Trouble with the UN...? That is one thing that cannot be helped."
+
+[stg_063.77200]
+Lowen
+"Then how about this? You could look up how they have been doing lately, on the UN."
+
+[stg_063.77296]
+Jun
+"That's true! They're such a flashy bunch that lots of people must have seen them, too."
+
+[stg_063.77392]
+Rag
+"I don't really get it, but can you see what they're doing with this UN thing?"
+
+[stg_063.77488]
+Jun
+"The UN's also got places where the people who access it write down information."
+
+[stg_063.77568]
+Jun
+"If we search places like that, we might find information about the people over there."
+
+[stg_063.77664]
+Apollo
+"Then let's give it a try right away. It's all yours, Jun."
+
+[stg_063.77728]
+Jun
+"Then the search keywords are... {SQUAD}... ZAFT... AEUG... Super Robots... Gundam... and..."
+
+[stg_063.77840]
+Jun
+"Here they come, here they come...!"
+
+[stg_063.77888]
+Tsugumi
+"But these articles are...!"
+
+[stg_063.77936]
+Gainer
+"{SQUAD}, special force of ZAFT... Destroys Gulnahan Base..."
+
+[stg_063.78000]
+Gainer
+"In doing so, it attacked the civilians who were working in the base, along with the facilities..."
+
+[stg_063.78080]
+Bello
+"Seriously...? This is awful...!"
+
+[stg_063.78128]
+Hap
+"Hey, hey... That's as good as a massacre..."
+
+[stg_063.78192]
+Kei
+"I can't believe it. That they'd do a thing like that..."
+
+[stg_063.78256]
+Kid
+"But the footage that comes with it... When you see that..."
+
+[stg_063.78320]
+Jamil
+"Shinn's Impulse, and Loran's White Doll..."
+
+[stg_063.78384]
+Gainer
+"The Impulse... It's attacking the facilities..."
+
+[stg_063.78432]
+Renton
+"B-but! I'm sure that there was a reason for this! Because they're..."
+
+[stg_063.78528]
+Holland
+"Kids keep their mouths shut...!"
+
+[stg_063.78560]
+Holland
+"It looks like they got absorbed into ZAFT, after they split up with us."
+
+[stg_063.78640]
+Roybea
+"I see. Once you're a soldier, you've got to do any dirty work there is, if it's an order."
+
+[stg_063.78752]
+Garrod
+"But...! Order or not, this is too much!"
+
+[stg_063.78816]
+Jamil
+"Calm down, Garrod. ...None of us wants to accept it."
+
+[stg_063.78880]
+Tsugumi
+"Shinn... Why would you do a thing like this...?"
+
+[stg_063.78928]
+Sirius
+"Jun, show me the next article."
+
+[stg_063.78976]
+Jun
+"Y-yes, sir...!"
+
+[stg_063.79008]
+Marin
+"What's this...?!"
+
+[stg_063.79040]
+Oliver
+"{SQUAD} slaughtered aliens who had begun to settle on Earth...?"
+
+[stg_063.79120]
+Moondoggie
+"There's no mistake... That's the King Beal in the picture."
+
+[stg_063.79184]
+Gidget
+"To think that they'd do a thing like this..."
+
+[stg_063.79232]
+Lowen
+"I hear that they were treated in a way close to persecution, as the descendants of aliens. They may have been taking it out on them..."
+
+[stg_063.79360]
+Matthieu
+"Even so, this is goin' too far... They may be people from another planet, but it makes me sick just lookin' at it."
+
+[stg_063.79472]
+Marin
+"...It's true that to Earthlings, the aliens are enemies who are after their planet..."
+
+[stg_063.79552]
+Marin
+"But is a massacre like this allowed, because they're enemies?! Answer me, Raita!"
+
+[stg_063.79632]
+Raita
+"That's..."
+
+[stg_063.79664]
+Jamie
+"Marin..."
+
+[stg_063.79696]
+Marin
+"War or not, orders or not, is this something that human beings do?!"
+
+[stg_063.79776]
+Sara
+"It's too cruel..."
+
+[stg_063.79808]
+Silvia
+"Yeah... There's no way... this could be allowed..."
+
+[stg_063.79872]
+Pierre
+"Look at this... This one's awful too. They say that ZAFT's using prisoners to experiment on human bodies."
+
+[stg_063.79968]
+Sirius
+"And it is {SQUAD}'s role to bring the test subjects there..."
+
+[stg_063.80032]
+Tsugumi
+"I don't want... to see any more..."
+
+[stg_063.80080]
+Witz
+"Looks like it's clear now... They've become part of ZAFT, and they're doin' its dirty work."
+
+[stg_063.80192]
+Hap
+"They're not the regular ZAFT forces, after all. They must be convenient for that kind of work."
+
+[stg_063.80288]
+Ryoma
+"But I can't believe it... That Koji and the others would do a thing like this..."
+
+[stg_063.80368]
+Holland
+"That's how it is in the military. It's got nothin' to do with what's in each one's heart."
+
+[stg_063.80448]
+Holland
+"We decided to split up with 'em 'cause we didn't want it to come to this."
+
+[stg_063.80528]
+Stoner
+"And on top of that, there's this mess of a world. It'd be no wonder if the values they've had up to now lost all meaning."
+
+[stg_063.80640]
+Talho
+"They've changed, those friends of yours..."
+
+[stg_063.80704]
+Ryoma
+"No, it's..."
+
+[stg_063.80736]
+Tekkoki
+"Just as there are some among the demons who have a heart, it seems that there are demons among the humans too..."
+
+[stg_063.80816]
+Marin
+"...It's true that to Earthlings, the aliens are enemies who are after their planet..."
+
+[stg_063.80896]
+Marin
+"But is a massacre like this allowed, because they're enemies?! Answer me, Raita!"
+
+[stg_063.80976]
+Hayato
+"Just as there are some among the demons who have a heart, it looks like there are demons among the humans too..."
+
+[stg_063.81056]
+Apollo
+"Jun, Gainer... Check if there's any more information on those guys."
+
+[stg_063.81136]
+Jun
+"'Those guys'...? Apollo..."
+
+[stg_063.81168]
+Apollo
+"They ain't our comrades or our buddies anymore! If I find 'em, I'm gonna beat 'em up!"
+
+[stg_063.81264]
+Gainer
+"Wait, Apollo...! I'm sure that this is..."
+
+[stg_063.81328]
+Jiron
+"I'm with Apollo too. They did something that you mustn't do."
+
+[stg_063.81408]
+Jamil
+"...If this was on ZAFT's orders, we may end up fighting PLANT as well..."
+
+[stg_063.81520]
+Kei
+"It may be too late to avoid it... The fact is that we've already fought ZAFT."
+
+[stg_063.81600]
+Garrod
+"If that's what they want, we're not gonna just keep quiet and get crushed either...!"
+
+[stg_063.81680]
+Gain
+"If sparks fall on you, you've got to brush them off, as they say."
+
+[stg_063.81728]
+Schlan
+"So this is where you are, Lowen."
+
+[stg_063.81776]
+Lowen
+"Schlan...! Have you found out where Norb is?"
+
+[stg_063.81840]
+Schlan
+"Unfortunately, I have failed in that. ...Either the New Federation too has lost track of that person..."
+
+[stg_063.81952]
+Schlan
+"or it is classified information of a level that not even I can break into."
+
+[stg_063.82032]
+Holland
+"Anythin' will do...! Isn't there any clue about what's become of that man?!"
+
+[stg_063.82128]
+Schlan
+"I could not find Norb, but I have obtained information that a Vodarac monk of high rank has been captured."
+
+[stg_063.82240]
+Holland
+"A Vodarac monk...? Where is he?!"
+
+[stg_063.82304]
+Schlan
+"It appears that he is being held by a unit of the Chiram. And they say that he will be transferred to their homeland tomorrow."
+
+[stg_063.82432]
+Holland
+"The Chiram..."
+
+[stg_063.82464]
+Schlan
+"Everyone... Could I ask you to recover that high-ranking monk?"
+
+[stg_063.82544]
+Jamil
+"You're telling us to rescue that person from the Chiram?"
+
+[stg_063.82592]
+Schlan
+"Yes... As you know, the Vodarac are in a special position."
+
+[stg_063.82672]
+Schlan
+"It is not desirable that a monk of such high rank should be in the hands of a particular organization."
+
+[stg_063.82784]
+Schlan
+"You understand what I mean, don't you, Holland?"
+
+[stg_063.82848]
+Holland
+"It looks like you know a thing or two about our world and the Vodarac..."
+
+[stg_063.82928]
+Schlan
+"Then you will accept the request."
+
+[stg_063.82992]
+Holland
+"Yeah, fine by me. But when we've rescued him, I'm gonna see to my own business first."
+
+[stg_063.83088]
+Holland
+"Jamil, Shaya, Elchi... If you guys refuse, then we'll do this job by ourselves."
+
+[stg_063.83200]
+Elchi
+"Why do you always have to go and be so reckless...?!"
+
+[stg_063.83248]
+Shaya
+"We're comrades, aren't we? At times like this, let's cooperate."
+
+[stg_063.83328]
+Jamil
+"If you're as resolved as that, we mean to go along with you too."
+
+[stg_063.83408]
+Holland
+"Thanks..."
+
+[stg_063.83440]
+Schlan
+"Then I will work out the route of the transfer unit. Please prepare to sortie, everyone."
+
+[stg_063.83536]
+Holland
+"Yeah... I'm countin' on you, Captain Schlan."
+
+[stg_063.83584]
+Renton
+"...Is this all right...?"
+
+[stg_063.83632]
+Jiron
+"Is what all right?"
+
+[stg_063.83664]
+Renton
+"Like this, aren't we... the same as the other {SQUAD}, who do whatever ZAFT tells them...?"
+
+[stg_063.83760]
+Gainer
+"That's..."
+
+[stg_063.83792]
+Renton
+"Well, aren't we...?! Taking a job from the military!"
+
+[stg_063.83856]
+Renton
+"And with Eureka in that state! If we've got time to work for the military, then we should take Eureka to a big hospital somewhere..."
+
+[stg_063.83984]
+Holland
+"You brat...!"
+
+[stg_063.84016]
+Renton
+"Ugh...!"
+
+[stg_063.84048]
+Holland
+"Talkin' as if you knew everythin'! Who the hell do you think you are?!"
+
+[stg_063.84128]
+Renton
+"Don't screw with me! Brat this, brat that, every time you open your mouth! I'm one of {SQUAD} too!"
+
+[stg_063.84224]
+Renton
+"I can handle the Nirvash, too!"
+
+[stg_063.84288]
+Holland
+"Since when is the Nirvash yours?!"
+
+[stg_063.84352]
+Renton
+"Eureka said so! That it's better if I'm the one in the Nirvash!"
+
+[stg_063.84448]
+Holland
+"Shut up!"
+
+[stg_063.84480]
+Renton
+"Guh..."
+
+[stg_063.84512]
+Jiron
+"Stop it, Holland. Do you have to go that far?"
+
+[stg_063.84576]
+Holland
+"Don't stop me! When a brat gets cocky, this is the only way to teach him!"
+
+[stg_063.84672]
+Gainer
+"Teach him...?! You're just hitting him because you're letting your feelings get the better of you!"
+
+[stg_063.84768]
+Gain
+"This isn't like you, Holland. If Gainer has to point it out to you, then we've seen how shallow you are."
+
+[stg_063.84864]
+Holland
+"What the hell do you guys know...?! Don't stand there lookin' so smug!"
+
+[stg_063.84944]
+{HERO}
+"Quit it already, boss man. The way ya've been takin' it out on people lately, my patience is near its limit too."
+
+[stg_063.85056]
+Renton
+"Get out of the way, {HERO}... I'm the one who's going to tell Holland..."
+
+[stg_063.85120]
+Holland
+"You..."
+
+[stg_063.85152]
+Renton
+"Damn it! Damn it! Damn it! What's so great about being the leader?! Damn iiiit!!"
+
+[stg_063.85264]
+Holland
+"I don't like it, the way you go around playin' the knight!"
+
+[stg_063.85328]
+Renton
+"I'm not playing! I'm going to be Eureka's knight!"
+
+[stg_063.85408]
+Holland
+"Talkin' big, when you can't even do it! That's what makes you a brat!"
+
+[stg_063.85504]
+Mel
+"Darling... Don't you have to stop them?"
+
+[stg_063.85552]
+{HERO}
+"Renton says he's gonna do it. This ain't our scene."
+
+[stg_063.85616]
+Techs
+"I knew that a day like this would come sooner or later... We can only let them go all the way."
+
+[stg_063.85712]
+Jamil
+"I think that it's something both Renton and Holland need."
+
+[stg_063.85792]
+Mel
+"But..."
+
+[stg_063.85824]
+{HERO}
+"Never mind other people, think about us... Mel... Look at this..."
+
+[stg_063.85888]
+Mel
+"An article on the UN...?"
+
+[stg_063.85920]
+Mel
+"'Repairman, talk of the neighborhood. Honest service and the smiles of the staff'... You don't mean...?!"
+
+[stg_063.86016]
+{HERO}
+"The man who drilled the spirit of the smile into me... Cielo Beater, I'll bet."
+
+[stg_063.86096]
+Mel
+"Papa...! It's Papa..."
+
+[stg_063.86144]
+{HERO}
+"Yeah...! We've finally found ya, Chief!"
+
+[stg_063.86208]
+Cielo
+"...Don't you worry, Mel. There's no way that Cielo Beater'd die from a little thing like that."
+
+[stg_063.86304]
+Cielo
+"That time, too, there wouldn't have been any problem at all, if only that blockhead {HERO} had been on the ball."
+
+[stg_063.86400]
+Mel
+"That time...?"
+
+[stg_063.86432]
+Cielo
+"Ain't it obvious? The day that I got caught up in the twist."
+
+[stg_063.86512]
+Cielo
+"...I'm sorry. Thanks to {HERO}, even you had to go through somethin' like that..."
+
+[stg_063.86608]
+Mel
+"S-something like that...? I... don't remember a thing about that day..."
+
+[stg_063.86688]
+Cielo
+"You didn't know?! You died that day!"
+
+[stg_063.86752]
+Mel
+"Oh..."
+
+[stg_063.86768]
+Cielo
+"That day... the gang of bandits that attacked us went for the trailer you were in, and..."
+
+[stg_063.86864]
+Cielo
+"you died."
+
+[stg_063.86912]
+Mel
+"N-no... But I'm alive, right here..."
+
+[stg_063.86976]
+Cielo
+"That life of yours is a fake. You ain't human anymore."
+
+[stg_063.87040]
+Cielo
+"The proof is that your body hasn't grown a bit in four years."
+
+[stg_063.87120]
+Cielo
+"Well, you ain't human, so I guess that's only natural!"
+
+[stg_063.87200]
+Mel
+"I'm... not human..."
+
+[stg_063.87248]
+ 
+                               - Salta Base - Hangar -
+
+[stg_063.87296]
+Rag
+"How's Mel doing?"
+
+[stg_063.87344]
+Jiron
+"Dr. Medic gave her a shot to calm her down. She's asleep now."
+
+[stg_063.87424]
+Sara
+"It was one shock after another... You can't blame her..."
+
+[stg_063.87488]
+{HERO}
+"...Sorry, everybody... For all the trouble..."
+
+[stg_063.87552]
+Gain
+"Don't worry about it. It isn't like you to talk that way."
+
+[stg_063.87616]
+{HERO}
+"That's easy to say, but... To be honest, it really got to me this time..."
+
+[stg_063.87680]
+Gain
+"...Will you tell us? What it meant, what that Ziene woman said when she was passing herself off as the Chief?"
+
+[stg_063.87776]
+{HERO}
+"...It'd be a pain if ya got the wrong idea, too... It's a good chance, so I'll tell ya everythin'..."
+
+[stg_063.87856]
+{HERO}
+"If I'd told Mel sooner too, it'd probably never have come to this..."
+
+[stg_063.87952]
+Gainer
+"{HERO}..."
+
+[stg_063.87984]
+{HERO}
+"The story goes back four years... To when the Chief got caught up in the twist..."
+
+[stg_063.88064]
+{HERO}
+"That day we were travelin' around as Repairmen, same as always... An' then a gang of bandits attacked us."
+
+[stg_063.88160]
+Jiron
+"And that's when Mel... died...?"
+
+[stg_063.88208]
+{HERO}
+"Yeah..."
+
+[stg_063.88224]
+{HERO}
+"Back then, it was mostly the Chief who piloted the Gunleon. I was his assistant, an' did the sub-pilotin'."
+
+[stg_063.88320]
+{HERO}
+"Not that I was any good. I was hopelessly clumsy, an' always draggin' the Chief down..."
+
+[stg_063.88400]
+{HERO}
+"That day too, we let the bandits get away 'cause I was so slow."
+
+[stg_063.88480]
+Gain
+"......"
+
+[stg_063.88512]
+{HERO}
+"Mel was twelve, an' she was all alone in the trailer, which was where we lived too."
+
+[stg_063.88608]
+{HERO}
+"The rest o' the bandits, the ones I'd let get away, took it out on the trailer, an' concentrated their attacks on it..."
+
+[stg_063.88704]
+{HERO}
+"An' Mel..."
+
+[stg_063.88736]
+Silvia
+"But Mel's alive...! She talks, and she laughs, just the same as we do!"
+
+[stg_063.88848]
+{HERO}
+"...When we'd driven off the bandits, we put Mel in the cockpit of the Gunleon. She wasn't breathin' anymore..."
+
+[stg_063.88960]
+{HERO}
+"An' then somethin' came out of the Gunleon, an' tried to take possession of Mel's body."
+
+[stg_063.89040]
+Garrod
+"What do you mean, something?"
+
+[stg_063.89072]
+{HERO}
+"To be honest, I dunno. It was like a sparklin' ball o' light, an' it got sucked into Mel's body..."
+
+[stg_063.89184]
+{HERO}
+"I dunno if it was thanks to that, but Mel's wounds healed in an instant, an' her heart started beatin' again too."
+
+[stg_063.89280]
+{HERO}
+"The Chief was cryin' for joy, an' beside him I was terrified of what'd happened right before my eyes..."
+
+[stg_063.89360]
+Reika
+"...I can't believe it... That a dead person could come back to life in an instant..."
+
+[stg_063.89440]
+Sirius
+"So that is what it means, that she is not human..."
+
+[stg_063.89504]
+Apollo
+"An' what's that got to do with your Chief disappearin'?"
+
+[stg_063.89568]
+{HERO}
+"...The bandits' attack wasn't over yet. They came at us with even more men than before, an' we were in tatters..."
+
+[stg_063.89680]
+{HERO}
+"I got hurt in their attack, an', ashamed as I am to say it, I let out a scream..."
+
+[stg_063.89760]
+{HERO}
+"Yeah... Just like I did today."
+
+[stg_063.89792]
+Jamil
+"Just like today...? You don't mean...?!"
+
+[stg_063.89840]
+{HERO}
+"That's right. As if it was answerin' my scream, that twist came about..."
+
+[stg_063.89920]
+{HERO}
+"The Chief got swallowed up by it, along with the bandits... He left Mel in my care, an' then..."
+
+[stg_063.90000]
+{HERO}
+"All that was left was me, an' Mel, who'd become somethin' other than human, an' the Gunleon..."
+
+[stg_063.90096]
+Ryoma
+"Was it the Gunleon's power that caused the Space-Time Shift?"
+
+[stg_063.90160]
+{HERO}
+"It's true that the Gunleon's stuffed with parts that I don't really get, but I just can't believe that it could do a thing like that."
+
+[stg_063.90272]
+{HERO}
+"An' it never happened again, not once, in the four years after that."
+
+[stg_063.90352]
+Hayato
+"So both Mel's body and the Space-Time Shift are a complete mystery..."
+
+[stg_063.90416]
+{HERO}
+"When Mel woke up, she didn't remember a thing about the twist or her body..."
+
+[stg_063.90496]
+{HERO}
+"I had a doctor take a look at her too, on the quiet, but they say there wasn't a single thing wrong with Mel's body."
+
+[stg_063.90608]
+{HERO}
+"But the proof that it wasn't a dream's that Mel's body hasn't grown at all, not even after four years..."
+
+[stg_063.90720]
+{HERO}
+"It's just like time stopped for her back then..."
+
+[stg_063.90784]
+Gain
+"And you kept quiet about it all this time..."
+
+[stg_063.90848]
+{HERO}
+"I couldn't tell her... A girl at that age, with her whole life ahead of her, an' I'm s'posed to say she ain't human anymore...?"
+
+[stg_063.90944]
+{HERO}
+"So I figured I'd travel all over the world, find out what that ball o' light was that took possession of Mel, an' cure her..."
+
+[stg_063.91072]
+{HERO}
+"While I looked for the Chief, who'd been thrown by the twist."
+
+[stg_063.91120]
+Sirius
+"Is that how you atone for your sins?"
+
+[stg_063.91168]
+{HERO}
+"Ya can take it that way. Mel an' the Chief, I can't complain if ya say it was all 'cause o' me..."
+
+[stg_063.91280]
+{HERO}
+"There was a time when I was sick of it all, an' thought of runnin' away from Mel..."
+
+[stg_063.91360]
+{HERO}
+"But y'know... that might be fine for me, but what's gonna become of Mel...?"
+
+[stg_063.91440]
+{HERO}
+"So I decided that I'd clean up my own mess in my own way... An' that I'd stay by her side till then."
+
+[stg_063.91552]
+Garrod
+"Then if you find the Chief, and Mel's body is cured..."
+
+[stg_063.91632]
+{HERO}
+"Then I'll quit bein' a Repairman... I'll go back to when they called me The Crusher... to the thug I was before the Chief picked me up."
+
+[stg_063.91760]
+{HERO}
+"But y'know... There's one thing that's clear now, after today..."
+
+[stg_063.91824]
+{HERO}
+"That bastard Asakim knows somethin' about Mel's body an' the Gunleon."
+
+[stg_063.91920]
+Jiron
+"What're you gonna do, {HERO}?"
+
+[stg_063.91968]
+{HERO}
+"Ain't it obvious? I'm gonna give that guy a good beatin', an' drag the answers to all the mysteries out of him."
+
+[stg_063.92048]
+{HERO}
+"That's my style... The Heat's style."
+
+[stg_063.92096]
+Jun
+"That's our man! The flame of fighting spirit never goes out!"
+
+[stg_063.92160]
+Blume
+"It's you, after all. I didn't think you'd let something like this get you down."
+
+[stg_063.92256]
+{HERO}
+"So that's how it is, an' there's no need to worry. ...Come on, you guys go an' visit Eureka."
+
+[stg_063.92368]
+Garrod
+"It looks like that Vodarac monk's going to treat Eureka."
+
+[stg_063.92448]
+Ana
+"It would be good if Eureka got well."
+
+[stg_063.92496]
+Kei
+"{HERO}... Aren't you coming?"
+
+[stg_063.92544]
+{HERO}
+"I'm gonna repair the Gunleon. I've gotta fix it up quick, so I can wring that bastard Asakim's neck."
+
+[stg_063.92656]
+{HERO}
+"An' that sister Setsuko, the one we had trouble with, says she'll contact me too as soon as she finds him."
+
+[stg_063.92752]
+Michiru
+"It looked like she had a grudge against Asakim Dowen too, but..."
+
+[stg_063.92832]
+Tsugumi
+"I wonder if something awful was done to her too, like to {HERO}..."
+
+[stg_063.92912]
+{HERO}
+"Who knows...? I didn't get to hear the details, but I guess that's about it."
+
+[stg_063.92992]
+{HERO}
+"That sister an' me, we're birds of a feather. From here on we're gonna work together, an' run Asakim down."
+
+[stg_063.93088]
+Bello
+"Want us to help with repairing the Gunleon?"
+
+[stg_063.93136]
+Garrod
+"I can't do much, but I'll lend a hand too."
+
+[stg_063.93200]
+{HERO}
+"Hey, hey... I'm a pro. I don't need help from amateurs."
+
+[stg_063.93264]
+{HERO}
+"Never mind that, go an' look after Renton. It looked like that kid... was down in the dumps again."
+
+[stg_063.93360]
+Gainer
+"But..."
+
+[stg_063.93392]
+Garrod
+"That's right! It's not like you to hold back!"
+
+[stg_063.93456]
+Gain
+"{HERO} says that it's all right. Let's make ourselves scarce."
+
+[stg_063.93520]
+Jamil
+"Let's go, everyone. Brigadier General Edel will be arriving at this base soon, too."
+
+[stg_063.93616]
+Chill
+"Gain and Captain Jamil are so cold!"
+
+[stg_063.93664]
+Ana
+"I am a little disappointed in you."
+
+[stg_063.93696]
+Gain
+"The young ladies are strict... See you, {HERO}."
+
+[stg_063.93760]
+{HERO}
+(Thanks, Gain, Jamil...)
+
+[stg_063.93808]
+{HERO}
+"Now then... Gunleon..."
+
+[stg_063.93840]
+{HERO}
+"What the hell are ya...?"
+
+[stg_063.93888]
+{HERO}
+"Mel endin' up like that, an' the Chief gettin' thrown, was it your fault after all...?"
+
+[stg_063.94000]
+{HERO}
+"Dependin' on the answer, I'll take ya apart down to the last screw, so ya can never be put together again...!"
+
+[stg_063.94112]
+???
+"...Tut tut tut...! Say mean things to your precious machine, and you'll be punished for it!"
+
+[stg_063.94192]
+{HERO}
+"Who're you, gramps...?"
+
+[stg_063.94224]
+Jie
+"A genius scientist, no kidding."
+
+[stg_063.94264]
+{HERO}
+"Huh?"
+
+[stg_063.94288]
+Jie
+"What do you say, young man? Why not leave that machine to me?"
+
+[stg_063.94368]
+Jie
+"I can give you all the power you wish for, yessiree."
+
+[stg_063.94448]
+{HERO}
+"The power I wish for..."
+
+[stg_063.94480]
+Jie
+"That's right. If that's what you want, I'll make you a devil or a demon king."
+
+[stg_063.94544]
+Jie
+"I, Dr. Jie Babel, that is!"
+

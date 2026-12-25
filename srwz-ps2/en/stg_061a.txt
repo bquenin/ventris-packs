@@ -1,0 +1,864 @@
+[stg_061a.14336]
+Mome
+"Sh-Shaya! There are even more units of the Chiram pursuit force now!"
+
+[stg_061a.14416]
+Shaya
+"So they mean to keep us from getting to Emaan, whatever it takes!"
+
+[stg_061a.14496]
+Holland
+"Shaya! At this rate we'll just get crushed! I'm goin' out to meet 'em!"
+
+[stg_061a.14576]
+Shaya
+"Please do, Holland!"
+
+[stg_061a.14608]
+Jamil
+"We'll have Garrod and the others launch too! The Iron Gear as well, please!"
+
+[stg_061a.14688]
+Elchi
+"Roger! Kotsett, get ready to intercept!"
+
+[stg_061a.14736]
+Kei
+"Mimsy! I'm going out too!"
+
+[stg_061a.14768]
+Mimsy
+"No, Kei! You mustn't go out there!"
+
+[stg_061a.14832]
+Kei
+"Why not?! The Chiram guys are after me anyway, aren't they?"
+
+[stg_061a.14912]
+Kei
+"If I act as a decoy, everybody else can get away!"
+
+[stg_061a.14960]
+Mimsy
+"No! Whatever happens, you're going to Emaan!"
+
+[stg_061a.15056]
+Kei
+"Is that because I'm one of those Singularity things?!"
+
+[stg_061a.15104]
+Mimsy
+"...That's right."
+
+[stg_061a.15136]
+Papty
+"Chief! There's a fleet coming from ahead!"
+
+[stg_061a.15184]
+Shaya
+"That's...!"
+
+[stg_061a.15216]
+Shaya
+"It's the Emaan fleet!"
+
+[stg_061a.15264]
+Henry
+"Damned Emaan! Mere merchants, putting an army together!"
+
+[stg_061a.15328]
+Roberto
+"All machines, fall back! We'll pull back for now, and regroup!"
+
+[stg_061a.15392]
+Henry
+"Damn it! To let the Singularity get away, when we'd come this far...!"
+
+[stg_061a.15472]
+Roberto
+"Remember this, Singularity! You're our prey!"
+
+[stg_061a.15536]
+Mome
+"Yay! The Chiram are running away!"
+
+[stg_061a.15584]
+Shaya
+"Phew... It looks like we've been saved, somehow..."
+
+[stg_061a.15648]
+Maneesha
+"You must be tired, Sister. You can rest easy now."
+
+[stg_061a.15712]
+Shaya
+"Maneesha...! So you came for us."
+
+[stg_061a.15776]
+Maneesha
+"Of course I did. We're welcoming an important guest, and above all, my sister's come home."
+
+[stg_061a.15872]
+Shaya
+"I see... Thank you, Maneesha."
+
+[stg_061a.15936]
+Kei
+"'Sister'? Then she's..."
+
+[stg_061a.15968]
+Mimsy
+"She's Maneesha Thoov. Shaya's younger sister, and the head of the Thoov family, a power in Emaan."
+
+[stg_061a.16064]
+Kei
+"Even though she's the younger one? Isn't it normally the older sister who gets to be that?"
+
+[stg_061a.16144]
+Mimsy
+"There are all sorts of reasons..."
+
+[stg_061a.16192]
+Maneesha
+"Come, Sister. Bring the Singularity, and come this way."
+
+[stg_061a.16256]
+Shaya
+"Y-yes..."
+
+[stg_061a.16288]
+Kei
+"Mimsy, when we get to Emaan, you're going to tell me. What this Singularity thing is."
+
+[stg_061a.16384]
+Mimsy
+"...All right. I don't mean to ignore what you want, either..."
+
+[stg_061a.16496]
+ 
+                                   - Emaan - Town -
+
+[stg_061a.16544]
+Mel
+"So this is Emaan...! It's our first time here, isn't it?"
+
+[stg_061a.16608]
+Sirius
+"They say that Emaan became a part of this Multiverse about twenty years before Break the World..."
+
+[stg_061a.16720]
+Sirius
+"In other words, one could call them the natives of the Multiverse."
+
+[stg_061a.16768]
+Blume
+"Wait a second! All sorts of worlds came together in Break the World, and that's how the world we've got now came about, right?"
+
+[stg_061a.16880]
+Daiku
+"So what does it mean that they were twenty years early?"
+
+[stg_061a.16944]
+Jun
+"The Dimension Crash brought about a shift in the time axis, too."
+
+[stg_061a.17008]
+Garrod
+"A shift in the time axis? Now I get it even less."
+
+[stg_061a.17072]
+Jun
+"Hmmm... Try to think of it like this. In every world, the clocks that people have are showing the same time."
+
+[stg_061a.17184]
+Stoner
+"The absolute time of the universe."
+
+[stg_061a.17232]
+Jun
+"And Break the World was when all those worlds were gathered together by force, but..."
+
+[stg_061a.17328]
+Jun
+"let's say that when we were gathered at the meeting place, the clocks that Garrod and I and Ryo had all said three o'clock."
+
+[stg_061a.17440]
+Jun
+"But the people of Emaan and Chiram were there already, and when they showed us their clocks, they said five o'clock."
+
+[stg_061a.17552]
+Mel
+"You mean that the people of Emaan and Chiram got there two hours before us?!"
+
+[stg_061a.17632]
+Jun
+"That's right! And after they'd spent twenty years in the Multiverse..."
+
+[stg_061a.17712]
+Jun
+"what's now the New Federation, and PLANT, and other small countries and regions, got thrown into this world."
+
+[stg_061a.17808]
+Jiron
+"I don't really get it, but I guess Break the World makes a mess even of time..."
+
+[stg_061a.17904]
+Shaya
+"Well, we're going to take Kei to Maneesha."
+
+[stg_061a.17984]
+Matthieu
+"So only Kei gets special treatment?"
+
+[stg_061a.18032]
+Kei
+"It looks like I'm... a special guest, you see."
+
+[stg_061a.18080]
+Mimsy
+"Everyone, you get supplies and look around the town in the meantime."
+
+[stg_061a.18160]
+Roybea
+"See you, Kei. When you're done with that, let's go and pick up some girls."
+
+[stg_061a.18240]
+Pierre
+"Emaan's famous for having lots of cuties, after all."
+
+[stg_061a.18320]
+Kei
+"Okay! Go and scout around for us, you two."
+
+[stg_061a.18368]
+Kei
+"Oh, and while you're at it, tell Leeg to service my Orguss, will you?"
+
+[stg_061a.18448]
+Gainer
+"But why is Kei the only one who gets treated differently from us?"
+
+[stg_061a.18528]
+{HERO}
+"I guess it's 'cause he's one o' those Sing Ularity guys. Seems that's why the Chiram were after Kei too."
+
+[stg_061a.18624]
+Sara
+"Sing Ularity?"
+
+[stg_061a.18656]
+{HERO}
+"Or maybe it was Singu Larity."
+
+[stg_061a.18704]
+Ryoma
+"You don't mean Singularity, do you?"
+
+[stg_061a.18768]
+{HERO}
+"That's it, that's it! The Chiram bunch said it like that too!"
+
+[stg_061a.18832]
+Mel
+"You're way too sloppy, Darling!"
+
+[stg_061a.18880]
+Hayato
+"A singularity... In mathematics and physics it means a special point or event that doesn't satisfy the norm."
+
+[stg_061a.18960]
+Michiru
+"In this case, it must refer to a 'human being', to Kei."
+
+[stg_061a.19040]
+Mel
+"By the way, Darling. How come you... know about that?"
+
+[stg_061a.19120]
+{HERO}
+"I've got nothin' to hide. It looks like I'm one o' those Singularities myself."
+
+[stg_061a.19184]
+Gain
+(Keep your voice down, {HERO}.)
+
+[stg_061a.19216]
+{HERO}
+(What's this, all of a sudden...?)
+
+[stg_061a.19248]
+Gain
+(Emaan and Chiram are fighting over Kei, that Singularity of theirs...)
+
+[stg_061a.19328]
+Gain
+(If things go wrong, you'll end up as one of the chips in that game too.)
+
+[stg_061a.19392]
+{HERO}
+(That's true...)
+
+[stg_061a.19424]
+Holland
+(And besides, I don't like the air here one bit...)
+
+[stg_061a.19488]
+Apollo
+(Yeah... It smells bad... This is the smell of an enemy...)
+
+[stg_061a.19552]
+Emaan Soldier
+"You are the people of {SQUAD}, aren't you?"
+
+[stg_061a.19584]
+Jamil
+"We are, but...?"
+
+[stg_061a.19616]
+Emaan Soldier
+"I've been told by Lady Maneesha to show you around the town. At your service."
+
+[stg_061a.19728]
+Adette
+"Sorry, buddy. We don't like to have people look after us."
+
+[stg_061a.19824]
+Jamil
+"It's a kind offer, but we'll go around on our own."
+
+[stg_061a.19904]
+Emaan Soldier
+"...That's a band of wanted men for you. What a nose you have."
+
+[stg_061a.19968]
+Holland
+"What...?"
+
+[stg_061a.20000]
+Emaan Soldier
+"But you noticed a little too late. There's no escape for you now!"
+
+[stg_061a.20096]
+Hap
+"This is bad, Holland! We're surrounded!"
+
+[stg_061a.20160]
+Holland
+"You bastards...!"
+
+[stg_061a.20192]
+Emaan Soldier
+"You're under arrest. If you try anything funny, we'll show no mercy."
+
+[stg_061a.20272]
+Gain
+"Tch...! It looks like we let our guard down because Shaya brought us here..."
+
+[stg_061a.20336]
+Gauli
+"It can't be... Did Shaya and her people set us up...?!"
+
+[stg_061a.20432]
+ 
+                         - The Thoov family - Office -
+
+[stg_061a.20480]
+Maneesha
+"How do you do, Mr. Kei Katsuragi? I'm Maneesha Thoov, in charge of Emaan's Space-Time Repair plan."
+
+[stg_061a.20592]
+Kei
+"I'm Kei Katsuragi. That's enough of the greetings. First I'd like you to explain what a Singularity is."
+
+[stg_061a.20688]
+Maneesha
+"Very well. For my part, I want to go ahead with the Space-Time Repair plan as soon as possible."
+
+[stg_061a.20800]
+Kei
+"Space-Time Repair, huh...? Do you mean to put this Multiverse back the way it was?"
+
+[stg_061a.20864]
+Maneesha
+"To put it simply, that is right. And for that, we need you, a Singularity."
+
+[stg_061a.20976]
+Kei
+"Me, repair space-time...? You've got to be joking."
+
+[stg_061a.21040]
+Maneesha
+"No, we're serious. And so are the Chiram..."
+
+[stg_061a.21104]
+Shaya
+"Maneesha... We'd like to hear what Emaan's research has found, too."
+
+[stg_061a.21184]
+Maneesha
+"All right, Sister. It's a good opportunity, so, Mimsy... you listen too."
+
+[stg_061a.21264]
+Maneesha
+"As a member of the Laas family."
+
+[stg_061a.21312]
+Mimsy
+"Yes..."
+
+[stg_061a.21344]
+Kei
+"The Laas family?"
+
+[stg_061a.21376]
+Maneesha
+"That's Mimsy's family. One of the great families of Emaan, along with our Thoov family."
+
+[stg_061a.21456]
+Kei
+"Wow... So both Mimsy and Shaya were young ladies of good family."
+
+[stg_061a.21520]
+Maneesha
+"First let me explain to you roughly how the Dimension Crash happened."
+
+[stg_061a.21600]
+Maneesha
+"Normally, each world flows along its own time axis, and they don't interfere with each other."
+
+[stg_061a.21696]
+Maneesha
+"Then some phenomenon brought about the Great Singularity, and the worlds came to be mixed together."
+
+[stg_061a.21808]
+Shaya
+"Don't you know what that phenomenon was?"
+
+[stg_061a.21888]
+Maneesha
+"So far, all that we know is that the Great Singularity came about near the Chiram's Orbital Elevator."
+
+[stg_061a.22000]
+Kei
+"The Orbital Elevator, you say...?!"
+
+[stg_061a.22048]
+Maneesha
+"Yes... And the human beings who were at the center of the place where the Great Singularity came about become Singularities."
+
+[stg_061a.22160]
+Kei
+(There's no mistake... That mysterious weapon... The Space/Time Oscillation Bomb was the cause of Break the World...)
+
+[stg_061a.22256]
+Kei
+(Oh, no... I may not have known it, but I really was the one who pulled the trigger of the Dimension Crash...)
+
+[stg_061a.22368]
+Maneesha
+"At present, this Multiverse is made up of more than a hundred parallel worlds, gathered together."
+
+[stg_061a.22464]
+Maneesha
+"And even now there are frequent Space-Time Shifts, and the world never becomes stable..."
+
+[stg_061a.22560]
+Maneesha
+"In our research, we presume that the main cause of this is that the Great Singularity is in an unstable state."
+
+[stg_061a.22672]
+Maneesha
+"As a result, this world cannot become complete as a space-time continuum."
+
+[stg_061a.22768]
+Shaya
+"Then if that Great Singularity takes on its complete form, the world will be stable."
+
+[stg_061a.22848]
+Maneesha
+"It won't necessarily go back to what it was, though. ...And one of the Singularities that split off from it is..."
+
+[stg_061a.22944]
+Kei
+"me..."
+
+[stg_061a.22960]
+Kei
+"But what in the world is it that I can do?"
+
+[stg_061a.23024]
+Maneesha
+"It's control, at the time of the repair."
+
+[stg_061a.23072]
+Kei
+"Control?"
+
+[stg_061a.23104]
+Maneesha
+"When you become one with the Great Singularity, it becomes stable, and space-time is repaired."
+
+[stg_061a.23200]
+Maneesha
+"And when the new world begins, the thoughts of the one who was at the center of the Great Singularity will have a great influence on its make-up..."
+
+[stg_061a.23328]
+Maneesha
+"In other words, the shape of the new world depends on your will."
+
+[stg_061a.23408]
+Kei
+"......"
+
+[stg_061a.23424]
+Maneesha
+"Kei, please lend Emaan your power."
+
+[stg_061a.23488]
+Maneesha
+"With your power, please wish for a world where Emaan remains."
+
+[stg_061a.23560]
+Kei
+"Huh...?"
+
+[stg_061a.23584]
+Maneesha
+"When the new world is made, there'll probably be a great distortion in space-time..."
+
+[stg_061a.23680]
+Maneesha
+"We expect that there will be no small number of worlds that vanish into the gaps of space-time."
+
+[stg_061a.23776]
+Kei
+"So you're telling me to guarantee Emaan's existence?"
+
+[stg_061a.23840]
+Maneesha
+"That's right. I beg you, Kei."
+
+[stg_061a.23904]
+Kei
+"W-wait a minute! There's too much going on at once, my head's spinning!"
+
+[stg_061a.23968]
+Maneesha
+"I suppose that's true... I'll have a room prepared for you, so you'd better rest there for a while."
+
+[stg_061a.24048]
+Maneesha
+"Mimsy, please show him the way."
+
+[stg_061a.24096]
+Mimsy
+"All right. ...Let's go, Kei."
+
+[stg_061a.24144]
+Kei
+"Y-yeah..."
+
+[stg_061a.24176]
+Shaya
+"The Space-Time Repair plan... You seem to have made a lot of progress."
+
+[stg_061a.24240]
+Maneesha
+"We have very little time left. We have to hurry..."
+
+[stg_061a.24320]
+Shaya
+"What's the Chiram's Singularity doing? I hear that they too have a Singularity on the same level as Kei."
+
+[stg_061a.24432]
+Maneesha
+"We don't know yet. Nor about the other, smaller Singularities..."
+
+[stg_061a.24512]
+Maneesha
+"And we have a problem that's graver than what the Chiram are doing..."
+
+[stg_061a.24592]
+Maneesha
+"According to what our research team has observed, the collapse of the Dimensional Boundary has begun to accelerate."
+
+[stg_061a.24688]
+Shaya
+"Huh...?"
+
+[stg_061a.24720]
+Maneesha
+"At this rate, before long space-time will collapse, and all the worlds will return to nothing..."
+
+[stg_061a.24816]
+Shaya
+"You mean that all the worlds... will be destroyed...?"
+
+[stg_061a.24880]
+Maneesha
+"Before that happens, we have to repair space-time, no matter what."
+
+[stg_061a.24960]
+Maneesha
+"So, will Kei Katsuragi cooperate with us?"
+
+[stg_061a.25024]
+Shaya
+"That's..."
+
+[stg_061a.25056]
+Maneesha
+"If he won't obey, then even if we have to put him under mind control..."
+
+[stg_061a.25120]
+Shaya
+"Maneesha... What are you thinking?!"
+
+[stg_061a.25184]
+Maneesha
+"I'm acting with Emaan's future in mind."
+
+[stg_061a.25248]
+Maneesha
+"Will our world vanish, or will it remain...? No, if we dawdle, the world itself will vanish!"
+
+[stg_061a.25360]
+Maneesha
+"I'll save Emaan, whatever means I have to use!"
+
+[stg_061a.25440]
+Maneesha
+"You live just as you please, Sister, and I won't let you meddle in this!"
+
+[stg_061a.25520]
+Shaya
+"...It's true, I apologize for having forced the role of the head of the family on you..."
+
+[stg_061a.25616]
+Shaya
+"But, Maneesha... We and Kei are all human beings."
+
+[stg_061a.25680]
+Shaya
+"I can't just overlook mind control, or any other way that tramples on a person's will and heart."
+
+[stg_061a.25792]
+Maneesha
+"It's too late. My men have already seized Kei Katsuragi."
+
+[stg_061a.25872]
+Maneesha
+"And that {SQUAD} as well."
+
+[stg_061a.25920]
+Shaya
+"Huh...?!"
+
+[stg_061a.25952]
+Maneesha
+"There are people in this world who find that lot an eyesore, you see."
+
+[stg_061a.26032]
+Maneesha
+"It's a good opportunity. I'll use them as material for a deal."
+
+[stg_061a.26128]
+Shaya
+"Maneesha...! Have you lost your pride as a human being?!"
+
+[stg_061a.26208]
+Maneesha
+"I have my pride. Along with my love for Emaan."
+
+[stg_061a.26288]
+Shaya
+"Maneesha..."
+
+[stg_061a.26336]
+Bello
+"Damn it...! What do the Emaan guys mean to do with us, now that they've caught us?"
+
+[stg_061a.26416]
+Gain
+"They didn't kill us right away, so it doesn't look like they've got anything against us themselves."
+
+[stg_061a.26512]
+Holland
+"This kinda thing's happened before. I bet there's a bounty on our heads or somethin'."
+
+[stg_061a.26608]
+Gainer
+"You mean that we're wanted men?!"
+
+[stg_061a.26688]
+Jiron
+"We've done just as we pleased up to now. Of course the New Federation's going to have it in for us."
+
+[stg_061a.26784]
+Hap
+"That's Emaan, the land of business, for you. I guess they'll sell us off somewhere as 'merchandise' too."
+
+[stg_061a.26896]
+Mel
+"Are they going to hand us over to the Federation, and put us on trial?"
+
+[stg_061a.26976]
+Tsugumi
+"It's all right, Mel. Ken-Goh and the others are still on the Gekko-Go, after all."
+
+[stg_061a.27072]
+Tsugumi
+"I'm sure that they'll worry when we don't come back, and do something."
+
+[stg_061a.27168]
+Jamil
+"Unfortunately, there's little chance of that."
+
+[stg_061a.27216]
+Ryoma
+"If they've arrested us like this, we should assume that the Gekko-Go and the Freeden have been seized already too."
+
+[stg_061a.27328]
+Hayato
+"So we're done for."
+
+[stg_061a.27360]
+{HERO}
+"Ya give up way too soon, Hayato. If ya strike cool poses while you're young, you'll get old in no time."
+
+[stg_061a.27456]
+{HERO}
+"So here I gooooo!!"
+
+[stg_061a.27504]
+Renton
+"What are you doing, {HERO}?!"
+
+[stg_061a.27552]
+{HERO}
+"What does it look like?! I'm gonna smash through these bars!"
+
+[stg_061a.27616]
+Gainer
+"Not even you can do that...!"
+
+[stg_061a.27664]
+{HERO}
+"We'll see if I can or can't after I've tried! Aaand once more!"
+
+[stg_061a.27728]
+Holland
+"Give it up, Repairman. You'll only get hurt."
+
+[stg_061a.27792]
+{HERO}
+"Don't make me laugh, boss man. Look who's talkin', after all the crazy stuff ya pulled at Zonder Epta."
+
+[stg_061a.27888]
+Holland
+"......"
+
+[stg_061a.27920]
+{HERO}
+"Impossible or crazy, I'm gonna do it! 'Cause that's what I've decided!"
+
+[stg_061a.27984]
+Mel
+"Darling..."
+
+[stg_061a.28016]
+{HERO}
+"This kinda pain's nothin'! 'Cause I decided that I'd never scream again!"
+
+[stg_061a.28112]
+Garrod
+"I'll do it too, {HERO}!"
+
+[stg_061a.28144]
+Renton
+"M-me too!"
+
+[stg_061a.28176]
+Apollo
+"Princess Ditz, it's time for that superhuman strength o' yours!"
+
+[stg_061a.28224]
+Silvia
+"B-but... even if we get out of this cell, there'll be guards after that..."
+
+[stg_061a.28320]
+{HERO}
+"We can think about that later! First we take step one! With as big a stride as we can!"
+
+[stg_061a.28416]
+???
+"You're even hotter than they say..."
+
+[stg_061a.28464]
+{HERO}
+"Who's there...?!"
+
+[stg_061a.28496]
+Ziene
+"I could fall for that toughness of yours."
+
+[stg_061a.28560]
+{HERO}
+"Who are ya, sister? Ya don't look like an Emaan..."
+
+[stg_061a.28624]
+Ziene
+"I'm Ziene Espio... As you can see, I've come to save you."
+
+[stg_061a.28704]
+{HERO}
+"For real?"
+
+[stg_061a.28720]
+Ziene
+"I put the guards to sleep. Come on, let's go while we can."
+
+[stg_061a.28784]
+Jamil
+"What are you saving us for?"
+
+[stg_061a.28832]
+Mel
+"I bet you mean to put us off our guard, and then sell us off!"
+
+[stg_061a.28912]
+Ziene
+"You're a lively one, little lady. If you're like that, Asakim won't like you."
+
+[stg_061a.28992]
+{HERO}
+"Sister! D'ya know Asakim?!"
+
+[stg_061a.29056]
+Ziene
+"Yes. I'm here because he asked me to come."
+
+[stg_061a.29120]
+Gain
+"Asakim Dowen... That pretty boy {HERO} knows...?"
+
+[stg_061a.29184]
+Mel
+"Asakim did...?"
+
+[stg_061a.29216]
+{HERO}
+"That guy...! He sure knows how to do a fella a good turn!"
+
+[stg_061a.29264]
+Ziene
+"Let's hurry. We're getting out of here before they come after us."
+
+[stg_061a.29328]
+{HERO}
+"Yeah! Thanks, sister!"
+
+[stg_061a.29376]
+Ziene
+"Heh heh... That smile of yours is sexy."
+

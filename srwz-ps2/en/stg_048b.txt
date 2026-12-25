@@ -1,0 +1,2508 @@
+[stg_048b.47488]
+Neo
+"I got a transmission from the Gaia, so I came, but..."
+
+[stg_048b.47536]
+Shinn
+"......"
+
+[stg_048b.47552]
+Neo
+"That talk of giving Stellar back... It doesn't seem to be a trap."
+
+[stg_048b.47616]
+Shinn
+"Are you Neo Lorrnoke, the captain of Phantom Pain?"
+
+[stg_048b.47680]
+Neo
+"Yeah... Though I don't have the title of captain anymore."
+
+[stg_048b.47744]
+Neo
+"Let me make sure once more. This isn't a trap, is it?"
+
+[stg_048b.47808]
+Shinn
+"No. You came alone, as you promised, so I'll give Stellar back."
+
+[stg_048b.47888]
+Neo
+"Then make it quick. We may be outside the base grounds, but for me this is as good as enemy territory."
+
+[stg_048b.48000]
+Stellar
+"Neo..."
+
+[stg_048b.48032]
+Neo
+"It's all right now, Stellar. There's nothing to worry about."
+
+[stg_048b.48096]
+Shinn
+"I'm giving her back because I don't want her to die! So promise me, no matter what!"
+
+[stg_048b.48176]
+Shinn
+"That you'll take her back to a gentle, warm world, far, far away from war and Mobile Suits and all those things that get you killed!"
+
+[stg_048b.48304]
+Neo
+"I... promise."
+
+[stg_048b.48336]
+Neo
+"I guess I should say... thank you..."
+
+[stg_048b.48384]
+Shinn
+"I don't care about that! But what I said just now...!"
+
+[stg_048b.48464]
+Neo
+"I know. Well then..."
+
+[stg_048b.48512]
+Stellar
+"...Shinn..."
+
+[stg_048b.48544]
+Shinn
+"Don't forget, Stellar... Don't... forget me..."
+
+[stg_048b.48608]
+Dullindal
+"...The Federation Forces are approaching? Why was it discovered so late?"
+
+[stg_048b.48672]
+ZAFT Officer
+"Well, sir, the defense system seems to have been paralyzed..."
+
+[stg_048b.48752]
+Talia
+"You mean that someone has gotten into Gibraltar Base?"
+
+[stg_048b.48816]
+Dullindal
+"That is all I can think... What is the state of the interceptor scramble?"
+
+[stg_048b.48896]
+ZAFT Officer
+"It seems that it will take time, because of the confusion in the system!"
+
+[stg_048b.48960]
+Bright
+"Chairman Dullindal, {SQUAD} will sortie. I'll call up our members at once."
+
+[stg_048b.49040]
+Dullindal
+"Thank you, Captain Bright. Please buy us time until our own units can launch."
+
+[stg_048b.49136]
+Yazan
+"That's Scirocco for you. He had a man on the inside, sure, but to strip this base naked like that..."
+
+[stg_048b.49232]
+Faye
+"Captain Yazan, we should attack swiftly while the system is down."
+
+[stg_048b.49328]
+Yazan
+"I know that without being told. And you see that you do your work too, Captain Faye."
+
+[stg_048b.49408]
+Faye
+(I only want to prove what I and the Gran Troopers can do...!)
+
+[stg_048b.49488]
+Faye
+(It's for that, but to think that I'd end up fighting a battle like this...!)
+
+[stg_048b.49568]
+Meer
+"E-everyone! The enemy's coming! H-hurry up and fight them, please!"
+
+[stg_048b.49648]
+Amuro
+"What are those machines...? They're not Mobile Suits."
+
+[stg_048b.49712]
+Amuro
+"So the Federation Forces have developed a Super Robot to standards of their own too...!"
+
+[stg_048b.49792]
+Vino
+"What's going on?! How could they let the enemy get in this easily?!"
+
+[stg_048b.49872]
+Lunamaria
+"Let's get back to the Minerva! We've got to go out and intercept them too!"
+
+[stg_048b.49952]
+ZAFT Soldier
+"Miss Lacus, we're evacuating! Please hold on tight!"
+
+[stg_048b.50032]
+Meer
+"Y-yes!"
+
+[stg_048b.50064]
+Bright
+"What's the situation?! Aren't Amuro and the others back yet?!"
+
+[stg_048b.50144]
+Saegusa
+"What?! There's a machine launching without permission?!"
+
+[stg_048b.50208]
+Torres
+"It's Lieutenant Reccoa! The Lieutenant has sortied!"
+
+[stg_048b.50272]
+Bright
+"That's reckless! Come back, Lieutenant! What can you do with just one machine?!"
+
+[stg_048b.50336]
+Reccoa
+"I can buy some time! All machines, sortie in the meantime!"
+
+[stg_048b.50400]
+Reccoa
+(That's right... Fighting's the only thing I'm worth anything for...)
+
+[stg_048b.50464]
+Quattro
+"Lieutenant..."
+
+[stg_048b.50496]
+Yazan
+"Hmph... So there was a machine that could move. That's bad luck for the pilot, though."
+
+[stg_048b.50592]
+Yazan
+"I came to pick up Scirocco, but I'll play with you while I'm at it!"
+
+[stg_048b.50656]
+Astonaige
+"All machines are OK to sortie!"
+
+[stg_048b.50704]
+Bright
+"All right! Sortie, whoever's ready to go!!"
+
+[stg_048b.50768]
+Yazan
+"So you've come out, {SQUAD}!"
+
+[stg_048b.50800]
+Faye
+(The Gran Kaiser isn't here...! Is Toga acting separately...?)
+
+[stg_048b.50864]
+Quattro
+"Don't be reckless, Lieutenant Reccoa. Fall back for now."
+
+[stg_048b.50928]
+Reccoa
+"...Not even a word to say that I did well..."
+
+[stg_048b.50976]
+{HERO}
+"Lieutenant Reccoa...!"
+
+[stg_048b.51008]
+Reccoa
+"You really are...!"
+
+[stg_048b.51040]
+Fa
+"Lieutenant Reccoa!"
+
+[stg_048b.51072]
+Yazan
+"You fool! Did you come forward to get yourself killed?!"
+
+[stg_048b.51136]
+Reccoa
+"If fighting's the only thing I'm worth anything for...!"
+
+[stg_048b.51184]
+Yazan
+"You're too soft, woman!"
+
+[stg_048b.51216]
+Reccoa
+"!"
+
+[stg_048b.51232]
+Kamille
+"Lieutenant Reccoa!!"
+
+[stg_048b.51264]
+{HERO}
+"Lieutenant Reccoaaa!!"
+
+[stg_048b.51296]
+Emma
+"Pick up the escape pod! Hurry!!"
+
+[stg_048b.51344]
+Kamille
+"Yes!"
+
+[stg_048b.51376]
+Quattro
+"Wait, Kamille. Intercepting Phantom Pain takes priority now."
+
+[stg_048b.51456]
+Kamille
+"!"
+
+[stg_048b.51472]
+Athrun
+"But Captain Quattro...!"
+
+[stg_048b.51520]
+Quattro
+"We're the only ones who can fight now. We'll leave it to ZAFT to rescue Lieutenant Reccoa."
+
+[stg_048b.51600]
+Rey
+"Roger."
+
+[stg_048b.51632]
+Dianna
+"Major Phil, the Dianna Counter is to sortie as well. We shall support ZAFT here."
+
+[stg_048b.51728]
+Miran
+"Will you be accepting Chairman Dullindal's request for an alliance?"
+
+[stg_048b.51792]
+Dianna
+"We shall only be cooperating in self-defense. We are to return to the Earth by means other than war."
+
+[stg_048b.51888]
+Phil
+"...We no longer have time for that, Lady Dianna!"
+
+[stg_048b.51968]
+Dianna
+"What do you mean to do...?!"
+
+[stg_048b.52016]
+Miran
+"Lady Dianna, for the sake of the Moon's future, we shall have you hand over the command of the Dianna Counter to us."
+
+[stg_048b.52128]
+Dianna
+"Do you raise the flag of revolt against me, Dianna Soriel?!"
+
+[stg_048b.52192]
+Phil
+"It is all for the sake of the people of the Moon!"
+
+[stg_048b.52240]
+Miashei
+"Isn't that the Dianna Counter's ship?!"
+
+[stg_048b.52304]
+Sochie
+"But something seems to be wrong!"
+
+[stg_048b.52352]
+Loran
+"The Soleil... Is it trying to leave?"
+
+[stg_048b.52400]
+Harry
+"What is the meaning of this, Major Phil?! Is it on Lady Dianna's orders that you are departing?!"
+
+[stg_048b.52480]
+Phil
+"Lady Dianna has handed over her command. There's no need for you to interfere."
+
+[stg_048b.52560]
+Harry
+"You...! Do not tell me that it is a rebellion?!"
+
+[stg_048b.52608]
+Phil
+"Lieutenant Harry, if you get in our way, I'll have you put under restraint!"
+
+[stg_048b.52688]
+Harry
+"Tch! I will not let you!"
+
+[stg_048b.52736]
+Harry
+"Curse you, Phil! To conspire with Miran against Lady Dianna...!"
+
+[stg_048b.52800]
+Phil
+"Lieutenant Poe! Capture Lieutenant Harry! If need be, you may shoot him down!"
+
+[stg_048b.52880]
+Amuro
+"Is the SUMO being chased by the Dianna Counter?!"
+
+[stg_048b.52944]
+Loran
+"Lieutenant Harry, what's happened?!"
+
+[stg_048b.52992]
+Harry
+"Loran Cehack! It is a rebellion! Lady Dianna has been put under restraint by the military!"
+
+[stg_048b.53072]
+Loran
+"What did you say?!"
+
+[stg_048b.53104]
+Talia
+"The Dianna Counter, in a coup d'etat?!"
+
+[stg_048b.53168]
+Kihel
+"......"
+
+[stg_048b.53200]
+Kihel
+"Can you hear me, Loran?! Take me to the Soleil!"
+
+[stg_048b.53264]
+Guin
+"Kihel Heim, what are you...?!"
+
+[stg_048b.53312]
+Kihel
+"Hurry! There is not a moment to lose!"
+
+[stg_048b.53376]
+Loran
+"Yes...!"
+
+[stg_048b.53408]
+Sochie
+"Loran! What are you going to do with my sister?!"
+
+[stg_048b.53472]
+Dianna
+"Please listen to me, Miss Sochie. I am not Miss Kihel, your sister."
+
+[stg_048b.53568]
+Sochie
+"Oh..."
+
+[stg_048b.53584]
+Dianna
+"Members of {SQUAD}, please listen as well."
+
+[stg_048b.53632]
+Dianna
+"I am Dianna Soriel... the Queen of the Moon."
+
+[stg_048b.53696]
+Bright
+"What?!"
+
+[stg_048b.53728]
+Talia
+"No...!"
+
+[stg_048b.53760]
+Amuro
+"The Queen of the Moon has been traveling with us...?!"
+
+[stg_048b.53824]
+Lunamaria
+"Is it true, Loran?!"
+
+[stg_048b.53872]
+Loran
+"Yes... I'm sorry that I kept quiet about it until now..."
+
+[stg_048b.53936]
+Sochie
+"Then the one on that ship over there is..."
+
+[stg_048b.53984]
+Loran
+"It's Miss Kihel. Miss Kihel has been acting in Lady Dianna's place."
+
+[stg_048b.54080]
+Dianna
+"Can you hear me, Harry? I am going to the Soleil, in order to save Miss Kihel as well."
+
+[stg_048b.54176]
+Harry
+"But then you will be exposed to danger, Lady Dianna..."
+
+[stg_048b.54256]
+Dianna
+"This is an order. For the sake of the Moonrace as well, I too must fight."
+
+[stg_048b.54352]
+Harry
+"...As you command."
+
+[stg_048b.54384]
+Yazan
+"What's this? Trouble between the Dianna Counter and {SQUAD}?"
+
+[stg_048b.54448]
+Faye
+"The situation is unclear, but our target is {SQUAD}."
+
+[stg_048b.54512]
+Faye
+"As long as the Dianna Counter doesn't attack us, I think that we can ignore it."
+
+[stg_048b.54608]
+Yazan
+"True enough. The Dianna Counter's only playing soldiers, it isn't even worth hitting."
+
+[stg_048b.54688]
+Harry
+"Loran, I shall cover you! Head for the Soleil's bridge!"
+
+[stg_048b.54768]
+Loran
+"Yes, sir! Lady Dianna, please hold on tight!"
+
+[stg_048b.54848]
+Dianna
+"I am counting on you both!"
+
+[stg_048b.54880]
+Emma
+"What do we do, Captain Quattro?"
+
+[stg_048b.54928]
+Quattro
+"From the look of Loran and Lieutenant Harry, I can't believe that it's made up... We'll cooperate with them."
+
+[stg_048b.55024]
+Athrun
+"All units, support Loran and Lieutenant Harry while you intercept Phantom Pain!"
+
+[stg_048b.55104]
+Harry
+"Let us hurry, Loran! We must reach the Soleil before it breaks away, no matter what!"
+
+[stg_048b.55200]
+Loran
+"Yes, sir!"
+
+[stg_048b.55232]
+Kamille
+"A new transformable Mobile Armor! Is it Lieutenant Jerid?!"
+
+[stg_048b.55296]
+Jerid
+"Kamille! As I declared, I'll avenge Kacricon with this Gabthley!"
+
+[stg_048b.55392]
+Katz
+"! That machine... Is that girl Sarah from before in it...?!"
+
+[stg_048b.55456]
+Sarah
+"...Katz...?"
+
+[stg_048b.55488]
+Jerid
+"Sergeant Major Sarah, don't overdo it! Get used to the air of the battlefield first!"
+
+[stg_048b.55568]
+Sarah
+"Y-yes, sir!"
+
+[stg_048b.55600]
+Sarah
+(I can do it...! Master Paptimus said so too...!)
+
+[stg_048b.55680]
+Sarah
+(I have to do it, for his sake as well...!)
+
+[stg_048b.55744]
+Phil
+"That mechanical doll with the mustache! Does it mean to smash the bridge?!"
+
+[stg_048b.55808]
+Loran
+"Lady Dianna, here we go!!"
+
+[stg_048b.55856]
+Phil
+"Soleil, full speed ahead! All Dianna Counter machines, fall back!"
+
+[stg_048b.55936]
+Yazan
+"It's about time to call it a day. We're pulling out!"
+
+[stg_048b.56000]
+Jerid
+"Tch... Any more than this, and ZAFT will start to move. Fall back!"
+
+[stg_048b.56064]
+Faye
+"There is no point in fighting any longer. All units, fall back."
+
+[stg_048b.56128]
+Athrun
+"So Phantom Pain's withdrawn..."
+
+[stg_048b.56176]
+Rey
+"The Dianna Counter has left as well."
+
+[stg_048b.56240]
+Athrun
+"With this, the alliance between PLANT and the Moonrace is as good as gone..."
+
+[stg_048b.56320]
+Kihel
+"Lieutenant Harry, Loran... Was what I did a mistake...?"
+
+[stg_048b.56400]
+Loran
+"No, Miss Kihel. You were splendid in Lady Dianna's place."
+
+[stg_048b.56496]
+Loran
+"Lady Dianna says so too."
+
+[stg_048b.56560]
+Kihel
+"Thank you, Loran..."
+
+[stg_048b.56592]
+Harry
+"And we must save Lady Dianna, and stop Phil and the others from running wild."
+
+[stg_048b.56688]
+Loran
+(Lady Dianna went back to the Soleil knowing that it's dangerous...)
+
+[stg_048b.56768]
+Loran
+(Lady Dianna means to fulfill her responsibility as Queen to the very end.)
+
+[stg_048b.56848]
+Loran
+(So I'll do everything I can, too. For the Moon, and the Earth, and this world...)
+
+[stg_048b.56944]
+Meeya
+"Did you see that, Louvre? That girl who was selling oranges at the Market, it looks like she was Dianna Soriel."
+
+[stg_048b.57056]
+Louvre
+"Who cares about that?! More importantly, you went and ruined your big stage, you silly girl!"
+
+[stg_048b.57168]
+Meeya
+"But I couldn't help it. I came here because they told me that I could meet Lacus Clyne."
+
+[stg_048b.57296]
+Meeya
+"Still, I think that girl could surely sing too, if she remembered what's important."
+
+[stg_048b.57376]
+Louvre
+"Anyway! We're getting out of here before there's trouble!"
+
+[stg_048b.57440]
+Midgard
+"Tch...! Not only did the assassination fail, but she herself has gone back to the Soleil..."
+
+[stg_048b.57536]
+Mouar
+"Don't move...!"
+
+[stg_048b.57568]
+Midgard
+"!"
+
+[stg_048b.57600]
+Scirocco
+"From the way you are dressed... you must be a Moonrace."
+
+[stg_048b.57648]
+Scirocco
+"If you are apart from the Soleil, are you one of Ghingnham's men... or Agrippa's?"
+
+[stg_048b.57728]
+Midgard
+"And who are you?"
+
+[stg_048b.57760]
+Scirocco
+"I would like to propose a deal to you."
+
+[stg_048b.57808]
+Midgard
+"A deal...?"
+
+[stg_048b.57840]
+Scirocco
+"That is right. You will entrust the future of the world to me."
+
+[stg_048b.57904]
+Phil
+"All right! The Soleil is breaking away from the front! All Dianna Counter machines, follow us!"
+
+[stg_048b.58000]
+Loran
+"Miss Kiheeel!!"
+
+[stg_048b.58032]
+Yazan
+"Tch! There's a blind spot in the monitor! So this is it!"
+
+[stg_048b.58112]
+Faye
+"The Gran Troopers aren't something that should be used for a battle like this!"
+
+[stg_048b.58192]
+Faye
+"I'm falling back here!"
+
+[stg_048b.58224]
+Jerid
+"Damn it! With Scirocco watching, and this is as far as I go?!"
+
+[stg_048b.58304]
+Jerid
+"Remember this, Kamille! I'll never give up!"
+
+[stg_048b.58384]
+Sarah
+"So this is a real battle...! I'm sorry, Master Paptimus, I'm falling back!"
+
+[stg_048b.58464]
+Katz
+"Sarah...! It's you in that Mobile Suit, Sarah Zabiarov, isn't it?!"
+
+[stg_048b.58560]
+Sarah
+"Is that... you, Katz...?!"
+
+[stg_048b.58592]
+Katz
+"Stop fighting! Why would a girl like you fight?!"
+
+[stg_048b.58672]
+Sarah
+"Don't talk as if you understood! I'm fighting by my own will!"
+
+[stg_048b.58752]
+Sarah
+"You're the one who should pull back! Anyone who gets in Master Paptimus's way is my enemy!"
+
+[stg_048b.58832]
+Katz
+"Sarah?!"
+
+[stg_048b.58864]
+Reccoa
+"I can't have a place to be unless I fulfill the role that I've been given...!"
+
+[stg_048b.58944]
+Reccoa
+"Even if it's something that was decided to suit somebody... to suit men!"
+
+[stg_048b.59024]
+Shinn
+(Neo Lorrnoke isn't here... Is he staying with Stellar...?)
+
+[stg_048b.59104]
+Shinn
+(Please... I'm begging you, don't make Stellar fight anymore...!)
+
+[stg_048b.59184]
+{HERO}
+(Lieutenant Reccoa, please be safe... There are still so many things that I want to ask you...!)
+
+[stg_048b.59296]
+Yazan
+"Not bad! It looks like you're first-class prey!"
+
+[stg_048b.59360]
+Kamille
+"You...! What do you think fighting is?!"
+
+[stg_048b.59424]
+Yazan
+"The most thrilling game there is! It's each other's lives that we're betting, after all!"
+
+[stg_048b.59504]
+Jerid
+"Lila, Kacricon...! You took the lives of people who were precious to me!"
+
+[stg_048b.59600]
+Kamille
+"I didn't do it because I wanted to! I don't want to die either!"
+
+[stg_048b.59680]
+Jerid
+"What do I care about your circumstances?! Unless I beat you, I can't move forward!"
+
+[stg_048b.59776]
+Loran
+"...But Lady Dianna... If you trade places with Miss Kihel on the Soleil, you'll be in danger..."
+
+[stg_048b.59888]
+Dianna
+"Even so, I must do it. I have my role as Dianna Soriel."
+
+[stg_048b.60000]
+Dianna
+"I shall fight for the Moonrace as Dianna. I swear it on the soul of that Teteth Halleh."
+
+[stg_048b.60096]
+Loran
+"...I understand, Lady Dianna. I'll go with you!"
+
+[stg_048b.60176]
+Poe
+"That mechanical doll with the mustache! I don't know what you're up to, but I won't let you near the Soleil!"
+
+[stg_048b.60272]
+Loran
+"Do you people understand what you're doing?!"
+
+[stg_048b.60352]
+Loran
+"If you do things like this, then never mind returning to the Earth, the fighting will only spread!!"
+
+[stg_048b.60448]
+Phil
+"If it's come to this, we'll just reap the profits while ZAFT and the Earth Federation fight! We break away from here, no matter what!"
+
+[stg_048b.60560]
+Dianna
+"Do you think that you can accomplish anything with such base ambitions...?!"
+
+[stg_048b.60640]
+Miran
+"One cannot govern by ideals. What we need now is not reason, but strength."
+
+[stg_048b.60736]
+Dianna
+(Lady Dianna... I am so sorry... It is because I was not equal to it that things have come to this...)
+
+[stg_048b.60848]
+Sarah
+"This man... He's the one who got in the way of my mission!"
+
+[stg_048b.60896]
+Kamille
+"Is it that Sarah girl from before?! The way she moves... She isn't used to real battle...!"
+
+[stg_048b.60976]
+Sarah
+"I'll do it...! I'll get rid of anyone who gets in Master Paptimus's way!"
+
+[stg_048b.61056]
+Kamille
+"This feeling... What is it? What is it that's making her fight?!"
+
+[stg_048b.61120]
+Faye
+"I volunteered for Phantom Pain in order to show Toga what I can do, and yet...!"
+
+[stg_048b.61216]
+Faye
+"In that case I'll just strike {SQUAD} down, and make that the proof of my power!"
+
+[stg_048b.61296]
+ 
+                            - The Chairman's office -
+
+[stg_048b.61344]
+Dullindal
+"...Then, Your Excellency Dianna, you are saying that the Dianna Counter cannot cooperate with ZAFT?"
+
+[stg_048b.61456]
+Dianna
+"I did not say that. I only said that I cannot agree to confront the Earth Federation by force of arms."
+
+[stg_048b.61584]
+Phil
+"Why not, Lady Dianna?! Things have already come to a point where there is no turning back!"
+
+[stg_048b.61680]
+Phil
+"We should now take a firm attitude toward the Earth Federation, together with ZAFT!"
+
+[stg_048b.61760]
+Phil
+"That is the one and only way to make the return of the Moonrace succeed!"
+
+[stg_048b.61840]
+Dianna
+"Be silent, Major Phil. You are in the presence of Chairman Dullindal."
+
+[stg_048b.61920]
+Dianna
+"Besides, I have told you time and again that I wish to live together with the people of the Earth."
+
+[stg_048b.62016]
+Phil
+"......"
+
+[stg_048b.62048]
+Dullindal
+"Major Phil, it seems that you misunderstand somewhat..."
+
+[stg_048b.62112]
+Dullindal
+"We have no thought of overthrowing the Federation and ruling this Earth, either."
+
+[stg_048b.62208]
+Dullindal
+"I only wish for a world where Coordinators and Naturals, Spacenoids and Earthnoids can live together."
+
+[stg_048b.62336]
+Phil
+"But for that, it must be essential to overthrow the Earth Federation, which stands in the way...!"
+
+[stg_048b.62432]
+Dianna
+"...It is just as you see, Chairman Dullindal."
+
+[stg_048b.62480]
+Dianna
+"As long as there are those among the Moonrace who think in this way, I cannot accept your proposal, Chairman."
+
+[stg_048b.62592]
+Phil
+"Wha..."
+
+[stg_048b.62608]
+Dianna
+"By gathering strength, it is possible to accomplish great things. But to have great strength is to give birth to danger at the same time."
+
+[stg_048b.62720]
+Dullindal
+"In other words, you fear that the flames of war will spread, Your Excellency Dianna?"
+
+[stg_048b.62800]
+Dianna
+"If strength clashes with strength, one day it will come to something that cannot be undone."
+
+[stg_048b.62880]
+Miran
+"I can understand what you are saying, Lady Dianna. But is now not the very time to accomplish those great things?"
+
+[stg_048b.62992]
+Dianna
+"Without even being able to tell what sort of person it is who holds that strength?"
+
+[stg_048b.63056]
+Phil
+"Lady Dianna, do you mean to say that you doubt Chairman Dullindal...?!"
+
+[stg_048b.63136]
+Dianna
+"......"
+
+[stg_048b.63168]
+Dullindal
+"......"
+
+[stg_048b.63200]
+Dianna
+"...Chairman Dullindal, it is kind of you to propose this, but..."
+
+[stg_048b.63264]
+Dianna
+"as you see, on our side too, our thoughts are not yet settled."
+
+[stg_048b.63344]
+Dullindal
+"It is no wonder. For in this confused world, it is a difficult thing to grope for the right path."
+
+[stg_048b.63456]
+Dianna
+"I can understand your idea of coexistence, Chairman. I therefore promise the cooperation of the Dianna Counter in self-defense, as before."
+
+[stg_048b.63600]
+Dullindal
+"I see. For today, I am satisfied just to have heard those words from Your Excellency."
+
+[stg_048b.63696]
+Phil
+(Gilbert Dullindal... I thought that he meant to fight the Federation to the bitter end, but this man's a weak-kneed diplomat too...!)
+
+[stg_048b.63808]
+Miran
+(I thought that if we could only gain the strength to match the Federation, Lady Dianna's ideas would change too... But it seems not.)
+
+[stg_048b.63920]
+Dullindal
+"You must be tired today. If you like, would you care for a little relaxation after this?"
+
+[stg_048b.64016]
+Phil
+"Relaxation?"
+
+[stg_048b.64048]
+Meer
+"Excuse me."
+
+[stg_048b.64080]
+Dullindal
+"You must know of her already, but let me introduce her once again. This is Lacus Clyne."
+
+[stg_048b.64176]
+Meer
+"I'm so happy to meet you, people of the Moonrace."
+
+[stg_048b.64240]
+Miran
+"Ohh... So this is Miss Lacus Clyne, renowned as PLANT's songstress."
+
+[stg_048b.64320]
+Dianna
+"I have had the pleasure of hearing your songs and your messages several times."
+
+[stg_048b.64400]
+Meer
+"To think that Your Excellency Dianna Soriel of the Moon has listened to my songs... I'm honored."
+
+[stg_048b.64496]
+Dullindal
+"I have her act as a messenger, conveying my words to the people."
+
+[stg_048b.64608]
+Dullindal
+"After all, both citizens and soldiers listen to her words more than they do to mine."
+
+[stg_048b.64688]
+Meer
+"Oh, no...! I only want as many people as possible to know what you think, Chairman..."
+
+[stg_048b.64768]
+Dianna
+"You..."
+
+[stg_048b.64800]
+Meer
+"Yes...?"
+
+[stg_048b.64832]
+Dianna
+"Do you enjoy singing?"
+
+[stg_048b.64880]
+Meer
+"Y-yes, ma'am...!"
+
+[stg_048b.64912]
+Dianna
+"In that case, I do not mind..."
+
+[stg_048b.64960]
+Meer
+"......"
+
+[stg_048b.64992]
+Dullindal
+"Tonight, she will be giving a concert to cheer up the soldiers of Gibraltar Base, and to welcome {SQUAD}."
+
+[stg_048b.65104]
+Dullindal
+"We have a surprise prepared as well. If you like, I would be glad to invite you all to it..."
+
+[stg_048b.65216]
+Phil
+"Chairman Dullindal...! We are here in order to consider the future of the Moon and PLANT from here on."
+
+[stg_048b.65328]
+Phil
+"We did not come here to play...!"
+
+[stg_048b.65376]
+Dullindal
+"...I apologize for my rudeness, Major Phil. But I believe that I am anxious about the world, just as you are."
+
+[stg_048b.65488]
+Dullindal
+"I would like you to understand that."
+
+[stg_048b.65552]
+Phil
+"Y-yes, sir..."
+
+[stg_048b.65584]
+Dianna
+"Chairman Dullindal... I apologize for the discourtesy of declining your kind invitation."
+
+[stg_048b.65680]
+Miran
+"Then, with this, we shall take our leave."
+
+[stg_048b.65744]
+Dullindal
+"Very well. As for the next negotiations, let us arrange a date at a later time."
+
+[stg_048b.65840]
+Dianna
+"Do so, if you please..."
+
+[stg_048b.65872]
+Dullindal
+"...The Queen of the Moon... It seems that she is not a ruler just for show."
+
+[stg_048b.65952]
+Meer
+"That soldier was so prickly, he wasn't nice at all!"
+
+[stg_048b.66016]
+Dullindal
+"They have their own circumstances. We must understand that."
+
+[stg_048b.66112]
+Dullindal
+"But from the look of things, it seems impossible for them to join hands with us."
+
+[stg_048b.66192]
+Meer
+"Because the Queen of the Moon won't say yes to your proposal, Chairman?"
+
+[stg_048b.66272]
+Dullindal
+"She is a person who lives for ideals... a goddess, so to speak. So perhaps that cannot be helped."
+
+[stg_048b.66368]
+Dullindal
+"The problem lies with the ordinary men around that goddess. They cannot see the situation, and one day they will destroy themselves..."
+
+[stg_048b.66496]
+Dullindal
+"Come in."
+
+[stg_048b.66528]
+Talia
+"Excuse me. This is Talia Gladys."
+
+[stg_048b.66592]
+Talia
+"I've brought Captain Bright and Captain Quattro of the AEUG, and Lord Guin, and Captain Lowen of Chimera."
+
+[stg_048b.66704]
+Dullindal
+"I'm glad you came, Talia. And all of you too..."
+
+[stg_048b.66768]
+Bright
+"It's been a long time, Chairman Dullindal."
+
+[stg_048b.66816]
+Dullindal
+"There is much that I want to talk about, but first of all I'd like to rejoice at our meeting again."
+
+[stg_048b.66928]
+Stellar
+"......"
+
+[stg_048b.66960]
+Shinn
+"It's all right, Stellar. I'm going to take you to Neo soon."
+
+[stg_048b.67040]
+Stellar
+"Shinn... Neo... Protect... Protect... Stellar..."
+
+[stg_048b.67104]
+Shinn
+"Yeah, that's right. I'll protect you, Stellar, I promise."
+
+[stg_048b.67168]
+Shinn
+"Now's my chance, while everybody's gone to Lacus Clyne's concert..."
+
+[stg_048b.67264]
+Rey
+"Are you giving her back?"
+
+[stg_048b.67296]
+Shinn
+"Rey...?!"
+
+[stg_048b.67328]
+Rey
+"Are you giving that girl back to Phantom Pain?"
+
+[stg_048b.67392]
+Shinn
+"...She'll die at this rate... And if she's officially handed over to ZAFT's laboratory, they'll treat her like a lab animal..."
+
+[stg_048b.67504]
+Shinn
+"I can't... let that happen!"
+
+[stg_048b.67552]
+Rey
+"You... are coming back, are you not?"
+
+[stg_048b.67600]
+Shinn
+"Of course I am!"
+
+[stg_048b.67632]
+Rey
+"Then hurry. I will cover for you with everyone."
+
+[stg_048b.67688]
+Shinn
+"Huh...?"
+
+[stg_048b.67712]
+Rey
+"If it can live, any life at all must want to live."
+
+[stg_048b.67776]
+Shinn
+"Yeah...!"
+
+[stg_048b.67808]
+Dullindal
+"...So you are saying that we need to be careful about contact with Axis?"
+
+[stg_048b.67888]
+Bright
+"Yes. If the people of Axis have the same ideas as the Zabi family of the old Zeon..."
+
+[stg_048b.67984]
+Bright
+"they're certain to insist on attacking the people who live on the Earth, to the point of extremism."
+
+[stg_048b.68064]
+Dullindal
+"I see. If things go wrong, it is possible that the battle between the Earth and space will sink into a quagmire with no way back..."
+
+[stg_048b.68176]
+Quattro
+"We should assume that, having lived where they can't see the Earth, they have a peculiar mentality."
+
+[stg_048b.68288]
+Dullindal
+"Earthlings who have forgotten the Earth..."
+
+[stg_048b.68336]
+Dullindal
+"Naturals and Coordinators, Earthlings and the Moonrace, who share the same ancestors and yet cannot accept each other as kin..."
+
+[stg_048b.68464]
+Dullindal
+"You could say that it resembles their relationship."
+
+[stg_048b.68512]
+Guin
+"But Chairman Dullindal... I hear that PLANT is working toward an alliance with the Moonrace."
+
+[stg_048b.68624]
+Dullindal
+"I am sorry to say that that seems likely to end in nothing more than an agreement of mutual nonintervention."
+
+[stg_048b.68720]
+Dullindal
+"As long as some of the Dianna Counter think of solving the problem by force, they are incompatible with PLANT."
+
+[stg_048b.68848]
+Guin
+"Does that mean that Dianna Soriel's control is weakening?"
+
+[stg_048b.68928]
+Dullindal
+"I am sorry to say that the declaration of coexistence that she made does not seem to have been accepted by the military."
+
+[stg_048b.69024]
+Dullindal
+"At the same time, there is something puzzling about the movements of the Moonrace's home country."
+
+[stg_048b.69104]
+Talia
+"You mean the Moon's regular army, called the Ghingnham Fleet...?"
+
+[stg_048b.69168]
+Dullindal
+"I have received reports that what seems to be that unit is fighting aliens on the Moon, but..."
+
+[stg_048b.69264]
+Dullindal
+"there is no consistency to be seen in their strategy. They attack anything that intrudes on their territory, one after another..."
+
+[stg_048b.69392]
+Dullindal
+"And now, they say, they are gradually sending units to places other than the Moon as well."
+
+[stg_048b.69472]
+Bright
+"So they're outlaws of a different line from the Dianna Counter..."
+
+[stg_048b.69552]
+Guin
+"Dianna Soriel herself, the Dianna Counter, and the Ghingnham Fleet..."
+
+[stg_048b.69632]
+Guin
+"One can say that the Moonrace is splitting into three."
+
+[stg_048b.69696]
+Quattro
+"Of those, it's the Ghingnham Fleet's movements that worry me."
+
+[stg_048b.69760]
+Quattro
+"They're said to be the Moon's regular army, and if they were to join hands with Axis, it'd be a force that we couldn't ignore."
+
+[stg_048b.69872]
+Dullindal
+"So Axis's movements do worry you after all, Colonel?"
+
+[stg_048b.69936]
+Quattro
+"Chairman... I'm a captain."
+
+[stg_048b.69968]
+Dullindal
+"I beg your pardon."
+
+[stg_048b.70016]
+Dullindal
+"But, Captain... I have no thought of overthrowing the organization called the Earth Federation itself, but..."
+
+[stg_048b.70112]
+Dullindal
+"I believe that in order to deal with them on equal terms, we need the strength to match."
+
+[stg_048b.70208]
+Quattro
+"And you mean that for that, you would go as far as to join hands with Axis?"
+
+[stg_048b.70272]
+Dullindal
+"If it is necessary, I shall. The secret agreement with Brigadier General Edel of Chimera is for that purpose too."
+
+[stg_048b.70384]
+Lowen
+"Yes, sir... The General too is working to end the war early, and to bring peace to the world."
+
+[stg_048b.70496]
+Dullindal
+"...And there is a reason why we have to hurry."
+
+[stg_048b.70576]
+Bright
+"What reason is that?"
+
+[stg_048b.70624]
+Dullindal
+"...First, let me tell you that at present this matter is top secret."
+
+[stg_048b.70704]
+Dullindal
+"One day we shall have to let the people know of it, but at this point the risk is greater."
+
+[stg_048b.70800]
+Quattro
+"Is the situation as serious as that...?"
+
+[stg_048b.70848]
+Dullindal
+"...It may be hard to believe, but I must have you be aware of it as well."
+
+[stg_048b.70944]
+Dullindal
+"That this world is about to face the danger of collapse..."
+
+[stg_048b.71024]
+Quattro
+"The collapse of the world...?"
+
+[stg_048b.71056]
+Dullindal
+"That is right. In the near future, this world will come to nothing, together with the collapse of space-time."
+
+[stg_048b.71152]
+Talia
+"This world will..."
+
+[stg_048b.71184]
+Bright
+"come... to nothing...?"
+
+[stg_048b.71232]
+ 
+                          - Lacus Clyne, concert hall -
+
+[stg_048b.71280]
+Meer
+"Hellooo, brave soldiers of the ZAFT forces! It's Lacus Clyyyne!!"
+
+[stg_048b.71360]
+{HERO}
+"Lacus Clyne is amazingly popular, isn't she?"
+
+[stg_048b.71408]
+Vino
+"Of course she is! She's PLANT's songstress, our idol!"
+
+[stg_048b.71488]
+Lunamaria
+"But she seems different now. Two years ago she was a bit more... pure, or graceful, or something..."
+
+[stg_048b.71616]
+Yolant
+"What's wrong with that? This flashy style she's got now isn't bad either."
+
+[stg_048b.71680]
+Katz
+"Y-yeah...! I've become a fan of hers!"
+
+[stg_048b.71744]
+Sarah
+"Ah... I'm sorry."
+
+[stg_048b.71776]
+Katz
+"N-no! I'm the one who wasn't looking where I was going..."
+
+[stg_048b.71840]
+Sarah
+"Heh heh... Do you like Lacus Clyne that much?"
+
+[stg_048b.71904]
+Katz
+"Oh... Well... It's the first time I've seen her live, but..."
+
+[stg_048b.71952]
+Sarah
+"Bye, then. Have fun."
+
+[stg_048b.72000]
+Katz
+"Ah... Hey...! Wait...!"
+
+[stg_048b.72032]
+Vino
+"What's this, picking up girls? Not bad, Katz."
+
+[stg_048b.72096]
+Yolant
+"You... You weren't trying for a lucky feel when you bumped into her, were you?"
+
+[stg_048b.72176]
+Katz
+"Wh-what are you saying?! It's not like that!"
+
+[stg_048b.72240]
+Katz
+(There was something mysterious about her... I wonder if she works on this base too...)
+
+[stg_048b.72336]
+Emma
+"But it's a little strange, isn't it...? For an idol to be accompanying the Chairman."
+
+[stg_048b.72416]
+Amuro
+"She's the only daughter of Siegel Clyne, who was Chairman of the Council, and I hear that she's long attended all sorts of ceremonies."
+
+[stg_048b.72528]
+Beltorchika
+"Hmm... So she's something like a singing spokesman."
+
+[stg_048b.72592]
+Yolant
+"But I bet that Eiji and Boss and the others are green with envy about now."
+
+[stg_048b.72672]
+Vino
+"Yeah! If there's a Lacus Clyne concert, those guys would've wanted to come for sure."
+
+[stg_048b.72768]
+Sochie
+"Huh? Come to think of it, where are Shinn and Captain Athrun?"
+
+[stg_048b.72832]
+Meyrin
+"I invited Shinn, but he didn't come."
+
+[stg_048b.72880]
+Loran
+"It looks like he was with that girl Stellar again..."
+
+[stg_048b.72944]
+Meyrin
+"Shinn... He really cares about that girl, doesn't he?"
+
+[stg_048b.73008]
+Lunamaria
+"Isn't it because she's cute?"
+
+[stg_048b.73056]
+Meyrin
+"But that girl... It looks like she's going to be officially handed over to the base tomorrow."
+
+[stg_048b.73136]
+Beltorchika
+"I see... She may have been an enemy, but I feel a little sorry for her..."
+
+[stg_048b.73216]
+Miashei
+"Then what about Athrun?"
+
+[stg_048b.73264]
+Lunamaria
+"I think he can't come because of a private matter."
+
+[stg_048b.73344]
+Sochie
+"A private matter?"
+
+[stg_048b.73376]
+Lunamaria
+"...I guess enough time's passed... That Lacus Clyne is the Captain's fiancee from when he was in PLANT."
+
+[stg_048b.73488]
+Sochie
+"Then Captain Athrun was supposed to marry her?!"
+
+[stg_048b.73568]
+Lunamaria
+"But it looks like a lot of things happened, and nothing came of that promise."
+
+[stg_048b.73648]
+Gavane
+"Meaning that Lunamaria and Meyrin have a chance too."
+
+[stg_048b.73728]
+Meyrin
+"Oh, no...! A chance?!"
+
+[stg_048b.73776]
+Fa
+"Hmm, so that's how it was. Which one should I cheer for?"
+
+[stg_048b.73840]
+Lunamaria
+"Me, of course!"
+
+[stg_048b.73872]
+Meyrin
+"Oh! Sis, honestly!"
+
+[stg_048b.73920]
+Kihel
+(What does this mean...? The one whom I met in Port Tarkius called herself Lacus Clyne too...)
+
+[stg_048b.74016]
+Kihel
+(The one on that stage is also Lacus Clyne... They look the same, but I cannot think that they are the same person...)
+
+[stg_048b.74128]
+Kihel
+(The one on the stage... It is just as if she were...)
+
+[stg_048b.74176]
+Meer
+"Everyooone! We're doing our best for peace too! All of you, please take care as weeell!!"
+
+[stg_048b.74272]
+Meer
+"For all of you who always work so hard, a special guest has come to see us!"
+
+[stg_048b.74352]
+Meer
+"The symbol of the Exodus, the songstress of Siberia, Miss Meeya Laujiiin!"
+
+[stg_048b.74448]
+Meeya
+"......"
+
+[stg_048b.74480]
+Kihel
+"She is...?!"
+
+[stg_048b.74512]
+Sochie
+"Do you know her, Kihel?"
+
+[stg_048b.74544]
+Kihel
+"Y-yes... When we opened the Market in Siberia, she came as a customer..."
+
+[stg_048b.74640]
+Joseph
+"Speaking of Meeya Laujin, she's a descendant of the Meeya who made the first Exodus in history succeed..."
+
+[stg_048b.74736]
+Joseph
+"And I hear that to people who go on an Exodus, she's something like a symbol."
+
+[stg_048b.74816]
+Lunamaria
+"If she's that famous, you should have asked for her autograph, Miss Kihel."
+
+[stg_048b.74912]
+Kihel
+"Y-yes..."
+
+[stg_048b.74944]
+Meer
+"Now, Miss Meeya. Please sing for ZAFT's brave soldiers."
+
+[stg_048b.75024]
+Meeya
+"Hmmm... I promised, so I don't mind, but I've got a question first."
+
+[stg_048b.75088]
+Meeya
+"Are you... really Lacus Clyne?"
+
+[stg_048b.75136]
+Meer
+"Huh...?"
+
+[stg_048b.75168]
+Meeya
+"That's strange... The Lacus Clyne I saw on the disc, I could see scenery beyond her song..."
+
+[stg_048b.75280]
+Meer
+"Th-that's because I've changed my image..."
+
+[stg_048b.75328]
+Meeya
+"No, no! It's not that... Something's different at a more basic level."
+
+[stg_048b.75408]
+Meeya
+"Could it be that you... don't really enjoy singing?"
+
+[stg_048b.75488]
+Meer
+"You...! What are you saying?!"
+
+[stg_048b.75536]
+Vino
+"What's that Meeya talking about?!"
+
+[stg_048b.75600]
+Kihel
+(That is it... That is what felt wrong to me...)
+
+[stg_048b.75664]
+Kihel
+(That girl on the stage, there is nothing beneath her smile... Yes... It is as if she were a doll...)
+
+[stg_048b.75760]
+ZAFT Soldier
+"What's that Meeya talking about?! Get off the stage!!"
+
+[stg_048b.75840]
+ZAFT Soldier
+"That's riiight! If you're going to insult Lacus Clyne, go home!!"
+
+[stg_048b.75920]
+ZAFT Soldier
+"What does a Siberian hick know about Lacus Clyne's songs?!"
+
+[stg_048b.76000]
+Kihel
+"Ah!"
+
+[stg_048b.76016]
+Amuro
+"This is bad. At this rate there's going to be a panic."
+
+[stg_048b.76080]
+Beltorchika
+"It's no good...! There's no stopping them once the blood's gone to their heads!"
+
+[stg_048b.76144]
+Amuro
+"Everyone, we're getting out of here. Let's leave the hall before it turns into something serious."
+
+[stg_048b.76208]
+Loran
+"Please wait, Mr. Amuro! Miss Kihel's not here!"
+
+[stg_048b.76288]
+Sochie
+"You're right?! Don't tell me my sister's... been swallowed up by the crowd?!"
+
+[stg_048b.76368]
+Loran
+(Lady Dianna... It can't be...?!)
+
+[stg_048b.76448]
+ 
+                                   - Gibraltar Base -
+
+[stg_048b.76496]
+Kihel
+"Let go of me! Who are you?!"
+
+[stg_048b.76560]
+Sarah
+"......"
+
+[stg_048b.76576]
+Kihel
+"Why did you take me out of the concert hall?"
+
+[stg_048b.76656]
+Sarah
+"Please forgive my rudeness, Your Excellency Dianna Soriel."
+
+[stg_048b.76720]
+Sarah
+"I'm Sergeant Major Sarah Zabiarov. I've come under orders to escort you."
+
+[stg_048b.76800]
+Kihel
+"What are you...?! My name is Kihel Heim."
+
+[stg_048b.76864]
+Kihel
+"I have been told that I look like the Queen of the Moon, but you are mistaking me for her."
+
+[stg_048b.76928]
+Teteth
+"It's about time you stopped playing innocent."
+
+[stg_048b.76992]
+Kihel
+"You are Teteth Halleh...!"
+
+[stg_048b.77040]
+Sarah
+"Who's there?!"
+
+[stg_048b.77072]
+Teteth
+"That's my line, little lady. I was surprised to find that somebody besides me was after the real Dianna."
+
+[stg_048b.77200]
+Teteth
+"Though my job's not to take this woman away, but to get rid of her."
+
+[stg_048b.77296]
+Kihel
+"Get rid of me...?! Then the explosion in Port Tarkius was...!"
+
+[stg_048b.77360]
+Teteth
+"That's right, it was you I was after. But somebody got in the way then, so it ended up half done."
+
+[stg_048b.77472]
+Teteth
+"As luck would have it, that little lady there pulled you away from the ones in my way today."
+
+[stg_048b.77568]
+Sarah
+"I don't know who you are, but I won't let you get in the way of capturing Dianna Soriel!"
+
+[stg_048b.77648]
+Teteth
+"Hmm..."
+
+[stg_048b.77680]
+Sarah
+"Don't move...! I'll shoot if you move!"
+
+[stg_048b.77728]
+Teteth
+"Stay out of this, little lady. ...You've never shot a person before, have you?"
+
+[stg_048b.77816]
+Sarah
+"!"
+
+[stg_048b.77840]
+Teteth
+"I won't let anyone who isn't ready for that get in my way."
+
+[stg_048b.77904]
+Kihel
+"Teteth Halleh! You are...!"
+
+[stg_048b.77952]
+Teteth
+"If you want to hate something, hate your own whim! You should know what I and my mother went through!"
+
+[stg_048b.78048]
+Teteth
+"I'm neither an Earthling nor a Moonrace, and even in this insane world there's no place for me!"
+
+[stg_048b.78160]
+Kihel
+"You should not bring up the grudges of the past, but try to find a way to live in the new world."
+
+[stg_048b.78256]
+Kihel
+"And not only you, but the Moonrace and the Earthlings too!"
+
+[stg_048b.78320]
+Teteth
+"Don't you preach at me!"
+
+[stg_048b.78352]
+Loran
+"Miss Teteth!!"
+
+[stg_048b.78384]
+Teteth
+"Damn it! Did I talk too much?!"
+
+[stg_048b.78432]
+Loran
+"Why are you doing this?!"
+
+[stg_048b.78464]
+Teteth
+"Shut up! You were chosen for the Earth descent operation, so you may be lower class, but you're one of the elite!"
+
+[stg_048b.78560]
+Loran
+"If you say that you're going to kill Lady Dianna, then I'll...!!"
+
+[stg_048b.78624]
+Kamille
+"Loran!!"
+
+[stg_048b.78656]
+Katz
+"Wh-what's going on here?!"
+
+[stg_048b.78720]
+Teteth
+"Tch! So his friends are here too!"
+
+[stg_048b.78768]
+Loran
+"You can't get away, Miss Teteth! I'll have you tell us why you're doing this!"
+
+[stg_048b.78864]
+Teteth
+"Ngh! At this rate..."
+
+[stg_048b.78912]
+Teteth
+"Ah..."
+
+[stg_048b.78928]
+Kihel
+"!"
+
+[stg_048b.78944]
+Loran
+"Miss Teteth's... been shot?!"
+
+[stg_048b.78992]
+Sarah
+"I-it wasn't me...! I didn't shoot!"
+
+[stg_048b.79056]
+Katz
+"You're... the one who was in the concert hall..."
+
+[stg_048b.79104]
+Kamille
+"What does this mean? Were you the one who took Miss Kihel away? And why do you have a gun?!"
+
+[stg_048b.79200]
+Sarah
+"That's..."
+
+[stg_048b.79232]
+Katz
+"Please wait, Kamille. I'm sure she had her reasons too. ...Are you all right?"
+
+[stg_048b.79328]
+Sarah
+"Th-thank you..."
+
+[stg_048b.79360]
+Katz
+"First, won't you put the gun down? And then I'd like you to tell me your name..."
+
+[stg_048b.79456]
+Sarah
+"...Sarah Zabiarov..."
+
+[stg_048b.79488]
+Katz
+"I'm Katz Kobayashi. I don't mean to be rough with you, but won't you tell us what's going on...?"
+
+[stg_048b.79584]
+Jerid
+"Sarah, get away from them!!"
+
+[stg_048b.79616]
+Kamille
+"Lieutenant Jerid!"
+
+[stg_048b.79648]
+Jerid
+"The operation's failed, so we're falling back! ZAFT can't move either while their defense system's down!"
+
+[stg_048b.79760]
+Katz
+"Sarah! Are you with Phantom Pain... with the Titans?!"
+
+[stg_048b.79840]
+Sarah
+"I'm sorry, Katz..."
+
+[stg_048b.79872]
+Kamille
+"Get away from her, Katz! Loran, protect Miss Kihel!"
+
+[stg_048b.79936]
+Loran
+"Right!"
+
+[stg_048b.79968]
+Jerid
+"Kamille! I'll settle things with you in a Mobile Suit!"
+
+[stg_048b.80048]
+Kamille
+"It's always your personal feelings with you..."
+
+[stg_048b.80096]
+Kamille
+"Ugh...!"
+
+[stg_048b.80128]
+Scirocco
+"......"
+
+[stg_048b.80160]
+Kihel
+(Those eyes...! So it was that man who was watching me...!)
+
+[stg_048b.80224]
+Scirocco
+"Dianna Soriel, for today I shall withdraw, satisfied that I could see you with my own eyes."
+
+[stg_048b.80320]
+Scirocco
+"But one day I shall come to escort you formally. Until then, may you be in good health."
+
+[stg_048b.80400]
+Scirocco
+"Let us go, Sarah."
+
+[stg_048b.80432]
+Sarah
+"Yes, sir!"
+
+[stg_048b.80448]
+Katz
+"Sarah...!"
+
+[stg_048b.80480]
+Kamille
+"Don't chase them, Katz! More importantly, the woman who was shot...!"
+
+[stg_048b.80544]
+Loran
+"...It's no use... She's already..."
+
+[stg_048b.80576]
+Kihel
+"Teteth Halleh..."
+
+[stg_048b.80608]
+Kamille
+"Loran... I'll have you explain this. Why are they after Miss Kihel?"
+
+[stg_048b.80688]
+Loran
+"Th-that's..."
+
+[stg_048b.80720]
+Kamille
+"Does this have something to do with the secret that you're hiding...?!"
+
+[stg_048b.80800]
+Kihel
+"I am the cause of it all, Kamille Bidan."
+
+[stg_048b.80864]
+Kamille
+"Miss Kihel..."
+
+[stg_048b.80896]
+Kihel
+"I am Dianna Soriel... the Queen of the Moon."
+
+[stg_048b.80960]
+Kamille
+"Dianna... Soriel...!!"
+
+[stg_048b.81040]
+ 
+                                     - Soleil, bridge -
+
+[stg_048b.81088]
+Dianna
+"Miss Kihel, are you all right?!"
+
+[stg_048b.81136]
+Dianna
+"Lady Dianna!"
+
+[stg_048b.81168]
+Miran
+"Lady Dianna, did you say?!"
+
+[stg_048b.81200]
+Dianna
+"Phil, Miran! What is the meaning of this?!"
+
+[stg_048b.81264]
+Phil
+"Eeeh! How dare a mere girl of the Earth talk as if she knew anything?!"
+
+[stg_048b.81328]
+Dianna
+"Mind your tongue, Major Phil. I am Dianna Soriel."
+
+[stg_048b.81408]
+Dianna
+"No! I am Dianna Soriel!"
+
+[stg_048b.81456]
+Miran
+(What is going on...?! The force that this girl of the Earth gives off is Lady Dianna's very own...!)
+
+[stg_048b.81568]
+Dianna
+"I am Dianna. Can you not tell, Miran?!"
+
+[stg_048b.81648]
+Dianna
+"What are you saying?! I am Dianna!"
+
+[stg_048b.81712]
+Loran
+"Miss Kihel! To the White Doll, while you can!"
+
+[stg_048b.81776]
+Dianna
+"Loran..."
+
+[stg_048b.81808]
+Dianna
+"Please go. Leave the rest to me."
+
+[stg_048b.81856]
+Dianna
+"Yes..."
+
+[stg_048b.81888]
+Phil
+"This is bad! Lady Dianna is...!"
+
+[stg_048b.81936]
+Dianna
+"Dianna Soriel is here. Hold back, Phil, Miran!"
+
+[stg_048b.82016]
+Phil
+"B-but..."
+
+[stg_048b.82048]
+Miran
+"...That will do, Major Phil. If it has come to this, it no longer matters which of them is the real one."
+
+[stg_048b.82144]
+Miran
+"As things have turned out, we shall have to have you act as Lady Dianna..."
+
+[stg_048b.82240]
+Dianna
+"That is what I wish for."
+
+[stg_048b.82304]
+ 
+                              - Gibraltar Base, dock -
+
+[stg_048b.82352]
+Kihel
+"...That is the whole story of how Lady Dianna and I traded places, up until today."
+
+[stg_048b.82432]
+Sochie
+"To think that it's been like that since before Break the World..."
+
+[stg_048b.82512]
+Guin
+"Kihel Heim... You surprised me."
+
+[stg_048b.82576]
+Kihel
+"I am so sorry."
+
+[stg_048b.82608]
+Guin
+"I am not blaming you. It is only that I was disappointed that that declaration of coexistence was not in Dianna Soriel's own words."
+
+[stg_048b.82720]
+Kihel
+"No, Lord Guin. I only put into words what Lady Dianna feels."
+
+[stg_048b.82816]
+Kihel
+"If Lady Dianna had been there, I believe that she would have said the same as I did."
+
+[stg_048b.82896]
+Guin
+"So that is the reason why Dianna Soriel entrusted the Dianna Counter to you..."
+
+[stg_048b.82976]
+Talia
+"Lieutenant Harry, so it seems to be true that they traded places."
+
+[stg_048b.83040]
+Harry
+"On the Moonrace's side, I am the only one who knows of this fact."
+
+[stg_048b.83120]
+Bright
+"I'd like to hear the details. Would you come with us, together with Miss Kihel?"
+
+[stg_048b.83216]
+Harry
+"Very well. However, I belong to the Royal Guard, and I am also a Moonrace."
+
+[stg_048b.83312]
+Harry
+"As I cooperate only as an individual, I shall keep silent about anything that would be to the Moonrace's disadvantage."
+
+[stg_048b.83424]
+Talia
+"Understood. I promise to put in a word with the Chairman about that too."
+
+[stg_048b.83520]
+Bright
+"Then we'll ask you to come too, Miss Kihel."
+
+[stg_048b.83568]
+Kihel
+"Yes. I shall cooperate in whatever I can."
+
+[stg_048b.83632]
+Loran
+"Miss Kihel..."
+
+[stg_048b.83664]
+Sochie
+"Loran...! You were keeping secrets from me again!"
+
+[stg_048b.83728]
+Loran
+"Th-that's... Um..."
+
+[stg_048b.83760]
+Sochie
+"Well... I'll forgive you this time. It looks like it couldn't be helped."
+
+[stg_048b.83840]
+Loran
+"Oh..."
+
+[stg_048b.83856]
+Sochie
+"If the secret had come out, my sister on the Soleil would've been in danger too."
+
+[stg_048b.83952]
+Loran
+"Miss Sochie..."
+
+[stg_048b.83984]
+Miashei
+"Wow, so you've grown up a little too, Sochie."
+
+[stg_048b.84048]
+Gavane
+"That's true. Before, she'd have glared daggers at Loran and slapped him."
+
+[stg_048b.84144]
+Sochie
+"What are you saying, Captain Gavane? I'm not going to stay a child forever either, you know."
+
+[stg_048b.84240]
+Sochie
+"But that's my sister for you...! To act in place of the Queen of the Moon, she really is amazing!"
+
+[stg_048b.84336]
+Loran
+"Yes... The real Lady Dianna was surprised too."
+
+[stg_048b.84400]
+{HERO}
+"But was it all right, I wonder...? We had the Queen of the Moon do things like washing and cleaning..."
+
+[stg_048b.84496]
+Loran
+"It's all right, Miss {HERO}. Lady Dianna was enjoying it too."
+
+[stg_048b.84576]
+Beltorchika
+"Hmmm... If I'd known that it'd come to this, I'd have kept a record in photos or something."
+
+[stg_048b.84672]
+{HERO}
+"I will look through my Virgola's records later. It may be that Lady Dianna is in them too, at least a little."
+
+[stg_048b.84784]
+Beltorchika
+"Heh heh... If the day comes when we can make this public, I'm sure that the world will be surprised."
+
+[stg_048b.84864]
+Lunamaria
+"Hey, hey, Loran. Tell us more about Dianna Soriel."
+
+[stg_048b.84944]
+Meyrin
+"What did you talk about when you were alone together?"
+
+[stg_048b.85008]
+Loran
+"...She's the same as us. She's glad, and laughs, and is surprised, and gets angry, and is sad..."
+
+[stg_048b.85104]
+Loran
+"It's because Lady Dianna's like that that I believe she'll surely bring the Moon and the Earth together."
+
+[stg_048b.85200]
+Loran
+(So, Miss Teteth... Please believe in Lady Dianna...)
+
+[stg_048b.85280]
+Loran
+(Lady Dianna grieved for you, Miss Teteth... I believe in a Lady Dianna like that...)
+
+[stg_048b.85392]
+Kamille
+"......"
+
+[stg_048b.85424]
+Miashei
+"What's the matter, Kamille? Did something happen?"
+
+[stg_048b.85488]
+Kamille
+"They can't find Lieutenant Reccoa..."
+
+[stg_048b.85536]
+Lunamaria
+"No...! Then..."
+
+[stg_048b.85584]
+Quattro
+"It isn't certain yet. A ZAFT unit is searching for her."
+
+[stg_048b.85680]
+{HERO}
+"...Is that all?"
+
+[stg_048b.85712]
+Quattro
+"......"
+
+[stg_048b.85744]
+{HERO}
+"Lieutenant Reccoa pushed herself to fight, and that is why it came to that..."
+
+[stg_048b.85824]
+{HERO}
+"The Lieutenant wanted you to acknowledge her, Captain Quattro... and so..."
+
+[stg_048b.85888]
+Kamille
+"It's just as {HERO} says. Captain Quattro... You knew how tired Lieutenant Reccoa was, and yet...!"
+
+[stg_048b.86000]
+Quattro
+"...I told you. To step into someone's heart, you need the right to do so."
+
+[stg_048b.86080]
+Kamille
+"What are you looking at from behind those sunglasses...?!"
+
+[stg_048b.86160]
+Kamille
+"Even Dianna Soriel went back to her own role, and yet you...!"
+
+[stg_048b.86256]
+Quattro
+"So you've learned about my past, Kamille..."
+
+[stg_048b.86304]
+Kamille
+"I had a hunch. That there was something about you..."
+
+[stg_048b.86368]
+Kamille
+"When I saw Mr. Amuro and you, I became sure of it. You're..."
+
+[stg_048b.86464]
+Quattro
+"Right now I'm Quattro Bajeena. Nothing more, and nothing less."
+
+[stg_048b.86544]
+Kamille
+"An adult like you should be...!"
+
+[stg_048b.86576]
+Amuro
+"Stop it, Kamille."
+
+[stg_048b.86608]
+Kamille
+"Why are you stopping me, Mr. Amuro?! You must be frustrated with Captain Quattro too!"
+
+[stg_048b.86720]
+Amuro
+"......"
+
+[stg_048b.86752]
+Athrun
+"Captain Quattro..."
+
+[stg_048b.86784]
+Quattro
+"...Athrun, I leave the rest to you. I have to report to Captain Bright about Lieutenant Reccoa."
+
+[stg_048b.86896]
+Athrun
+"...Understood."
+
+[stg_048b.86928]
+Shinn
+"...What's with that attitude...?!"
+
+[stg_048b.86960]
+Athrun
+"Stop it, Shinn. Captain Quattro has his own circumstances too."
+
+[stg_048b.87024]
+Shinn
+"Circumstances, circumstances...! Is making excuses like that how adults do things...?!"
+
+[stg_048b.87120]
+Shinn
+"I'm disillusioned...! To see Captain Quattro like that...!"
+
+[stg_048b.87184]
+Amuro
+(What happened with that girl Four, and the approach of Axis, are making Char nervous...)
+
+[stg_048b.87280]
+Amuro
+(Did Lieutenant Reccoa sense that too...?)
+
+[stg_048b.87328]
+{HERO}
+"Captain Amuro, let us go out and search for Lieutenant Reccoa too."
+
+[stg_048b.87392]
+Lunamaria
+"I bet the escape pod fell into the sea and is drifting. Let's go!"
+
+[stg_048b.87488]
+Shinn
+"My Core Splendor can make tight turns. I'll go and get permission from Captain Gladys...!"
+
+[stg_048b.87584]
+Arthur
+"Is everyone here?!"
+
+[stg_048b.87632]
+Emma
+"Did something happen, sir?"
+
+[stg_048b.87680]
+Arthur
+"Well... A very troublesome situation has come up, and I have to gather everyone together..."
+
+[stg_048b.87776]
+Sochie
+"So, what happened?!"
+
+[stg_048b.87824]
+Arthur
+"The Extended who was our prisoner is gone."
+
+[stg_048b.87888]
+Arthur
+"She was barely able to walk on her own, so it's very likely that somebody helped her."
+
+[stg_048b.87984]
+Lunamaria
+"And that's why you suspect us?"
+
+[stg_048b.88032]
+Kamille
+"Shinn... Don't tell me that you..."
+
+[stg_048b.88080]
+Shinn
+"...There wasn't any other way..."
+
+[stg_048b.88128]
+Arthur
+"Sh-Shinn... I'll have you tell me the whole story."
+
+[stg_048b.88192]
+Shinn
+(Stellar... What I did wasn't wrong, was it...?)
+
+[stg_048b.88288]
+ 
+                             - Garuda-class, hangar -
+
+[stg_048b.88336]
+Scirocco
+"A request for a transfer?"
+
+[stg_048b.88368]
+Faye
+"The Gran Troopers are Super Robots that were developed to fight aliens in the first place."
+
+[stg_048b.88464]
+Faye
+"You could say that their power is the common property of humanity."
+
+[stg_048b.88544]
+Scirocco
+"I see. So you are not happy to have them sent into a war between human beings..."
+
+[stg_048b.88640]
+Faye
+"Do you understand, sir?"
+
+[stg_048b.88688]
+Scirocco
+"If you ask me, it is just because it is the common property of all humanity that it should be used to weed out useless human beings."
+
+[stg_048b.88792]
+Faye
+"!"
+
+[stg_048b.88816]
+Scirocco
+"Well, never mind. I shall give you another mission, Captain."
+
+[stg_048b.88880]
+Scirocco
+"I shall put part of the unit in your charge. Find out what the detached force of {SQUAD} is doing."
+
+[stg_048b.88944]
+Faye
+"Roger that."
+
+[stg_048b.88976]
+Scirocco
+"Depending on the situation, you have permission to engage. ...Prove that the Gran Trooper is better than Gravion..."
+
+[stg_048b.89088]
+Scirocco
+"No, that you, Captain, are better than Toga Tenkuji."
+
+[stg_048b.89168]
+Faye
+"Y-yes, sir..."
+
+[stg_048b.89200]
+Faye
+(How the Gran Trooper came to be developed should be AAA-class top secret information, and yet...)
+
+[stg_048b.89280]
+Faye
+(Paptimus Scirocco... Is this man more than just Jamitov Hymem's right hand...?)
+
+[stg_048b.89376]
+Yazan
+"Scirocco, it seems that that AEUG woman's come to."
+
+[stg_048b.89440]
+Scirocco
+"I see. Thank you for picking her up, Captain Yazan."
+
+[stg_048b.89504]
+Yazan
+"You've got strange tastes. Do you mean to interrogate her, and get information on the AEUG out of her?"
+
+[stg_048b.89600]
+Scirocco
+"I have no such intention. But she is a person with enough potential to sense me."
+
+[stg_048b.89696]
+Scirocco
+"I shall have her fulfill a role that befits her."
+
+[stg_048b.89744]
+Yazan
+"A role?"
+
+[stg_048b.89776]
+Scirocco
+"That is right. She too will become one of the women who create the new age."
+
+[stg_048b.89856]
+Scirocco
+"And the one who stands at their summit... the Queen, will soon be here..."
+
+[stg_048b.89920]
+Yazan
+"I've got no interest in your ideas."
+
+[stg_048b.89968]
+Yazan
+"But {SQUAD} is my prey. I'll be the one to take them down."
+
+[stg_048b.90048]
+Scirocco
+"I know. One day I shall go up to space together with the Queen. I leave the matter of those people to you and Lieutenant Jerid."
+
+[stg_048b.90160]
+Yazan
+"Then give me a new model too. The Gaplant isn't bad, but I want something that can make tighter turns."
+
+[stg_048b.90272]
+Scirocco
+"Very well. I shall prepare a machine that meets your wishes."
+
+[stg_048b.90336]
+Scirocco
+"But there is a big job coming before that. We too have to go to Ameria for a time."
+
+[stg_048b.90432]
+Yazan
+"To Federation Forces headquarters?"
+
+[stg_048b.90464]
+Scirocco
+"That is right. Neo Lorrnoke has gone ahead, to set off that job."
+
+[stg_048b.90560]
+Scirocco
+"When that is over, humanity will advance to yet another new step."
+
+[stg_048b.90640]
+Scirocco
+"Operation Crusade... The world will be guided in a better direction, by the right leader."
+

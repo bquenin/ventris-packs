@@ -1,0 +1,1576 @@
+[stg_062b.41344]
+Gidget
+"I'm picking up Compac interference waves! I've confirmed intruders on the warning line!"
+
+[stg_062b.41424]
+Mome
+"It's probably the Chiram!"
+
+[stg_062b.41456]
+Shaya
+"They're here already?! That's a bit too fast!"
+
+[stg_062b.41520]
+Jamil
+"Prepare to intercept! All machines, launch!"
+
+[stg_062b.41568]
+Oliver
+"They sure keep busy! Let us get some rest, will you?!"
+
+[stg_062b.41632]
+Marin
+"......"
+
+[stg_062b.41664]
+Kei
+"It's all right, Marin. You can say it, that they found us because of me."
+
+[stg_062b.41744]
+Marin
+"Even so, we can't just throw you out."
+
+[stg_062b.41808]
+Marin
+"And everybody was prepared for that a long time ago."
+
+[stg_062b.41872]
+Kei
+"Huh...?"
+
+[stg_062b.41888]
+Jamil
+"We were well aware that the Chiram have a sensor that can detect Singularities."
+
+[stg_062b.41968]
+Adette
+"You don't need to worry about it, lover boy. 'No road is long with good company,' as they say."
+
+[stg_062b.42048]
+Rag
+"If we're wanted men anyway, then let's go all the way."
+
+[stg_062b.42112]
+Apollo
+"We ain't so rotten that we'd throw out a buddy."
+
+[stg_062b.42176]
+Kei
+"Everyone..."
+
+[stg_062b.42192]
+Mimsy
+"The same way that you called the factory your home, everybody thinks of you as one of us."
+
+[stg_062b.42304]
+Kei
+"Are you all right, Mimsy?"
+
+[stg_062b.42336]
+Mimsy
+"I'm sorry I worried you. But I can't go on crying forever."
+
+[stg_062b.42432]
+Mimsy
+(So, Slay... Watch over me and the Glomar...)
+
+[stg_062b.42512]
+{HERO}
+"So that's how it is. Don't go holdin' back on us, Mr. Singularity!"
+
+[stg_062b.42592]
+Kei
+"Roger! Here's to all of you, once again!"
+
+[stg_062b.42640]
+Hap
+"That's enough of the friendly chat. Here come the ladies and gentlemen of the outsider hunt."
+
+[stg_062b.42720]
+Talho
+"That's quite a crowd they've squeezed into such a cramped place!"
+
+[stg_062b.42784]
+Ken-Goh
+"Wait, Talho! The hatch of the hangar's opened!"
+
+[stg_062b.42848]
+Eureka
+"...I'm sorry... It looks like Mama's gone strange..."
+
+[stg_062b.42928]
+Eureka
+"All of you will come to hate me too, just like the Nirvash..."
+
+[stg_062b.43008]
+Holland
+"The Nirvash...?! Can you fight, Eureka?!"
+
+[stg_062b.43072]
+Renton
+"Eureka!"
+
+[stg_062b.43104]
+Moondoggie
+"Renton! Man, why aren't you in the Nirvash?!"
+
+[stg_062b.43200]
+Renton
+"B-but Eureka went off all by herself, and..."
+
+[stg_062b.43264]
+Eureka
+"Why, I wonder...? Why did it turn out like this...?"
+
+[stg_062b.43344]
+Eureka
+"...I've changed... If it was going to be like this, I... wish I'd never changed..."
+
+[stg_062b.43440]
+Renton
+"Eurekaaa!!"
+
+[stg_062b.43472]
+Holland
+"I'm goin'! I'll bring Eureka back!"
+
+[stg_062b.43536]
+Talho
+"What are you saying, Holland?! There's an enemy right in front of us!"
+
+[stg_062b.43600]
+Maeter
+"Is Mama... going to leave us, and go away somewhere...?"
+
+[stg_062b.43664]
+Linck
+"We... kept quiet because Mama's sick, and..."
+
+[stg_062b.43728]
+Renton
+"You wait here. I'll find a way to bring Eureka back!"
+
+[stg_062b.43824]
+Maurice
+"But there are enemies...!"
+
+[stg_062b.43872]
+Renton
+"It's all right. It'll work out somehow, I'm sure!"
+
+[stg_062b.43920]
+Jamil
+"All machines, intercept the enemy without delay! We'll meet the enemy here until Eureka gets back!"
+
+[stg_062b.44016]
+Holland
+(Eureka...)
+
+[stg_062b.44048]
+Renton
+(What's wrong, Eureka...? What in the world has happened to you...?!)
+
+[stg_062b.44128]
+Shaya
+"Say, Mimsy. I've been thinking this for a while now... Haven't the Chiram's attacks gotten fiercer?"
+
+[stg_062b.44240]
+Mimsy
+"Aren't they getting impatient to catch Kei too?"
+
+[stg_062b.44304]
+Captain
+"No, no! The way they attack... Those guys aren't thinking of anything as mild as capture!"
+
+[stg_062b.44384]
+Mimsy
+"Then you mean that the Chiram are trying to kill Kei?!"
+
+[stg_062b.44448]
+Mome
+"But if there's no Master Kei, who's the Singularity, wouldn't Space-Time Repair be impossible?"
+
+[stg_062b.44544]
+Shaya
+"They can't mean to go through with Space-Time Repair with only the Singularity on the Chiram's side..."
+
+[stg_062b.44624]
+Papty
+"Chief! I've confirmed new units approaching! This time it's the Federation Forces!"
+
+[stg_062b.44704]
+Shaya
+"Whaaat?!"
+
+[stg_062b.44736]
+Matthieu
+"Damn it! All the way out here, too! They sure work hard!"
+
+[stg_062b.44800]
+Stoner
+"Look, Matthieu! There's that black KLF from the other day too!"
+
+[stg_062b.44864]
+Anemone
+"What the...? TheEND's little look-alike isn't here."
+
+[stg_062b.44944]
+Dominic
+"Anemone, type ZERO has nothing to do with today's mission. Take those people without delay..."
+
+[stg_062b.45040]
+Anemone
+"Shut up, Dominic! You can just look after Gulliver!"
+
+[stg_062b.45136]
+Dominic
+"All right, Anemone. I'll be praying for your safety."
+
+[stg_062b.45200]
+Anemone
+"What's that supposed to mean...? You're gross...!"
+
+[stg_062b.45248]
+Dominic
+(I'm sorry, Anemone... That's about all that I can do for you...)
+
+[stg_062b.45344]
+Dominic
+(So... I'll be praying for your safety...)
+
+[stg_062b.45408]
+Jurgens
+"All machines, begin the attack! Our target is {SQUAD}! Don't lay hands on the Chiram!"
+
+[stg_062b.45504]
+Witz
+"It doesn't look like we'll get away in the confusion of a three-way battle this time!"
+
+[stg_062b.45568]
+Hilda
+"To the Earth Federation, the Chiram's a friendly nation, after all."
+
+[stg_062b.45632]
+Gauli
+"So we've got nothing but enemies all around us...! It looks like we've got our backs to the wall!"
+
+[stg_062b.45696]
+Holland
+"Damn it...! Like I'd go down in a place like this...!"
+
+[stg_062b.45760]
+Jiron
+"If it's come to this, then what the hell! I'll go wild till the very last moment!"
+
+[stg_062b.45840]
+Toniya
+"There's something on the radar! Something's coming into this area!"
+
+[stg_062b.45904]
+Sara
+"More enemy reinforcements?!"
+
+[stg_062b.45936]
+Garrod
+"It's the Archangel! The guys who kidnapped the princess of Orb!"
+
+[stg_062b.46016]
+Waltfeld
+"It looks like you're having a hard time, Gekkostate."
+
+[stg_062b.46080]
+Hap
+"The Desert Tiger! You can't be after us too, can you?!"
+
+[stg_062b.46160]
+Waltfeld
+"It's the other way around. We'll cover you, so get out of this area."
+
+[stg_062b.46240]
+Talho
+"Is this meant as thanks for that job in Orb?"
+
+[stg_062b.46288]
+Waltfeld
+"You can take it that way."
+
+[stg_062b.46336]
+Murrue
+(They're at the center of the New Federation's disturbing movements...)
+
+[stg_062b.46400]
+Murrue
+(We can't have them struck down now.)
+
+[stg_062b.46464]
+Garrod
+"But your timing's way too good. And here we were, hiding."
+
+[stg_062b.46544]
+Waltfeld
+"We had somebody to show us the way, you see."
+
+[stg_062b.46592]
+Ennil
+"Long time no see, Garrod."
+
+[stg_062b.46624]
+Garrod
+"Ennil...! You're here too?!"
+
+[stg_062b.46672]
+Toniya
+"Huh?! Garrod and Ennil know each other?!"
+
+[stg_062b.46736]
+{HERO}
+"Leave the complicated stuff for later! We're in a big pinch here!"
+
+[stg_062b.46800]
+Garrod
+"Ennil... I'm gonna trust you!"
+
+[stg_062b.46848]
+Ennil
+"I never thought that you'd say something like that to me..."
+
+[stg_062b.46912]
+Ennil
+"...Thank you, Garrod... It looks like I made it before it was something I couldn't take back..."
+
+[stg_062b.47008]
+Toniya
+"Ennil..."
+
+[stg_062b.47040]
+Waltfeld
+"So that's how it is. Let's get out of here at once."
+
+[stg_062b.47104]
+Holland
+"No can do... We can't afford to leave this place!"
+
+[stg_062b.47184]
+Holland
+"It's up to you if you wanna help, but I'm not movin' from here, no matter what!"
+
+[stg_062b.47264]
+Jamil
+"Archangel, Holland's words are the will of us all."
+
+[stg_062b.47344]
+Waltfeld
+"...We've got no choice. Then we'll cover you as best we can."
+
+[stg_062b.47440]
+Waltfeld
+"Let's do this, Kira. Are you ready?"
+
+[stg_062b.47504]
+Kira
+"...I too, before it becomes something that I can't take back..."
+
+[stg_062b.47568]
+Kira
+"I'll do what I have to do. Whatever may stand in my way."
+
+[stg_062b.47632]
+Matthieu
+"That's the same old Freedom!"
+
+[stg_062b.47680]
+Garrod
+"So he's going his own way. He's a pretty big outsider himself!"
+
+[stg_062b.47760]
+Anemone
+"What's with that guy?! If you're gonna get in our way, I'll melt your brains!"
+
+[stg_062b.47856]
+Kira
+"If there's no other way than to fight, then I..."
+
+[stg_062b.47904]
+Gidget
+"I've confirmed that the enemy force is destroyed!"
+
+[stg_062b.47952]
+Ken-Goh
+"Don't let your guard down! There are more enemies coming!"
+
+[stg_062b.48000]
+Gidget
+"I've confirmed a new unit approaching! It's the Federation Forces!"
+
+[stg_062b.48064]
+Ken-Goh
+"Reinforcements!"
+
+[stg_062b.48096]
+Roybea
+"Wait a second! There's a limit to everything, you know!"
+
+[stg_062b.48176]
+Garrod
+"Damn it! Isn't it done yet, Renton?!"
+
+[stg_062b.48224]
+Tiffa
+(Eureka...)
+
+[stg_062b.48256]
+Renton
+"Eurekaaa!"
+
+[stg_062b.48288]
+Eureka
+"...I'm sorry..."
+
+[stg_062b.48320]
+Renton
+"What?!"
+
+[stg_062b.48352]
+Eureka
+"I'm sure that I'm being punished..."
+
+[stg_062b.48416]
+Eureka
+"...Say... What's going to... happen to me...?"
+
+[stg_062b.48480]
+Renton
+"Let's go back...! Let's go back to everybody!"
+
+[stg_062b.48528]
+Eureka
+"I... I...... I'm sorry..."
+
+[stg_062b.48576]
+Renton
+"It's all right!! I'll protect you... I'll protect you, no matter what!!"
+
+[stg_062b.48640]
+Gainer
+"The Nirvash! Is that you, Renton?!"
+
+[stg_062b.48688]
+Renton
+"I'm sorry, I'm sorry, I'm sorry... I'm the one who has to apologize. I'm the one who was selfish..."
+
+[stg_062b.48800]
+Eureka
+"......"
+
+[stg_062b.48832]
+Renton
+"You were desperate, Eureka... And you were ready for anything when you said you'd leave the Nirvash to me!"
+
+[stg_062b.48944]
+Renton
+"And yet I... I...!"
+
+[stg_062b.48992]
+Garrod
+"Run, Renton!"
+
+[stg_062b.49024]
+Renton
+"Uaaaaaaaaaah!!"
+
+[stg_062b.49072]
+Gain
+"What?!"
+
+[stg_062b.49104]
+Holland
+"That kid..."
+
+[stg_062b.49136]
+Renton
+"Please, Nirvash! Give me power!"
+
+[stg_062b.49200]
+Renton
+"Give me the power to protect Eureka!!"
+
+[stg_062b.49248]
+Holland
+"This is bad! Run, everybody!!"
+
+[stg_062b.49296]
+{HERO}
+"This is the same as in Bellforest...!"
+
+[stg_062b.49344]
+Holland
+"Here it comes, the Seven Swell!!"
+
+[stg_062b.49392]
+Renton
+"Uaaaaaaaaaaah!!"
+
+[stg_062b.49440]
+Jurgens
+"I regret to say that this ship is falling back! We'll count on our friendly forces to put up a good fight from here!"
+
+[stg_062b.49520]
+Anemone
+"I'm bored! My little look-alike isn't here, either!"
+
+[stg_062b.49584]
+Anemone
+"And this place... makes me feel sick, somehow... I'm going home...!"
+
+[stg_062b.49648]
+Garrod
+"Hurry, Renton! It doesn't look like we can hold out for that long here!"
+
+[stg_062b.49744]
+Jiron
+"Uooh! Come on, if you're coming! There's no way we're pulling out until Renton and Eureka get back!"
+
+[stg_062b.49840]
+Gainer
+"Renton...! If you're going to call me your big brother, then you'd better do it!"
+
+[stg_062b.49920]
+Gainer
+"Because I believe in you!"
+
+[stg_062b.49968]
+Ryoma
+"If we lose here, then all that Renton's doing to bring Eureka back will be for nothing too!"
+
+[stg_062b.50064]
+Ryoma
+"We're going to hold out until they get back, no matter what!"
+
+[stg_062b.50128]
+Marin
+"I'm part of this unit too...! If one of us is putting his life on the line, then I'll give it everything I've got too!"
+
+[stg_062b.50224]
+Apollo
+"Show some guts, Renton! Show that boss o' yours that a brat can do it in a brat's way!"
+
+[stg_062b.50336]
+Kei
+"I like it... Running flat out for the girl you've fallen for!"
+
+[stg_062b.50400]
+Kei
+"Do your best, Renton! We'll manage somehow over here!"
+
+[stg_062b.50480]
+Holland
+"Renton... If anythin' should happen to Eureka, I'll..."
+
+[stg_062b.50560]
+Holland
+"Damn it! How did it come to this?!"
+
+[stg_062b.50624]
+Mel
+"Renton's doing his best for Eureka too! We won't be beaten either!"
+
+[stg_062b.50720]
+{HERO}
+"That's right, Mel! If we screw up here, it'd be a disgrace to the name of The Heat!"
+
+[stg_062b.50816]
+Kira
+"I made a vow... That I won't kill anybody anymore..."
+
+[stg_062b.50880]
+Kira
+"So I'll only take away their power to fight...! That's my battle!"
+
+[stg_062b.50944]
+Ennil
+(A vow not to kill, huh...? Now then... How far will he get with it, I wonder...?)
+
+[stg_062b.51024]
+Anemone
+"This guy! He's even quicker than he looks!"
+
+[stg_062b.51088]
+Kira
+"I don't want to fight, but if you're going to come at me...!"
+
+[stg_062b.51152]
+Anemone
+"Things like that make me sick! If you don't feel like fighting, then stay out of it!!"
+
+[stg_062b.54224]
+ 
+                     - Hacienda - Old excavation site -
+
+[stg_062b.54272]
+Gidget
+"This cave... It looks like it's from the world that we were in."
+
+[stg_062b.54336]
+Sara
+"Because the rock here is that 《Scub Coral》?"
+
+[stg_062b.54400]
+Jobs
+"That's right. And it looks like this is the site of an old LFO excavation."
+
+[stg_062b.54480]
+Bello
+"Excavation...? You mean those LFO things are buried in the ground?"
+
+[stg_062b.54560]
+Jobs
+"The part that you could call the skeleton of an LFO, the so-called Archetype, is buried deep inside the Scub."
+
+[stg_062b.54672]
+Jobs
+"When you embed machinery in that Archetype so that a person can operate it, you get the LFOs that we use."
+
+[stg_062b.54784]
+Woz
+"And by the way, Eureka's Nirvash is the first LFO ever built in the world."
+
+[stg_062b.54880]
+Sara
+"Hmmm... So that's why it's called type ZERO."
+
+[stg_062b.54944]
+Eureka
+"...Renton."
+
+[stg_062b.54976]
+Renton
+"What is it, Eureka...?"
+
+[stg_062b.55008]
+Eureka
+"Is the Nirvash doing well?"
+
+[stg_062b.55056]
+Renton
+"Oh..."
+
+[stg_062b.55088]
+Renton
+"Come to think of it, you... haven't been going out on sorties lately, Eureka."
+
+[stg_062b.55152]
+Renton
+"It looks as if you were trying not to go near the Nirvash, somehow."
+
+[stg_062b.55232]
+Renton
+"Could it be that you're... not feeling well?"
+
+[stg_062b.55280]
+Eureka
+"...I don't know..."
+
+[stg_062b.55312]
+Renton
+"Say... If you like, should I pilot the Nirvash?"
+
+[stg_062b.55392]
+Renton
+"You know... I did a pretty good job of fighting at Zonder Epta too, and..."
+
+[stg_062b.55472]
+Renton
+"And it's, how do you say, pretty strange to me, too...? But I could pilot it, you know. Is that what they call talent?"
+
+[stg_062b.55584]
+Renton
+"As if I had any!"
+
+[stg_062b.55632]
+Renton
+"But who knows... Maybe the Nirvash and I are a good match."
+
+[stg_062b.55712]
+Renton
+"Or rather, maybe the Nirvash is saying that it likes me better than you."
+
+[stg_062b.55808]
+Eureka
+"...!"
+
+[stg_062b.55840]
+Eureka
+"...You're right. Maybe that's so..."
+
+[stg_062b.55888]
+Eureka
+"I... can't do anything now... So the Nirvash... you should..."
+
+[stg_062b.55968]
+Renton
+"W-wait a second! I was only joking just now..."
+
+[stg_062b.56048]
+Eureka
+"But! I'm sure that's better! Because that's what the child wants, too!"
+
+[stg_062b.56128]
+Renton
+"Eureka..."
+
+[stg_062b.56160]
+Eureka
+"I'll talk to Holland about it... So take care of that child for me..."
+
+[stg_062b.56240]
+Renton
+"What the heck...?"
+
+[stg_062b.56272]
+Renton
+(I... thought that Eureka was suffering because of the Nirvash... and that's why, and yet...)
+
+[stg_062b.56368]
+Renton
+(And yet Eureka doesn't understand... Not a thing about me...)
+
+[stg_062b.56448]
+Renton
+(Or why I got into the Nirvash at Zonder Epta... It was all for you, Eureka...!)
+
+[stg_062b.56560]
+Holland
+"...What d'you think about Eureka, Mischa?"
+
+[stg_062b.56608]
+Mischa
+"I don't know... But it looks like she's getting some kind of stress from this excavation site."
+
+[stg_062b.56704]
+Holland
+"Is it the influence of the Scub? Or..."
+
+[stg_062b.56752]
+Mischa
+"The Nirvash? All that I can say is that both are possible."
+
+[stg_062b.56832]
+Mischa
+"But she's keeping the Nirvash away from her. It's the first time that this has happened."
+
+[stg_062b.56928]
+Mischa
+"Yes... Probably the first time since she was born."
+
+[stg_062b.56992]
+Holland
+"......"
+
+[stg_062b.57024]
+Mischa
+"...Have you ever thought about why LFOs have the shape of a human being?"
+
+[stg_062b.57104]
+Holland
+"...I'm always thinkin' about it, whenever I'm ridin' the waves."
+
+[stg_062b.57184]
+Holland
+"Adrock might've been able to answer that question, but..."
+
+[stg_062b.57264]
+Mischa
+"Adrock Thurston... The hero who saved the world from the Summer of Love... The owner of the Amita Drive..."
+
+[stg_062b.57376]
+Mischa
+"Your teacher... And Renton's father..."
+
+[stg_062b.57440]
+Jiron
+"Heave-ho! Dig, dig, Fatman!"
+
+[stg_062b.57504]
+Fatman
+"!"
+
+[stg_062b.57536]
+Apollo
+"...What are ya doin', you guys?"
+
+[stg_062b.57584]
+Jiron
+"Can't you tell by looking? We're digging, digging."
+
+[stg_062b.57632]
+{HERO}
+"It looks like there are those LFO Archetypes buried here, ya see."
+
+[stg_062b.57712]
+Daiku
+"If we dig one up and sell it off, it'll make us a fortune."
+
+[stg_062b.57776]
+Ryoma
+"But I thought that our money troubles had been settled for the moment, with Shaya and Mimsy paying out of their own pockets..."
+
+[stg_062b.57888]
+Jiron
+"That's that, and this is this. ...My old man was a Rockman who dug for Blue Stone too."
+
+[stg_062b.58000]
+Jiron
+"When I hear that there's treasure buried in the ground, I just feel like digging it up."
+
+[stg_062b.58080]
+Sirius
+"I hardly think that something of such value will be found so easily."
+
+[stg_062b.58160]
+Blume
+"What are you talking about? Your Aquarion was buried somewhere too, right?"
+
+[stg_062b.58256]
+Sirius
+"Mrgh..."
+
+[stg_062b.58288]
+Apollo
+"Now that ya mention it, that's true. Maybe I'll have a go at diggin' too."
+
+[stg_062b.58368]
+Apollo
+"Hayato, bring Liger over here. If ya use that, diggin' a hole's a cinch."
+
+[stg_062b.58448]
+Hayato
+"I refuse. Getter isn't a machine for construction work."
+
+[stg_062b.58528]
+{HERO}
+"Then this calls for the Gunleon an' the Walker Machines."
+
+[stg_062b.58592]
+Hayato
+"Better not. If you move a machine just for fun, the leader'll get in a bad mood again."
+
+[stg_062b.58688]
+Ryoma
+"I didn't mean to be that strict about it...!"
+
+[stg_062b.58736]
+Hayato
+"I'm not talking about you. I mean the leader of Gekkostate."
+
+[stg_062b.58800]
+Benkei
+"That's true... That gentleman's been looking grumpy ever since we left Japan."
+
+[stg_062b.58896]
+Hayato
+"To be exact, it's been since we ran into that Coralian thing."
+
+[stg_062b.58976]
+Jiron
+"Let sleeping dogs lie, as they say. If it's going to bring us needless trouble, we'll do it with nothing but a pickaxe."
+
+[stg_062b.59088]
+Garrod
+"But come to think of it, the GX was buried too, and I'm using it because we dug it up."
+
+[stg_062b.59184]
+Chill
+"It's the same with Loran's Whiskers, and Sochie and her friends' Kapools."
+
+[stg_062b.59248]
+Gainer
+"King Gainer's the same. The Overmen were built before the Great Cataclysm, and they've been dug up."
+
+[stg_062b.59360]
+{HERO}
+"It looks like they've all got pretty much the same story behind 'em."
+
+[stg_062b.59424]
+Gainer
+"Then is the Gunleon too...?"
+
+[stg_062b.59472]
+Mel
+"Yeah. The Gunleon's something that Papa dug up."
+
+[stg_062b.59536]
+{HERO}
+"An' the Chief fixed it up, an' used it for his Repairman work."
+
+[stg_062b.59616]
+Ryoma
+"That's a surprise..."
+
+[stg_062b.59648]
+Ryoma
+"Leaving Aquarion aside, there were all sorts of things buried in the ground of the world where Gainer and the others were."
+
+[stg_062b.59760]
+Gainer
+"It seems that all sorts of things happened in the time of the Great Cataclysm. Though we don't know the details..."
+
+[stg_062b.59856]
+Jiron
+"Arthur called that time the Black History."
+
+[stg_062b.59936]
+Apollo
+"Who's this Arthur?"
+
+[stg_062b.59984]
+Jiron
+"He was the most important person in the 《Innocent》. He knew an awful lot, and he taught us all sorts of things."
+
+[stg_062b.60096]
+Garrod
+"The Black History..."
+
+[stg_062b.60128]
+Mel
+"What is it, Garrod?"
+
+[stg_062b.60176]
+Garrod
+"That Rena girl said it... The wings of a butterfly, a black history..."
+
+[stg_062b.60256]
+Blume
+"What the heck's that?"
+
+[stg_062b.60288]
+Apollo
+"No need to worry about it. What she says makes no sense at all, just like old Fudo."
+
+[stg_062b.60400]
+Kei
+"...But I don't suppose that we can stay here for that long, either..."
+
+[stg_062b.60464]
+Jabby
+"Why not? I don't think that this place can be found so easily, not even by the Federation Forces or the Chiram..."
+
+[stg_062b.60576]
+Kei
+"Have you forgotten, Jabby? The Chiram bunch have got a sensor that can detect Singularities."
+
+[stg_062b.60672]
+Jabby
+"Come to think of it...!"
+
+[stg_062b.60704]
+Mome
+"Then the Chiram are going to find you, wherever you hide, Master Kei?"
+
+[stg_062b.60784]
+Kei
+"That's what it comes to..."
+
+[stg_062b.60816]
+Marin
+"Hey..."
+
+[stg_062b.60848]
+Kei
+"...Oops, it looks like you heard us."
+
+[stg_062b.60896]
+Kei
+"So what do you mean to do, Marin? Do you mean to throw me out, since I'm the enemy's target?"
+
+[stg_062b.60976]
+Marin
+"That's not what I mean to do. The one I've got business with is the monster there."
+
+[stg_062b.61056]
+Jabby
+"By monster, do you mean me?!"
+
+[stg_062b.61120]
+Marin
+"You... I hear that you can sense Space-Time Shifts. What do you think about that cloud they call the Coralian?"
+
+[stg_062b.61216]
+Jabby
+"What do I think...? Um..."
+
+[stg_062b.61248]
+Marin
+"Baldios is equipped with a Subspace sensor that was made on S-1."
+
+[stg_062b.61328]
+Marin
+"That sensor measured a distortion in the Dimensional Boundary around that cloud."
+
+[stg_062b.61408]
+Jabby
+"......"
+
+[stg_062b.61440]
+Marin
+"And on top of that, there was a shift at that time. Tell me what you think about this."
+
+[stg_062b.61536]
+Jabby
+"...Then I will be honest. I'm terribly afraid of that thing they call the Coralian."
+
+[stg_062b.61648]
+Kei
+"Afraid...?"
+
+[stg_062b.61664]
+Jabby
+"Yes... I think that that cloud is a 'gate' that leads to another dimension, another world."
+
+[stg_062b.61760]
+Marin
+"I knew it... I think, too, that the existence of that cloud has made the Dimensional Boundary collapse."
+
+[stg_062b.61856]
+Marin
+"If a number of those should appear, or something on an even larger scale, something will happen that we can't even imagine."
+
+[stg_062b.61984]
+Kei
+"Then has the Space-Time Collapse got to do with that Coralian?"
+
+[stg_062b.62064]
+Marin
+"That's more than I know."
+
+[stg_062b.62112]
+Marin
+"Your name's Jabby, isn't it...? Is that the fear that you spoke of?"
+
+[stg_062b.62208]
+Jabby
+"...It just came to my mind, so I can't explain it very well..."
+
+[stg_062b.62288]
+Jabby
+"But I feel as if there 'is' something on the other side of that cloud."
+
+[stg_062b.62368]
+Marin
+"What do you mean by 'something'?"
+
+[stg_062b.62400]
+Jabby
+"...I don't know... I'm only afraid... even though I don't know what it is..."
+
+[stg_062b.62496]
+Kei
+"To think that it scares Jabby that much... Whatever that something is, is it our enemy...?"
+
+[stg_062b.62608]
+ 
+                             - Gekko-Go, living room -
+
+[stg_062b.62656]
+Rena
+"Are you afraid?"
+
+[stg_062b.62688]
+Eureka
+"Oh..."
+
+[stg_062b.62720]
+Tiffa
+"You are frightened of something."
+
+[stg_062b.62768]
+Eureka
+"You can... tell what's going on with me?"
+
+[stg_062b.62816]
+Tiffa
+"Because I was the same as you..."
+
+[stg_062b.62864]
+Eureka
+"Please, tell me... What should I do? If I... go on like this..."
+
+[stg_062b.62944]
+Rena
+"...You accept it."
+
+[stg_062b.62976]
+Tiffa
+"Don't be afraid of changing... People throw something away, and gain something."
+
+[stg_062b.63056]
+Eureka
+"But..."
+
+[stg_062b.63088]
+Rena
+"It's something that everybody goes through. From child to adult, from chrysalis to butterfly..."
+
+[stg_062b.63168]
+Eureka
+"But...! I've gone strange! I... I..."
+
+[stg_062b.63248]
+Tiffa
+"Calm down. Those children can feel it when you're upset."
+
+[stg_062b.63312]
+Linck
+"Mama..."
+
+[stg_062b.63344]
+Eureka
+"Linck..."
+
+[stg_062b.63376]
+Maeter
+"Mama... Are you not feeling well...?"
+
+[stg_062b.63424]
+Maurice
+"Let's go, Maeter, Linck..."
+
+[stg_062b.63472]
+Eureka
+"Everyone..."
+
+[stg_062b.63504]
+Tiffa
+"Eureka... Calm your heart. Because everybody changes."
+
+[stg_062b.63584]
+Rena
+"If you can't accept that, then nothing will happen... But that is a slow kind of ruin."
+
+[stg_062b.63680]
+Tiffa
+"We'll help you too... So let's look for it together."
+
+[stg_062b.63744]
+Eureka
+"I..."
+
+[stg_062b.63776]
+Tiffa
+"Eureka...!"
+
+[stg_062b.63808]
+Renton
+"Eurekaaa! Where are youuu?! Please answer me!"
+
+[stg_062b.63888]
+Renton
+"I want to say sorry to youuu!!"
+
+[stg_062b.63936]
+Renton
+(I... wanted to help you, and that's why I said that I'd pilot the Nirvash, but it looks like I've hurt you...)
+
+[stg_062b.64048]
+Renton
+(I... told you, when we first met, that I understand how machines feel...)
+
+[stg_062b.64128]
+Renton
+(And you said, but isn't that natural...? I was happy that we were the same. But... it isn't like that...)
+
+[stg_062b.64240]
+Renton
+(I only feel like I understand how machines feel... It may be that I've just been telling myself so.)
+
+[stg_062b.64336]
+Renton
+(But I guess you really do share your feelings with the Nirvash...)
+
+[stg_062b.64432]
+Renton
+(I... think... I've been together with you for quite a long time now, and I don't understand a thing about you, or how you feel...)
+
+[stg_062b.64544]
+Renton
+(I... want to understand you more... So...)
+
+[stg_062b.64608]
+Renton
+"So! Answer me, Eurekaaa!! Eurekaaa!!"
+
+[stg_062b.64688]
+Renton
+"Is that the Nirvash...?! And Eureka...?"
+
+[stg_062b.64752]
+Eureka
+(That's right... I was looking for a book... I've got to find it, I've got to find the book...)
+
+[stg_062b.64832]
+Eureka
+(If I don't hurry, the bus will leave. If I don't hurry, the sun will go down.)
+
+[stg_062b.64912]
+Eureka
+(I've got to find my book, quickly. If I don't hurry, the night will melt me.)
+
+[stg_062b.64992]
+Eureka
+"Found you..."
+
+[stg_062b.65024]
+Eureka
+(...This is me... A book without words... A book with nothing written in it... That's me...)
+
+[stg_062b.65120]
+Eureka
+(Me, who has nothing... Me, who is nothing... I couldn't find myself...)
+
+[stg_062b.65200]
+Eureka
+(...I'm melting...)
+
+[stg_062b.65232]
+Eureka
+(I'm melting... I'm melting away... I'm scared, I'm scared...)
+
+[stg_062b.65296]
+Eureka
+(Somebody... Somebody help me... Please, somebody... Help me, somebody...)
+
+[stg_062b.65376]
+Eureka
+(Help me, help me... Renton...!)
+
+[stg_062b.65456]
+ 
+                                - Archangel, bridge -
+
+[stg_062b.65504]
+Ennil
+"Thank you... You've been a great help to me in many ways."
+
+[stg_062b.65568]
+Murrue
+"The same to you. Thanks to the information that you gave us, we've got a much better idea of what the New Federation and the Chiram are doing."
+
+[stg_062b.65680]
+Ennil
+"I've been on the road, following the {SQUAD} bunch, you see."
+
+[stg_062b.65744]
+Ennil
+"The Federation, the Chiram, Emaan, they're all pretty much birds of a feather."
+
+[stg_062b.65824]
+Murrue
+"And while we were at it, we were able to see the {SQUAD} of the rumors with our own eyes, too."
+
+[stg_062b.65920]
+Ennil
+"Rumors?"
+
+[stg_062b.65936]
+Murrue
+"Yes... I saw a few stories on the UN that bothered me, but it looks like we had misunderstood."
+
+[stg_062b.66048]
+Ennil
+"To think that they're being talked about in a place like that. That bunch has gotten famous."
+
+[stg_062b.66128]
+Waltfeld
+"But it's a pity... It was all that we could do to get away from that strange light, and in the end we lost them..."
+
+[stg_062b.66256]
+Ennil
+"Don't worry about it. ...I haven't got the right to show them my face."
+
+[stg_062b.66336]
+Waltfeld
+"There aren't many men who'd dislike a beauty like you. Go and see them with your head held high."
+
+[stg_062b.66432]
+Ennil
+"Thank you... But it's no good... I've been turned down once already."
+
+[stg_062b.66512]
+Ennil
+"...So, what do you people mean to do now?"
+
+[stg_062b.66576]
+Waltfeld
+"Let me see... We've got hold of what the Federation's up to, so I guess we'll head for Gibraltar..."
+
+[stg_062b.66672]
+Ennil
+"Gibraltar... One of ZAFT's main strongholds..."
+
+[stg_062b.66736]
+Ennil
+"Come to think of it, you people... I hear that you fought the other {SQUAD}, over in Gallia."
+
+[stg_062b.66832]
+Murrue
+"It isn't as if we wanted it to turn out like that..."
+
+[stg_062b.66896]
+Waltfeld
+"But now that we can see what both the Federation and PLANT are doing, it looks like it's about time for us to take action too."
+
+[stg_062b.67024]
+Ennil
+"Action...?"
+
+[stg_062b.67056]
+Kira
+"...A battle to keep this world from going in the wrong direction."
+
+[stg_062b.67120]
+Ennil
+"Heh... Heh heh heh..."
+
+[stg_062b.67152]
+Cagalli
+"Don't laugh...! We're serious...!"
+
+[stg_062b.67200]
+Ennil
+"I'm sorry, princess. What he said is perfectly sensible."
+
+[stg_062b.67264]
+Ennil
+"Yes... It was just like the words of a saint standing on high."
+
+[stg_062b.67336]
+Kira
+"Huh...?"
+
+[stg_062b.67360]
+Ennil
+"You... You didn't finish off the enemies during the battle, and you did it on purpose, didn't you?"
+
+[stg_062b.67440]
+Kira
+"Yes..."
+
+[stg_062b.67456]
+Ennil
+"As someone who fought beside you, let me say just one thing."
+
+[stg_062b.67520]
+Ennil
+"If there's anyone who can get something done in a world like this without getting his own hands dirty, that could only be a real god."
+
+[stg_062b.67616]
+Ennil
+"Well, this is where I say goodbye. I'll be praying that your battle goes well."
+
+[stg_062b.67712]
+Ennil
+"And I don't mean it sarcastically."
+
+[stg_062b.67744]
+Waltfeld
+"You take care too, Ennil El..."
+
+[stg_062b.67792]
+Kira
+"......"
+
+[stg_062b.67808]
+Cagalli
+"Don't let it bother you, Kira. Whatever anybody else says, you just stick to your own way."
+
+[stg_062b.67904]
+Kira
+"Yeah..."
+
+[stg_062b.67920]
+Kira
+(...I decided it myself... But...)
+
+[stg_062b.67968]
+Kira
+(Athrun... Am I really walking the right path...?)
+
+[stg_062b.68032]
+Kira
+(If I see you once more, will I find the answer...?)
+
+[stg_062b.68112]
+ 
+                                - Gekko-Go, hangar -
+
+[stg_062b.68160]
+Holland
+"What's the meaning of this?"
+
+[stg_062b.68208]
+Renton
+"I don't know..."
+
+[stg_062b.68240]
+Holland
+"You were there, weren't you?!"
+
+[stg_062b.68288]
+Renton
+"I don't know! Even I... Even I don't know, okay?!"
+
+[stg_062b.68368]
+Holland
+"Don't tell me you don't know... What the hell happened? What did you do to Eureka?!"
+
+[stg_062b.68464]
+Renton
+"I don't know any of it... By the time I found her, Eureka was like this already, and..."
+
+[stg_062b.68560]
+Renton
+"when I got her into the Nirvash, Eureka lost consciousness right away..."
+
+[stg_062b.68640]
+Holland
+"What?! Then you... Don't tell me you did the Seven Swell by yourself...?"
+
+[stg_062b.68720]
+Renton
+"But Eureka... Eureka had gotten like that...!"
+
+[stg_062b.68800]
+Holland
+"Shut up!!"
+
+[stg_062b.68832]
+Renton
+"!"
+
+[stg_062b.68848]
+Mischa
+"Holland, I'll take Eureka to the infirmary for now."
+
+[stg_062b.68912]
+Mischa
+"...Though I don't know what I can do for her..."
+
+[stg_062b.68960]
+Holland
+"Please, Mischa..."
+
+[stg_062b.68992]
+Mischa
+"You go up to the bridge. They say that there's a message from Captain Lowen of Chimera."
+
+[stg_062b.69088]
+Holland
+"Chimera... The New Federation Forces..."
+
+[stg_062b.69168]
+Hap
+"Holland, the Freeden and the Glomar and the Iron Gear are all safe, they say."
+
+[stg_062b.69248]
+Holland
+"Who cares about that? Put Chimera's transmission through."
+
+[stg_062b.69328]
+Talho
+"What a way to talk! And after everybody ran for their lives through the Seven Swell!"
+
+[stg_062b.69424]
+Holland
+"Gidget, put it through."
+
+[stg_062b.69472]
+Gidget
+"Y-yes, sir!"
+
+[stg_062b.69504]
+Talho
+"Holland!"
+
+[stg_062b.69536]
+Holland
+"Shut up...!"
+
+[stg_062b.69568]
+Lowen
+"To {SQUAD}. This is Captain Lowen General. I am truly glad that you are safe."
+
+[stg_062b.69648]
+Holland
+"Spare me the boring greetings. I've got a favor to ask of you."
+
+[stg_062b.69712]
+Lowen
+"A favor?"
+
+[stg_062b.69744]
+Holland
+"I want to borrow the power of the Federation Forces. ...You're close by, aren't you? I'll tell you the details when we meet."
+
+[stg_062b.69840]
+Lowen
+"Understood. We, too, have someone whom we would like you to meet."
+
+[stg_062b.69920]
+Holland
+"Who's that?"
+
+[stg_062b.69952]
+Lowen
+"Brigadier General Edel Bernal. The leader of us, Chimera."
+
+[stg_062b.70032]
+Holland
+"...Fine. It'll be easier to talk things over that way."
+
+[stg_062b.70096]
+Lowen
+"Very well. Then we will give you the rendezvous point, so please follow our guidance."
+
+[stg_062b.70192]
+Talho
+"Holland! You can't just decide something this important by yourself..."
+
+[stg_062b.70256]
+Holland
+"Shut up! Tell Jamil and the others that we're joinin' up with Chimera!"
+
+[stg_062b.70336]
+Hap
+"What do we do if the others refuse to go?"
+
+[stg_062b.70384]
+Holland
+"Then we'll go by ourselves... There's no other way...!"
+
+[stg_062b.70464]
+Ken-Goh
+"For Eureka's sake?"
+
+[stg_062b.70496]
+Holland
+"Yeah..."
+
+[stg_062b.70528]
+Talho
+"...It makes me sick! Every one of you, whenever you open your mouths, it's Eureka, Eureka!"
+
+[stg_062b.70624]
+Hap
+"Talho..."
+
+[stg_062b.70656]
+Talho
+"I know! She's not just any woman, is she?!"
+
+[stg_062b.70720]
+Holland
+(Wait for me, Eureka... I'll do somethin' about it... I'll do somethin', you'll see...)
+
+[stg_062b.70800]
+Holland
+(Whatever means I have to use...)
+

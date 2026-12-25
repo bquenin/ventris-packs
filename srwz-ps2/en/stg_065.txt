@@ -1,0 +1,1712 @@
+[stg_065.32384]
+Breaker
+"Ha ha ha! Burn, burn it all down! Goddamn it!!"
+
+[stg_065.32464]
+Breaker
+"Still, raiding the place to let off steam... That makes us bad guys, plain and simple."
+
+[stg_065.32544]
+Breaker
+"Don't let that bother you! It's that kind of a world! Let's live it up!"
+
+[stg_065.32640]
+{HERO}
+"Then I guess ya can't complain if ya get your asses kicked!"
+
+[stg_065.32704]
+Garrod
+"Is that {HERO} and the others?!"
+
+[stg_065.32736]
+Renton
+"Everyone..."
+
+[stg_065.32768]
+Charles
+"Oh...? Friends of the boy's? That's a pretty flashy bunch."
+
+[stg_065.32832]
+Kei
+"Hey, Garrod. It looks like you've found Renton."
+
+[stg_065.32896]
+Jiron
+"We'll take care of these guys! You two stay back!"
+
+[stg_065.32960]
+Garrod
+"Roger! Let's go, Pala!"
+
+[stg_065.33008]
+Garrod
+"Huh...? Where did she go...?"
+
+[stg_065.33072]
+Ray
+"That girl was the very first one to run away."
+
+[stg_065.33120]
+Charles
+"Thanks, all you helpers! We'll leave it to you for now!"
+
+[stg_065.33200]
+Breaker
+"Wh-what's with you guys?! You think you're champions of justice?!"
+
+[stg_065.33264]
+Kei
+"Sorry. We don't think anything of the kind."
+
+[stg_065.33312]
+Gain
+"If anything, the world has us down as the opposite."
+
+[stg_065.33376]
+Lowen
+"Oh, n-no?!"
+
+[stg_065.33408]
+{HERO}
+"Listen, you... If ya've come this far, then ya'd better make up your mind to it."
+
+[stg_065.33472]
+Mel
+"Never mind, Captain Lowen! You'll stop caring about it before long!"
+
+[stg_065.33552]
+Lowen
+"General Edel... I feel that I'm about to stray from the right path..."
+
+[stg_065.33616]
+Jiron
+"Then here we go! You've burned the town, so don't complain when you get beaten!!"
+
+[stg_065.33696]
+Chill
+"Jiron! Here comes a plane that I've never seen before!"
+
+[stg_065.33744]
+Jiron
+"Friends of the Breakers?!"
+
+[stg_065.33792]
+Pala
+"It's the other way round! I'm here to beat them up!"
+
+[stg_065.33856]
+Garrod
+"Is that you in that fighter, Pala?!"
+
+[stg_065.33920]
+Pala
+"Garrod! Don't tell me that Gundam's the type the Central Government built?!"
+
+[stg_065.34016]
+Garrod
+"Y-yeah... Well, it's something like that."
+
+[stg_065.34080]
+Pala
+"Garrod, lend me your strength! We're going to pay those guys back!"
+
+[stg_065.34144]
+Kei
+"The DX and the fighter combined?!"
+
+[stg_065.34192]
+Pala
+"I did it! It really could combine!"
+
+[stg_065.34240]
+Garrod
+"What's going on, Pala?!"
+
+[stg_065.34288]
+Pala
+"This machine's the G-Falcon. It was built to support Gundams in the war fifteen years ago."
+
+[stg_065.34400]
+{HERO}
+"I get it. So that's why it could combine with the DX too, which is based on the GX."
+
+[stg_065.34480]
+Garrod
+"But Pala... Why have you got a thing like that?"
+
+[stg_065.34560]
+Pala
+"I may not look it, but I'm a member of the AEUG."
+
+[stg_065.34624]
+Garrod
+"What...?!"
+
+[stg_065.34656]
+Pala
+"I'll tell you the details later! The G-Falcon works as an energy pack for the Satellite Cannon too."
+
+[stg_065.34752]
+Pala
+"While we're combined, the time you need for charging gets shorter!"
+
+[stg_065.34832]
+Garrod
+"That's great! ...Let's go, you pick-up artists! Let me pay you back for before!"
+
+[stg_065.34928]
+Mel
+"Darling! There's something coming!"
+
+[stg_065.34976]
+{HERO}
+"It's just a gang o' thugs anyway. No matter how many of 'em come, they're nothin' to us!"
+
+[stg_065.35056]
+Mel
+"But some of them are flying!"
+
+[stg_065.35104]
+Chill
+"Wow, it's a Doran! I haven't seen one in ages!!"
+
+[stg_065.35168]
+Jiron
+"That's a rare one! You hardly ever see them anymore, since the Innocent fell!"
+
+[stg_065.35248]
+Greta
+"I make my things last."
+
+[stg_065.35296]
+Jiron
+"Th-that voice! Is that you, Greta Karas?!"
+
+[stg_065.35344]
+Greta
+"It's been a while, Jiron Amos."
+
+[stg_065.35392]
+Jiron
+"It's the widow! The widow's turned up agaaaaain!!"
+
+[stg_065.35456]
+Greta
+"Is that the first thing you've got to say?! You're as hateful as ever!"
+
+[stg_065.35520]
+Kejinan
+"H-hey, Miss Greta! We mustn't lose any of our strength before we join up with the main force!"
+
+[stg_065.35632]
+Gain
+"It looks like the Siberian Railway people are here too."
+
+[stg_065.35680]
+{HERO}
+"I dunno if I'm sick o' the sight of 'em, or if I've missed 'em..."
+
+[stg_065.35728]
+Enge
+"Miss! Let's get out of here right now!"
+
+[stg_065.35792]
+Enge
+"We can take care of them after we've joined up with the main force..."
+
+[stg_065.35856]
+Greta
+"You're pathetic, for a man! You hired the Karas family to get rid of them, didn't you?"
+
+[stg_065.35952]
+Greta
+"Then I'll save us the trouble, and settle this right here!"
+
+[stg_065.36016]
+Jiron
+"She's got as much nerve as ever! And that's nothing to be happy about!"
+
+[stg_065.36080]
+Greta
+"I'll crush the ones that stand out first!! Starting with that one!!"
+
+[stg_065.36144]
+Garrod
+"Whoa! That thing can fly?!"
+
+[stg_065.36192]
+Greta
+"Ahahahahaha! A Walker Machine can do more than just run around on the ground!"
+
+[stg_065.36288]
+Pala
+"You old bag! How dare you!"
+
+[stg_065.36336]
+Greta
+"Shut up, you wet-behind-the-ears little girl! I'll show you the charms of a mature woman!"
+
+[stg_065.36416]
+???
+"I won't let you get Garrod!"
+
+[stg_065.36464]
+Greta
+"Tch! Somebody got in the way!"
+
+[stg_065.36512]
+Garrod
+"Ennil!"
+
+[stg_065.36544]
+Ennil
+"So we meet again, Garrod. ...Do that other day and today make us even, I wonder?"
+
+[stg_065.36640]
+Garrod
+"What are you talking about?! You've given me way more than enough already, with change to spare!"
+
+[stg_065.36704]
+Ennil
+"Then won't you use that change to hire me? I'll make it worth your while."
+
+[stg_065.36784]
+{HERO}
+"That's a roundabout way to say it, sister! There's no debts between friends!"
+
+[stg_065.36864]
+Ennil
+"Friends, huh...? It's frustrating, but I can't get over that wall..."
+
+[stg_065.36928]
+Garrod
+"Huh...?"
+
+[stg_065.36960]
+Kei
+"Well done, Garrod. I didn't know you had it in you!"
+
+[stg_065.37024]
+Greta
+"Argh! Here comes another little girl to get in my way!"
+
+[stg_065.37104]
+Ennil
+"Sorry about that, miss. I've been through my share of battles too, though."
+
+[stg_065.37184]
+Ennil
+"I'm neither a wet-behind-the-ears brat, nor an old lady who's put on years for nothing."
+
+[stg_065.37264]
+Pala
+"Something about that ticked me off...!"
+
+[stg_065.37296]
+Garrod
+"Please let it go, Pala. Ennil's a comrade of ours!"
+
+[stg_065.37376]
+Garrod
+"None of you have any complaints about Ennil either, do you?"
+
+[stg_065.37424]
+Gain
+"That's between the lady over there and you. I don't mean to stick my nose in."
+
+[stg_065.37488]
+Jiron
+"She helped us out in that last battle, too. If it's all right with you, Garrod, then I've got nothing to say about it."
+
+[stg_065.37600]
+Garrod
+"So that's how it is, Ennil! We're counting on you, all over again!"
+
+[stg_065.37680]
+Ennil
+(Thank you, Garrod...)
+
+[stg_065.37728]
+Greta
+"If that's how it is, I'll see this through to the end! You're with me, Bowlegs and Eyepatch from the Railway!"
+
+[stg_065.37808]
+Enge
+"Hey, Kejinan... Are we really..."
+
+[stg_065.37872]
+Kejinan
+"Don't say it! As long as we're alive, something good's bound to happen someday!!"
+
+[stg_065.37968]
+Gain
+(They're the enemy, but I can't help feeling a little sorry for those two...)
+
+[stg_065.38032]
+Greta
+"Here I come, you brats! I'll make you regret that you didn't take Miss Greta seriously!"
+
+[stg_065.38112]
+Ray
+"The ones who'll have regrets..."
+
+[stg_065.38144]
+Charles
+"are you people."
+
+[stg_065.38176]
+Pala
+"Something else is coming!"
+
+[stg_065.38208]
+Garrod
+"Is that you from before, mister?!"
+
+[stg_065.38256]
+Charles
+"That's right, boy. Sorry we're late."
+
+[stg_065.38320]
+Ray
+"We have to give them plenty of thanks for wrecking our event."
+
+[stg_065.38400]
+Kei
+"Wow... That's one cool KLF!"
+
+[stg_065.38448]
+Charles
+"Thanks, brother. This is our pride and joy, the Spearhead."
+
+[stg_065.38528]
+Greta
+"One after the other, they all come to get in my way! If that's how it is, I'll take on the lot of you!"
+
+[stg_065.38608]
+Jiron
+"Everybody, be careful! There's no handling an old broad when she's angry!"
+
+[stg_065.38672]
+{HERO}
+"Kei... I leave dealin' with the lady to you!"
+
+[stg_065.38720]
+Kei
+"Hmmm... I don't dislike older women, but no thank you to the hysterics. Gain, she's all yours!"
+
+[stg_065.38816]
+Gain
+"Sorry... My rifle isn't suited to shooting ladies."
+
+[stg_065.38880]
+{HERO}
+"Hey, hey, Sniper of the Night! No bein' picky!"
+
+[stg_065.38944]
+Gain
+"I do consider myself a gourmet, you know."
+
+[stg_065.38992]
+Greta
+"You guuuys! I'll shut those big mouths of yours by force!"
+
+[stg_065.39056]
+Lowen
+"U-um... I don't think that you should say things that provoke the enemy too much..."
+
+[stg_065.39136]
+Jiron
+"It's fine, it's fine! It's something like our style of tactics!"
+
+[stg_065.39200]
+Lowen
+"I see..."
+
+[stg_065.39232]
+Charles
+"Then shall we go?! From here on, this is our stage!"
+
+[stg_065.39312]
+Chill
+"Yaaay! They've all run away!"
+
+[stg_065.39376]
+Ray
+"We gave them the thanks they deserved, but that doesn't change the fact that our event got ruined."
+
+[stg_065.39472]
+Charles
+"We can always do it again. As long as there's music and lifting in this world, our journey won't end, right?"
+
+[stg_065.39568]
+Ray
+"You're right..."
+
+[stg_065.39600]
+{HERO}
+"You guys are good. Are ya from the Federation Forces?"
+
+[stg_065.39664]
+Charles
+"...No, we're freelance."
+
+[stg_065.39712]
+Gain
+"Mercenaries. No wonder you move so irregularly."
+
+[stg_065.39776]
+Charles
+"We like to ad-lib, you see. ...Thanks for today. We owe you people one."
+
+[stg_065.39872]
+Garrod
+"Don't worry about it. It's give-and-take when you're in trouble, right?"
+
+[stg_065.39936]
+Ray
+"Heh heh... It was fun doing this together with you."
+
+[stg_065.40000]
+Charles
+"See you! Let's meet again someday, brother!"
+
+[stg_065.40064]
+Kei
+"Those were some nice people."
+
+[stg_065.40096]
+{HERO}
+"That's what boarders are supposed to be like..."
+
+[stg_065.40160]
+{HERO}
+"All the more if it's a man they call the charisma o' the young."
+
+[stg_065.40224]
+Mel
+"By the way, where's Renton?"
+
+[stg_065.40272]
+Jiron
+"Huh...? Come to think of it, he's nowhere to be seen..."
+
+[stg_065.40336]
+Garrod
+"That guy...! He's gone and run off again in the confusion...!"
+
+[stg_065.40416]
+Greta
+"How dare you do that to my Doran!"
+
+[stg_065.40480]
+Greta
+"Remember this! The next time we meet, I'll pay you back without fail!"
+
+[stg_065.40560]
+Gain
+"Scary, scary..."
+
+[stg_065.40592]
+Chill
+"That old lady's powered up, hasn't she?"
+
+[stg_065.40640]
+Jiron
+"That's because she's powered up by about one more year of being an old broad."
+
+[stg_065.40720]
+Kejinan
+"Damn it! At this rate, it'll be another storm of nasty remarks from the Special Adviser!"
+
+[stg_065.40800]
+Kejinan
+"How unlucky can we get with our bosses?!"
+
+[stg_065.40864]
+Enge
+"J-just when they'd accepted my request for a transfer, it comes to this!"
+
+[stg_065.40944]
+Enge
+"How dark does the road ahead in my life get?!"
+
+[stg_065.41008]
+Greta
+"Little boy! Let me hear another cute scream like the one before!"
+
+[stg_065.41088]
+Garrod
+"You've got bad taste, old lady! Don't think you'll get lucky twice!"
+
+[stg_065.41168]
+Greta
+"I can't get enough of it, a youngster putting on a brave face! Just listening to it does wonders for my skin!"
+
+[stg_065.41248]
+Pala
+"If you treat people like brats, you'll get hurt, old lady!"
+
+[stg_065.41312]
+Greta
+"When they see a grown-up woman, they want to call her an old lady! That's just the nature of little girls!"
+
+[stg_065.41392]
+Pala
+"What are you talking about?! Whichever way you look at it, you are an old lady!"
+
+[stg_065.41488]
+Greta
+"I'll make you pay for getting in my way!"
+
+[stg_065.41552]
+Ennil
+"It looks like you've lived on your own as a woman, too..."
+
+[stg_065.41616]
+Greta
+"Because I've stayed true to my dead husband! I'm what you call a widow to the core!"
+
+[stg_065.41696]
+Ennil
+"You're quite a woman. I look up to you, just a little..."
+
+[stg_065.41760]
+Greta
+"That cheeky mouth ticks me off, but aren't you a fine man!"
+
+[stg_065.41824]
+Kei
+"Well, thank you. It doesn't feel bad to be praised."
+
+[stg_065.41888]
+Greta
+"Cry out in a nice voice for me! Otherwise there's no point in knocking you down!"
+
+[stg_065.41984]
+Kei
+"I take that back! It looks like I'll be in trouble if I'm not serious about this!"
+
+[stg_065.42048]
+Jiron
+"It's been a while, Greta! We went and let you go, but it looks like you haven't found yourself a fine man!"
+
+[stg_065.42160]
+Greta
+"It just goes to show that there aren't many men better than my dead Karas Karas!"
+
+[stg_065.42240]
+Chill
+"That's a lie! I bet they all ran away when the old lady came on to them!"
+
+[stg_065.42336]
+Greta
+"You've got a mouth on you, shorty! What a hateful bunch you really are!"
+
+[stg_065.42416]
+Jiron
+"The same goes for you! I'm going to cut through this rotten bond of ours right here!"
+
+[stg_065.42496]
+Greta
+"Why, there's a fine man in a place like this! Now I'm really getting motivated!"
+
+[stg_065.42576]
+Gain
+"I'm honored, madam. But I am a man with a great ambition... I can't afford to go down here."
+
+[stg_065.42688]
+Greta
+"Oh, I like that! Intelligence in the middle of all that wildness... You don't meet that type very often!"
+
+[stg_065.42768]
+Gain
+"This is bad...! I meant to throw her off, and it had the opposite effect!"
+
+[stg_065.42832]
+Mel
+"Get her, Darling! Send that old broad flying!"
+
+[stg_065.42896]
+Greta
+"Don't tell me you're... The Crusher that they talk about!"
+
+[stg_065.42960]
+Greta
+"I'm surprised, though. I'd heard that you're a fine man, but not that you bring your wife along!"
+
+[stg_065.43040]
+{HERO}
+"Wait just a minute! Don't jump to conclusions!"
+
+[stg_065.43088]
+Greta
+"I may be a widow, but I was married once too. I'll go easy on a married couple."
+
+[stg_065.43184]
+Mel
+"Miss... You're a nicer person than I thought!"
+
+[stg_065.43248]
+{HERO}
+"Mel! Whose side are ya on?!"
+
+[stg_065.43296]
+Greta
+"Heh heh... You're hot, you two! Somehow you've got me burning too!"
+
+[stg_065.43376]
+{HERO}
+"An' now she's gone an' stolen my act, too!!"
+
+[stg_065.43424]
+Lowen
+"S-stay away! If you come any closer, I'll attack!"
+
+[stg_065.43488]
+Greta
+"How cute. Are you scared of Miss Greta here?"
+
+[stg_065.43552]
+Lowen
+"I don't know if I'm afraid because she's a woman, or if I'm afraid of that intensity, but..."
+
+[stg_065.43632]
+Lowen
+"A-anyway, I can't deal with this person!!"
+
+[stg_065.43680]
+Charles
+"Now then! Shall we show these outlaws how Mr. and Mrs. Beams fight?!"
+
+[stg_065.43760]
+Ray
+"Roger, Charles! Let's settle the score with them for wrecking our event!"
+
+[stg_065.43856]
+Greta
+"So you two are a married couple! You've got some nerve, showing off in front of a widow like me!"
+
+[stg_065.43952]
+Greta
+"I won't lose to you! Because my late husband is always there in my heart!"
+
+[stg_065.44064]
+Kejinan
+"So it is you! The Black Southern Cross!"
+
+[stg_065.44128]
+Gain
+"It's Bowlegs from the Railway. I never thought that I'd meet you again in a place like this."
+
+[stg_065.44208]
+Kejinan
+"Shut up! Thanks to the Exodus of Yapan's Ceiling, I got the double punch of a demotion and a pay cut!"
+
+[stg_065.44320]
+Kejinan
+"Now that I've got you, your luck's run out! I'll have my revenge on you before that brother does!"
+
+[stg_065.44416]
+Enge
+"Damn it! How unlucky can we get?! The Black Southern Cross, here too!"
+
+[stg_065.44512]
+Gain
+"When it's gone this far, it's what they call a bond you can't cut. Give it up."
+
+[stg_065.44576]
+Enge
+"I'm not going to take any more pay cuts! If that's how it is, I'll fight too!"
+
+[stg_065.44656]
+Kejinan
+"Without the snow and the rails, the Siberian Railway's still alive and well!"
+
+[stg_065.44720]
+Kejinan
+"I'm not going to die, no matter what, until I've risen to the seat of President!!"
+
+[stg_065.44800]
+Enge
+"We've gone and drifted into this fight, but if I beat these guys, it should help with my performance review!"
+
+[stg_065.44896]
+Enge
+"This is for Siberia! You're going to be the bait for my pay raise!"
+
+[stg_065.44976]
+Renton
+(I had no plan at all... I just felt like going as far as I could... But there's something I understand now that I'm alone...)
+
+[stg_065.45104]
+Renton
+(All sorts of things happened, and I lost my place there, but there... with {SQUAD}, I wasn't alone...)
+
+[stg_065.45216]
+Renton
+(What am I supposed to do now...?)
+
+[stg_065.45280]
+???
+"What's the matter, little boy...? Have you run away from home, by any chance...?"
+
+[stg_065.45344]
+Renton
+(A woman's voice...?)
+
+[stg_065.45376]
+???
+"You've got nowhere to go, have you...? Won't you come along with me?"
+
+[stg_065.45456]
+Renton
+"Can I?!"
+
+[stg_065.45488]
+Greta
+"Why, of course. Just leave everything to me."
+
+[stg_065.45552]
+Renton
+"!!!!!"
+
+[stg_065.45584]
+Greta
+"Greta Karas is a woman of means. One or two more children won't make me so much as flinch."
+
+[stg_065.45680]
+Greta
+"Oh my... When I take a good look at you, you've got a cute face. Heh heh... It looks like I've made a good find."
+
+[stg_065.45792]
+Renton
+"I-I'm sorryyy!! Please allow me to declineee!!"
+
+[stg_065.45872]
+Greta
+"Hey! Wait up, little boy!!"
+
+[stg_065.45920]
+Renton
+"I-I'm sure that I wouldn't taste good if you ate meee!!"
+
+[stg_065.46000]
+Renton
+"Hah... hah... It looks like... I managed to get away..."
+
+[stg_065.46064]
+Renton
+"But maybe... that lady... really was a kind person... If so, then I did a bad thing..."
+
+[stg_065.46176]
+Renton
+"Whoa!"
+
+[stg_065.46208]
+Ennil
+"Are you all right? It's dangerous to walk along looking the other way."
+
+[stg_065.46272]
+Renton
+"I-I'm sorry...!"
+
+[stg_065.46304]
+Renton
+(This time it's a really pretty lady... And...)
+
+[stg_065.46368]
+Ennil
+"?"
+
+[stg_065.46384]
+Renton
+(That was so soft...)
+
+[stg_065.46432]
+Ennil
+"Is there something on my chest?"
+
+[stg_065.46480]
+Renton
+"N-no! There's a splendid thing on it, and, um..."
+
+[stg_065.46560]
+Ennil
+"Heh heh... Are you a runaway, by any chance?"
+
+[stg_065.46608]
+Renton
+"......"
+
+[stg_065.46640]
+Ennil
+"It looks like I hit the mark. ...Hey, are you hungry?"
+
+[stg_065.46704]
+Renton
+"Oh..."
+
+[stg_065.46736]
+Ennil
+"It must be some kind of fate, us getting to know each other like this. I'll treat you to a meal."
+
+[stg_065.46832]
+Renton
+"Th-thank you very much...!"
+
+[stg_065.46896]
+Ennil
+"...I see... I don't really understand the details, but it looks like you've been through a lot."
+
+[stg_065.46976]
+Renton
+"Thank you very much. You treated me to a meal, and you even listened to my story."
+
+[stg_065.47072]
+Ennil
+"Then do your best. I'll be praying that your search for yourself goes well."
+
+[stg_065.47152]
+Renton
+"Huh...? Is that all?!"
+
+[stg_065.47200]
+Ennil
+"What do you mean, is that all...? Did you want me to give you some kind of advice? Or do you want me to make you my pet?"
+
+[stg_065.47312]
+Renton
+"That's... um..."
+
+[stg_065.47344]
+Ennil
+"That won't do. You can't go thinking that somebody will tell you the answer."
+
+[stg_065.47424]
+Ennil
+"Then there'd be no point in running away from home."
+
+[stg_065.47472]
+Ennil
+"If you go on feeling like a child forever, you'll never be able to do anything. Or..."
+
+[stg_065.47552]
+Ennil
+"...You'd better go home soon. Everybody's worried about you. It's all right... They'll all forgive you."
+
+[stg_065.47664]
+Ennil
+"...Is that what you want to hear?"
+
+[stg_065.47712]
+Ennil
+"Heh heh... So that did make you angry?"
+
+[stg_065.47760]
+Ennil
+"But I'm relieved. Because I can see that you've still got that much spirit left."
+
+[stg_065.47840]
+Renton
+"...Why did you speak to me?"
+
+[stg_065.47904]
+Ennil
+"To kill time, out of curiosity, because it just happened... I guess that's about it."
+
+[stg_065.47968]
+Renton
+"Please don't make fun of me! I went and... asked you for advice, and I was serious."
+
+[stg_065.48048]
+Ennil
+"I'm sorry. But it was like seeing my old self, and that bothered me."
+
+[stg_065.48128]
+Renton
+"...Did you use to be a runaway too, miss?"
+
+[stg_065.48176]
+Ennil
+"I don't mean to tell you my life story. But don't you end up like me, Renton."
+
+[stg_065.48272]
+Ennil
+"Well... if it's meant to be, we'll meet again."
+
+[stg_065.48336]
+Renton
+"Did I... tell her my name...?"
+
+[stg_065.48400]
+Renton
+"Come to think of it, that person's voice... I feel like I've heard it somewhere before..."
+
+[stg_065.48480]
+Renton
+"Whoa?!"
+
+[stg_065.48512]
+Charles
+"Sorry, boy! We've got trouble with the PA!"
+
+[stg_065.48576]
+Renton
+"Wh-what is this...? This sound..."
+
+[stg_065.48624]
+Charles
+"What is it? It's an event, a dance. It's nice to have your club outdoors once in a while, right?"
+
+[stg_065.48720]
+Renton
+"...Everybody's dancing..."
+
+[stg_065.48768]
+Charles
+"Now... the next one's a bit out of the ordinary! It'll be night soon... Let's rock it from side to side!"
+
+[stg_065.48848]
+Charles
+"It's the hottest number on the Siberian scene... No, because it's Siberia, it's the coolest number!"
+
+[stg_065.48944]
+Renton
+"This song... {HERO} had it on a disc..."
+
+[stg_065.49008]
+Charles
+"Oh... You know 'Meeya's Festival'? Not bad at all, boy!"
+
+[stg_065.49088]
+Charles
+"Though it looks like it's a bit off from what today's crowd is into."
+
+[stg_065.49168]
+Renton
+"I guess so..."
+
+[stg_065.49200]
+Charles
+"Where are you from, boy? Don't tell me it's Siberia?"
+
+[stg_065.49264]
+Renton
+"I've been over there too, for a time. ...Now I'm travelling on my own with my board."
+
+[stg_065.49344]
+Charles
+"Nice... Are you on a carefree lifting trip, looking for good Trapar?"
+
+[stg_065.49424]
+Renton
+"Uh... W-well... Um..."
+
+[stg_065.49456]
+Charles
+"Then what lies behind it is... a sentimental journey? Hahahahahaha, that's youth for you!"
+
+[stg_065.49552]
+Charles
+"I'm Charles Beams. Good to meet you!"
+
+[stg_065.49616]
+Renton
+"I'm R-Renton."
+
+[stg_065.49648]
+Charles
+"R-Renton? That's a funny name."
+
+[stg_065.49712]
+Renton
+"It's Renton!"
+
+[stg_065.49744]
+Charles
+"My apologies! I feel like I've heard that name somewhere, but I guess it's a common enough one, hahaha!"
+
+[stg_065.49856]
+Charles
+"Hey, hey! It's not bad to be high, but I was making fun of you just now."
+
+[stg_065.49936]
+Renton
+"I know that much."
+
+[stg_065.49984]
+Renton
+"But... it's been so long since I heard somebody laugh, that I couldn't help..."
+
+[stg_065.50064]
+Charles
+"I see..."
+
+[stg_065.50096]
+Garrod
+"Renton! I've found you!!"
+
+[stg_065.50144]
+Renton
+"Garrod..."
+
+[stg_065.50176]
+Garrod
+"You had us worried! Gain and Jiron and the others are looking for you too!"
+
+[stg_065.50256]
+Garrod
+"Come on, let's go back. Gainer and Apollo and the others are waiting, too."
+
+[stg_065.50336]
+Renton
+"...I can't do that..."
+
+[stg_065.50384]
+Garrod
+"Why not?! If Holland comes grumbling at you, you can just ignore him."
+
+[stg_065.50480]
+Charles
+"...!"
+
+[stg_065.50512]
+Renton
+"But I...! If I let you guys take me back now, then wouldn't that be just too miserable?!"
+
+[stg_065.50608]
+Renton
+"I... haven't done anything yet! Like this..."
+
+[stg_065.50672]
+Garrod
+"You..."
+
+[stg_065.50704]
+Renton
+"Sure... At first I ran away because I couldn't stand it anymore, because of what happened with Eureka..."
+
+[stg_065.50800]
+Renton
+"But that's not all it is... I can't let that be all it is..."
+
+[stg_065.50880]
+Charles
+"Good! That's really good, boy!"
+
+[stg_065.50928]
+Garrod
+"What do you want, mister? This has got nothing to do with you...!"
+
+[stg_065.50992]
+Charles
+"It makes me sad to hear that. It's some kind of fate too, that we've met like this in this world."
+
+[stg_065.51104]
+Garrod
+"I guess you could say that, but..."
+
+[stg_065.51152]
+Charles
+"...It's just getting good, but hold the rest of it for a moment. It looks like there's some trouble over there."
+
+[stg_065.51264]
+Pala
+"...Let go of me! I've got no time to waste on you guys!"
+
+[stg_065.51328]
+Breaker
+"Don't be so cold. Sister... you're not from around here, are you?"
+
+[stg_065.51424]
+Breaker
+"Then we'll show you around. From the front streets to the back alleys, nice and slow and close."
+
+[stg_065.51520]
+Pala
+"Then take me to the Argama. I've got to get there."
+
+[stg_065.51616]
+Breaker
+"The Argama? Is that a fish cake with cheese in it?"
+
+[stg_065.51680]
+Breaker
+"No, that's a cheese mama!"
+
+[stg_065.51728]
+Breaker
+"That's a lady who runs a bar! What I meant was a cheese kama!"
+
+[stg_065.51808]
+Ray
+"Quit it already, you people. You're an ugly sight."
+
+[stg_065.51872]
+Breaker
+"What do you want, miss?! If it's none of your business, then butt out!"
+
+[stg_065.51936]
+Ray
+"I can't do that. Not as the organizer of this event."
+
+[stg_065.52016]
+Ray
+"Picking up girls is part of the fun of an event too, but a vulgar, filthy bunch like you is banned from here!"
+
+[stg_065.52112]
+Breaker
+"Y-you bitch! We're vulgar and filthy, you say?!"
+
+[stg_065.52176]
+Breaker
+"Because it's true, it's all the more unforgivable!!"
+
+[stg_065.52224]
+Charles
+"That's enough, brothers."
+
+[stg_065.52272]
+Breaker
+"What do you want...?!"
+
+[stg_065.52320]
+Charles
+"From here on you're dealing with me, instead of my wife. If you don't want to get hurt, then get lost."
+
+[stg_065.52432]
+Breaker
+"Th-the intensity of this guy... He's no ordinary man!"
+
+[stg_065.52480]
+Breaker
+"D-damn it! Don't you mess with the Karas family! If that's how it is, then we'll take you on!"
+
+[stg_065.52576]
+Pala
+"Huh...?!"
+
+[stg_065.52608]
+Charles
+"Run, pretty girl! You're the one they're after!"
+
+[stg_065.52688]
+Breaker
+"We'll get a little something for the road! We're taking this one with us!!"
+
+[stg_065.52752]
+Garrod
+"As if I'd let you do that!"
+
+[stg_065.52800]
+Breaker
+"Nuh-owah?!"
+
+[stg_065.52832]
+Garrod
+"If you're villains who go after girls, then you'll have to deal with me, the great Garrod Ran!"
+
+[stg_065.52912]
+Breaker
+"Goddamn iiit! If that's how it is, then we'll get the lady over there!"
+
+[stg_065.52992]
+Renton
+"Uoaaaaaaaaaaaaah!!"
+
+[stg_065.53056]
+Breaker
+"Bubelabaaaaah?!"
+
+[stg_065.53104]
+Charles
+"That's a nice tackle, boy!"
+
+[stg_065.53152]
+Breaker
+"D-damn iiit! We'll remember this, you people!!"
+
+[stg_065.53216]
+Charles
+"I like it. That's the classic style of the small fry. Even the parting shot was perfect."
+
+[stg_065.53296]
+Ray
+"Sorry for the disturbance, everyone! Please go on enjoying the event!"
+
+[stg_065.53376]
+Garrod
+"Are you all right...? You're not hurt, are you?"
+
+[stg_065.53440]
+Pala
+"Y-yeah... Thanks. Normally I'd beat up guys like that, but it's not the same for me here, with the gravity..."
+
+[stg_065.53552]
+Garrod
+"Does that mean you're... from space?"
+
+[stg_065.53600]
+Pala
+"I'm Pala Sys. I only came to Earth the other day."
+
+[stg_065.53680]
+Garrod
+"Not bad...! So you broke through the Conflict Zone!"
+
+[stg_065.53744]
+Renton
+"Owww... That was too much of a run-up, by any standard..."
+
+[stg_065.53808]
+Ray
+"Thank you. You saved me."
+
+[stg_065.53856]
+Charles
+"You've got nice guts, Renton. I thank you too, as her husband."
+
+[stg_065.53936]
+Renton
+"Husband...?"
+
+[stg_065.53968]
+Charles
+"Let me introduce you. This is my beloved wife."
+
+[stg_065.54032]
+Ray
+"I'm Ray. Nice to meet you."
+
+[stg_065.54064]
+Renton
+"Y-yes! It's nice to meet you too!"
+
+[stg_065.54128]
+Renton
+"Wh-what's this?!"
+
+[stg_065.54160]
+Garrod
+"It's the guys from before! They've gone and brought out Walker Machines!"
+
+[stg_065.54256]
+Charles
+"Good grief! These punks are messing with us!"
+
+[stg_065.54336]
+Pala
+"...The Argama's running wild, on ZAFT's orders?!"
+
+[stg_065.54416]
+Garrod
+"Yeah... When we saw the footage on the UN, we couldn't believe our own eyes either."
+
+[stg_065.54496]
+Mel
+"I'd never have thought that those people would do such awful things..."
+
+[stg_065.54576]
+Kei
+"Now that they've been made a part of ZAFT, I guess they can't go against orders from above."
+
+[stg_065.54656]
+Kei
+"...Though orders or no orders, I don't mean to accept them, if they go and do that."
+
+[stg_065.54768]
+Pala
+"I see... So what we were afraid of has come true..."
+
+[stg_065.54848]
+Garrod
+"Pala... How are things in space?"
+
+[stg_065.54912]
+Pala
+"I'm a member of an organization called the Satelicon, and I was fighting against the Space Revolutionary Army."
+
+[stg_065.54992]
+Jiron
+"What's this Space Revolutionary Army?"
+
+[stg_065.55040]
+Pala
+"It's an organization made by people who live in the Colonies. Fifteen years ago, it was at war with the Central Government on Earth."
+
+[stg_065.55152]
+{HERO}
+"If it was fifteen years ago... then that's the war from when Jamil was on active duty?"
+
+[stg_065.55216]
+Pala
+"The Revolutionary Army's preparing for war, and means to fight the New Earth Federation to the bitter end..."
+
+[stg_065.55312]
+Pala
+"But they'd be outmatched if they came at them head-on, so it seems that they mean to use any means there are."
+
+[stg_065.55408]
+Kei
+"I see. So that Space Revolutionary Army's an extremist group that's against the Earth Federation."
+
+[stg_065.55488]
+Pala
+"We don't like the way the Federation does things either, but if we let the Revolutionary Army run wild, it'll be the same as fifteen years ago all over again..."
+
+[stg_065.55616]
+Pala
+"So to stop them, we joined hands with the AEUG, and have been working together with them."
+
+[stg_065.55712]
+Garrod
+"Then how come you're on Earth?"
+
+[stg_065.55760]
+Pala
+"I was supposed to join the Argama too, as a replacement soldier of the AEUG..."
+
+[stg_065.55856]
+Pala
+"But I lost my mother ship in a battle at super-high altitude, right after we entered the atmosphere."
+
+[stg_065.55936]
+Gain
+"It seems that the Argama's in West Gallia. Are you going there?"
+
+[stg_065.56016]
+Pala
+"...It's all right now... If the Argama's moving on ZAFT's orders, there's no point in going..."
+
+[stg_065.56112]
+Pala
+"Even at the top of the AEUG, there are people who are on guard against ZAFT spreading the war, like the Space Revolutionary Army."
+
+[stg_065.56224]
+Garrod
+"So that's what you said you were afraid of..."
+
+[stg_065.56288]
+Pala
+"Yeah... These reinforcements were meant to keep ZAFT in check too, but it looks like it was already too late."
+
+[stg_065.56384]
+Garrod
+"...If you've got nowhere to go, then come along with us. We're a bunch of people who are in pretty much the same boat."
+
+[stg_065.56496]
+Pala
+"Can I?"
+
+[stg_065.56528]
+Garrod
+"Your G-Falcon's there to support Gundams, right? I'll be relying on you, Pala."
+
+[stg_065.56640]
+Pala
+"Yeah...! Thank you, Garrod!"
+
+[stg_065.56688]
+Ennil
+"Leaving aside that girl's business... What are you going to do about Renton, Garrod?"
+
+[stg_065.56784]
+Garrod
+"How come you know Renton, Ennil?!"
+
+[stg_065.56848]
+Ennil
+"I was following you people. I know a fair bit about the members of {SQUAD}."
+
+[stg_065.56944]
+Ennil
+"And besides, that boy and I had a little encounter."
+
+[stg_065.57008]
+Jiron
+"You met him, didn't you, Garrod? How is it...? Does it look like he'll come back?"
+
+[stg_065.57088]
+Garrod
+"...To be honest, I think it'll be hard..."
+
+[stg_065.57136]
+Chill
+"Then Renton's never coming back?!"
+
+[stg_065.57200]
+Garrod
+"I didn't say that, but... Even if we dragged him back, he'd just leave again."
+
+[stg_065.57296]
+Mel
+"You mean he really hates {SQUAD} now?"
+
+[stg_065.57344]
+Garrod
+"That's not it... It looks like he's got off the Gekko-Go to look for something..."
+
+[stg_065.57440]
+Garrod
+"I've been through that too... If he doesn't find that something, then his running away will have been for nothing."
+
+[stg_065.57552]
+Gain
+"Then we can just leave him alone."
+
+[stg_065.57600]
+Lowen
+"Is that really all right...?"
+
+[stg_065.57648]
+Gain
+"If he were scared of Holland, or sulking, then I'd drag him home, even if I had to put a rope around his neck."
+
+[stg_065.57760]
+{HERO}
+"But... from what Garrod says, it looks like the kid's really thinkin' about things."
+
+[stg_065.57856]
+{HERO}
+"It'd be boorish to get in the way o' that."
+
+[stg_065.57904]
+Pala
+(He's so hot and stuffy! Is this what men on Earth are like?!)
+
+[stg_065.57968]
+Lowen
+"And if Renton can't find that something?"
+
+[stg_065.58048]
+Gain
+"Then it just wasn't meant to be..."
+
+[stg_065.58096]
+Mel
+"You mean you'd give up on him! Isn't that awful? Isn't that just awful?!"
+
+[stg_065.58176]
+Gain
+"That's the one thing that can't be helped."
+
+[stg_065.58224]
+Jiron
+"I'm with Gain, too. I came looking for Renton because I got mad at Holland, but..."
+
+[stg_065.58320]
+Jiron
+"since we're at it, I'd like to shove him in Holland's face once he's grown out of his shell, and become an amazing man."
+
+[stg_065.58416]
+Kei
+"I like that! It'd be quite a sight, the charismatic leader apologizing to the apprentice kid."
+
+[stg_065.58512]
+Jiron
+"When that time comes, make sure you get it all on camera, Mel!"
+
+[stg_065.58576]
+Mel
+"Yeah!"
+
+[stg_065.58608]
+{HERO}
+"We don't even need to take a vote. So Renton goes back in the water as he is, an' we're gonna enjoy our freedom a bit longer."
+
+[stg_065.58720]
+Pala
+"H-hey...! I don't really understand the details, but isn't that way too sloppy?!"
+
+[stg_065.58816]
+Lowen
+"That's the kind of people they are... You can only give up..."
+
+[stg_065.58896]
+Ennil
+"If you're disillusioned, then why don't you leave, little lady?"
+
+[stg_065.58960]
+Pala
+"I'm not going to do that. I've got to support Garrod."
+
+[stg_065.59056]
+Lowen
+"U-um... Please don't fight with me in between you!"
+
+[stg_065.59136]
+Gain
+(It looks like things are getting interesting over here, too...)
+
+[stg_065.59184]
+Kei
+(Now that two cute girls have turned up, maybe there'll be some progress between Tiffa and Garrod, too.)
+
+[stg_065.59280]
+Garrod
+(I believe in you, Renton... That you'll find something, and come back...)
+
+[stg_065.59360]
+Garrod
+(Because if you don't come back, then you're just a loser...)
+
+[stg_065.59440]
+Charles
+"...Hey, boy, I've been looking for you."
+
+[stg_065.59488]
+Renton
+"Charles..."
+
+[stg_065.59520]
+Charles
+"A runaway heads for the arcade... That's the same in any age."
+
+[stg_065.59600]
+Charles
+"Ray wants to give you a proper thank-you. And so, you're invited to our home."
+
+[stg_065.59696]
+Renton
+"But I..."
+
+[stg_065.59728]
+Charles
+"You've run away, and had nothing to eat but convenience store food, right? Ray's cooking is the best under the sun."
+
+[stg_065.59824]
+Charles
+"Come on, Renton. I want to have a meal with you, too."
+
+[stg_065.59888]
+Renton
+"...All right..."
+
+[stg_065.59920]
+Timp
+"...So you guys lost the forces that were supposed to join us, and came home with your tails between your legs, huh...?"
+
+[stg_065.60016]
+Enge
+"W-we're sorry, Special Adviser! We tried to stop Miss Greta, but..."
+
+[stg_065.60112]
+Kejinan
+"It was the Black Southern Cross and The Crusher, and those Bun Faces from Zora. They were as tough as ever..."
+
+[stg_065.60224]
+Timp
+"Save your excuses for the Operations Chief. Well... I think you know down to your bones how strict he is with his assessments, though."
+
+[stg_065.60336]
+Kejinan
+"Does that mean... we get another pay cut...?!"
+
+[stg_065.60384]
+Enge
+"At this rate, our pay's going to be less than zero...!"
+
+[stg_065.60448]
+Greta
+"Leave it at that, Timp."
+
+[stg_065.60496]
+Greta
+"I'm the head of the Karas family. I'll take the responsibility, and work for the ones who ran away as well."
+
+[stg_065.60608]
+Timp
+"You've got as much nerve as ever. That's what makes it worth having scouted you."
+
+[stg_065.60704]
+Greta
+"Don't you want to crush that Bun Face with your own hands?"
+
+[stg_065.60784]
+Timp
+"Sorry, sister. I'm not as hung up on it as Horla and you are."
+
+[stg_065.60880]
+Timp
+"President Kizz is telling us to crush the people who were involved in the Exodus of Yapan's Ceiling..."
+
+[stg_065.60976]
+Timp
+"I'll crush the main force of {SQUAD}. It looks like there's more money in that, too."
+
+[stg_065.61056]
+Greta
+"Then you're going to leave Bun Face and his lot alone for the time being?"
+
+[stg_065.61136]
+Timp
+"I'll leave that to the brother over there and you people."
+
+[stg_065.61200]
+Asuham
+"Greta Karas. You will be fighting under my command."
+
+[stg_065.61264]
+Greta
+"So a greenhorn like you is going to be our boss..."
+
+[stg_065.61328]
+Asuham
+"...You will watch your tongue. I am staking everything on taking down the Black Southern Cross."
+
+[stg_065.61440]
+Greta
+"My mistake, brother. Even I can see that you're serious."
+
+[stg_065.61520]
+Greta
+"It's a fine thing, a man who's burning."
+
+[stg_065.61568]
+Horla
+"Asuham Boone. I've brought you the helpers who have just arrived."
+
+[stg_065.61632]
+Beck
+"It's been a while, Captain. I never thought that you'd have joined the Siberian Railway."
+
+[stg_065.61728]
+Asuham
+"If it is to achieve my own goal, I do not intend to be particular about the means or my position."
+
+[stg_065.61824]
+Beck
+"Now that I like! I'm glad that I can work with you again."
+
+[stg_065.61904]
+Asuham
+"This time I will be expecting much of your strength, Beck."
+
+[stg_065.61968]
+Beck
+"A customer who pays well is always welcome. And it's just the right time, because I've brought along something shiny and new."
+
+[stg_065.62064]
+Timp
+"That's quite a lineup, brother. If you botch it with this, you'll be a laughingstock."
+
+[stg_065.62160]
+Asuham
+"There is no need to worry about that, Special Adviser."
+
+[stg_065.62208]
+Asuham
+"In the next battle... I will stake everything, and take down that man... Gain Bijou...!"
+
+[stg_065.62288]
+Timp
+"Then I'm going back to the Crystal of Agate. Do your best, former elite."
+
+[stg_065.62384]
+Asuham
+(Just you watch, Gain... I threw away my position in Saint Regan too, and have come after you...)
+
+[stg_065.62480]
+Asuham
+(The regrets of my sister Karin... and my own obsession, I will make you feel them...!)
+

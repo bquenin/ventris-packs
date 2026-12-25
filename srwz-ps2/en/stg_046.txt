@@ -1,0 +1,1336 @@
+[stg_046.32640]
+{HERO}
+"The VWFS... New wings... This remodeled Virgola feels like a part of my body..."
+
+[stg_046.32720]
+{HERO}
+"Thank you, Dr. Jie... I am truly glad that I entrusted the Virgola to you."
+
+[stg_046.32816]
+{HERO}
+"But still..."
+
+[stg_046.32848]
+{HERO}
+"Toby... You told me to come alone because you had something important to tell me, but it cannot be..."
+
+[stg_046.32928]
+{HERO}
+"That is Asakim's friend...!"
+
+[stg_046.32976]
+Rand
+"Are you the one? The pesky woman who's been chasin' Asakim all over the place?"
+
+[stg_046.33056]
+{HERO}
+"You...! Did you use Glory Star's call sign?!"
+
+[stg_046.33136]
+Rand
+"I dunno what you're talkin' about, but if you're gonna chase my brother around, I'll take you on!"
+
+[stg_046.33232]
+{HERO}
+"Wait! Do you know someone called Toby Watson?!"
+
+[stg_046.33312]
+{HERO}
+"If you know, please tell me! Where he is!"
+
+[stg_046.33376]
+Rand
+"I don't know any guy like that!"
+
+[stg_046.33424]
+Rand
+"All I know is that you get in his way, and that makes you my enemy!"
+
+[stg_046.33504]
+{HERO}
+"If he is Asakim's friend too, like Ziene..."
+
+[stg_046.33568]
+{HERO}
+"then I cannot afford to lose!"
+
+[stg_046.33616]
+Rand
+"Ready to do this now, sister?!"
+
+[stg_046.33664]
+{HERO}
+"No matter who you may be, I..."
+
+[stg_046.33696]
+{HERO}
+"Amazing...! The Virgola is responding perfectly to my control...!"
+
+[stg_046.33760]
+{HERO}
+"I can move it as if it were my own body!"
+
+[stg_046.33808]
+Rand
+"Damn it! You're pretty good! I took you too lightly 'cause you're a woman!"
+
+[stg_046.33888]
+Rand
+"But I'm the man they call The Heat! Like I'd chicken out over somethin' like this!"
+
+[stg_046.33984]
+{HERO}
+"You can still fight?!"
+
+[stg_046.34016]
+Rand
+"I'm a repairman! Pushin' a machine past its limits is a piece of cake for me!"
+
+[stg_046.34096]
+Rand
+"Let's go, Gunleon! We're gonna tear that lady down!!"
+
+[stg_046.34160]
+{HERO}
+"Ngh... I have to get away for now!"
+
+[stg_046.34192]
+{HERO}
+"Aaah!!"
+
+[stg_046.34224]
+Rand
+"Heh! Flyin' or not, this's no different from swattin' a fly!"
+
+[stg_046.34304]
+{HERO}
+"No...! The powered-up Virgola, in one blow...!"
+
+[stg_046.34368]
+Rand
+"Looks like that machine's precious to you, but I'm gonna have to stop it from movin'!"
+
+[stg_046.34432]
+Rand
+"But don't you worry! If you give up on Asakim, I'll repair it for ya!"
+
+[stg_046.34528]
+{HERO}
+"Do not touch the Virgola! This machine is our... It is Glory Star's pride!"
+
+[stg_046.34624]
+Rand
+"If you're gonna resist, then it can't be helped! Here comes the Big Teardown!"
+
+[stg_046.34688]
+Toby
+"Oh no, you don't!"
+
+[stg_046.34720]
+Toby
+"I won't let you get {HERO}!"
+
+[stg_046.34752]
+Rand
+"Gwaah!!"
+
+[stg_046.34784]
+{HERO}
+"Ahh...!"
+
+[stg_046.34800]
+Toby
+"Looks like I made it in time, {HERO}...!"
+
+[stg_046.34848]
+{HERO}
+"Toby!!"
+
+[stg_046.34880]
+Toby
+"I'm sorry. For making you carry the name of Glory Star all by yourself till now."
+
+[stg_046.34976]
+{HERO}
+"No! That is not true! It was because of you and the Chief, Toby... that I have come this far...!"
+
+[stg_046.35072]
+{HERO}
+"Because Glory Star is our precious place."
+
+[stg_046.35136]
+Toby
+"Thanks."
+
+[stg_046.35168]
+Toby
+"And so that's the new Virgola. It's really something."
+
+[stg_046.35232]
+{HERO}
+"...I... cannot draw out its power at all yet, but..."
+
+[stg_046.35296]
+Rand
+"Don't you two go all lovey-dovey and ignore a guy!!"
+
+[stg_046.35360]
+Toby
+"You're persistent, pal!"
+
+[stg_046.35392]
+{HERO}
+"Stay back, Toby! I will do it!"
+
+[stg_046.35456]
+{HERO}
+"The Virgola's power! I will draw it out!!"
+
+[stg_046.35504]
+Toby
+"......"
+
+[stg_046.35536]
+{HERO}
+"Wh... Why, Toby...?"
+
+[stg_046.35568]
+Toby
+"Die..."
+
+[stg_046.35600]
+{HERO}
+"Toby... What are you...?!"
+
+[stg_046.35632]
+Toby
+"Toby? Where is there such a man...?"
+
+[stg_046.35680]
+Asakim
+"......"
+
+[stg_046.35712]
+{HERO}
+"Asakim Dowen!"
+
+[stg_046.35744]
+{HERO}
+"What does this mean...?! Where is Toby...?! Did Toby vanish along with his machine?!"
+
+[stg_046.35824]
+Rand
+"What kinda magic trick's this, brother?!"
+
+[stg_046.35872]
+Asakim
+"If one shifts the phase by just a little, one can change the form that is seen."
+
+[stg_046.35952]
+Asakim
+"But to bring the dead back to life is impossible, even for me."
+
+[stg_046.36032]
+{HERO}
+"What about Toby...?! Where has Toby gone?!"
+
+[stg_046.36096]
+Asakim
+"That goes without saying... To the land of the dead."
+
+[stg_046.36160]
+Asakim
+"What you saw was a phantom... The one with whom you exchanged such tender words was I."
+
+[stg_046.36248]
+{HERO}
+"N..."
+
+[stg_046.36272]
+{HERO}
+"Nooooooooooo!!"
+
+[stg_046.36304]
+Asakim
+"Heh heh heh... What a supreme lament. That will become the power of the Sphere."
+
+[stg_046.36384]
+Asakim
+"Awaken. And the Shurouga shall devour your soul. I shall take your place away from every world."
+
+[stg_046.36496]
+Rand
+"B-Brother...! That's goin' way too far..."
+
+[stg_046.36560]
+Asakim
+"Rand... Your existence too is becoming an eyesore to me."
+
+[stg_046.36640]
+Rand
+"What?!"
+
+[stg_046.36672]
+Asakim
+"I no longer need the Gunleon. Getting rid of Mel Beater, who is not here, can wait until later."
+
+[stg_046.36768]
+Rand
+"You bastard!!"
+
+[stg_046.36800]
+Rand
+"Gwah!"
+
+[stg_046.36832]
+Asakim
+"The Wounded Lion is a pitiful thing too. But before I deal with you..."
+
+[stg_046.36912]
+Asakim
+"I shall get rid of this foolish girl, who opened her heart to the enemy who killed her comrades."
+
+[stg_046.36976]
+{HERO}
+"Toby... Chief..."
+
+[stg_046.37000]
+{HERO}
+"I..."
+
+[stg_046.37024]
+{HERO}
+"O Glory Star...!"
+
+[stg_046.37056]
+Asakim
+"!"
+
+[stg_046.37072]
+Rand
+"Wh-what?! That machine's weapon changed shape...?!"
+
+[stg_046.37136]
+Rand
+"No! It's been reborn into a whole different thing!"
+
+[stg_046.37200]
+{HERO}
+"I am sorry, Toby... I am sorry, Chief..."
+
+[stg_046.37264]
+{HERO}
+"I... cannot forgive myself..."
+
+[stg_046.37296]
+Asakim
+(So you have awakened, Sorrowful Maiden. I have been waiting for this.)
+
+[stg_046.37360]
+{HERO}
+"And so I will fight... Staking everything on this Virgola Glory..."
+
+[stg_046.37440]
+Rand
+"This's bad...! This feelin'... It's the same as that time!"
+
+[stg_046.37504]
+{HERO}
+"Please stay back..."
+
+[stg_046.37552]
+Rand
+"W-wait! If you're gonna fight Asakim, then I'll..."
+
+[stg_046.37616]
+{HERO}
+"I do not want... to get anyone involved..."
+
+[stg_046.37664]
+Rand
+"......"
+
+[stg_046.37696]
+Rand
+"All right... Don't die, sister..."
+
+[stg_046.37744]
+Asakim
+"Heh heh heh... You have gone on to the next stage. Now then..."
+
+[stg_046.37808]
+Ziene
+"Sorry to keep you waiting, Asakim."
+
+[stg_046.37840]
+Asakim
+"Ziene, be her opponent."
+
+[stg_046.37904]
+Ziene
+"Are you sure...? If she's driven you this far, I won't be able to go easy on her."
+
+[stg_046.38000]
+Asakim
+"I do not mind. The supreme power of sorrow... I wish to see it."
+
+[stg_046.38064]
+Ziene
+"That's how it is, {HERO}. Today I'll take you on in earnest."
+
+[stg_046.38144]
+Ziene
+"Are you so sad, so very sad, that you can't even speak?"
+
+[stg_046.38208]
+{HERO}
+"Ziene Espio... Do you mean that you lost our last battle on purpose...?"
+
+[stg_046.38288]
+Ziene
+"That's right. I lifted you up once, in order to drop you into the very depths."
+
+[stg_046.38368]
+Ziene
+"And then you talked about your bonds with your friends or whatever, so it was all I could do not to laugh."
+
+[stg_046.38464]
+{HERO}
+"...I am sorry, Toby, Chief... I... did not understand anything..."
+
+[stg_046.38544]
+{HERO}
+"All that I can do now is... to turn this sorrow..."
+
+[stg_046.38592]
+{HERO}
+"to turn sorrow into strength, and strike down my enemies..."
+
+[stg_046.38656]
+Lowen
+"Are you all right, Miss {HERO}?!"
+
+[stg_046.38704]
+{HERO}
+"Everyone..."
+
+[stg_046.38720]
+Kamille
+"That woman called Ziene, she's here again, she never learns...!"
+
+[stg_046.38800]
+Kappei
+"Now that we're here, you can relax, {HERO}!"
+
+[stg_046.38864]
+Lunamaria
+"{HERO}, what's that weapon?!"
+
+[stg_046.38928]
+{HERO}
+"I do not know... The Gunnery Carver suddenly changed..."
+
+[stg_046.38992]
+Maria
+"That old doctor, he went and did something outrageous after all!"
+
+[stg_046.39072]
+Koji
+"N-no...! Dr. Jie didn't make any modification like that...!"
+
+[stg_046.39152]
+Amuro
+"What is that thing...?"
+
+[stg_046.39184]
+{HERO}
+"......"
+
+[stg_046.39200]
+Quattro
+"All units, support {HERO}, and annihilate the enemy machines swiftly."
+
+[stg_046.39264]
+Shinn
+"Captain Quattro! Something's wrong with {HERO}! We should have her pull back!"
+
+[stg_046.39344]
+Amuro
+"Don't say it, Shinn... Right now, it's the will to fight that's keeping her going."
+
+[stg_046.39424]
+Shinn
+"But at this rate...!"
+
+[stg_046.39456]
+Loran
+"That's right! I don't know what happened, but for her to fight in a state like this...!"
+
+[stg_046.39552]
+{HERO}
+"Thank you, everyone... But I will fight too..."
+
+[stg_046.39616]
+{HERO}
+"Because this sorrow gives me a reason to fight..."
+
+[stg_046.39672]
+Emma
+"{HERO}..."
+
+[stg_046.39696]
+Koji
+"Damn it! Damn iiit! What did you people... do to {HERO}?!"
+
+[stg_046.39760]
+Toshiya
+"What do you want with {HERO}?! Answer me!!"
+
+[stg_046.39808]
+Ziene
+"That woman has an inkling of the answer, too. Now that she's gained the power."
+
+[stg_046.39888]
+Amuro
+"You mean... the Gunnery Carver...?"
+
+[stg_046.39936]
+{HERO}
+"What sorrow gives birth to... I will not hesitate to use it..."
+
+[stg_046.40016]
+{HERO}
+"Even if my heart should be shattered, I will fight to the end with this power...!"
+
+[stg_046.40080]
+Mizuki
+"I've confirmed that the enemy's been annihilated. There don't seem to be any reinforcements, either."
+
+[stg_046.40144]
+Leele
+"But {HERO} is..."
+
+[stg_046.40176]
+{HERO}
+"Chief... Toby..."
+
+[stg_046.40208]
+Kamille
+"This feeling is...!"
+
+[stg_046.40240]
+Koji
+"This is bad, it's the sign of a Space-Time Shift!"
+
+[stg_046.40288]
+Bright
+"All units, fall back! Get as far away as you can!"
+
+[stg_046.40352]
+Loran
+"Let's go, {HERO}!"
+
+[stg_046.40400]
+Toshiya
+"Pull yourself together, {HERO}!"
+
+[stg_046.40432]
+Eiji
+"What are you doing?! If you stay here like this, you'll be caught up in the shift!"
+
+[stg_046.40528]
+Shinn
+"{HERO}! You're going to fight, aren't you?!"
+
+[stg_046.40576]
+Shinn
+"Aren't you going to fight to put a stop to sorrow?!"
+
+[stg_046.40640]
+Tetsuya
+"Don't stop here! Grieve or cry all you want, but once you've decided to fight, see it through!"
+
+[stg_046.40736]
+Lowen
+"Please live, Miss {HERO}! The battle is not over yet!"
+
+[stg_046.40816]
+Kappei
+"{HERO}!!"
+
+[stg_046.40848]
+{HERO}
+"It is my mission to live... The Chief taught me that..."
+
+[stg_046.40912]
+{HERO}
+"And to go on fighting... Toby taught me that..."
+
+[stg_046.40976]
+Toshiya
+"That guy...! Asakim's friend!"
+
+[stg_046.41024]
+Rand
+"I'm sorry, sister! I've done a hell of a thing to you!"
+
+[stg_046.41104]
+Rand
+"This's to make up for it! I ain't gonna let you die, no matter what!"
+
+[stg_046.41168]
+{HERO}
+"I will live... I will live and fight... That is my mission..."
+
+[stg_046.41232]
+Ziene
+"Not bad, {HERO}. I've had a good look at that power of yours, called sorrow!"
+
+[stg_046.41328]
+{HERO}
+"What do you mean by that?!"
+
+[stg_046.41360]
+Ziene
+"I won't let you say that you haven't noticed. That the Sphere has awakened."
+
+[stg_046.41440]
+{HERO}
+"It cannot be... Was it for this power that you people did that to me...?"
+
+[stg_046.41504]
+Ziene
+"That's right... But this much won't satisfy Asakim."
+
+[stg_046.41584]
+{HERO}
+"Who are you?! Why are you acting together with Asakim?!"
+
+[stg_046.41680]
+Ziene
+"Break the World..."
+
+[stg_046.41720]
+{HERO}
+"Oh..."
+
+[stg_046.41744]
+Ziene
+"He'll save me from the fate that was twisted on that day... From the memory of that endless pain..."
+
+[stg_046.41856]
+{HERO}
+"The power that awakened the Gunnery Carver... It was for this that the Chief and Toby..."
+
+[stg_046.41936]
+{HERO}
+"For a power like this..."
+
+[stg_046.41968]
+Rand
+"I ain't got a taste for hittin' women! But if you're after my brother, that's another story!"
+
+[stg_046.42064]
+{HERO}
+"Who are you?! What do you have to do with that Asakim?!"
+
+[stg_046.42144]
+Rand
+"I owe him one! I'm payin' him back for it!"
+
+[stg_046.42224]
+Rand
+"So there you have it! No hard feelin's, sister!"
+
+[stg_046.42288]
+Ziene
+"That's good, {HERO}. The dark, damp feelings inside you reach even me...!"
+
+[stg_046.42376]
+{HERO}
+"Ngh..."
+
+[stg_046.42400]
+Ziene
+"Sink into despair, {HERO}. And offer that power up to Asakim!"
+
+[stg_046.42480]
+{HERO}
+"The power of sorrow... I did not want such a thing..."
+
+[stg_046.42544]
+{HERO}
+"But if I can strike you down with this, then I will fight! With everything I have!"
+
+[stg_046.42624]
+{HERO}
+"Oh...!"
+
+[stg_046.42640]
+{HERO}
+"The Gunnery Carver will not start...! Is there trouble with the machine?!"
+
+[stg_046.42720]
+{HERO}
+"Then I have no choice but to fight with the Ray Pistol alone...!"
+
+[stg_046.42784]
+Rand
+"Get ready! I'm gonna knock that shiny machine right outta the sky!"
+
+[stg_046.42864]
+{HERO}
+"I am {HERO_FULL} of Glory Star!"
+
+[stg_046.42912]
+{HERO}
+"I will defeat you, and have you tell me what Asakim is after!"
+
+[stg_046.42976]
+Rand
+"Heh...! Introducin' yourself... Ain't you the proper one, sister!"
+
+[stg_046.43040]
+Rand
+"I'm Rand Travis! And people call me The Heat!"
+
+[stg_046.43104]
+Rand
+"Here I come, sister! Sorry, but I ain't lettin' you get my brother!!"
+
+[stg_046.43216]
+ 
+                        - Tampagunda Base, factory -
+
+[stg_046.43264]
+Amuro
+"It's amazing, though. To finish remodeling the Virgola in just one day..."
+
+[stg_046.43360]
+Jie
+"Uhyo hyo hyo! Well, I'm... a genius, after all!"
+
+[stg_046.43424]
+Vino
+(This hyper, after staying up all night...)
+
+[stg_046.43472]
+Yolant
+(This old man... So he's not just a monster in his looks...?)
+
+[stg_046.43552]
+Koji
+"What are you saying, Doctor? It's because we helped you."
+
+[stg_046.43632]
+Jie
+"I know, I know! ...So, what would you like for a thank-you? A signed photo of General Edel?"
+
+[stg_046.43728]
+Jie
+"A date with her for a day, or a ticket for 30 minutes of ear cleaning, is out of the question, but that much I can arrange somehow."
+
+[stg_046.43840]
+Koji
+"I don't need anything like that. Just getting to see you work up close was enough for me, Doctor."
+
+[stg_046.43952]
+Yolant
+(So he says, but...)
+
+[stg_046.43984]
+Vino
+(We'd like one, a photo of General Edel...)
+
+[stg_046.44048]
+Jie
+"With the VWFS I developed fitted to it, the Virgola's mobility goes up by several levels!"
+
+[stg_046.44144]
+Jie
+"And I tuned the servomotors and actuators in all the joints while I was at it, so it should move much more naturally, meow!"
+
+[stg_046.44272]
+Kazami
+"I was amazed at your ideas and your technical skill, Dr. Jie."
+
+[stg_046.44352]
+Kazami
+"Could it be that you've handled the Virgola before, Doctor?"
+
+[stg_046.44432]
+Jie
+"Nope. I saw it for the first time when I came to this base, meow."
+
+[stg_046.44496]
+Jie
+"But maybe it's just because I had no preconceptions that I could notice how abnormal it is, meow..."
+
+[stg_046.44592]
+Astonaige
+"Abnormal?"
+
+[stg_046.44624]
+Jie
+"The Virgola itself's a plain machine, meow. It's very expandable, but as it is, its specs are, well, upper middle, I guess?"
+
+[stg_046.44736]
+Jie
+"But its frame and its joint structure are designed so that they can take an output of over 200%."
+
+[stg_046.44848]
+Julie
+"That's been on our minds too, but isn't it because the Virgola's designed as the next standard mass-production model?"
+
+[stg_046.44976]
+Kazami
+"Mm... It must be the result of allowing enough of a margin to meet the demands of every sort of pilot."
+
+[stg_046.45072]
+Jie
+"Even so, is there a pilot who can draw over 200% of the specs out of it just by steering? Hey! Captain Amuro, what do you say?!"
+
+[stg_046.45200]
+Amuro
+"Normally I'd say it's impossible, but..."
+
+[stg_046.45248]
+Jie
+"Then shouldn't we take it that they weren't expecting a software problem, but an over-spec state on the hardware side?"
+
+[stg_046.45360]
+Koji
+"On the hardware side... Are you saying that there's an energy that can put out that much power, Doctor?"
+
+[stg_046.45472]
+Jie
+"If you work it out by elimination, that's all you can conclude."
+
+[stg_046.45552]
+Amuro
+"The Virgola was built with the technology of the world that we were in..."
+
+[stg_046.45632]
+Amuro
+"And in the technology of the Federation Forces, there's no energy or power system with an output that high."
+
+[stg_046.45744]
+Jie
+"Then there's only one answer. That machine's meant for controlling a kind of energy that's never been seen before, meow."
+
+[stg_046.45856]
+Kazami
+"An unknown energy..."
+
+[stg_046.45888]
+Jie
+"And here's one more thing. That machine... It's not bad, true, but if anything's worth mentioning, it's the weapon system, meow."
+
+[stg_046.46000]
+Astonaige
+"The Gunnery Carver, you mean?"
+
+[stg_046.46048]
+Jie
+"That thing's incredible! I don't know who designed it, but it's not normal!"
+
+[stg_046.46128]
+Jie
+"Is that sort of thing all the rage in your world, Captain Amuro?"
+
+[stg_046.46208]
+Amuro
+"No... There's nothing else like it..."
+
+[stg_046.46256]
+Jie
+"I thought so, meow. Seen from the technology of its other weapons, that one's just too alien, meow."
+
+[stg_046.46352]
+Jie
+"I bet that nothing but dear {HERO}'s Virgola could handle it."
+
+[stg_046.46432]
+Kazami
+"Do you mean to say, Doctor, that the reason for the Virgola's excessive expandability lies in the existence of the Gunnery Carver?"
+
+[stg_046.46560]
+Jie
+"That's my Kazamin! Sharp as a tack!"
+
+[stg_046.46608]
+Julie
+"Kazamin...?"
+
+[stg_046.46640]
+Jie
+"There's a lot about that Virgola thing that's hard to figure out, but..."
+
+[stg_046.46720]
+Jie
+"in the end, the whole mystery comes down to mastering that weapon system, meow."
+
+[stg_046.46816]
+Jie
+"In other words...?"
+
+[stg_046.46848]
+Amuro
+"The Virgola's meant to control the Gunnery Carver... And when it's running at more than twice the output it has now, at that..."
+
+[stg_046.46976]
+Koji
+"Then are you saying that that weapon will put out that much power?!"
+
+[stg_046.47056]
+Kazami
+"Part of the Gunnery Carver has been made into a black box, and it can't be analyzed, but..."
+
+[stg_046.47152]
+Kazami
+"it's still a weapon system. If you send it an electrical signal, its functions will respond accordingly..."
+
+[stg_046.47264]
+Amuro
+"You mean that all-purpose versatility of it?"
+
+[stg_046.47312]
+Julie
+"And its output is within the range that can be expected in theory."
+
+[stg_046.47392]
+Jie
+"That signal's the tricky part, meow. Depending on the pattern, that thing just might turn into something else."
+
+[stg_046.47504]
+Vino
+"Do you mean that we just have to play around with that pattern?"
+
+[stg_046.47568]
+Jie
+"That's it! How about 'I love you' in Morse code?!"
+
+[stg_046.47648]
+Yolant
+"Huh?!"
+
+[stg_046.47680]
+Koji
+"How much of this... does he actually mean...?"
+
+[stg_046.47728]
+Emma
+"Captain Amuro, has {HERO} come here?!"
+
+[stg_046.47792]
+Amuro
+"No... I haven't seen her..."
+
+[stg_046.47840]
+Lowen
+"Nobody has seen her since this evening."
+
+[stg_046.47904]
+Koji
+"Don't tell me that she's sortied alone again!"
+
+[stg_046.47952]
+Amuro
+"Check on the Virgola in the hangar! That thing hasn't even been tested yet!"
+
+[stg_046.48032]
+Jie
+"Uhyooo! Now this has turned into something outrageous!"
+
+[stg_046.48096]
+Lowen
+"Miss {HERO}..."
+
+[stg_046.48128]
+Lowen
+"...So you are looking for your missing partner?"
+
+[stg_046.48208]
+Rand
+"Yeah... That's right. My partner's name's Mel Beater... A little squirt who looks around 12 or 13."
+
+[stg_046.48304]
+Rand
+"Mel and I got separated by Break the World."
+
+[stg_046.48384]
+Rand
+"And I got to know Asakim on the road, while I was lookin' for her."
+
+[stg_046.48464]
+Kamille
+"Were you traveling together with that man?"
+
+[stg_046.48528]
+Rand
+"Nah... We got in touch now and then. He... felt sorry for me, and he was helpin' me look for Mel."
+
+[stg_046.48656]
+Rand
+"He knew a lotta people, he had all kinds of information, and he was tough on top of that. He even saved my life a few times."
+
+[stg_046.48768]
+Toshiya
+"I see. So you fought {HERO} because he asked you to, and you felt that you owed him."
+
+[stg_046.48848]
+Rand
+"I'm one stupid guy, too... When it looks like he only got close to me so that he could use me."
+
+[stg_046.48960]
+Emma
+"Use you...?"
+
+[stg_046.48992]
+Rand
+"I dunno the reason, but it seems he needs Mel."
+
+[stg_046.49056]
+Rand
+"While I was relyin' on him to find Mel, he was usin' me to try and find her too."
+
+[stg_046.49168]
+Loran
+"I wonder if that has something to do with his being after {HERO}..."
+
+[stg_046.49232]
+Rand
+"I dunno... But thinkin' back on it now, that guy ain't normal..."
+
+[stg_046.49312]
+Rand
+"He's a guy who can do anything at all without battin' an eye, if it's for what he's after."
+
+[stg_046.49392]
+Eiji
+"Like when he took Denzel's and Toby's lives?"
+
+[stg_046.49456]
+Rand
+"He'd do cruel stuff like that, and then when he was helpin' me out, he'd have a face as kind as an angel's..."
+
+[stg_046.49568]
+Rand
+"In short, as long as it gets him what he's after, he don't care about good or evil."
+
+[stg_046.49648]
+Mizuki
+"The sort of freedom that isn't bound by anything... It really isn't normal..."
+
+[stg_046.49728]
+Rand
+"I'm sorry, sister... He may have been foolin' me, but I went and hit you."
+
+[stg_046.49816]
+{HERO}
+"No..."
+
+[stg_046.49840]
+Rand
+"It ain't much of a thank-you, but if I find that bastard Asakim, I'll let you know too."
+
+[stg_046.49936]
+Rand
+"From here on, I mean to go after that bastard while I'm lookin' for Mel."
+
+[stg_046.50016]
+Rand
+"Hey, you ain't... thinkin' of runnin' away from that bastard, are you?"
+
+[stg_046.50080]
+{HERO}
+"It is not that... But... I do not think that revenge is the only fight I have..."
+
+[stg_046.50176]
+Rand
+"What d'you mean?"
+
+[stg_046.50208]
+{HERO}
+"Until today I... have lived in order to complete the Virgola as one of Glory Star, and to avenge the Chief..."
+
+[stg_046.50336]
+{HERO}
+"But now... I feel as if I am going to be crushed by the sorrow in my heart..."
+
+[stg_046.50416]
+{HERO}
+"I am sure that this pain will never heal... Not even if I defeat Asakim..."
+
+[stg_046.50496]
+{HERO}
+"But I... have realized it... That I have been living with sorrow ever since that day when I lost my parents in the war..."
+
+[stg_046.50608]
+{HERO}
+"And so... I... want to keep anyone else from feeling the way that I did that day..."
+
+[stg_046.50704]
+Kamille
+"To put a stop to sorrow..."
+
+[stg_046.50736]
+{HERO}
+"I will fight in the Virgola for that. I think of it as my mission from now on."
+
+[stg_046.50816]
+Reccoa
+"So that's the meaning you've found for your fight..."
+
+[stg_046.50880]
+Rand
+"I got it, sister... ...But that bastard Asakim's gonna come, and he won't care one bit about how you feel."
+
+[stg_046.50992]
+{HERO}
+"I will not run away when he does..."
+
+[stg_046.51024]
+{HERO}
+"What is born from facing sorrow... I will fight Asakim with that power."
+
+[stg_046.51104]
+Rand
+"But be careful... ...You're gonna... start to change before long."
+
+[stg_046.51184]
+{HERO}
+"I will change?"
+
+[stg_046.51216]
+Rand
+"That's right... You might stop bein' human."
+
+[stg_046.51280]
+Shinn
+"You...! Are you trying to scare {HERO}?!"
+
+[stg_046.51328]
+Rand
+"It ain't that... It's somethin' like a hunch..."
+
+[stg_046.51392]
+Rand
+(But if that power's what Asakim's after Mel for...)
+
+[stg_046.51472]
+{HERO}
+"I will stop being human..."
+
+[stg_046.51504]
+Rand
+"Sorry. ...My gut feelin's can't be relied on. Don't let it bother you."
+
+[stg_046.51584]
+{HERO}
+"...Even if that is true, I will not hesitate..."
+
+[stg_046.51648]
+Rand
+"H-hey..."
+
+[stg_046.51680]
+{HERO}
+"I have nothing left anymore... So..."
+
+[stg_046.51744]
+Rand
+"Don't push yourself too hard... 'Cause I'd like to meet you again."
+
+[stg_046.51832]
+{HERO}
+"Yes..."
+
+[stg_046.51856]
+Rand
+"So long, {HERO}. I'm Rand Travis..."
+
+[stg_046.51920]
+Rand
+"When you need somethin', give a call to Beater Service, the wanderin' repairman."
+
+[stg_046.52000]
+Luna
+"He's a bit of a strange guy, but he doesn't seem to be a bad person..."
+
+[stg_046.52080]
+Eiji
+"Yeah... I guess that means he was a victim too..."
+
+[stg_046.52144]
+Lowen
+"Miss {HERO}... I cannot find any words to say to you now..."
+
+[stg_046.52224]
+Lowen
+"It is hardly a substitute, but I shall fight together with you."
+
+[stg_046.52304]
+{HERO}
+"Captain Lowen..."
+
+[stg_046.52336]
+Lowen
+"It is also on General Edel's instructions that I am to accompany {SQUAD}, and to cooperate in its battles."
+
+[stg_046.52432]
+Lowen
+"I have received funds and supplies from the General as well. And from today, I too will support you, as your comrade."
+
+[stg_046.52544]
+{HERO}
+"Thank you very much, Captain Lowen..."
+
+[stg_046.52592]
+Reccoa
+"{HERO}... It's not only the Captain who's going to support you."
+
+[stg_046.52656]
+Jun
+"I don't know what to say, but... cheer up... okay?"
+
+[stg_046.52720]
+Amuro
+"Julie... Do you have the Virgola's operating data?"
+
+[stg_046.52784]
+Julie
+"Yes... That abnormal output... I suppose it means that Dr. Jie's hypothesis has been proven."
+
+[stg_046.52880]
+Koji
+"Then the Gunnery Carver changed shape because some unknown function was triggered?!"
+
+[stg_046.52976]
+Julie
+"That 'signal' Dr. Jie was talking about must have been sent to its black box."
+
+[stg_046.53072]
+Julie
+"If it's as that man Asakim said, then it'd be 'sorrow.'"
+
+[stg_046.53152]
+Koji
+"Are you saying that the system sensed a human emotion?"
+
+[stg_046.53216]
+Quattro
+"A kind of Psycommu, then..."
+
+[stg_046.53264]
+Koji
+"And you think that the Virgola and the Gunnery Carver are equipped with that too?"
+
+[stg_046.53344]
+Quattro
+"You need a special ability to handle a Psycommu... It's not something that would be used in a mass-production model."
+
+[stg_046.53456]
+Quattro
+"But it's probably equipped with something of that sort."
+
+[stg_046.53536]
+Amuro
+"The reason why that man Asakim is after {HERO}... There can be no more doubt that the Virgola has something to do with it."
+
+[stg_046.53648]
+Julie
+"But if the machine itself were the goal, he would've stolen it by force."
+
+[stg_046.53728]
+Quattro
+"The Virgola and the Gunnery Carver... And {HERO}... Is the key to the riddle in whatever it is that ties these together...?"
+
+[stg_046.53840]
+{HERO}
+(Chief, Toby... I have found a new meaning for my fight...)
+
+[stg_046.53920]
+{HERO}
+(I will fight... With that mission, and the pride of Glory Star in my heart...)
+
+[stg_046.54000]
+{HERO}
+(Together with the Virgola Glory...)
+
+[stg_046.54048]
+Asakim
+"...So you have returned, Ziene."
+
+[stg_046.54096]
+Ziene
+"Yes... That woman's power... That is what you seek, isn't it?"
+
+[stg_046.54192]
+Asakim
+"It is ironic. In order to release this cursed body from the chains of cause and effect..."
+
+[stg_046.54272]
+Asakim
+"I have no choice but to take that very power into my own hands."
+
+[stg_046.54336]
+Ziene
+"Asakim Dowen..."
+
+[stg_046.54384]
+Asakim
+"This matter... Will you report it to your master?"
+
+[stg_046.54432]
+Ziene
+"You alone are my master... I offer you my body, my heart and my fate."
+
+[stg_046.54512]
+Ziene
+"On the day that the world was destroyed... I too was caught in the chains of cause and effect, and lost everything..."
+
+[stg_046.54592]
+Ziene
+"Only you, who have the same pain, will save my soul."
+
+[stg_046.54672]
+Asakim
+"Heh... How sweet you are, Ziene..."
+
+[stg_046.54720]
+Ziene
+"But give me that woman... No matter what power she may awaken to, I'll defeat her without fail."
+
+[stg_046.54832]
+Asakim
+"{HERO_FULL}... Has she touched Ziene's wrath?"
+
+[stg_046.54880]
+Asakim
+"Then I must punish that girl. With a pain that will cut her heart, torn by sorrow, into still smaller pieces..."
+
+[stg_046.54992]
+Ziene
+"While you're making those preparations, I'll set out on my other mission."
+
+[stg_046.55072]
+Asakim
+"The Chiram... They are foolishly trying to open the way to the Great Ultimate with human hands."
+
+[stg_046.55168]
+Ziene
+"Please don't worry. It seems that preparations to stop their shallow schemes are already going ahead inside the New Federation too."
+
+[stg_046.55264]
+Ziene
+"The Chiram's plan for Space-Time Repair... If we let the New Federation know about that Project D, they're sure to move at once."
+
+[stg_046.55376]
+Asakim
+(Then chaos will spread through the world once more... And in the midst of it, I shall go on walking my cursed path.)
+
+[stg_046.55472]
+Asakim
+(And so that I may be myself... I shall erase every existence that resembles me, and arrive at the Great Ultimate.)
+
