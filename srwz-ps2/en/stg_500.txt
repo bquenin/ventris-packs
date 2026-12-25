@@ -1,0 +1,1264 @@
+[stg_500.27904]
+Denzel
+"This is code name Star 1. All members, report your status!"
+
+[stg_500.27984]
+Toby
+"Star 2, no problems here."
+
+[stg_500.28016]
+{HERO}
+"Star 3, alive and well!"
+
+[stg_500.28048]
+Rand
+"Beater Service, open for business."
+
+[stg_500.28096]
+Rand
+"But man, over there they're sortiein' with three machines, an' here I am all on my own. It's a lonely business."
+
+[stg_500.28192]
+Mel
+"They say that with the new 'Tri-Battle System', you can sortie up to three units as one squad."
+
+[stg_500.28304]
+Mel
+"And you put those squads together in the Intermission, between one scenario and the next."
+
+[stg_500.28400]
+Rand
+"Huh... You've done your homework, Mel. Well... guess this time I gotta fight alone."
+
+[stg_500.28496]
+Denzel
+"That's how it is, Rand Travis. Later on you'll be forming squads in the Intermission..."
+
+[stg_500.28608]
+Denzel
+"And choosing which of several squads to sortie, but first come the basics, so this time we're sortieing in this way."
+
+[stg_500.28736]
+{HERO}
+"Captain, sir, what are we supposed to do here?"
+
+[stg_500.28800]
+Denzel
+"In 'Super Robot Wars', you advance by clearing the battle map that has been prepared for each scenario."
+
+[stg_500.28912]
+Denzel
+"On the map, you move the robots of your own force in the 'Player Phase'..."
+
+[stg_500.28992]
+Denzel
+"When that's finished, the enemy moves its force in the Enemy Phase, and the game goes on by repeating that."
+
+[stg_500.29104]
+{HERO}
+"So the allies act in the Player Phase, and the enemies act in the Enemy Phase."
+
+[stg_500.29184]
+Rand
+"So what do we do exactly? Just give the enemy a good poundin'?"
+
+[stg_500.29264]
+Toby
+"Hold on there, Mr. Repairman. There's not an enemy in sight."
+
+[stg_500.29344]
+Denzel
+"Calm down, Toby. To clear a scenario, you have to fulfill its 'Objective'."
+
+[stg_500.29440]
+Denzel
+"The 'Objective' can be seen from the 'general commands'."
+
+[stg_500.29504]
+{HERO}
+"Objective? General commands?"
+
+[stg_500.29552]
+Denzel
+"Press the ○ button on a square of the map with no squad on it, and the 'general commands' will open."
+
+[stg_500.29648]
+Denzel
+"I'll show you how it's done now, so watch the controller at the top left of the map."
+
+[stg_500.29728]
+Rand
+"I see. So that's the general commands."
+
+[stg_500.29776]
+Denzel
+"The 'general commands' are what you use to decide on actions for the whole force."
+
+[stg_500.29856]
+Denzel
+"And there are also the 'unit commands', for operating each squad and robot."
+
+[stg_500.29968]
+Denzel
+"Put the cursor on a squad and press the ○ button, and the 'unit commands' will open."
+
+[stg_500.30064]
+Denzel
+"Rand, you try it."
+
+[stg_500.30096]
+Rand
+"Awright! When I get a job, I get right to it."
+
+[stg_500.30144]
+{HERO}
+"There are all kinds of commands. I wonder if I can master them..."
+
+[stg_500.30224]
+Denzel
+"There's no need to worry. You'll learn how to use each command by actually using it as you play the game."
+
+[stg_500.30336]
+Toby
+"So this 'Objective' you were talking about is in the 'general commands', right? Let's take a look right away."
+
+[stg_500.30448]
+Mel
+"It says to move Rand to the target point!"
+
+[stg_500.30512]
+Rand
+"Me?!"
+
+[stg_500.30544]
+Denzel
+"That's how it is, Rand Travis. When you reach that target point, the victory condition's met."
+
+[stg_500.30656]
+Denzel
+"Move Rand to that colored square, and the first objective's cleared."
+
+[stg_500.30736]
+Denzel
+"And since we'll be here to watch Rand, we won't be able to act."
+
+[stg_500.30816]
+{HERO}
+"Please do your best, Rand."
+
+[stg_500.30864]
+Rand
+"Roger. This is kinda like a job too..."
+
+[stg_500.30928]
+Rand
+"Leave it to Beater Service, safe an' speedy!"
+
+[stg_500.30992]
+Denzel
+"Then use the unit command 'Move', and head for the target point."
+
+[stg_500.31072]
+Denzel
+"And be careful, as a squad can only act once in a phase."
+
+[stg_500.31152]
+Mel
+"Oh, honestly! What are you doing, Rand?!"
+
+[stg_500.31200]
+Rand
+"Whoops, did I come up a little short o' the target?"
+
+[stg_500.31264]
+Denzel
+"Don't worry. You haven't met the defeat condition, so it isn't a game over."
+
+[stg_500.31360]
+Denzel
+"But now all of the allied squads have finished acting, so you have to end the 'Player Phase'."
+
+[stg_500.31472]
+Denzel
+"The game won't go on unless you do."
+
+[stg_500.31520]
+{HERO}
+"We use 'End phase', in the general commands, do we not?"
+
+[stg_500.31584]
+Denzel
+"That's right. When you've finished everything you have to do in the Player Phase, choose 'End phase'."
+
+[stg_500.31696]
+Denzel
+"That will start the Enemy Phase."
+
+[stg_500.31744]
+Denzel
+"Normally the enemy acts in the Enemy Phase, but there are no enemies this time, so it'll be the Player Phase again right away."
+
+[stg_500.31856]
+Mel
+"And once it's the Player Phase, Rand can act again, right?"
+
+[stg_500.31936]
+Denzel
+"That's right. Now, Rand Travis, do it properly this time."
+
+[stg_500.32016]
+Rand
+"Okay, playtime's over. I'll nail it this time."
+
+[stg_500.32080]
+Toby
+"We're counting on you, boss. If you don't meet the victory condition, the story can't go on."
+
+[stg_500.32176]
+Denzel
+"Then end the Player Phase."
+
+[stg_500.32224]
+Denzel
+"Good, Mission 1 cleared."
+
+[stg_500.32272]
+Rand
+"Heh... So easy it makes me yawn. Haaawn..."
+
+[stg_500.32336]
+{HERO}
+"So there really are people who say it as they yawn..."
+
+[stg_500.32384]
+Denzel
+"Then this is the next mission. Take a look at the Objective."
+
+[stg_500.32464]
+Rand
+"Same as before, huh?"
+
+[stg_500.32496]
+Denzel
+"Not quite. The target point's over there."
+
+[stg_500.32560]
+Rand
+"Hm? That's a bit far. Well, I can move once, end the phase, an' get there on the second go."
+
+[stg_500.32656]
+Mel
+"Wait, Rand. Something called an 'SR Point' has been added at the very bottom of the Objective."
+
+[stg_500.32752]
+Rand
+"For real?"
+
+[stg_500.32784]
+Toby
+"It's true."
+
+[stg_500.32816]
+{HERO}
+"What is an 'SR Point'?"
+
+[stg_500.32864]
+Denzel
+"An 'SR (Super Robot) Point' is a challenge apart from the victory condition, and there's one for each map."
+
+[stg_500.32976]
+Denzel
+"To put it another way, it's like a letter of challenge to the player..."
+
+[stg_500.33056]
+Denzel
+"If you clear that challenge, you get an 'SR Point'."
+
+[stg_500.33136]
+Toby
+"And what's this 'SR Point' good for?"
+
+[stg_500.33216]
+Denzel
+"When you get the point, each pilot gains 5 PP... points that are used to train pilots."
+
+[stg_500.33328]
+Toby
+"That's just great! Then we've got to get it, no matter what!"
+
+[stg_500.33408]
+Denzel
+"But if you get points, you're judged to be an expert player, and the game's difficulty goes up."
+
+[stg_500.33536]
+Denzel
+"To be exact, if you get about 80% or more of all the SR Points, the difficulty is Hard..."
+
+[stg_500.33632]
+Denzel
+"At 30% or more it's Normal, and under 30% it's Easy."
+
+[stg_500.33712]
+Denzel
+"Beginners don't need to strain themselves to collect SR Points."
+
+[stg_500.33792]
+{HERO}
+"In other words, it is a letter of challenge to players who are sure of their skill."
+
+[stg_500.33856]
+Rand
+"But when ya put it like that, a man's just gotta want it!"
+
+[stg_500.33936]
+Mel
+"But with Rand's movement, there's no way to get to the target point in a single move."
+
+[stg_500.34032]
+Denzel
+"That's when you use a 'Spirit Command'."
+
+[stg_500.34080]
+{HERO}
+"A Spirit Command?"
+
+[stg_500.34112]
+Denzel
+"Spirit Commands are special powers that are set for each pilot."
+
+[stg_500.34192]
+Denzel
+"They're used by spending the pilot's Spirit Points, and they have all kinds of effects."
+
+[stg_500.34304]
+Rand
+"Kinda like the crazy strength ya find when your house is on fire."
+
+[stg_500.34352]
+Mel
+"Or to put it even more bluntly, like magic in a role-playing game."
+
+[stg_500.34432]
+Denzel
+"While a pilot's level is low, they only have a few Spirit Commands..."
+
+[stg_500.34528]
+Denzel
+"But as they level up, they learn new ones little by little, and their Spirit Points go up too."
+
+[stg_500.34640]
+Rand
+"So what's that got to do with this SR Point?"
+
+[stg_500.34704]
+Mel
+"Rand! I bet if you use a Spirit Command, you can get to the target point in one move!"
+
+[stg_500.34800]
+Rand
+"I get it... There's a Spirit Command that boosts movement. Let's give it a go!"
+
+[stg_500.34896]
+Denzel
+"Then Mission 2 starts now. ...is what I'd like to say, but you've already acted."
+
+[stg_500.35008]
+Denzel
+"End the Player Phase once, with 'End phase' in the general commands."
+
+[stg_500.35104]
+Rand
+"'End phase', in the general commands, right?"
+
+[stg_500.35152]
+Denzel
+"That's right. Now, Rand Travis, take on Mission 2."
+
+[stg_500.35232]
+Rand
+"Okay, I'll nail this one in one shot too."
+
+[stg_500.35280]
+Rand
+"Awright. Then let's get to Mission 2 for real."
+
+[stg_500.35344]
+Denzel
+"If you want the SR Point, use a Spirit Command."
+
+[stg_500.35424]
+Mel
+"Be careful, Rand. Don't get in a hurry and press the wrong thing."
+
+[stg_500.35488]
+{HERO}
+"I feel as if I would get nervous and press the wrong thing too..."
+
+[stg_500.35552]
+Denzel
+"Yes... It's true that the unexpected can happen. We should take out some insurance here."
+
+[stg_500.35648]
+{HERO}
+"Insurance... sir?"
+
+[stg_500.35680]
+Denzel
+"Yes. For when something makes you break off the game in the middle of a map, and you want to go on later..."
+
+[stg_500.35776]
+Denzel
+"Or when you've pressed the wrong thing and want to go back a few steps, there's a command called 'Save'."
+
+[stg_500.35888]
+Toby
+"Come to think of it, there was something by that name in the general commands."
+
+[stg_500.35968]
+Denzel
+"If you use 'Save', you can record the state of the map on the memory card."
+
+[stg_500.36064]
+Denzel
+"And if you hold down R1, R2, L1, L2, START and SELECT during the game..."
+
+[stg_500.36160]
+Denzel
+"You can go back to the state that you saved."
+
+[stg_500.36208]
+Rand
+"A reset, in short."
+
+[stg_500.36256]
+Toby
+"Meaning, if you save your data, you can go back to before you failed, and do it over!"
+
+[stg_500.36368]
+Denzel
+"It's really a command for when you stop playing partway through, though."
+
+[stg_500.36448]
+Denzel
+"Still, as the unexpected can happen, I recommend that you save the situation often with 'Save'."
+
+[stg_500.36560]
+Rand
+"Awright! I'm takin' on Mission 2! That SR Point's mine!!"
+
+[stg_500.36640]
+Rand
+"Heh... So easy it makes me yawn.
+
+[stg_500.36688]
+Mel
+"Then you should've nailed it the first time!"
+
+[stg_500.36736]
+Rand
+"Hm? That's a bit far. Well, I can move once an' end the phase like before, an' get there on the second go."
+
+[stg_500.36848]
+Denzel
+"When you get the point, each pilot gains 5 PP... points that are used to train pilots."
+
+[stg_500.36960]
+Denzel
+"Now, Rand Travis, take on Mission 2."
+
+[stg_500.37024]
+Rand
+"Okay, I'll nail it in one shot next time."
+
+[stg_500.37072]
+Mel
+"We did it! That's my Rand! My darling!!"
+
+[stg_500.37136]
+{HERO}
+"What?! You two were in that kind of relationship?!"
+
+[stg_500.37200]
+Toby
+"So that's the SR Point in the bag. Well, piece of cake."
+
+[stg_500.37264]
+Denzel
+"The conditions for getting the SR Point differ from map to map."
+
+[stg_500.37328]
+Denzel
+"Some are as simple as this one, and for others you have to make use of all kinds of skills and tactics."
+
+[stg_500.37440]
+{HERO}
+"...I wonder if I can do it..."
+
+[stg_500.37488]
+Denzel
+"There's no need to worry. The SR Point's just a little challenge that has nothing to do with clearing the game."
+
+[stg_500.37600]
+Denzel
+"Getting SR Points has no bearing at all on how far you get in the game's story."
+
+[stg_500.37696]
+Denzel
+"Getting too many SR Points only makes the game harder."
+
+[stg_500.37760]
+Denzel
+"Players who aren't sure of themselves, or who want to breeze through the story, will be more comfortable not getting them."
+
+[stg_500.37872]
+{HERO}
+"Understood."
+
+[stg_500.37904]
+Rand
+"But ya can't clear every map just by movin' around like this, right?"
+
+[stg_500.38000]
+Denzel
+"Exactly."
+
+[stg_500.38032]
+Denzel
+"In 'Super Robot Wars', the main aim is basically to defeat enemies."
+
+[stg_500.38128]
+Toby
+"In other words, battle's the most important part."
+
+[stg_500.38192]
+{HERO}
+"I have been ready to fight ever since I joined the military. Captain, sir, please give us the lecture on battle."
+
+[stg_500.38288]
+Denzel
+"Don't be in such a hurry, Sergeant. Besides, you can't win a battle just by getting worked up on your own."
+
+[stg_500.38368]
+Denzel
+"What matters in a fight is making good use of your 'squad'."
+
+[stg_500.38432]
+{HERO}
+"Our squad... sir?"
+
+[stg_500.38464]
+Denzel
+"A squad's made up of three units at most, and takes one of three formations, with the leader at the center."
+
+[stg_500.38560]
+Denzel
+"That's the 'Tri-Battle System'."
+
+[stg_500.38624]
+Rand
+"The Tri-Battle System... So that's the big attraction o' this 'Super Robot Wars Z'."
+
+[stg_500.38720]
+Denzel
+"Center Formation, Wide Formation, and Tri Formation..."
+
+[stg_500.38816]
+Denzel
+"Let me briefly introduce the features of these three formations."
+
+[stg_500.38896]
+Rand
+"Huh? Didn't make it?"
+
+[stg_500.38944]
+Mel
+"Honestly! You'd have made it if you'd used the Spirit Command 'Accel'!"
+
+[stg_500.39024]
+Denzel
+"It can't be helped. We'll make an exception this time, and let you have the SR Point."
+
+[stg_500.39104]
+Rand
+"I see. So this is what happens when ya get an SR Point."
+
+[stg_500.39168]
+Mel
+"Eek! Enemies?!"
+
+[stg_500.39200]
+Denzel
+"No need to panic, young lady. Those are dummy enemies for the lecture."
+
+[stg_500.39280]
+Denzel
+"Let's go, Toby, Setsuko. We'll explain the three formations while actually fighting."
+
+[stg_500.39376]
+{HERO}
+"Y-yes, sir!"
+
+[stg_500.39408]
+Denzel
+"First is the Center Formation. You change formation with the unit command 'Formation'."
+
+[stg_500.39536]
+Denzel
+"This is the Center Formation. The two squad members back up the leader, who's at the center."
+
+[stg_500.39648]
+Denzel
+"The feature of this formation is that you can concentrate your attack on a single enemy."
+
+[stg_500.39744]
+Denzel
+"Toby, Setsuko! You go first, and hold the enemy in check with a Squad Attack! Then I'll put in the real blow!"
+
+[stg_500.39856]
+Toby
+"Roger!"
+
+[stg_500.39888]
+Mel
+"We did it! We took down the enemy!"
+
+[stg_500.39936]
+Denzel
+"As you can see, the Center Formation is suited to concentrated attacks on one enemy."
+
+[stg_500.40032]
+Rand
+"But the enemy forms squads too, right? What do ya do then?"
+
+[stg_500.40128]
+Denzel
+"That's when you use the Wide Formation."
+
+[stg_500.40192]
+Denzel
+"This is the Wide Formation. The leader and the two members each attack an enemy of their own."
+
+[stg_500.40288]
+Denzel
+"Toby, Setsuko! The enemy has a squad of three, like us. Each of you, attack your own opponent!"
+
+[stg_500.40400]
+{HERO}
+"Roger!"
+
+[stg_500.40432]
+Rand
+"I see. So each of ya goes for the one that's across from ya."
+
+[stg_500.40496]
+Denzel
+"That's right. When you want to scatter an enemy squad all at once, the Wide Formation is what you need."
+
+[stg_500.40608]
+Denzel
+"But if there's no one across from you in the enemy squad, you can't take part in the attack."
+
+[stg_500.40696]
+{HERO}
+"......"
+
+[stg_500.40720]
+Denzel
+"What's the matter, Sergeant? Are you tired?"
+
+[stg_500.40768]
+{HERO}
+"N-no, sir! I am...!"
+
+[stg_500.40800]
+Denzel
+"Don't push yourself. Fall back together with Toby."
+
+[stg_500.40864]
+Toby
+"But how do we fall back?"
+
+[stg_500.40912]
+Denzel
+"That's what the third formation is for, the Tri Formation."
+
+[stg_500.40992]
+Denzel
+"This is the Tri Formation. The leader fights in front, and the members drop to the rear."
+
+[stg_500.41088]
+Denzel
+"And right after you sortie on this map, you'll always be in this formation."
+
+[stg_500.41184]
+Denzel
+"In this formation, the members in the rear don't take part in the attack, but they get a bonus to defense and evasion."
+
+[stg_500.41312]
+Denzel
+"By the way, if the leader's the only one in the squad, it takes this formation automatically."
+
+[stg_500.41424]
+Rand
+"So bein' on my own, that Tri Formation's all I can do for now, huh?"
+
+[stg_500.41520]
+{HERO}
+"But in this formation, does that not mean making you fight alone, Captain Denzel...?"
+
+[stg_500.41632]
+Denzel
+"There's no need to worry."
+
+[stg_500.41664]
+Denzel
+"The Tri Formation can protect the members, and at the same time it lets you use a special attack."
+
+[stg_500.41776]
+Denzel
+"Let's go, Toby, Setsuko! Move on my orders!"
+
+[stg_500.41840]
+Rand
+"Wow! It blew the enemy away in one go!"
+
+[stg_500.41888]
+Denzel
+"This is the all-attack 'Tri-Charge'. It can only be used when three units are in the Tri Formation."
+
+[stg_500.42000]
+Rand
+"Is that Tri-Charge the one with the 'TRI' mark in the weapon list?"
+
+[stg_500.42096]
+Mel
+"Huh... which one?"
+
+[stg_500.42128]
+Mel
+"So the 'TRI' mark's for the Tri-Charge, but there were weapons with other marks too."
+
+[stg_500.42240]
+{HERO}
+"You mean 'PLA' and 'ALL'."
+
+[stg_500.42288]
+Denzel
+"'PLA' is a weapon for Squad Attacks. It's the weapon that a member's attack uses."
+
+[stg_500.42384]
+Denzel
+"'ALL' is a weapon for ALL attacks. Rand, try using one."
+
+[stg_500.42464]
+Rand
+"You got it! I've been itchin' to have a go, just watchin' all this!"
+
+[stg_500.42544]
+Rand
+"This is great!"
+
+[stg_500.42592]
+Denzel
+"That's an ALL weapon. It damages every unit of the enemy squad, just like the Tri-Charge."
+
+[stg_500.42688]
+Denzel
+"Unlike the Tri-Charge, it can be used in any formation, and even by a unit on its own."
+
+[stg_500.42784]
+Denzel
+"There's also 'MAP'... the MAP weapon, which damages every enemy within its range."
+
+[stg_500.42880]
+Mel
+"Wow... There are so many kinds. I wonder if I can remember them all..."
+
+[stg_500.42944]
+Denzel
+"For times like that, I've prepared a crib book."
+
+[stg_500.42992]
+Denzel
+"When you come across a system or a term that you don't understand in the game, press the SELECT button on the map."
+
+[stg_500.43104]
+{HERO}
+"SELECT... This one, is it not?"
+
+[stg_500.43136]
+Mel
+"Was that the crib book?"
+
+[stg_500.43184]
+Denzel
+"That's right. It's called the 'Support Book'. It's the player's powerful ally."
+
+[stg_500.43264]
+Denzel
+"If there's a term or a command that you don't understand, you can look it up as you would in a dictionary."
+
+[stg_500.43376]
+Denzel
+"For example, if you want to look up 'Tri Formation', just look under T in the index."
+
+[stg_500.43488]
+Denzel
+"Let's actually look up 'Tri Formation' in the 'Support Book'."
+
+[stg_500.43584]
+Toby
+"Whoa, that's handy."
+
+[stg_500.43616]
+Denzel
+"I only gave you a rough idea of the formations just now, so it'd be good to go over them later in the Support Book."
+
+[stg_500.43744]
+Denzel
+"There are other help functions for the player too."
+
+[stg_500.43808]
+Denzel
+"On screens that show the abilities of a unit or pilot, you can call up explanations of the terms directly... the comment help."
+
+[stg_500.43936]
+Denzel
+"With one of those ability screens open, press the SELECT button, and the term that you want to know about
+
+[stg_500.44032]
+{HERO}
+"So that mark on the Gunleon meant that it has a Repair Device."
+
+[stg_500.44128]
+Toby
+"And does that repair ability mean you can repair a unit that's been damaged?"
+
+[stg_500.44224]
+Denzel
+"The knack of the game is making full use of the commands, the units' special abilities and the pilots' special skills."
+
+[stg_500.44336]
+Denzel
+"So if there's something you don't understand, use the Support Book and the comment help, and learn things one by one."
+
+[stg_500.44448]
+{HERO}
+"Understood. I will learn what I do not understand one by one, as I play the game."
+
+[stg_500.44528]
+Denzel
+"When you damage or defeat enemies in battle, you gain 'experience points'."
+
+[stg_500.44624]
+Denzel
+"For every 500 experience points a character levels up, their abilities go up, and they learn new Spirit Commands."
+
+[stg_500.44752]
+Denzel
+"And by defeating enemies, you also get 'Credits', 'PP', and at times 'Power Parts'."
+
+[stg_500.44848]
+Denzel
+"In the Intermission, you can use those to strengthen your pilots and units."
+
+[stg_500.44944]
+Rand
+"For that too, we gotta win our battles."
+
+[stg_500.44992]
+Denzel
+"That's right. Then this is the finish of the lecture. We're going to have an actual battle."
+
+[stg_500.45088]
+Denzel
+"As it's training, the enemies are on the weak side, but if we attack them, they'll strike back. Be careful."
+
+[stg_500.45200]
+Mel
+"Everybody! Do your best!!"
+
+[stg_500.45248]
+Rand
+"Awright! Enemies wiped out, one order done!!"
+
+[stg_500.45296]
+Denzel
+"Good. I think we can say that you've mastered the basics now."
+
+[stg_500.45376]
+Denzel
+"After that, you the player just have to grow together with the characters, as you go through the scenarios."
+
+[stg_500.45472]
+{HERO}
+"But we won this time, and yet there are harder maps too, are there not...?"
+
+[stg_500.45552]
+Denzel
+"There's no need to worry. If it's a game over, you do the map over from the start..."
+
+[stg_500.45648]
+Denzel
+"But you keep the Credits and experience points that you earned before the game over."
+
+[stg_500.45728]
+Toby
+"So if you get a game over after you've leveled up, you start the next try with your levels raised?"
+
+[stg_500.45856]
+Denzel
+"That's right. So however hard a map is, you're sure to clear it if you try a few times."
+
+[stg_500.45952]
+Denzel
+"And in the Support Book that you call up with the SELECT button, there are pages that give you tips, so use them as a guide."
+
+[stg_500.46080]
+{HERO}
+"If I keep trying, I can clear it... I will believe in that and do my best too."
+
+[stg_500.46160]
+Denzel
+"That's the spirit. Then this ends the lecture on battle maps."
+
+[stg_500.46240]
+Denzel
+"Next, I'll explain the Intermission."
+
+[stg_500.46304]
+Mel
+"Oh, no... We got wiped out..."
+
+[stg_500.46352]
+Denzel
+"Normally, this would be a game over."
+
+[stg_500.46416]
+{HERO}
+"To think that it would be a game over, when it is only training..."
+
+[stg_500.46480]
+{HERO}
+"I... Will I be able to go on fighting...?"
+
+[stg_500.46832]
+Denzel
+"Welcome to the world of 'Super Robot Wars'."
+
+[stg_500.46896]
+Denzel
+"I'm Captain Denzel Hammer, and I'll be your instructor. I look forward to working with you."
+
+[stg_500.46992]
+Denzel
+"First, let me introduce my students."
+
+[stg_500.47040]
+Toby
+"I'm 1st Lieutenant Toby Watson. I'm one of Captain Denzel's men. Nice to meet you."
+
+[stg_500.47120]
+{HERO}
+"And I am Sergeant Major Setsuko Ohara. I still have much to learn, but I look forward to working with you."
+
+[stg_500.47200]
+Rand
+"I'm Rand Travis. I'm a repairman, goin' from place to place. Folks call me 'The Heat'."
+
+[stg_500.47296]
+Mel
+"I'm Rand's partner, and I do the accounts, Mel Beater. Nice to meet you."
+
+[stg_500.47392]
+Denzel
+"Good, that's the introductions finished. Let's get right to the lecture on the basics of playing 'Super Robot Wars'."
+
+[stg_500.47504]
+{HERO}
+"I have a question, Captain."
+
+[stg_500.47536]
+{HERO}
+"This is the first time that I have played the 'Super Robot Wars' series. Will I be all right?"
+
+[stg_500.47648]
+Denzel
+"No problem. If you listen properly to my lecture, you'll be a full-fledged player in no time."
+
+[stg_500.47744]
+{HERO}
+"Y-yes, sir! I will do my very best!"
+
+[stg_500.47792]
+Rand
+"They're all fired up over there, but I've played a bit o' the other 'Super Robot Wars'..."
+
+[stg_500.47920]
+Rand
+"So I'm gonna take a little nap here."
+
+[stg_500.47984]
+Mel
+"You can't, Rand!"
+
+[stg_500.48016]
+Mel
+"The Captain's going to teach us about the new system this time too, the 'Tri-Battle'."
+
+[stg_500.48112]
+Rand
+"Tri-Battle? What the heck's that?"
+
+[stg_500.48160]
+Mel
+"If you don't know, let's listen. I think the game'll be more fun that way."
+
+[stg_500.48240]
+Toby
+"So what are we going to do now, Captain? Go to a map and fight?"
+
+[stg_500.48320]
+Denzel
+"Don't be in such a rush, Toby. First I'll explain how to get through the 'scenario demo'."
+
+[stg_500.48400]
+{HERO}
+"The scenario demo?"
+
+[stg_500.48432]
+Denzel
+"It means this scene, the one we're talking in now."
+
+[stg_500.48496]
+Denzel
+"As you already know, here you move the conversation along by pressing the ○ button."
+
+[stg_500.48576]
+Denzel
+"And if you press the R1 button and the ○ button together, you can fast-forward the conversation."
+
+[stg_500.48672]
+Denzel
+"And if you press the START button and the ○ button together, the conversation is skipped all at once, and the scenario demo ends."
+
+[stg_500.48784]
+Rand
+"Whoa there! If I tried that now, the Captain's fine lecture'd be over."
+
+[stg_500.48880]
+Mel
+"Umm... What was it to fast-forward the conversation...? Aaah! I should've taken notes!"
+
+[stg_500.48976]
+Denzel
+"There's no need to worry, young lady. When you've missed something in the conversation, press the △ button."
+
+[stg_500.49072]
+Denzel
+"That shows the 'backlog', and you can go back over a certain amount of the conversation so far, and read it."
+
+[stg_500.49184]
+Toby
+"Whoa, that's handy. So there's no need to worry, even if you miss a line."
+
+[stg_500.49264]
+Denzel
+"Then, Sergeant Setsuko. Sum up what we've covered so far."
+
+[stg_500.49344]
+{HERO}
+"Yes, sir. To move the conversation along, the ○ button..."
+
+[stg_500.49392]
+{HERO}
+"To fast-forward, R1 and the ○ button together. To skip, START and the ○ button together. To call up the backlog, the △ button."
+
+[stg_500.49520]
+Denzel
+"Good, well done. And these controls are the same for conversations on the map too."
+
+[stg_500.49600]
+Denzel
+"That's a member of 《Glory Star》 for you."
+
+[stg_500.49664]
+Mel
+"Huh? The words 《Glory Star》 in that line just now were in a different color!"
+
+[stg_500.49760]
+Denzel
+"I'm impressed that you noticed."
+
+[stg_500.49792]
+Denzel
+"That's called a 'keyword'. When you press the □ button while the word's on the screen, a window with an explanation appears."
+
+[stg_500.49920]
+Denzel
+"《Glory Star》. ...If you press the □ button at a time like this, the explanation of 'Glory Star' comes up."
+
+[stg_500.50032]
+Denzel
+"《Glory Star》. Press the □ button and try it."
+
+[stg_500.50112]
+Toby
+"Okay! I've got it down!"
+
+[stg_500.50144]
+Denzel
+"Good, then let me teach you one more handy function for the conversations."
+
+[stg_500.50224]
+Mel
+"Whoa! I heard a voice!"
+
+[stg_500.50256]
+Denzel
+"In the conversations there are events with voices, like the one just now... They're called 'DVE' for short."
+
+[stg_500.50352]
+Denzel
+"If you press START during a DVE, you can cut the voice."
+
+[stg_500.50432]
+Denzel
+"The next line comes with a voice, so try cutting it."
+
+[stg_500.50496]
+Denzel
+"If you press START while this line is being shown, you can cut the voice."
+
+[stg_500.50592]
+Rand
+"Huh... That's handy for when ya don't wanna hear the Captain's deep voice."
+
+[stg_500.50672]
+Denzel
+"So far I've mainly explained how to get through conversations, but you can't get through the game on that alone."
+
+[stg_500.50784]
+{HERO}
+"Then...?"
+
+[stg_500.50800]
+Denzel
+"That's right. Next, I'll lecture you on the basics of getting through a battle map."
+
+[stg_500.50880]
+Rand
+"Awright, the real thing at last. I'm itchin' to get goin'."
+
+[stg_500.50944]
+Denzel
+"Good work, all of you. You did quite well."
+
+[stg_500.51008]
+Toby
+"Well... that was nothing. So, is this the Intermission?"
+
+[stg_500.51104]
+Denzel
+"No, it isn't. The Intermission is a separate part from the story."
+
+[stg_500.51200]
+Denzel
+"There you save the data of your game so far, and get ready for the next scenario."
+
+[stg_500.51312]
+Rand
+"So the powerin' up o' units an' pilots that ya talked about earlier gets done in that Intermission too?"
+
+[stg_500.51424]
+Denzel
+"As for the functions of the Intermission, it's best that you actually try them out as you play."
+
+[stg_500.51520]
+Denzel
+"So I won't explain the details here, but let me teach you the knack of forming squads, which is what matters the most."
+
+[stg_500.51632]
+{HERO}
+"I see... So forming the squads that sortie on a map is done in the Intermission too."
+
+[stg_500.51728]
+Denzel
+"That's right. A squad is made up of one to three units, but three is the basic form."
+
+[stg_500.51808]
+Denzel
+"There are all kinds of tricks to it, but the most basic thing is to use the units and pilots that you like."
+
+[stg_500.51920]
+Mel
+"Is it all right to be that rough about it...?!"
+
+[stg_500.51968]
+Denzel
+"'Super Robot Wars' is a game where you let your favorite robots and characters shine."
+
+[stg_500.52064]
+Denzel
+"Even if it isn't very efficient, first do it according to your own tastes."
+
+[stg_500.52144]
+Denzel
+"Then, on top of that, try adjusting it with function and efficiency in mind."
+
+[stg_500.52224]
+{HERO}
+"So what matters the most is what I myself want..."
+
+[stg_500.52272]
+Denzel
+"There's no absolute answer to how to play 'Super Robot Wars'."
+
+[stg_500.52352]
+Denzel
+"To put it the other way round, whatever way you do it, if you play steadily, you're certain to clear it."
+
+[stg_500.52448]
+Denzel
+"So even when you're at a loss, just be honest with your own feelings as you play."
+
+[stg_500.52528]
+{HERO}
+"I... Somehow I feel more confident now."
+
+[stg_500.52576]
+Denzel
+"The Support Book and the help comments are sure to help you. Put them to good use."
+
+[stg_500.52680]
+{HERO}
+"Yes, sir!"
+
+[stg_500.52704]
+Mel
+"Rand, let's do our best too!"
+
+[stg_500.52752]
+Rand
+"Yeah. I gotta find the Chief, no matter what it takes."
+
+[stg_500.52832]
+Denzel
+"All of you there, in front of the monitor."
+
+[stg_500.52864]
+Denzel
+"This tutorial scenario has only introduced the basics of the vast world of 'Super Robot Wars'."
+
+[stg_500.52976]
+Denzel
+"From here on, see it all with your own eyes."
+
+[stg_500.53040]
+Denzel
+"Now play the main game, and enjoy 'Super Robot Wars' to your heart's content."
+
+[stg_500.53136]
+Denzel
+"I expect great things of you all."
+

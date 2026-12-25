@@ -1,0 +1,414 @@
+[stg_406.06416]
+Hap
+"Renton's run away from home, you say...?!"
+
+[stg_406.06464]
+Gidget
+"Gonzy tells us he saw him leave."
+
+[stg_406.06528]
+Gorv
+"Is that true, old man?"
+
+[stg_406.06560]
+Gonzy
+"He said to give everyone his regards."
+
+[stg_406.06608]
+Talho
+"Honestly! That brat... How much trouble is he going to put us to?!"
+
+[stg_406.06672]
+Holland
+"I don't know about that. Now I don't have to go to the bother of giving him his marching orders."
+
+[stg_406.06752]
+Kei
+"Marching orders... You... So you meant to make Renton get off the Gekko-Go?"
+
+[stg_406.06832]
+Holland
+"That brat was no damn use for anything. It was about time."
+
+[stg_406.06912]
+Holland
+"He didn't take the Nirvash with him, either. We can just leave him be."
+
+[stg_406.07008]
+Rag
+"That's harsh... So you don't even feel like going to look for a friend you've been traveling with?"
+
+[stg_406.07104]
+Gainer
+"When you as good as drove Renton out yourself..."
+
+[stg_406.07168]
+Holland
+"Hey, four-eyes... If you've got something to say, then say it straight out...!"
+
+[stg_406.07248]
+Gainer
+"Renton left because you kept taking things out on him like that! Don't you understand that?!"
+
+[stg_406.07360]
+Garrod
+"Sure, he was gettin' cocky too...! But that don't mean anybody could stand bein' your punchin' bag like that!"
+
+[stg_406.07488]
+Holland
+"You brat...!"
+
+[stg_406.07520]
+Jiron
+"Holland... I thought I'd accepted you as a man who's fit to be a leader."
+
+[stg_406.07616]
+Jiron
+"But you've been acting strange lately. So much that Renton lost his illusions about you, when he used to look up to you."
+
+[stg_406.07712]
+Holland
+"Don't talk like you know it all, when you're outsiders who don't know the story!"
+
+[stg_406.07776]
+Gainer
+"Outsiders...! You're the one who's putting up that wall!"
+
+[stg_406.07872]
+Garrod
+"Cut it out, will ya?! We think of you lot as our friends, and that's why we're lendin' you a hand..."
+
+[stg_406.07968]
+Garrod
+"But you don't tell us the story or anything, and just use us as soldiers?!"
+
+[stg_406.08048]
+Holland
+"If you don't like it, then you get out too! Just like that brat!"
+
+[stg_406.08144]
+Kei
+"I can't let that one pass. Those words... You can have them right back."
+
+[stg_406.08240]
+Holland
+"Tch... Looks like today's the last day with you lot, too...!"
+
+[stg_406.08320]
+Shaya
+"Holland..."
+
+[stg_406.08352]
+Holland
+"Looks like even among the outsiders, I'm the stray."
+
+[stg_406.08432]
+Holland
+"If you can't stand the way I do things, then this is as far as Gekkostate goes. We'll go our own way from you."
+
+[stg_406.08544]
+Hap
+"Wait, Holland! Don't lose your temper!"
+
+[stg_406.08592]
+Matthieu
+"That's right, Leader! There's no way we can get by on our own, with enemies all around us!"
+
+[stg_406.08704]
+Holland
+"Shut up! We got by without relying on anybody in the first place! We're just going back to that!"
+
+[stg_406.08800]
+Talho
+"Holland... You...!"
+
+[stg_406.08832]
+Jamil
+"That is enough, Holland."
+
+[stg_406.08880]
+Holland
+"Jamil..."
+
+[stg_406.08912]
+Gain
+"It's a stupid thing, too, to fight over somebody who isn't here."
+
+[stg_406.08976]
+Gain
+"For now, let's leave this problem until Renton's back."
+
+[stg_406.09056]
+Garrod
+"Then we're goin' to look for Renton, right?!"
+
+[stg_406.09120]
+Elchi
+"But isn't it dangerous to move the whole of {SQUAD}?"
+
+[stg_406.09184]
+Gain
+"It's as Miss Elchi says. The best plan here is to send a small detached party out to search."
+
+[stg_406.09280]
+Jiron
+"I'll go. I'm sick of putting up with a certain somebody's bad mood here."
+
+[stg_406.09376]
+Chill
+"If Jiron's going, then me too! And I owe Renton for playing with me!"
+
+[stg_406.09456]
+Kei
+"I'll come along too. The Orguss can turn on a dime, so it's perfect for a job like this."
+
+[stg_406.09552]
+Mimsy
+"But, Kei... You're..."
+
+[stg_406.09600]
+Kei
+"Don't worry, Mimsy. Even the Chiram and the Emaan would never think that a Singularity's walking around on his own."
+
+[stg_406.09712]
+Garrod
+"I'm goin' too! Once we've found him, leave the persuadin' to me."
+
+[stg_406.09792]
+Garrod
+"You help out too, big brother Gainer."
+
+[stg_406.09840]
+Gainer
+"I know. I was planning to."
+
+[stg_406.09888]
+Gain
+"Hold on there, Gainer. You're staying here."
+
+[stg_406.09952]
+Gainer
+"Why...?!"
+
+[stg_406.09984]
+Gain
+"I'll go look for the runaway boy. ...You keep Holland company in the meantime. You'll learn a lot."
+
+[stg_406.10096]
+Gainer
+"Learn...?"
+
+[stg_406.10128]
+Gain
+"That's right. Learn all you can from the charisma of the young, Gainer."
+
+[stg_406.10208]
+Holland
+"Tch... Talking like you know all about it..."
+
+[stg_406.10272]
+Elchi
+"So the search party's Gain and Kei, Jiron and Chill, and then Garrod..."
+
+[stg_406.10352]
+Mel
+"Hey, Darling... Let's go too!"
+
+[stg_406.10416]
+{HERO}
+"Hmmm..."
+
+[stg_406.10432]
+{HERO}
+"{HERO} chooses"
+"1. Go and look for Renton"
+"2. Stay here and wait"
+
+[stg_406.10512]
+{HERO}
+"Lessee... It ain't much fun drinkin' with a gloomy leader, after all."
+
+[stg_406.10592]
+{HERO}
+"An' there's the bond from when Renton left his hometown, too. Guess we'll go look for him as well."
+
+[stg_406.10688]
+Mel
+"Roger, roger!"
+
+[stg_406.10720]
+{HERO}
+"So there ya have it. Lowen, you come along too."
+
+[stg_406.10784]
+Lowen
+"Me too...?!"
+
+[stg_406.10816]
+{HERO}
+"You finally got away from the military. Let's go enjoy our freedom to the full!"
+
+[stg_406.10896]
+Sara
+"{HERO}! We're not going out to have fun!"
+
+[stg_406.10960]
+{HERO}
+"I know, I know. We'll find Renton an' be back, so don't ya worry."
+
+[stg_406.11040]
+Garrod
+"See you, Gainer. Take care o' things back here."
+
+[stg_406.11104]
+Gainer
+"Yeah... I'll leave Renton to you."
+
+[stg_406.11152]
+Jiron
+"Now that that's settled, let's get going! Let's find Renton before he gets far."
+
+[stg_406.11248]
+Kei
+"Well then, shall we be off? On a journey of freedom, to find the runaway boy."
+
+[stg_406.11312]
+Holland
+"...Tch... Meddling where they're not wanted..."
+
+[stg_406.11360]
+Talho
+"......"
+
+[stg_406.11392]
+{HERO}
+"If Gain's goin', I guess I'd better stay."
+
+[stg_406.11456]
+{HERO}
+"Mindin' Holland'd be too tough for Jamil all on his own."
+
+[stg_406.11520]
+Holland
+"Tch...! Say whatever you want, repairman..."
+
+[stg_406.11568]
+Mel
+"Be careful, Garrod. We'll be waiting for you."
+
+[stg_406.11632]
+Garrod
+"Leave it to me. While I'm away, look after Tiffa for me, will ya?"
+
+[stg_406.11744]
+Dewey
+"It has been a long time since we last talked like this..."
+
+[stg_406.11792]
+Ray
+"Forcing your way into our line, when we've got no wish to talk. The same old way of doing things, I see."
+
+[stg_406.11888]
+Charles
+"So, what does a bigwig of the military want with a humble hired guard?"
+
+[stg_406.11968]
+Dewey
+"A hired guard... Do you have work enough?"
+
+[stg_406.12032]
+Ray
+"Well, enough to get by."
+
+[stg_406.12064]
+Dewey
+"Then I would like you to take on a request of mine."
+
+[stg_406.12112]
+Charles
+"You're telling me to come back to the military? ...Then you know what the answer is."
+
+[stg_406.12192]
+Charles
+"No way."
+
+[stg_406.12224]
+Dewey
+"I see..."
+
+[stg_406.12256]
+Charles
+"The carefree life of a hired guard suits me. Like I could go back to being a stiff soldier now."
+
+[stg_406.12352]
+Charles
+"Besides, I can take it easy with the wife this way, too."
+
+[stg_406.12416]
+Ray
+"So there you have it. Won't you give up on us?"
+
+[stg_406.12480]
+Dewey
+"I shall let you settle things with Holland..."
+
+[stg_406.12528]
+Charles
+"!?"
+
+[stg_406.12560]
+Dewey
+"Do you still say no?"
+
+[stg_406.12592]
+Charles
+"...Don't beg for it, win it."
+
+[stg_406.12640]
+Dewey
+"Then it shall be given."
+
+[stg_406.12672]
+Ray
+"......"
+
+[stg_406.12704]
+Cynthia
+"...Hmm... So you're in South Ameria now, King."
+
+[stg_406.12784]
+Gainer
+"But as long as there's the UN, I can play against you in Overman Battle like this, Cynthia."
+
+[stg_406.12880]
+Gainer
+"It's a shame that the reception's as bad as ever, so I can't see your face."
+
+[stg_406.12960]
+Cynthia
+"You know what, King...? I'm in South Ameria now too."
+
+[stg_406.13040]
+Gainer
+"What an amazing coincidence...! It was like that in Katez the other time, too..."
+
+[stg_406.13120]
+Cynthia
+"But South Ameria's such a big place, so it doesn't look like we can go on a date like last time."
+
+[stg_406.13216]
+Gainer
+"I'm sorry about that time... A lot of things happened, and in the end I stood you up..."
+
+[stg_406.13312]
+Cynthia
+"It's okay now, don't worry about it. ...But if we're lucky enough to meet, make it up to me for last time."
+
+[stg_406.13424]
+Gainer
+"I'd be glad to! I'll pray that we can meet, Cynthia Lane."
+
+[stg_406.13488]
+Cynthia
+"I hope so too, King..."
+

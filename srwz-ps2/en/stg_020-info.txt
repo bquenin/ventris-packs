@@ -29,6 +29,6 @@ Roger is shot down.
 Any ally unit is shot down.
 
 [stg_020-info.89600]
-Shoot down every Archetype within 3 turns of its
-appearance, then shoot down Mummy last.
+Within 3 turns of its appearance, shoot down every
+Archetype, and then shoot down Mummy last.
 
