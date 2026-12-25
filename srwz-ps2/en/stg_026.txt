@@ -1,0 +1,2336 @@
+[stg_026.48512]
+Rie
+"It's Aldebaran, just as we thought!"
+
+[stg_026.48560]
+Minako
+"We did it, Doctor! The subspace radar was a real help!"
+
+[stg_026.48640]
+Kazami
+"It's too soon to celebrate, Minako. All the subspace radar can do is catch the presence of those who fly through Subspace."
+
+[stg_026.48752]
+Quinstein
+"However well we follow their movements, it means nothing if we cannot intercept them."
+
+[stg_026.48848]
+Tsukikage
+"But what is Aldebaran's goal? Trinity City has almost no strategic value now..."
+
+[stg_026.48960]
+Quinstein
+(The enemy's target may well be...)
+
+[stg_026.49008]
+Rie
+"Aldebaran's transparent saucers are coming closer to us!"
+
+[stg_026.49072]
+Kazami
+"This is bad...! The base's defense system alone can't hold them off!"
+
+[stg_026.49152]
+Tsukikage
+"Grendizer! So Duke Fleed has gone out for us!"
+
+[stg_026.49216]
+Duke
+"Everyone, I'll hold off Aldebaran! While I do, please call for reinforcements!"
+
+[stg_026.49312]
+Kazami
+"I'm sorry to ask it of you! We're praying for your success!"
+
+[stg_026.49360]
+Duke
+"Are you ready, Hikaru?"
+
+[stg_026.49408]
+Hikaru
+"Yes! Leave the support to me, Duke Fleed!"
+
+[stg_026.49472]
+Duke
+"Aldebaran...! Whatever your goal may be, I can't allow an act of invasion!"
+
+[stg_026.49568]
+Duke
+"If you attack the Earth, then I'll be your opponent!"
+
+[stg_026.49632]
+Hikaru
+"Duke Fleed! There are new machines coming closer to us!"
+
+[stg_026.49712]
+Duke
+"Fresh enemy forces?!"
+
+[stg_026.49744]
+Kazami
+"Oh, God Sigma! Julie and the others made it in time!"
+
+[stg_026.49808]
+Rie
+"Toshiya..."
+
+[stg_026.49840]
+Minako
+"Toshiyaaa! I'm over heeere! Hurry up and save meee!!"
+
+[stg_026.49920]
+Kiraken
+"What's this?! They don't welcome us all alike!"
+
+[stg_026.49968]
+Toshiya
+"Trinity City's in a pinch! We've got no time for griping, Kiraken!"
+
+[stg_026.50064]
+Garrod
+"Renton! We're going with Formation X over here! The GX'll fall back on support!"
+
+[stg_026.50160]
+Renton
+"Roger, Garrod! I'll do the Amita-Drive-style limiter release of the Satellite System!"
+
+[stg_026.50272]
+Eureka
+"Renton...?"
+
+[stg_026.50304]
+Renton
+"Eureka, you just concentrate on piloting the Nirvash. I'll support you!"
+
+[stg_026.50400]
+Garrod
+"Renton...! You hold the key to the success of the operation. Show us your real power!"
+
+[stg_026.50496]
+Renton
+"Yeah, Garrod! Good luck!"
+
+[stg_026.50544]
+Renton
+(This is it, Sis...! With the help of a friend, today I think I'll be able to show Eureka my good side!)
+
+[stg_026.50656]
+Renton
+(It hurts that the whole thing's a bluff, though...)
+
+[stg_026.50720]
+Garrod
+(Go for it, Renton...! I'll back you up with everything I've got!)
+
+[stg_026.50800]
+Eureka
+"I don't really understand, but... I'm counting on you, Renton."
+
+[stg_026.50864]
+Renton
+"Leave it to me!"
+
+[stg_026.50896]
+Luna
+"It's nice that Garrod and Renton have gotten to be friends, but it looks like they've started something weird."
+
+[stg_026.50992]
+Eiji
+"But man, that strange bit of theater... Do they think that's cool...?"
+
+[stg_026.51072]
+Mizuki
+"At around that age, that's about what their taste is like. It's the same all over the world."
+
+[stg_026.51152]
+Holland
+"Tch... The place we deliver the cargo to is a battlefield, huh...!"
+
+[stg_026.51216]
+Holland
+"I knew it, get mixed up with those guys and you get dragged into nothing but trouble!"
+
+[stg_026.51296]
+Ken-Goh
+"Don't gripe, Holland. As things stand, there's nothing to do but fight."
+
+[stg_026.51360]
+Jamil
+"The Freeden will hold its position here and devote itself to command and to serving as a gun battery!"
+
+[stg_026.51440]
+Jamil
+"All units, defend Trinity City and repel the aliens!"
+
+[stg_026.51520]
+Eina
+"It has been a long time, Lord Duke Fleed, Miss Hikaru!"
+
+[stg_026.51600]
+Toshiya
+"Seriously! If you were alive, you could've at least let us know!"
+
+[stg_026.51664]
+Duke
+"I'm sorry, everyone."
+
+[stg_026.51696]
+Toby
+"Save the reunion greetings for later. First we take out the transparent saucers!"
+
+[stg_026.51760]
+{HERO}
+"Duke Fleed, Hikaru! Koji and the others are waiting for you! Please, you have to survive!"
+
+[stg_026.51872]
+Duke
+"Understood. I still have things that I must do, too!"
+
+[stg_026.51952]
+{HERO}
+"Say, could it be that you're Duke Fleed, and that's Hikaru over there?"
+
+[stg_026.52032]
+Hikaru
+"Y-yes... That's right..."
+
+[stg_026.52080]
+{HERO}
+"There's folks who're waiting for you! You'd better survive, you hear!"
+
+[stg_026.52160]
+Leele
+"I've confirmed that all enemy units are destroyed."
+
+[stg_026.52208]
+Eina
+"You did it, everyone! Your power is just what I would expect!"
+
+[stg_026.52272]
+Mizuki
+"It's too soon to celebrate, Eina. I'd say those were the enemy's advance party."
+
+[stg_026.52352]
+Rie
+"Dr. Kazami! The subspace radar is reacting again!"
+
+[stg_026.52416]
+Rie
+"Something far bigger than the transparent saucers we've seen so far is going to appear!"
+
+[stg_026.52496]
+Kazami
+"Be careful, everybody! Aldebaran's fresh forces are coming!"
+
+[stg_026.52560]
+Aphrodia
+"So that is the artificial island where the traitor is."
+
+[stg_026.52608]
+Kazami
+"So that battleship commands the transparent saucers...!"
+
+[stg_026.52672]
+Jamie
+"The numbers aren't like before! The base's defense system can't possibly deal with them!"
+
+[stg_026.52768]
+Tsukikage
+"The Baldi Prize and the Cataranger! Is it Oliver and Raita?!"
+
+[stg_026.52848]
+Oliver
+"Director! We apologize for going out without permission!"
+
+[stg_026.52912]
+Raita
+"But we've heard that the conversion of our machines is finished too!"
+
+[stg_026.52992]
+Raita
+"It's all hands on deck here! Let us fight along with everybody!"
+
+[stg_026.53056]
+Eiji
+"Hot as ever! Those two!"
+
+[stg_026.53120]
+Tsukikage
+"...Very well. I give you permission to go out."
+
+[stg_026.53168]
+Raita
+"All riiight! We're counting on you, everybody!"
+
+[stg_026.53232]
+Toshiya
+"Same to you! Oliver, Raita!"
+
+[stg_026.53280]
+Aphrodia
+"Oho... So that is God Sigma, or whatever it is called, that Eldar is chasing."
+
+[stg_026.53360]
+Aphrodia
+"Just as well! We shall dispose of them all together and show them the power of us of Aldebaran!"
+
+[stg_026.53456]
+Kiraken
+"What in blazes is that? For a new enemy weapon, it's got a mighty cute shape."
+
+[stg_026.53536]
+Julie
+"Don't let your guard down, Kiraken! They have technology that we don't!"
+
+[stg_026.53632]
+Aphrodia
+"Do it, Big Octo! Show them our subspace tactics!"
+
+[stg_026.53712]
+Leele
+"Eek!"
+
+[stg_026.53744]
+Toga
+"What's going on?! I thought it suddenly disappeared, and then it turned up right in front of me!"
+
+[stg_026.53824]
+Raita
+"Nwoaagh!"
+
+[stg_026.53856]
+Jamie
+"Raita! Oliver!"
+
+[stg_026.53888]
+Oliver
+"Damn it! We can't even dodge like this!"
+
+[stg_026.53952]
+Quinstein
+"So those are Aldebaran's subspace tactics...!"
+
+[stg_026.54016]
+Mizuki
+"Are you saying they can move in and out of Subspace whenever they like?!"
+
+[stg_026.54080]
+Julie
+"Now I see how they can turn up out of nowhere the way they do!"
+
+[stg_026.54144]
+Toshiya
+"Dr. Kazami! Isn't there some way to fight them?!"
+
+[stg_026.54208]
+Kazami
+"Even if we follow their movements with our radar, we can't help being too late to deal with something so instantaneous!"
+
+[stg_026.54304]
+Matthieu
+"Then we're guaranteed to get beaten to a pulp with our guard down?!"
+
+[stg_026.54384]
+Holland
+"Everybody, scatter! If we bunch up, we'll just be targets!"
+
+[stg_026.54448]
+Aphrodia
+"Run about in panic, Earthlings! But wherever you run, Aldebaran will crush you without fail!"
+
+[stg_026.54560]
+Talho
+"W-wait a minute! This is seriously bad!"
+
+[stg_026.54624]
+Jamil
+"All units, intercept with predictive fire in all directions! Just put up a barrage and don't let the enemy near!"
+
+[stg_026.54720]
+Tsukikage
+"Dr. Quinstein, at this rate...!"
+
+[stg_026.54784]
+Quinstein
+"Our trump card, the New Pulsar Burn, has only just been completed."
+
+[stg_026.54864]
+Quinstein
+"I cannot put human beings aboard something whose chance of success in real combat is unknown."
+
+[stg_026.54944]
+Tsukikage
+"If it were Marin, the owner of the Pulsar Burn that it's based on..."
+
+[stg_026.55024]
+Quinstein
+"Marin is a human being too...!"
+
+[stg_026.55072]
+Kazami
+"But, Dr. Quinstein! At this rate, all we can do is wait to be wiped out!"
+
+[stg_026.55152]
+Quinstein
+"......"
+
+[stg_026.55184]
+Quinstein
+"...Jamie. Call Marin to the hangar."
+
+[stg_026.55264]
+Jamie
+"Y-yes, ma'am!"
+
+[stg_026.55296]
+Hikaru
+"Duke Fleed! Something's launching from Trinity Base!"
+
+[stg_026.55376]
+Duke
+"Is that...?!"
+
+[stg_026.55408]
+Aphrodia
+"There is no mistake! Its shape has changed, but that is the Pulsar Burn of the traitor Marin!"
+
+[stg_026.55504]
+Oliver
+"You're...!"
+
+[stg_026.55536]
+Marin
+"This is Marin! I came to rescue you!"
+
+[stg_026.55600]
+Raita
+"Marin, you say?!"
+
+[stg_026.55632]
+Marin
+"From here on, the three of us are going to attack in cooperation!"
+
+[stg_026.55680]
+Raita
+"No way! Who'd ever cooperate with an alien?!"
+
+[stg_026.55728]
+Oliver
+"We can fight without borrowing the strength of the likes of you!!"
+
+[stg_026.55792]
+Marin
+"Fine! If that's how you want it, then I'll do as I please too!"
+
+[stg_026.55872]
+Duke
+"That's enough! If we fight without accepting each other, we can't win!"
+
+[stg_026.55952]
+Raita
+"Shut up, Daisuke! Are you taking his side?! He's an alien!"
+
+[stg_026.56048]
+Duke
+"I..."
+
+[stg_026.56080]
+Duke
+"I'm an alien too!"
+
+[stg_026.56112]
+Marin
+"What?!"
+
+[stg_026.56144]
+Duke
+"My name is Duke Fleed. I'm a man of Planet Fleed, which was destroyed by the Vega Star Alliance..."
+
+[stg_026.56240]
+Toga
+"Duke Fleed is an alien..."
+
+[stg_026.56288]
+Luna
+"Then his sister Maria comes from that Planet Fleed too!"
+
+[stg_026.56368]
+Oliver
+"You..."
+
+[stg_026.56400]
+Duke
+"If you want to shoot me, then shoot! But both Marin and I are human beings just like you!"
+
+[stg_026.56480]
+Duke
+"We have the same heart!"
+
+[stg_026.56528]
+Hikaru
+"That's right! Duke Fleed... Daisuke has fought for the Earth!"
+
+[stg_026.56608]
+Hikaru
+"If you say that this Daisuke is an enemy, then I'll fight whoever says it!"
+
+[stg_026.56688]
+Duke
+"......"
+
+[stg_026.56720]
+Eiji
+"I believe you, Duke Fleed...! And Hikaru too!"
+
+[stg_026.56784]
+Toshiya
+"Yeah...! You're our comrade, who's fought together with us!"
+
+[stg_026.56848]
+Toshiya
+"You said your name's Marin! Are you ready to put your life on the line and fight along with us too?!"
+
+[stg_026.56944]
+Marin
+"Of course! That's what I'm here for!"
+
+[stg_026.57008]
+Duke
+"Oliver, Raita, what about you?!"
+
+[stg_026.57056]
+Raita
+"You don't even need to ask!"
+
+[stg_026.57104]
+Oliver
+"We've been fighting to protect the Earth too, right up to today!"
+
+[stg_026.57184]
+Marin
+"Oliver, Raita! Just this one moment is enough! Lend me your strength!"
+
+[stg_026.57264]
+Raita
+"Aah, damn it! Do what you like!"
+
+[stg_026.57312]
+Oliver
+"But in return, if we do this, we make sure we take down the enemy!!"
+
+[stg_026.57376]
+Aphrodia
+"Big Octo! Aim for the Pulsar Burn! They mean to do something!!"
+
+[stg_026.57472]
+Quinstein
+"Hurry, Marin! The combining code responds to your voice!"
+
+[stg_026.57568]
+Marin
+"Here we go! Oliver, Raita!"
+
+[stg_026.57616]
+Marin
+"Baldios! Charge up!!"
+
+[stg_026.57664]
+Oliver
+"Our machines and Marin's have...!"
+
+[stg_026.57712]
+Raita
+"They combined?!"
+
+[stg_026.57744]
+Renton
+"A-amazing! It's too amazing! This is way too amaziiing!!"
+
+[stg_026.57808]
+Matthieu
+"In this world, really anything goes, huh!"
+
+[stg_026.57856]
+Aphrodia
+"Such a thing is only papier-mache! Do it, Big Octo!!"
+
+[stg_026.57936]
+Marin
+"I won't let you! Don't think that subspace flight belongs only to you!!"
+
+[stg_026.58016]
+Jamie
+"They did it! They took down the enemy's machine in one blow!"
+
+[stg_026.58080]
+Oliver
+"D-did we go into Subspace?!"
+
+[stg_026.58144]
+Marin
+"That's right! This Baldios can fly through Subspace!"
+
+[stg_026.58208]
+Garrod
+"All right! With that super robot, we can handle the enemy's jumps too!"
+
+[stg_026.58304]
+Jamil
+"All units, we go on the offensive! Strike the enemy with that Baldios at the center!"
+
+[stg_026.58384]
+Aphrodia
+"Curse you, Marin! You have sold S-1's science to the Earthlings!"
+
+[stg_026.58464]
+Marin
+"Here I come, Aldebaran! I won't let you do as you like with this planet!"
+
+[stg_026.58544]
+Aphrodia
+"Tch! Thanks to Marin, the battle is going against us...!"
+
+[stg_026.58624]
+Eiji
+"All right! Let's just keep on pushing!"
+
+[stg_026.58688]
+Toga
+"Wait...! There are more of them!"
+
+[stg_026.58720]
+Aphrodia
+"Eldar...!"
+
+[stg_026.58752]
+Leats
+"You seem to be having a hard fight of it, Commander Aphrodia."
+
+[stg_026.58816]
+Aphrodia
+"General Leats of Eldar...! But if you mean to come to my aid, I need none!"
+
+[stg_026.58896]
+Leats
+"There is no need to be so cold. We are now members of the same Skullmoon Alliance."
+
+[stg_026.58992]
+Leats
+"These troops are from Lord Teral. Use them as you please, and show us how Aldebaran wages war."
+
+[stg_026.59088]
+Aphrodia
+"So he withdraws in order not to shame me. This man Teral... He knows how it is done...!"
+
+[stg_026.59184]
+Eina
+"The Eldar battleship has gone home, but..."
+
+[stg_026.59232]
+Mizuki
+"If they left troops behind, that means they came to lend support."
+
+[stg_026.59296]
+Kiraken
+"Then Eldar and that Aldebaran bunch have gone and joined hands!"
+
+[stg_026.59392]
+Julie
+"Good grief...! It looks like aliens are a much more liberal bunch than Earthlings!"
+
+[stg_026.59488]
+Marin
+"Damn you, Aldebaran! Did you join hands with other aliens, just to make the Earth your second home?!"
+
+[stg_026.59584]
+Marin
+"The greed to use any and every means for your own ends...! That's just the thing that man... that Gattler would do!"
+
+[stg_026.59696]
+Duke
+"Marin... That's why we have to join our strength together too! For the sake of this beautiful planet!"
+
+[stg_026.59808]
+Marin
+"......"
+
+[stg_026.59840]
+Toshiya
+"You're cool, Duke Fleed! I guess we'll get on board with that too!"
+
+[stg_026.59920]
+Toby
+"{HERO}, we're going too!"
+
+[stg_026.59952]
+{HERO}
+"Yes, sir! In a situation like this, the Chief was always the first one to charge! I feel the same way!"
+
+[stg_026.60048]
+{HERO}
+"I'm getting fired up...! I had that fella down for a pretty boy, but he's got something hot inside him!"
+
+[stg_026.60128]
+Mel
+"Darling! Let's do our best too!"
+
+[stg_026.60176]
+{HERO}
+"You bet! The Heat ain't the guy to miss out on a ride like this!"
+
+[stg_026.60240]
+Hilda
+"That's finally that."
+
+[stg_026.60272]
+Stoner
+"For a while there I wondered what was going to happen, but thanks to that blue robot, we pulled through."
+
+[stg_026.60368]
+Matthieu
+"But, you know... that guy and that guy are aliens, right?"
+
+[stg_026.60432]
+Marin
+"...Duke Fleed, I'm not going to thank you."
+
+[stg_026.60496]
+Duke
+"That's fine. Look for your path in your own way."
+
+[stg_026.60560]
+Toshiya
+"Are you leaving, Duke Fleed?"
+
+[stg_026.60608]
+Kiraken
+"Could it be because we've gone and found out who you really are?"
+
+[stg_026.60688]
+Hikaru
+"That's not it."
+
+[stg_026.60720]
+Duke
+"It's true that I'm an alien... But I think of myself as your comrade. ...If you'll allow me to be."
+
+[stg_026.60832]
+Eiji
+"What are you talking about, man?! Of course you are!"
+
+[stg_026.60896]
+Garrod
+"I... don't know you that well, but going by today's battle, I trust you."
+
+[stg_026.60992]
+Duke
+"Thank you. With those words, I can go on fighting."
+
+[stg_026.61056]
+Luna
+"You say fighting, but... where are you going?!"
+
+[stg_026.61104]
+Duke
+"Everyone... please remember. Anger becomes the strength to fight... But hatred is a power that destroys."
+
+[stg_026.61200]
+Duke
+"Even if the one you hate is an alien..."
+
+[stg_026.61248]
+Toby
+"I don't know what's behind it, but it looks like your mind's made up."
+
+[stg_026.61312]
+{HERO}
+"I'll give you the message from Koji and Maria."
+
+[stg_026.61376]
+{HERO}
+"They're both doing well... That's what they said."
+
+[stg_026.61424]
+Duke
+"Thank you, {HERO}. If you see the two of them, I'd like you to give them a message from me too."
+
+[stg_026.61504]
+Duke
+"That I want to fight together with them someday..."
+
+[stg_026.61552]
+{HERO}
+"Hold it, boss man. Quit playing it cool and think about Koji and Maria, who got left behind."
+
+[stg_026.61648]
+{HERO}
+"Those two are waiting for you to come home."
+
+[stg_026.61712]
+Duke
+"I have to go all the same. For the sake of my own fight."
+
+[stg_026.61792]
+{HERO}
+"Then promise me right here before you go. That when that fight of yours is over, you'll go back to those two, no matter what."
+
+[stg_026.61888]
+Duke
+"...I understand. But I believe..."
+
+[stg_026.61952]
+Duke
+"That the day will come when Koji and the others fight together with me..."
+
+[stg_026.62032]
+Oliver
+"So he left after all..."
+
+[stg_026.62080]
+Raita
+"Damn it... Something about it just doesn't sit right...!"
+
+[stg_026.62128]
+Marin
+(Duke Fleed... You came to this Earth from a distant star, and what did you gain...?)
+
+[stg_026.62208]
+Marin
+(...Can I, like you, come to trust the people of this planet and be trusted by them...?)
+
+[stg_026.62288]
+Aphrodia
+"Remember this, Earthlings! And you, Marin Reigan, the traitor!"
+
+[stg_026.62368]
+Aphrodia
+"Aldebaran knows no retreat! We will make this planet a second S-1, without fail!"
+
+[stg_026.62464]
+Aphrodia
+"Marin, you wretch! How dare you do this to me!"
+
+[stg_026.62528]
+Marin
+"That voice...! Is it you, Aphrodia?!"
+
+[stg_026.62576]
+Aphrodia
+"That is right, Marin! I am Aphrodia, whose brother was killed by you!"
+
+[stg_026.62656]
+Aphrodia
+"Traitor! How dare you sell S-1's science to the Earthlings!"
+
+[stg_026.62736]
+Marin
+"Shut up! Aldebaran, who staged a coup d'etat and killed my father and the others, is the root of it all!"
+
+[stg_026.62832]
+Marin
+"I'll never forgive you! I'll crush Gattler's ambition with my own hands!"
+
+[stg_026.62928]
+Aphrodia
+"Marin Reigan, the traitor! And you, Earthlings!"
+
+[stg_026.63008]
+Marin
+"Damn you, Gattler! Do you want this planet so much that you'd even join hands with people from other planets?!"
+
+[stg_026.63088]
+Marin
+"I won't let you! I'll defeat him with my own hands, no matter what!"
+
+[stg_026.63168]
+Duke
+"People of S-1... I can understand how you feel, searching for a new home..."
+
+[stg_026.63248]
+Duke
+"But as long as you use force of arms, that's the same as being invaders!"
+
+[stg_026.63328]
+Duke
+"So I fight! As long as you don't change your ways!"
+
+[stg_026.63392]
+Holland
+"Tch! Wherever there's a good wave coming in, some worthless bunch shows up from space!"
+
+[stg_026.63488]
+Holland
+"Whoever trashes a lifting spot is my enemy! I'll crush every last one of you!"
+
+[stg_026.63568]
+Garrod
+"Renton! It's Formation X-3!"
+
+[stg_026.63632]
+Renton
+"Roger! Match your timing to ours, Garrod!"
+
+[stg_026.63696]
+Eureka
+"What's Formation X-3?"
+
+[stg_026.63744]
+Renton
+"Eureka! You just move the Nirvash however you like! We'll back you up with everything we've got!"
+
+[stg_026.63856]
+Eureka
+"So what is Formation X-3 after all...?"
+
+[stg_026.63920]
+Toshiya
+"We've already got our hands full with Gaizok and Eldar, and one enemy after another keeps turning up!"
+
+[stg_026.64032]
+Toshiya
+"If that's how it is, to hell with it! I'll kick them off the Earth all together!"
+
+[stg_026.64112]
+Toga
+"To think that once the Zeravires stopped moving, other aliens would become more active..."
+
+[stg_026.64208]
+Toga
+"But we're the warriors who were gathered to protect this Earth! Whoever we face, we'll fight to the end!"
+
+[stg_026.64304]
+Toby
+"They're taking advantage of the chaos in the world and doing just as they please!"
+
+[stg_026.64384]
+{HERO}
+"If we leave the aliens alone, peace will never come to this Earth...! Let us fight too!"
+
+[stg_026.64480]
+Mel
+"I-I didn't know this many aliens had gotten into the Earth!"
+
+[stg_026.64544]
+{HERO}
+"Make sure you record it all, Mel! From what I hear, UFO stories have got a whole lot of fans!"
+
+[stg_026.64656]
+{HERO}
+"One of these days, let's sell the record of our battles to the UN or something!"
+
+[stg_026.64720]
+Mel
+"Honestly, Darling! Take this seriously, would you!"
+
+[stg_026.64784]
+Witz
+"Tch! Aliens or whatever they are, if they're picking a fight, I'm buying!"
+
+[stg_026.64880]
+Roybea
+"You're hot-blooded, Witz. Well... I do agree with what you're saying, though!"
+
+[stg_026.64960]
+Marin
+"Just watch, Gattler! This Baldios is the power to bring you down!"
+
+[stg_026.65040]
+Marin
+"Let's go, Baldios! We'll hurl my anger at them!"
+
+[stg_026.65120]
+Aphrodia
+"The traitor Marin! So you have come out at last!"
+
+[stg_026.65184]
+Marin
+"Shut up! Aldebaran, who staged a coup d'etat and killed my father and the others, is the root of it all!"
+
+[stg_026.65728]
+ 
+                   - The office of the emperor of S-1 -
+
+[stg_026.65776]
+Trinomias III
+"What is it...? It is already Our time to retire for the night."
+
+[stg_026.65840]
+Aphrodia
+"Trinomias III... For the sake of S-1's future, you must die."
+
+[stg_026.65936]
+Trinomias III
+"What is the meaning of this, Gattler?! Do you mean to say that the military is staging a coup d'etat?!"
+
+[stg_026.66032]
+Gattler
+"That is so, Emperor. We cannot wait for the scientists' research into purifying the environment and the like."
+
+[stg_026.66144]
+Gattler
+"To give the people of S-1 a land where they can live in peace, the military will begin attacks on other planets."
+
+[stg_026.66240]
+Trinomias III
+"Wait, Gattler!"
+
+[stg_026.66288]
+Aphrodia
+"Silence!"
+
+[stg_026.66320]
+Trinomias III
+"Gwaah!!"
+
+[stg_026.66368]
+Aphrodia
+"...The emperor is dead. All that remains is to lay this crime on the group of scientists and purge them."
+
+[stg_026.66480]
+Gattler
+"Splendidly done, Aphrodia. One would expect no less of the captain of my personal guard."
+
+[stg_026.66560]
+Aphrodia
+"The only one to whom I swear my loyalty is Supreme Leader Gattler, the new leader of S-1."
+
+[stg_026.66656]
+Gattler
+"Supreme Leader, is it...? Heh heh heh... It has not a bad ring to it."
+
+[stg_026.66720]
+Aphrodia
+"I have already dispatched Miran to the scientists' laboratory. By now, everything should have been taken care of."
+
+[stg_026.66832]
+Gattler
+"He is your brother indeed. Aphrodia, you go to the laboratory too, and see to the finishing touches of the plan."
+
+[stg_026.66944]
+Aphrodia
+"Roger, sir."
+
+[stg_026.66976]
+Gattler
+"From this moment on, we of Aldebaran set out for a new world, under the command of myself, Supreme Leader Gattler!"
+
+[stg_026.67088]
+Gattler
+"Purge all who oppose us! From this moment on, it is we of Aldebaran who build the future of S-1!"
+
+[stg_026.67216]
+ 
+                  - Gekko-Go, the shop "Bon Marche" -
+
+[stg_026.67264]
+Renton
+(Sis... The Gekko-Go's on its way to Trinity City, together with the Freeden and the super robot people.)
+
+[stg_026.67376]
+Renton
+(By rights I should be working hard at maintenance with Jobs and the others, but today I've got to mind the shop again...)
+
+[stg_026.67504]
+Toshiya
+"Hey, Renton! How much is this motorcycle magazine?"
+
+[stg_026.67568]
+Renton
+"That's 5 G! Thank you for your purchase, Toshiya!"
+
+[stg_026.67648]
+Toshiya
+"What are you talking about? I only asked the price."
+
+[stg_026.67712]
+Renton
+"Huh...?"
+
+[stg_026.67744]
+Toshiya
+"There's only one article I want to read, after all... Let's see... Impressions of the newest air bike..."
+
+[stg_026.67856]
+Renton
+"No way! You're just going to stand there and read it?! If you don't buy it, I won't make any money!"
+
+[stg_026.67952]
+Renton
+"If the sales here are bad, I'll get punished by Talho!"
+
+[stg_026.68048]
+Julie
+"Don't lament so, working boy. In a complex retail store, a so-called convenience store, losses from browsing are part of the costs."
+
+[stg_026.68176]
+Techs
+"In other words, a customer who is drawn in by browsing buys other goods. By this calculation, the store more than gets its money back."
+
+[stg_026.68288]
+Renton
+"R-really?!"
+
+[stg_026.68320]
+Toshiya
+"Aaah, that was fun! ...See you, Renton. Work hard, okay?"
+
+[stg_026.68400]
+Renton
+"Ah... aah..."
+
+[stg_026.68432]
+Renton
+"He's not buying any other goods at all!"
+
+[stg_026.68496]
+Techs
+"There seems to be a gap between theory and reality. I forgot to take the state of Toshiya's wallet into account. How unlike me."
+
+[stg_026.68608]
+Julie
+"Call it the price of a lesson, Renton. Now then, Doctor... shall we have a game of billiards?"
+
+[stg_026.68720]
+Techs
+"I'd be glad to keep you company. With you, I can enjoy a game full of thrills."
+
+[stg_026.68800]
+Julie
+"Then, for even more of a thrill, shall we double the stakes each time?"
+
+[stg_026.68880]
+Techs
+"You do like it, don't you...? Your attachment to money is on a par with our Witz's."
+
+[stg_026.68960]
+Julie
+"The one who pilots that flying Gundam?"
+
+[stg_026.69008]
+Techs
+"For all that he looks it, he's a kind-hearted man. They say he earns money for all he's worth for his family, who live far away."
+
+[stg_026.69120]
+Julie
+"One can't judge people by their looks. Well... that has nothing to do with our game, though."
+
+[stg_026.69216]
+Techs
+"I wonder. I can see the slightest of tremors, Julie."
+
+[stg_026.69280]
+Julie
+"Psychological warfare? How very scary. But something like that won't stop my masse shots."
+
+[stg_026.69376]
+Techs
+"We'll soon know the answer to that. Then shall we go to the Freeden's rec room?"
+
+[stg_026.69456]
+Renton
+(Sis... In the battle the other day, I thought I'd done my best, in my own way, but...)
+
+[stg_026.69536]
+Renton
+(It looks like... people outside Gekkostate think I'm a wimp too.)
+
+[stg_026.69632]
+Garrod
+"Hey...!"
+
+[stg_026.69664]
+Renton
+"Ah... Welcome."
+
+[stg_026.69712]
+Garrod
+"The hero who stopped the fighting shouldn't sound so down in the mouth."
+
+[stg_026.69792]
+Renton
+"Hero? Me...?"
+
+[stg_026.69840]
+Garrod
+"Let me introduce myself properly. I'm Garrod Ran. I pilot the GX on the Freeden."
+
+[stg_026.69936]
+Renton
+(Sis, I'm amazed...)
+
+[stg_026.69968]
+Renton
+(They say that Garrod here in front of me is a Gundam pilot, even though he's hardly any older than I am.)
+
+[stg_026.70080]
+Garrod
+"Eiji and Luna told me that you and I are alike, so I came to take a look, but... Where've those two got their eyes, huh?"
+
+[stg_026.70208]
+Renton
+"Yeah, really..."
+
+[stg_026.70240]
+Renton
+"Everybody accepts you as a grown man, Garrod, and you do great in battle too..."
+
+[stg_026.70336]
+Renton
+"And I'm only an apprentice mechanic, and an extra on the Nirvash, and on top of that just a clerk in the shop..."
+
+[stg_026.70448]
+Garrod
+"H-hey... Don't get so down about it..."
+
+[stg_026.70512]
+Eureka
+"What's wrong, Renton? Are you feeling sick?"
+
+[stg_026.70576]
+Renton
+"I-it's nothing! It's nothing at all, Eureka!"
+
+[stg_026.70640]
+Renton
+"Look! I'm in high spirits today too! Do you want to buy something, Eureka?"
+
+[stg_026.70720]
+Eureka
+"No. I just came to see how you were doing."
+
+[stg_026.70784]
+Renton
+"Me...? You were worried about me..."
+
+[stg_026.70832]
+Eureka
+"Holland said that if you were slacking off, I should report it right away. Well... I'm going now."
+
+[stg_026.70928]
+Renton
+(Eureka was concerned about me... I'm happy... Even if it was only to keep watch on me...)
+
+[stg_026.71040]
+Garrod
+"I see... I'm starting to get what it is that you and I have in common."
+
+[stg_026.71120]
+Renton
+"You mean...?"
+
+[stg_026.71152]
+Tiffa
+"Garrod..."
+
+[stg_026.71184]
+Garrod
+"Tiffa... When did you come to the Gekko-Go?"
+
+[stg_026.71232]
+Tiffa
+"Just now... Something had been on my mind a little..."
+
+[stg_026.71296]
+Garrod
+"If there's anything that troubles you, tell me right away. I'll help you out with anything at all."
+
+[stg_026.71392]
+Tiffa
+"Thank you. But it only has a hazy shape so far..."
+
+[stg_026.71472]
+Garrod
+"I see... Then when you need me, just call me."
+
+[stg_026.71552]
+Tiffa
+"Yeah..."
+
+[stg_026.71584]
+Garrod
+(Tiffa and me... We're closer than we were before, right...?)
+
+[stg_026.71648]
+Renton
+"...I get it now too, Garrod. Where it is that we're alike..."
+
+[stg_026.71728]
+Garrod
+"You can just call me Garrod. After all, we're pals... no, comrades in arms!"
+
+[stg_026.71824]
+Renton
+"Garrod... Then we...!"
+
+[stg_026.71856]
+Garrod
+"Yeah...! Let's do it, Renton!"
+
+[stg_026.71904]
+Renton
+(Sis, it's kind of sudden, but... I made a friend...)
+
+[stg_026.71984]
+Tiffa
+"You..."
+
+[stg_026.72016]
+Eureka
+"Huh...?"
+
+[stg_026.72048]
+Tiffa
+"You... What is your name?"
+
+[stg_026.72080]
+Eureka
+"I'm Eureka. And you?"
+
+[stg_026.72128]
+Tiffa
+"Tiffa... Tiffa Adill..."
+
+[stg_026.72192]
+Tiffa
+"Eureka... You have the wings of a butterfly..."
+
+[stg_026.72240]
+Eureka
+"......"
+
+[stg_026.72272]
+Gonzy
+"You two... Want some tea?"
+
+[stg_026.72320]
+Eureka
+"Gonzy..."
+
+[stg_026.72352]
+Gonzy
+"Want some?"
+
+[stg_026.72384]
+Tiffa
+"...Thank you, I will."
+
+[stg_026.72448]
+ 
+                       - Trinity City, command room -
+
+[stg_026.72496]
+Daisuke
+"...That's everything that I wanted to tell you."
+
+[stg_026.72544]
+Tsukikage
+"Thank you for telling us, Daisuke. Or rather... Duke Fleed."
+
+[stg_026.72608]
+Quinstein
+"...You came to this Trinity City in order to meet him?"
+
+[stg_026.72704]
+Daisuke
+"Yes... After Break the World, Hikaru and I have traveled through this world."
+
+[stg_026.72800]
+Daisuke
+"And on this changed Earth I found the meaning of my own fight, and today I came here."
+
+[stg_026.72896]
+Hikaru
+"I agree with Daisuke's... with Duke Fleed's way of thinking too, and so I'm staying with him."
+
+[stg_026.72992]
+Tsukikage
+"But for you to reveal your secret would, in today's society, become a source of confusion and strife."
+
+[stg_026.73088]
+Tsukikage
+"On top of the deep-rooted anti-Coordinator ideology, the attacks of the aliens have filled people with great anxiety and fear."
+
+[stg_026.73200]
+Daisuke
+"That was why Kappei and the others, the Jin family, were driven out of the town where they were born."
+
+[stg_026.73280]
+Daisuke
+"I mean to fight all the same. For the sake of the hope that was left there, too."
+
+[stg_026.73360]
+Quinstein
+"Very well. Though it was only a short time, we fought together with you."
+
+[stg_026.73456]
+Quinstein
+"I believe that I know a little of what kind of human being you are. I will trust... those words of yours."
+
+[stg_026.73568]
+Daisuke
+"Thank you, Dr. Quinstein."
+
+[stg_026.73632]
+Daisuke
+"And... what is he doing now?"
+
+[stg_026.73664]
+Quinstein
+"He... Marin is looking at the sea."
+
+[stg_026.73728]
+Hikaru
+"At the sea..."
+
+[stg_026.73792]
+Jamie
+"...Were you looking at the sea again?"
+
+[stg_026.73840]
+Marin
+"Jamie..."
+
+[stg_026.73872]
+Jamie
+"Marin... Whenever you have time, you're always here."
+
+[stg_026.73936]
+Jamie
+"Say... Did S-1, where you were born, have a sea too?"
+
+[stg_026.74016]
+Marin
+"...The sea of our planet... died..."
+
+[stg_026.74064]
+Jamie
+"Oh..."
+
+[stg_026.74096]
+Marin
+"...I see... I hadn't told you about it..."
+
+[stg_026.74160]
+Marin
+"...Long ago, so long that nobody knows the age, there was a great war on S-1, where I was born..."
+
+[stg_026.74256]
+Marin
+"The sky, the land, the sea... all of nature was contaminated then."
+
+[stg_026.74320]
+Marin
+"A group of scientists led by my father was doing research to remove the radiation that filled the air, and I was his assistant..."
+
+[stg_026.74464]
+Jamie
+"Marin..."
+
+[stg_026.74496]
+Marin
+"My father's research was just one step away from completion, and nature in all its beauty should have come back to life on S-1..."
+
+[stg_026.74608]
+Marin
+"But Gattler, who leads 《Aldebaran》, killed the scientists and the emperor Trinomias III, who was working for S-1's rebirth, and ruled S-1 by force."
+
+[stg_026.74752]
+Marin
+"Then Gattler named himself Supreme Leader, took all 320 million inhabitants with him, and abandoned S-1, our mother planet..."
+
+[stg_026.74864]
+Marin
+"To find a second S-1 somewhere in this universe."
+
+[stg_026.74928]
+Jamie
+"Your father was killed by Aldebaran, and you escaped from S-1 in the Pulsar Burn and tried to fight alone..."
+
+[stg_026.75056]
+Marin
+"But I got caught up in the subspace jump of Aldebaran's Fortress Algol, and drifted here to the Earth..."
+
+[stg_026.75168]
+Marin
+"And I wasn't the only one. It was the same for Aldebaran."
+
+[stg_026.75248]
+Marin
+"The transparent saucers that appear all over the world are scouting parties. Sooner or later, they'll attack the whole world to invade it."
+
+[stg_026.75360]
+Raita
+"And you're their spy, is that it?"
+
+[stg_026.75408]
+Jamie
+"Oliver, Raita...!"
+
+[stg_026.75440]
+Oliver
+"Don't let his stupid made-up stories fool you, Jamie."
+
+[stg_026.75504]
+Marin
+"Are you saying that my story's nonsense...?!"
+
+[stg_026.75552]
+Raita
+"That planet you call S-1 hasn't been observed anywhere in this galaxy. How do you explain that?"
+
+[stg_026.75664]
+Raita
+"If you're going to lie, come up with a slightly better story."
+
+[stg_026.75728]
+Jamie
+"But it could be that it's a planet that hasn't been discovered yet!"
+
+[stg_026.75808]
+Jamie
+"More than anything, the transparent saucers and the Pulsar Burn that Marin came in are evidence that S-1 exists."
+
+[stg_026.75904]
+Oliver
+"We're not saying that everything he says is a lie."
+
+[stg_026.75984]
+Oliver
+"That there are aliens who attack the Earth is an undeniable fact, after all."
+
+[stg_026.76080]
+Raita
+"But this story that he'd fight against people from the planet where he was born... I just can't believe that...!"
+
+[stg_026.76192]
+Marin
+"What are you getting at, you two...?"
+
+[stg_026.76240]
+Oliver
+"I'll put it so that you can understand, alien. We're suspicious of you."
+
+[stg_026.76320]
+Raita
+"You may have talked Dr. Quinstein and Director Tsukikage into letting you walk around freely, but we'll never trust you!"
+
+[stg_026.76448]
+Raita
+"You dirty alien spy bastard!"
+
+[stg_026.76496]
+Marin
+"...Is that all you wanted to say?"
+
+[stg_026.76544]
+Raita
+"What?!"
+
+[stg_026.76576]
+Marin
+"I've been given permission to move freely. Which means I don't need permission to trade punches with anyone."
+
+[stg_026.76688]
+Oliver
+"Interesting... You want to have a go?"
+
+[stg_026.76736]
+Jamie
+"Stop it, Marin! And you too, Oliver, Raita!"
+
+[stg_026.76800]
+Raita
+"Stay out of this, Jamie. Somebody's got to teach this guy his place!"
+
+[stg_026.76912]
+Marin
+"I don't need the speeches...! I'm coming!"
+
+[stg_026.76976]
+Raita
+"Now you've done it! How many people on Earth do you think died because of your pals?!"
+
+[stg_026.77072]
+Raita
+"Friends of mine and Oliver's were among them, and their families too!"
+
+[stg_026.77152]
+Marin
+"Ngh!"
+
+[stg_026.77184]
+Raita
+"Get up, you alien bastard! Don't think we're done with just this!"
+
+[stg_026.77248]
+Marin
+"I mean to fight against Aldebaran! If only the doctor would give me back my Pulsar Burn!"
+
+[stg_026.77344]
+Raita
+"Like hell we'll let you! If we gave that back, you'd be planning to run away from here!"
+
+[stg_026.77440]
+Marin
+"Yes, that's just what I'd do! I don't want to be with a bunch of bigots like you any longer than this!!"
+
+[stg_026.77552]
+Jamie
+"Stop it already! Both of you!"
+
+[stg_026.77600]
+Daisuke
+"That's enough!"
+
+[stg_026.77632]
+Oliver
+"You're...! Daisuke Umon of the Grendizer!"
+
+[stg_026.77696]
+Raita
+"We heard that you got separated from the others in Break the World. So you were all right."
+
+[stg_026.77776]
+Daisuke
+"...The fight stops here. I have business with him... with Marin."
+
+[stg_026.77840]
+Raita
+"You turn up all of a sudden and butt in...!"
+
+[stg_026.77888]
+Oliver
+"Wait, Raita. ...In the world before, he and his friends were good to us."
+
+[stg_026.77968]
+Raita
+"That's true... ...All right, then...! For today I'll stop, out of respect for you. We owe you."
+
+[stg_026.78048]
+Daisuke
+"Thank you, Oliver, Raita."
+
+[stg_026.78096]
+Raita
+"But remember this, Marin! We'll never forgive you...! We'll catch you by the tail, just you wait!"
+
+[stg_026.78208]
+Raita
+"You dirty alien bastard!"
+
+[stg_026.78256]
+Marin
+"Damn it...!"
+
+[stg_026.78288]
+Hikaru
+"Are you all right? You seem to be hurt pretty badly..."
+
+[stg_026.78368]
+Marin
+"Don't bother about me...!"
+
+[stg_026.78416]
+Daisuke
+"I can't leave someone who's hurt alone. Come, let me treat you..."
+
+[stg_026.78496]
+Marin
+"You... Could you still say that if I weren't an Earthling?"
+
+[stg_026.78576]
+Daisuke
+"......"
+
+[stg_026.78592]
+Marin
+"I'm from S-1. An alien who came from the same planet as the invaders attacking all over the place."
+
+[stg_026.78688]
+Daisuke
+"But you're a human being."
+
+[stg_026.78720]
+Marin
+"What...?"
+
+[stg_026.78752]
+Daisuke
+"I heard it from Dr. Quinstein. ...You understand the beauty of the sea, and you long for the nature that was lost."
+
+[stg_026.78864]
+Daisuke
+"You feel that beautiful things are beautiful, and you cherish what's precious. With a heart like that, you're a human being, the same as us."
+
+[stg_026.78960]
+Marin
+"Spare me the pretty words! What do you know about me?!"
+
+[stg_026.79024]
+Daisuke
+"Marin... There's something that I want you to hear."
+
+[stg_026.79072]
+Marin
+"Huh...?"
+
+[stg_026.79104]
+Jamie
+"That alarm... The Aldebaran Army's coming closer!"
+
+[stg_026.79168]
+Daisuke
+"So the subspace radar that Dr. Quinstein and Dr. Kazami developed has proved its worth...!"
+
+[stg_026.79264]
+Daisuke
+"Let's go, Hikaru! We're going to fight too!"
+
+[stg_026.79328]
+Hikaru
+"Yes, Daisuke!"
+
+[stg_026.79360]
+Marin
+"Wait...! You... What's your name?"
+
+[stg_026.79408]
+Daisuke
+"Daisuke Umon. And my other name is Duke Fleed."
+
+[stg_026.79472]
+Marin
+"Your other name... Duke Fleed..."
+
+[stg_026.79520]
+Daisuke
+"Marin, if I can come back alive, I'll tell you everything."
+
+[stg_026.79584]
+Marin
+"Duke Fleed... Who on earth are you...?"
+
+[stg_026.79680]
+Tsukikage
+"So the shocks of the attack outside reach even here...!"
+
+[stg_026.79744]
+Marin
+"...What do you want with me now? Are you going to tell me to go out in the Pulsar Burn?"
+
+[stg_026.79824]
+Quinstein
+"Your Pulsar Burn no longer exists. I took the liberty of having it converted."
+
+[stg_026.79920]
+Marin
+"What?!"
+
+[stg_026.79952]
+Quinstein
+"Look. That is the New Pulsar Burn."
+
+[stg_026.80016]
+Marin
+"You went and converted someone else's machine without asking! Does that mean you finally have no more use for me?!"
+
+[stg_026.80112]
+Marin
+"If you're going to kill me, get it over with! Make me into a stuffed specimen of an S-1 man or whatever you like!"
+
+[stg_026.80208]
+Quinstein
+"Marin... At this moment, we need your strength."
+
+[stg_026.80288]
+Quinstein
+"Marin Reigan... As people of the Earth, we ask you to pilot the New Pulsar Burn."
+
+[stg_026.80400]
+Marin
+"What..."
+
+[stg_026.80416]
+Quinstein
+"You are free to refuse, and free to accept."
+
+[stg_026.80480]
+Marin
+"...I can choose?"
+
+[stg_026.80512]
+Quinstein
+"It is a dangerous job. The New Pulsar Burn has not made a single test flight yet."
+
+[stg_026.80608]
+Quinstein
+"Moreover, however much the enemy may be the Aldebaran you hate, you have no obligation to save the Earth."
+
+[stg_026.80720]
+Marin
+"That's right... I might betray you."
+
+[stg_026.80768]
+Quinstein
+"We have no choice but to believe."
+
+[stg_026.80816]
+Marin
+"Can you believe to the end?"
+
+[stg_026.80848]
+Quinstein
+"...I made a bet. On the anger against Aldebaran that is inside you...!"
+
+[stg_026.80944]
+Marin
+"Get the New Pulsar Burn ready! I'm going out!!"
+
+[stg_026.81008]
+Tsukikage
+"Was it really right to leave it to him...? I'm still uneasy about it..."
+
+[stg_026.81088]
+Quinstein
+"It would be a lie to say that I am not uneasy..."
+
+[stg_026.81152]
+Quinstein
+"...Love the Earth, protect the Earth. In this Multiverse, sweet words like that cannot be relied on even with Earthlings."
+
+[stg_026.81280]
+Tsukikage
+"Then why?"
+
+[stg_026.81312]
+Quinstein
+"What I believed in... is Marin's heart, which burns for revenge on Gattler, who killed his father."
+
+[stg_026.81424]
+Tsukikage
+"Doctor... You..."
+
+[stg_026.81488]
+ 
+                         - Skullmoon Base, great hall -
+
+[stg_026.81536]
+Butcher
+"Hoh hoh hoh, Supreme Leader Gattler. So Aldebaran has lost."
+
+[stg_026.81616]
+Gattler
+"Today was no more than testing the waters. Besides, it seems that there was interference we had not reckoned with."
+
+[stg_026.81712]
+Teral
+"That robot called Baldios...?"
+
+[stg_026.81760]
+Gattler
+"My apologies, Lord Teral. You were good enough to send reinforcements, and this is the sorry result."
+
+[stg_026.81856]
+Teral
+"No, please pay it no mind. I was able to see quite enough of Commander Aphrodia's precise command."
+
+[stg_026.81968]
+Teral
+"What concerns me more is how the Earthlings' forces have grown of late."
+
+[stg_026.82048]
+Butcher
+"They are a warlike race to begin with. I suppose the chaos of the Dimension Crash is stimulating that fighting instinct of theirs."
+
+[stg_026.82160]
+Butcher
+"They are a thoroughly amusing bunch."
+
+[stg_026.82208]
+King Vega
+"Then you say that the Earthlings will become stronger still?"
+
+[stg_026.82256]
+Teral
+"The completion of God Sigma and Baldios should be seen as one example of that."
+
+[stg_026.82336]
+King Vega
+"Then we should gather all our strength at once and send an attack force to the Earth!"
+
+[stg_026.82416]
+Butcher
+"Do not be so impatient, King Vega. There is an order to all things."
+
+[stg_026.82496]
+Teral
+"For our common goal, we are gathering our forces here on the Moon, but the obstacles to it are not few."
+
+[stg_026.82592]
+Teral
+"To remove them one by one will, in the end, be the shortest road to conquering the Earth."
+
+[stg_026.82672]
+Butcher
+"Hoh hoh hoh, you are so stiff, Lord Teral. I merely think that if I am to eat them, I may as well fatten them up a little more first."
+
+[stg_026.82800]
+Gattler
+(You hedonistic pig. So you wage war as if it were a game...)
+
+[stg_026.82864]
+Teral
+"Killer the Butcher, if you let the moment slip, you will lose even a war that could be won."
+
+[stg_026.82944]
+Butcher
+"I know, I know... Then let each of us act as he likes."
+
+[stg_026.83024]
+Gattler
+"In that case, we shall do so. This Skullmoon Alliance was made so that we would avoid destroying one another."
+
+[stg_026.83152]
+Gattler
+"Gaizok wants to destroy the Earth's civilization, Eldar to conquer the Earth, Vega to take revenge on the Earth..."
+
+[stg_026.83248]
+Gattler
+"And the goal of us of Aldebaran is to remove the Earthlings, in order to make that planet our second home."
+
+[stg_026.83360]
+Teral
+"We have it in common that we strike the Earth, but the goals of each are subtly different."
+
+[stg_026.83456]
+Butcher
+"That is why each may do as he likes. That includes lending and borrowing forces."
+
+[stg_026.83536]
+Teral
+"Understood. Then Eldar will send an attack force to the Earth."
+
+[stg_026.83616]
+Gattler
+"We owe you thanks for today, too. Lord Teral, Aldebaran will cooperate with you."
+
+[stg_026.83696]
+Butcher
+"Then what shall I do, I wonder...? To play with the Moon people sounds fun, and that ZAFT lot, too, look nice and lively..."
+
+[stg_026.83824]
+King Vega
+"Killer the Butcher, I am providing my Skullmoon Base as the alliance's forward base!"
+
+[stg_026.83936]
+King Vega
+"I will have Gaizok cooperate too in striking Duke Fleed and his friends!"
+
+[stg_026.84032]
+Butcher
+"I know, I know. ...But there is no fun in merely striking the Earthlings."
+
+[stg_026.84128]
+Butcher
+"Perhaps I should think up some amusing game."
+
+[stg_026.84192]
+Teral
+(What on earth is he...? In this man's fighting I can sense no will, no resolve, no pride, nothing.)
+
+[stg_026.84304]
+Teral
+(Why does a lunatic of unknown origin like this have so much science and so many forces at his command...?)
+
+[stg_026.84400]
+Butcher
+"Then I declare once more that the conquest of the Earth has begun! Vega, Eldar, Aldebaran, all of you, do your best!"
+
+[stg_026.84544]
+Toshiya
+"The doctor and Rie are coming with us?"
+
+[stg_026.84608]
+Kazami
+"Yes, that's right. The reason we had you come all the way to Trinity City was so that we could join you."
+
+[stg_026.84704]
+Julie
+"God Sigma is the only practical machine with Trinity Energy that's in operation, after all."
+
+[stg_026.84800]
+Julie
+"For both research and maintenance, it'll be more convenient in all sorts of ways to have the doctor along."
+
+[stg_026.84912]
+Kiraken
+"And Rie's coming too, to help with that!"
+
+[stg_026.84976]
+Rie
+"That's how it is. I look forward to working with you, everybody."
+
+[stg_026.85024]
+Minako
+"And of course, I'm coming along too!"
+
+[stg_026.85088]
+Toshiya
+"Why you too, Minako...?! Mr. Martino isn't the doctor's sponsor anymore, is he?"
+
+[stg_026.85184]
+Minako
+"That's got nothing to do with Papa. ...Or were you only going out with me because I'm Papa's daughter, Toshiya?"
+
+[stg_026.85296]
+Rie
+"Oh...?! Toshiya, you were going out with Minako?"
+
+[stg_026.85376]
+Toshiya
+"Hey, Minako! Don't say it in a way that people'll misunderstand!"
+
+[stg_026.85440]
+Minako
+"Never mind, never mind! That's how it'll be in the future!"
+
+[stg_026.85520]
+Minako
+"I'll take care of you, just like those three little maids do, Toshiya!"
+
+[stg_026.85600]
+Kiraken
+"I envy you, Toshiya. A fella couldn't ask for more, eh?"
+
+[stg_026.85664]
+Toshiya
+"Give me a break, honestly..."
+
+[stg_026.85712]
+Julie
+"What's wrong with it, Toshiya? Knowing this young lady, she'll run away in three days anyway."
+
+[stg_026.85808]
+Minako
+"Now you've said it, Julie! Just you watch, I'll show you a woman's guts!"
+
+[stg_026.85888]
+Kazami
+"Well, it'll get a bit noisy, but we're in your care."
+
+[stg_026.85952]
+Toshiya
+"Same here! With you along, Doctor, it's like having a hundred men on our side!"
+
+[stg_026.86016]
+Jamil
+"Toshiya, we're leaving soon. Get ready."
+
+[stg_026.86080]
+Toshiya
+"What's up, Captain?"
+
+[stg_026.86128]
+Julie
+"Has that Newtype girl had some ominous premonition?"
+
+[stg_026.86192]
+Jamil
+"No, it isn't that. ...Units of the Federation Forces in the area are gathering near Orb's territorial waters."
+
+[stg_026.86288]
+Kazami
+"It can't be...?!"
+
+[stg_026.86320]
+Jamil
+"Yes... If our guess is right, the Minerva and the Argama are in danger."
+
+[stg_026.86400]
+Quinstein
+"Then, Dr. Kazami, I leave the adjustment of the Baldios to you."
+
+[stg_026.86480]
+Kazami
+"Marin knows more about subspace dynamics than I do. I'll only assist him."
+
+[stg_026.86576]
+Marin
+"That's how it is, Dr. Quinstein. I'll take responsibility for the Baldios's maintenance."
+
+[stg_026.86672]
+Quinstein
+"Very well. ...Jamie... I ask you to accompany Marin and the others and to report on how the Baldios performs."
+
+[stg_026.86800]
+Jamie
+"Roger, Doctor. As a member of Blue Fixer, I'll put all my strength into carrying out my duty."
+
+[stg_026.86896]
+Tsukikage
+"Marin, we're grateful that you're cooperating with us."
+
+[stg_026.86960]
+Marin
+"...It's nothing like that. I just picked the shortest road to bringing down Gattler, that's all."
+
+[stg_026.87056]
+Raita
+"Marin... Look, um..."
+
+[stg_026.87088]
+Marin
+"...I've got the Baldios to adjust. I'll go on ahead."
+
+[stg_026.87152]
+Raita
+"What a jerk! Here we are, trying to meet him halfway, and he's just hateful!!"
+
+[stg_026.87232]
+Oliver
+"You can't blame him. If you were him, could you just shake hands?"
+
+[stg_026.87312]
+Raita
+"W-well, that's..."
+
+[stg_026.87344]
+Quinstein
+(It was not in vain that we had Duke Fleed meet Marin.)
+
+[stg_026.87440]
+Quinstein
+(Marin... I believe in you. In the anger inside you, and in the human heart inside you...)
+
+[stg_026.87552]
+Garrod
+"See you, Renton. Keep on doing your best."
+
+[stg_026.87616]
+Renton
+"Thanks for everything. We say goodbye here, but... I won't forget your assist, Garrod..."
+
+[stg_026.87712]
+Renton
+(Whether it did any good is another story...)
+
+[stg_026.87760]
+Garrod
+"Then tell Eureka for me too, okay? Tiffa said... that she wants to talk with her again."
+
+[stg_026.87872]
+Renton
+"Yeah...! Let's meet again too!"
+
+[stg_026.87920]
+Holland
+"Tch... Such a corny bit of theater that it makes my ass itch, right to the end."
+
+[stg_026.88000]
+Hap
+"Reminds me of you and me in the old days."
+
+[stg_026.88048]
+Holland
+"...We never did stuff like that...!"
+
+[stg_026.88096]
+Tsukikage
+"But it's a shame, Mr. Holland. For my part, I'd have liked to have your cooperation too."
+
+[stg_026.88192]
+Holland
+"Don't take it badly, Mr. Director. Even if you piled up the pay, I'm just not in the mood for that kind of thing."
+
+[stg_026.88304]
+Tsukikage
+"Is there some reason?"
+
+[stg_026.88336]
+Holland
+"......"
+
+[stg_026.88368]
+Hap
+"...Um... How should I put it..."
+
+[stg_026.88400]
+Matthieu
+"I do get love and peace, but..."
+
+[stg_026.88448]
+Talho
+"It's a bit off from our groove. What went on in the battle today, that sort of stuff..."
+
+[stg_026.88544]
+Tsukikage
+"Are you dismissing the fight to protect the Earth with a word like groove?"
+
+[stg_026.88608]
+Holland
+"It's not that, you know..."
+
+[stg_026.88656]
+Holland
+"It just doesn't click with me... This doing it for somebody else..."
+
+[stg_026.88736]
+Quinstein
+"Then for whom, and for what, are you fighting against the Federation?"
+
+[stg_026.88832]
+Holland
+"For myself... I guess."
+
+[stg_026.88880]
+Quinstein
+"...I do not mean to blame you for that. You should go on along your own road."
+
+[stg_026.88992]
+Holland
+"That's what we'll do. That's what Gekkostate is, after all."
+
+[stg_026.89072]
+Renton
+(Sis... I didn't understand what Holland's words meant...)
+
+[stg_026.89152]
+Renton
+(But contrary to the way he said them, those words were heavy, and even I could feel that he isn't fighting for fun...)
+
+[stg_026.89264]
+{HERO}
+"Take care of yourself too, Renton."
+
+[stg_026.89296]
+Renton
+"You too, Miss {HERO}... I'm praying that we can meet again."
+
+[stg_026.89360]
+Toby
+"Then here's some advice from me, boy, in place of a farewell gift."
+
+[stg_026.89424]
+Toby
+"When you try too hard to act grown-up, it goes past heartwarming, and it gets painfully embarrassing."
+
+[stg_026.89504]
+Renton
+"Oh..."
+
+[stg_026.89536]
+Toby
+"For example, when you string together words that sound technical, with nothing behind them."
+
+[stg_026.89616]
+Renton
+"Y-yeah..."
+
+[stg_026.89648]
+Toby
+"You've got the chance to be with the charismatic idol of the young. Learn from him how to be a man, boy!"
+
+[stg_026.89744]
+{HERO}
+"See you, Renton."
+
+[stg_026.89776]
+Renton
+(What Toby said hit the bull's-eye... I knew it myself too, but I'm empty inside...)
+
+[stg_026.89888]
+Renton
+(That man called Marin and that man called Duke Fleed, whom I met today, were aliens...)
+
+[stg_026.89984]
+Renton
+(I think that the words of those two and of Holland are heavy because they fight with all sorts of things on their shoulders.)
+
+[stg_026.90096]
+Renton
+(I bet Eureka has something like that too, Sis...)
+
+[stg_026.90176]
+{HERO}
+"What's up, Renton? You're making a hard face."
+
+[stg_026.90224]
+Mel
+"Don't tell me it's love trouble?"
+
+[stg_026.90272]
+Renton
+"I-it's not like that!"
+
+[stg_026.90320]
+Mel
+"No use, no use hiding it! You're the type who has it written all over his face!"
+
+[stg_026.90384]
+Renton
+"Eep! Am I?!"
+
+[stg_026.90416]
+Mel
+"Then here's a piece of advice about how girls feel, from me, a veteran in love..."
+
+[stg_026.90512]
+Mel
+"You know... If you force yourself to act cool, it has the opposite effect."
+
+[stg_026.90576]
+Renton
+"Oh...!"
+
+[stg_026.90608]
+Mel
+"For example, if you just string together technical-sounding words with nothing behind them, whoever's listening will be put off."
+
+[stg_026.90720]
+Mel
+"You're young, so don't drown in your own schemes. Guts, guts! Nothing but guts!"
+
+[stg_026.90800]
+Renton
+"...You're pretty sharp for a kid, Mel..."
+
+[stg_026.90864]
+Mel
+"Just so you know, I'm older than you are, Renton!"
+
+[stg_026.90944]
+Renton
+"Whaaaaaaaat?!"
+
+[stg_026.90992]
+Mel
+"You're way too surprised! That kind of tactlessness is a strikeout!"
+
+[stg_026.91072]
+{HERO}
+(Nah... Can't blame him for that reaction...)
+
+[stg_026.91120]
+{HERO}
+"Well, putting that aside... Listen, Renton. You went as far as to run away from home to stick with Holland, right?"
+
+[stg_026.91232]
+Renton
+"Y-yeah..."
+
+[stg_026.91264]
+{HERO}
+"Then make a proper man of yourself. Or you'll end up the same as when you were in Bellforest!"
+
+[stg_026.91376]
+Mel
+"See you, Renton. Do your best, okaaay?"
+
+[stg_026.91440]
+Renton
+(What {HERO} and Mel said hit the bull's-eye... I knew it myself too, but I'm empty inside...)
+
+[stg_026.91536]
+Renton
+(...That man called Marin and that man called Duke Fleed, whom I met today, were aliens...)
+

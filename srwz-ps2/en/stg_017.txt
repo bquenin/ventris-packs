@@ -1,0 +1,1884 @@
+[stg_017.38016]
+Elchi
+"Wh-what is this place?!"
+
+[stg_017.38064]
+Kotsett
+"But, miss... This is the place that Mr. Guin told us to come to..."
+
+[stg_017.38160]
+Elchi
+"I heard that the exercise was going to be on a plain... but this is a town in ruins!"
+
+[stg_017.38240]
+Jiron
+"Loran... What the heck's this place?"
+
+[stg_017.38288]
+Loran
+"I don't know either... To think there was a place like this near Nocis..."
+
+[stg_017.38384]
+Blume
+"What the hell, you're not much use, are you?"
+
+[stg_017.38432]
+Sochie
+"It can't be helped. Even I thought that there was nothing but fields around here."
+
+[stg_017.38528]
+Sochie
+"It won't do any good to blame Loran."
+
+[stg_017.38592]
+Loran
+"Thank you, Miss Sochie. For coming to my rescue."
+
+[stg_017.38672]
+Sochie
+"Don't get me wrong. I wasn't standing up for a Moonrace like you."
+
+[stg_017.38768]
+Kihel
+"Sochie... Don't say it like that..."
+
+[stg_017.38816]
+Sochie
+"You keep quiet, Sister. This is between me and Loran!"
+
+[stg_017.38896]
+Gain
+(Hmph... So the young lady doesn't hate Loran for being Moonrace...)
+
+[stg_017.38976]
+Gain
+(What she didn't like is that he kept it from her.)
+
+[stg_017.39040]
+Sochie
+"Never mind that, what's this all about, Sister?"
+
+[stg_017.39088]
+Sochie
+"Up to now you've had no interest at all in what the Militia does, and suddenly you come along with us."
+
+[stg_017.39184]
+Kihel
+"These are such times. I too wished to be of help to the Militia and to Lord Guin."
+
+[stg_017.39264]
+Sochie
+"If that's it, then fine... But see that you don't get in everyone's way."
+
+[stg_017.39360]
+Kihel
+"I understand, Sochie."
+
+[stg_017.39392]
+Gavane
+"So it's true that Inglessa's Militia is run by women and children."
+
+[stg_017.39488]
+Sochie
+"And what of it? Are you saying that it's strange for a woman to fight?"
+
+[stg_017.39568]
+Miashei
+"We've fought properly against the center and the Moonrace, you know."
+
+[stg_017.39648]
+Gavane
+"Well, never mind. When the exercise begins, we of the Suicide Squad will show you what real fighting is."
+
+[stg_017.39752]
+{HERO}
+"......"
+
+[stg_017.39776]
+Mel
+"Darling... Is this place maybe...?"
+
+[stg_017.39824]
+{HERO}
+"It's like with those surfing guys. Chances are that a twist threw this place here too, land and all..."
+
+[stg_017.39920]
+{HERO}
+"But this one's so big, there's no comparing it to that time..."
+
+[stg_017.39984]
+Jiron
+"What're you gonna do, {HERO}?"
+
+[stg_017.40032]
+{HERO}
+"For starters, looks like we need to check this place out before the exercise."
+
+[stg_017.40112]
+Pierre
+"What's that? Something like a land battleship?"
+
+[stg_017.40176]
+Silvia
+"Who cares? Let's just hurry up and finish our mission."
+
+[stg_017.40272]
+Silvia
+"Maybe it's from that ringing in my ears just now, but my head hurts too..."
+
+[stg_017.40336]
+Pierre
+"And if Rena's prophetic dream's right, the 'Solar Wing,' the mightiest hero of Atlantis, is here."
+
+[stg_017.40448]
+Silvia
+"That can't be. The Solar Wing's reincarnation has to be my brother Sirius...!"
+
+[stg_017.40544]
+Pierre
+"But that beloved brother of yours doesn't remember his past life."
+
+[stg_017.40608]
+Silvia
+"...It's not that he doesn't remember, he sealed it away..."
+
+[stg_017.40672]
+Silvia
+"Because it's a memory of such a painful... such a sad battle..."
+
+[stg_017.40736]
+???
+"Here they come..."
+
+[stg_017.40768]
+Elchi
+"Wh-what's... that sound...?!"
+
+[stg_017.40800]
+Tiffa
+"Wings... An angel... falling...?"
+
+[stg_017.40848]
+Jiron
+"M-monsterrr!! There's a monster coming down from the skyyy!"
+
+[stg_017.40928]
+{HERO}
+"Run! It's coming this way!!"
+
+[stg_017.40976]
+Baron
+"Oh, no!"
+
+[stg_017.41008]
+Apollo
+"Baron!!"
+
+[stg_017.41040]
+Chill
+"They've caught Baron!"
+
+[stg_017.41088]
+Gain
+"Tch! That monster's taking in the people around here as well!"
+
+[stg_017.41168]
+Jiron
+"Run, Apollo!! You'll get eaten too!!"
+
+[stg_017.41232]
+Apollo
+"Like I'm gonna leave Baron to die!"
+
+[stg_017.41280]
+Apollo
+"Damn it! You bastard! Let go of Baron!!"
+
+[stg_017.41344]
+Pierre
+"That savage, is he hanging on to the Harvest Beast?!"
+
+[stg_017.41408]
+Silvia
+"At this rate, the Shadow Angels will take him away too!"
+
+[stg_017.41488]
+Harry
+"This is bad! It will come for us as well before long!"
+
+[stg_017.41552]
+Gavane
+"Whoa there! The Suicide Squad of the Luzianna Militia will take on that monster!"
+
+[stg_017.41648]
+Gavane
+"All units, let's go!! Show that soldier from the Moon what a Borjarnon can do!"
+
+[stg_017.41744]
+Silvia
+"Don't get near it carelessly! Its mythical power will materialize!"
+
+[stg_017.41808]
+Tiffa
+"...!"
+
+[stg_017.41840]
+Kihel
+"Is that...?!"
+
+[stg_017.41872]
+Kihel
+(Somewhere in my distant memories, the form of that ominous being...!)
+
+[stg_017.41936]
+Gavane
+"Is that a friend of the monster's?!"
+
+[stg_017.41968]
+Gavane
+"Ngh! The Suicide Squad, wiped out in one blow?!"
+
+[stg_017.42032]
+Harry
+"What power! So they really are fiends or demons, beyond anything human!"
+
+[stg_017.42112]
+Pierre
+"We're running, Silvia! At this rate, we'll be in trouble too!"
+
+[stg_017.42192]
+Silvia
+"It's all right, Pierre! My brother's here!!"
+
+[stg_017.42256]
+Sirius
+"Are you safe, Silvia, Pierre?!"
+
+[stg_017.42304]
+Silvia
+"Yes, Brother!"
+
+[stg_017.42336]
+Sirius
+"We are in the middle of an operation. Forget that we are brother and sister, Silvia."
+
+[stg_017.42400]
+Silvia
+"Y-yes..."
+
+[stg_017.42432]
+Glen
+"Sirius, shouldn't we tell the two of them about the situation?"
+
+[stg_017.42496]
+Sirius
+"Striking down the enemy before us comes first now. To speak of our situation here would only invite needless confusion."
+
+[stg_017.42608]
+Reika
+"But when we can't get any instructions from the command room..."
+
+[stg_017.42672]
+Sirius
+"We have no choice but to unite. That is what we ride the Vector Machines for."
+
+[stg_017.42768]
+Glen
+"Roger. As the top three of the Element School, we ought to be able to do it."
+
+[stg_017.42848]
+Glen
+"And, Reika...! I dedicate my first union to you!"
+
+[stg_017.42912]
+Reika
+"To me...?!"
+
+[stg_017.42944]
+Sirius
+"Heh... Let me too pay my respects to Glen's passion."
+
+[stg_017.42992]
+Sirius
+"But, Reika... if you are not confident, I will be the head."
+
+[stg_017.43072]
+Reika
+"...No, I'll do it. Vector Luna to all units, Formation LMS!"
+
+[stg_017.43168]
+Harry
+"What do they mean to do?!"
+
+[stg_017.43216]
+Reika
+"Code name, 'Shape of Destiny'!"
+
+[stg_017.43264]
+Silvia
+"Reika's the head...?! Brother, are you going to unite with Reika?!"
+
+[stg_017.43344]
+Glen
+"Minds as one...!"
+
+[stg_017.43376]
+Sirius
+"Union!!"
+
+[stg_017.43408]
+Reika
+"Gooo! Aquarion!!"
+
+[stg_017.43456]
+Reika
+"Aaah... aaaahh!"
+
+[stg_017.43488]
+Sirius
+"So this is... the light of the Mechanical Angel Aquarion...!"
+
+[stg_017.43552]
+Harry
+"Union...? You mean that they've combined?!"
+
+[stg_017.43600]
+Pierre
+"Awesome...! So that's Aquarion Luna!"
+
+[stg_017.43664]
+Silvia
+"Brother..."
+
+[stg_017.43696]
+Sirius
+"Go, Reika! With our strength, the Cherubim Soldiers shall...!"
+
+[stg_017.43760]
+Reika
+"I know!"
+
+[stg_017.43792]
+Kotsett
+"Miss! It looks like those guys are gonna fight that monster!"
+
+[stg_017.43872]
+Elchi
+"F-for now, the Iron Gear stays put here until Jiron and the others get back!"
+
+[stg_017.43968]
+Elchi
+"Mr. Harry, Mr. Gavane, please give us cover!"
+
+[stg_017.44032]
+Harry
+"Roger. I need to ascertain the power of this monster myself."
+
+[stg_017.44112]
+Gavane
+"This is for my men! Get ready, monster!"
+
+[stg_017.44176]
+???
+"So they succeeded in uniting..."
+
+[stg_017.44208]
+???
+"But can they draw out Aquarion's power, I wonder...?"
+
+[stg_017.44288]
+Pierre
+"Not bad, Reika!"
+
+[stg_017.44336]
+Silvia
+"I could do that much too!"
+
+[stg_017.44400]
+Reika
+"Haah... haah..."
+
+[stg_017.44432]
+Glen
+"Are you all right, Reika?!"
+
+[stg_017.44464]
+Reika
+"I have to fight...! For Sirius and Glen, and for the people who were taken away...!"
+
+[stg_017.44544]
+???
+"...This won't do..."
+
+[stg_017.44576]
+Sirius
+"Here it comes, Reika! Do not let your guard down!"
+
+[stg_017.44624]
+Reika
+"I know, Sirius!"
+
+[stg_017.44664]
+Reika
+"!"
+
+[stg_017.44688]
+Reika
+"Oh, no!"
+
+[stg_017.44720]
+Glen
+"What's wrong, Reika?!"
+
+[stg_017.44752]
+Sirius
+"No! Through the sympathetic feedback, the captured people's anguish is flowing into Reika's mind!"
+
+[stg_017.44864]
+Reika
+"Aaaaaaah!!"
+
+[stg_017.44896]
+Pierre
+"The union's been broken?!"
+
+[stg_017.44928]
+Pierre
+"Hang in there, Reika!"
+
+[stg_017.44976]
+Reika
+"Uuh..."
+
+[stg_017.44992]
+Pierre
+"Damn it! The way this looks, Glen's in trouble over there too!"
+
+[stg_017.45072]
+Silvia
+"Pierre! Take care of Reika and Glen!!"
+
+[stg_017.45136]
+Pierre
+"H-hey! Silvia! You mean to ride the Luna?!"
+
+[stg_017.45200]
+Silvia
+"Reboot, check! All systems, green!"
+
+[stg_017.45264]
+Kotsett
+"Miss! Jiron and the others are back!"
+
+[stg_017.45328]
+Elchi
+"Get them launched, quickly! Now that that combining machine's been beaten, it's up to us!"
+
+[stg_017.45424]
+Loran
+"Are you all right, Lieutenant Harry?! Gavane?!"
+
+[stg_017.45488]
+Gavane
+"Just about!"
+
+[stg_017.45520]
+Harry
+"To think that such a monster exists on the Earth...!"
+
+[stg_017.45584]
+Loran
+"I've never seen or heard of one before either!"
+
+[stg_017.45648]
+Harry
+"The combining machine we relied on has been beaten too. We must regroup!"
+
+[stg_017.45728]
+Chill
+"Jiron! What happened to Apollo?!"
+
+[stg_017.45776]
+Jiron
+"Is he... Did that flying monster eat him?!"
+
+[stg_017.45840]
+Sara
+"Does it mean to carry people off and get away?!"
+
+[stg_017.45888]
+Apollo
+"Uooooooh!! Aaaquaaarioooon!!"
+
+[stg_017.45952]
+Silvia
+"No way... How does he know Aquarion's name...?!"
+
+[stg_017.46016]
+Sirius
+"Vector Mars to Luna! Silvia, is that the boy who is our target?!"
+
+[stg_017.46112]
+Silvia
+"B-but he's..."
+
+[stg_017.46160]
+Glen
+"......"
+
+[stg_017.46192]
+Pierre
+"The Vector Sol spat Glen out...? Then is it moving without a pilot?!"
+
+[stg_017.46288]
+Apollo
+"Uooooooooh!!"
+
+[stg_017.46320]
+Apollo
+"Aaaaquaaarioooon!!"
+
+[stg_017.46368]
+Sirius
+"That light..."
+
+[stg_017.46400]
+Silvia
+"The Solar... Wing...!"
+
+[stg_017.46432]
+Apollo
+"Ngh...! What the hell's this place?!"
+
+[stg_017.46480]
+Apollonius
+"The Mechanical Angel..."
+
+[stg_017.46512]
+Apollo
+"!"
+
+[stg_017.46528]
+Apollonius
+"Aquarion..."
+
+[stg_017.46560]
+Apollo
+"Who the hell... are you?!"
+
+[stg_017.46592]
+Apollonius
+"Intone it... Genesis Union..."
+
+[stg_017.46640]
+Apollo
+"Genesis Union...?"
+
+[stg_017.46672]
+Apollonius
+"Intone it... Genesis Union...!"
+
+[stg_017.46720]
+Apollo
+"Genesis Union..."
+
+[stg_017.46752]
+Sirius
+"Genesis Union?"
+
+[stg_017.46784]
+Silvia
+"What's that?! Who are you...?!"
+
+[stg_017.46832]
+Apollo
+"Genesis Union... Go! Aaaquarioooon!!"
+
+[stg_017.46896]
+Fudo
+"This is it..."
+
+[stg_017.46928]
+Fudo
+"The Genesis Union!"
+
+[stg_017.46960]
+Garrod
+"They combined again!"
+
+[stg_017.46992]
+Mel
+"B-but...! It feels different from before!"
+
+[stg_017.47056]
+Loran
+"The White Doll is reacting..."
+
+[stg_017.47104]
+Loran
+"The Mechanical Angel... Aquarion...? Why does it say that...?!"
+
+[stg_017.47184]
+Elchi
+"I don't really get it, but this is our chance! Give that combining machine cover, and get rid of the monster!"
+
+[stg_017.47280]
+Jiron
+"Roger that!"
+
+[stg_017.47312]
+Apollo
+"Let us go, my friend! Give me strength!"
+
+[stg_017.47360]
+Silvia
+"Friend?"
+
+[stg_017.47392]
+Sirius
+"Friend..."
+
+[stg_017.47424]
+Pierre
+"He did it...! He did it!!"
+
+[stg_017.47472]
+Gain
+"That's that, for now..."
+
+[stg_017.47504]
+{HERO}
+"But if that monster was thrown here together with this whole area..."
+
+[stg_017.47584]
+Mel
+"Then more of 'em might come..."
+
+[stg_017.47632]
+Silvia
+"We did it, Brother! We beat the Shadow Angels!"
+
+[stg_017.47712]
+Sirius
+"It is too early to rejoice, Silvia."
+
+[stg_017.47760]
+Silvia
+"Huh...?"
+
+[stg_017.47792]
+Sirius
+"We may not be able to return to DEAVA..."
+
+[stg_017.47856]
+Silvia
+"Whaaat?!"
+
+[stg_017.47888]
+Apollo
+"......"
+
+[stg_017.47920]
+Apollo
+"Baron..."
+
+[stg_017.47952]
+Sirius
+"The Mechanical Angel Aquarion... The last hope left to humanity to fight the Shadow Angels...!"
+
+[stg_017.48048]
+Glen
+"We've endured hard training up to this day, all to master Aquarion...!"
+
+[stg_017.48144]
+Reika
+"And now, here, we show what it was for!"
+
+[stg_017.48176]
+Gavane
+"Damn it! I came for an exercise, and now I'm fighting monsters!"
+
+[stg_017.48272]
+Gavane
+"But if we leave things like this at large, my Luzianna will be in danger too!"
+
+[stg_017.48368]
+Gavane
+"I'll do it, for the sake of my men who fell too!"
+
+[stg_017.48432]
+Harry
+"To think that such monsters appeared while our ancestors were away from the Earth...!"
+
+[stg_017.48512]
+Harry
+"The existence of these ominous devils is a threat to Lady Dianna too! I shall therefore strike them down here!"
+
+[stg_017.48608]
+Kihel
+(Be careful, Harry... They have been our enemy since the far distant past...)
+
+[stg_017.48688]
+Loran
+"What this skeleton has to do with the White Doll can wait...!"
+
+[stg_017.48752]
+Loran
+"I can't leave a monster that attacks people alone!"
+
+[stg_017.48816]
+Gainer
+"...Ah...!"
+
+[stg_017.48848]
+Sara
+"What's wrong, Gainer?! Did you get hit?!"
+
+[stg_017.48912]
+Gainer
+"It's nothing! I'm all right, Sara!"
+
+[stg_017.48976]
+Gainer
+(When I set eyes on this monster, I blacked out for a moment...)
+
+[stg_017.49056]
+Gainer
+(It wasn't fear... It was as if King Gainer had sucked my mind in...)
+
+[stg_017.49152]
+Jiron
+"I've fought in all kinds of places, but it's the first time I've run into anything like this...!"
+
+[stg_017.49232]
+Jiron
+"But I'm a man! I can't afford to flinch! Like I'm gonna lose to some monster!"
+
+[stg_017.49328]
+Garrod
+"Tiffa's on the Iron Gear! I can't let you guys through!"
+
+[stg_017.49424]
+Tiffa
+(Garrod, be careful... That thing is...)
+
+[stg_017.49488]
+{HERO}
+"Mel! Don't just sit there scared, get this down! This thing ain't exactly normal!"
+
+[stg_017.49584]
+Mel
+"Y-yeah!"
+
+[stg_017.49616]
+{HERO}
+"Here I come, you skeleton bastard! I'm gonna tear you down and make soup stock out of you!!"
+
+[stg_017.49696]
+Apollo
+"Know the power of the Mechanical Angel, brought forth by the Genesis Union!"
+
+[stg_017.49760]
+Sirius
+"This man... Who is he...?"
+
+[stg_017.49808]
+Silvia
+"It can't be... Is he really the Solar Wing...?"
+
+[stg_017.49872]
+Apollo
+"Uooooooooh!!"
+
+[stg_017.49936]
+Dianna
+"......"
+
+[stg_017.49968]
+Guin
+"...Then in short, Minister Miran, the Moonrace is demanding that we leave this land?"
+
+[stg_017.50080]
+Miran
+"The Sunbelt of this Amerian Continent, Inglessa included, was originally the land of the Moonrace."
+
+[stg_017.50192]
+Miran
+"It is surely our natural right to demand its return."
+
+[stg_017.50256]
+Guin
+"Even if we accept that your ancestors lived in this land before the worldwide disaster... the Great Cataclysm..."
+
+[stg_017.50384]
+Guin
+"It was our ancestors who toiled to make this land bear fruit after that."
+
+[stg_017.50464]
+Miran
+"And therefore the right to live here is on your side?"
+
+[stg_017.50528]
+Guin
+"Exactly. Your ancestors as good as abandoned this land."
+
+[stg_017.50624]
+Miran
+"That is not so. Our ancestors merely took refuge on the Moon for a time, on the premise that they would return."
+
+[stg_017.50736]
+Miran
+"That is also the origin of the name 'Promised Land' for this land."
+
+[stg_017.50816]
+Guin
+"...Your Excellency Dianna Soriel. What are your own thoughts on this?"
+
+[stg_017.50896]
+Dianna
+"Your Excellency Guin Rhineford... I have not returned to the Earth to bring strife to it."
+
+[stg_017.51008]
+Dianna
+"To return to the Earth is the dearest wish of the Moonrace. But I wish for a solution that is peaceful in every way."
+
+[stg_017.51120]
+Guin
+"May I take that to mean that you wish to live side by side with us?"
+
+[stg_017.51200]
+Dianna
+"Yes... I would like us to discuss how that can be achieved in practice."
+
+[stg_017.51280]
+Guin
+"......"
+
+[stg_017.51312]
+Miran
+"......"
+
+[stg_017.51344]
+Kihel
+"Lord Guin, you have a guest."
+
+[stg_017.51392]
+Guin
+"Miss Lily Borjarno..."
+
+[stg_017.51440]
+Guin
+"I am sorry, Your Excellency, but as I have business to attend to, I must ask that we end today's conference here."
+
+[stg_017.51552]
+Miran
+"Lord Guin, is that not discourteous, in the presence of Her Excellency...?"
+
+[stg_017.51616]
+Guin
+"I too have duties that I must perform as the lord of this land."
+
+[stg_017.51696]
+Guin
+"Besides, if we go on like this, we shall only run along parallel lines."
+
+[stg_017.51776]
+Dianna
+"I understand, Your Excellency. I agree that both of us need a little time to think."
+
+[stg_017.51872]
+Dianna
+"Shall we hold the next conference... in a week's time?"
+
+[stg_017.51936]
+Guin
+"Certainly. I would suggest that Your Excellency and the Minister see something of the Earth in the meantime."
+
+[stg_017.52048]
+Dianna
+"I shall do so."
+
+[stg_017.52096]
+Guin
+"Kihel, please see to the rest."
+
+[stg_017.52144]
+Miran
+"An insolent man..."
+
+[stg_017.52176]
+Dianna
+"He too has his responsibilities as lord of this land. We must understand that."
+
+[stg_017.52256]
+Kihel
+"Your Excellency, would you care for some more tea?"
+
+[stg_017.52320]
+Dianna
+"Thank you, Kihel. No more tea for me, but would you keep me company for a talk between women?"
+
+[stg_017.52432]
+Kihel
+"If I will do."
+
+[stg_017.52464]
+Dianna
+"Then, Miran... Please leave us."
+
+[stg_017.52528]
+Miran
+"Very good. I shall wait in the next room."
+
+[stg_017.52592]
+Dianna
+"Do so, if you please..."
+
+[stg_017.52624]
+Kihel
+"Is this all right, Lady Dianna? To send even your attendant away..."
+
+[stg_017.52704]
+Dianna
+"It is. I wished to speak with you alone."
+
+[stg_017.52784]
+Kihel
+"Lady Dianna..."
+
+[stg_017.52816]
+Dianna
+"We seem to be very much alike."
+
+[stg_017.52864]
+Kihel
+"You are too kind. I thought so as well."
+
+[stg_017.52928]
+Dianna
+"His Excellency Guin told me to go and observe how things are on the Earth."
+
+[stg_017.53008]
+Dianna
+"Kihel... I would like to ask you to help me with that."
+
+[stg_017.53088]
+Kihel
+"Me?"
+
+[stg_017.53120]
+Dianna
+"Yes... Kihel, shall we try exchanging our clothes, you and I?"
+
+[stg_017.53200]
+Kihel
+"Huh...?"
+
+[stg_017.53232]
+Dianna
+"Heh heh... It is just a little game..."
+
+[stg_017.53312]
+ 
+                                 - Iron Gear, hangar -
+
+[stg_017.53360]
+Loran
+(The hand computer that was in the White Doll's cockpit... It really does seem to have been the manual.)
+
+[stg_017.53472]
+Loran
+(Thanks to it, I know how to operate everything, but this Mobile Suit... How long was it buried in that mountain...?)
+
+[stg_017.53600]
+Garrod
+"All done with the maintenance, Loran?"
+
+[stg_017.53648]
+Loran
+"Garrod, and Tiffa..."
+
+[stg_017.53680]
+Garrod
+"But man, when you see it up close, your 'Gundam''s completely different from the GX..."
+
+[stg_017.53776]
+Loran
+"Gundam...?"
+
+[stg_017.53808]
+Garrod
+"If it's got two eyes and an antenna, everybody calls it a Gundam. It's like an old custom."
+
+[stg_017.53920]
+Garrod
+"That's all there is to the fake Gundams you see at the bazaars, too."
+
+[stg_017.54000]
+Loran
+"So that's why the White Doll is a Gundam too..."
+
+[stg_017.54048]
+Garrod
+"Though in this one's case, it's more of a mustache than an antenna."
+
+[stg_017.54128]
+Garrod
+"Why don't we just call it the Mustache Gundam?"
+
+[stg_017.54192]
+Loran
+"That's..."
+
+[stg_017.54224]
+Garrod
+"Just kidding, just kidding! Isn't there a name or something in that manual?"
+
+[stg_017.54304]
+Loran
+"There's a symbol that looks like it could be..."
+
+[stg_017.54352]
+Garrod
+"This symbol... How do you read it?"
+
+[stg_017.54416]
+Tiffa
+"Turn A... It means that which includes all..."
+
+[stg_017.54480]
+Garrod
+"Wow... Then this is the Turn A Gundam, huh?"
+
+[stg_017.54544]
+Loran
+"...Say, Garrod, I heard that you're from the south. Aren't you going back there...?"
+
+[stg_017.54640]
+Garrod
+"...We've got no place to go back to, me and Tiffa..."
+
+[stg_017.54720]
+Tiffa
+"......"
+
+[stg_017.54752]
+Garrod
+"Loran... Do you know what a Newtype is?"
+
+[stg_017.54816]
+Loran
+"A Newtype?"
+
+[stg_017.54848]
+Garrod
+"From the look of it, you've never even heard of 'em... Those guys from the center... the Frost brothers are looking for Newtypes."
+
+[stg_017.54976]
+Garrod
+"Not that I knew they were Central Government people myself, till the other day."
+
+[stg_017.55088]
+Loran
+"Then Tiffa is..."
+
+[stg_017.55120]
+Garrod
+"Yeah, they say she's one of those Newtypes."
+
+[stg_017.55168]
+Garrod
+"It's true that Tiffa has a strange power that lets her know a little about the future..."
+
+[stg_017.55264]
+Garrod
+"But I can't forgive people who want to use Tiffa for their own ends."
+
+[stg_017.55360]
+Loran
+"So you were protecting Tiffa even before you were thrown to Gallia, Garrod."
+
+[stg_017.55440]
+Garrod
+"Back then I was on a ship called the Freeden, though, together with its crew."
+
+[stg_017.55536]
+Loran
+"Aren't you going back to them?"
+
+[stg_017.55584]
+Garrod
+"They say those Frost brothers got the Freeden, after I was thrown..."
+
+[stg_017.55680]
+Loran
+"I-I'm sorry...! I didn't know, so I..."
+
+[stg_017.55744]
+Garrod
+"No need to apologize. I believe those guys wouldn't die that easy."
+
+[stg_017.55856]
+Garrod
+"Right, Tiffa?"
+
+[stg_017.55888]
+Tiffa
+"Yeah..."
+
+[stg_017.55920]
+Loran
+"Garrod..."
+
+[stg_017.55952]
+Garrod
+"So that's why me and Tiffa have decided to stay on the Iron Gear for a while too."
+
+[stg_017.56048]
+Loran
+"Why would you tell me something so important...?"
+
+[stg_017.56096]
+Garrod
+"'Cause you helped Tiffa. So I figured I'd tell you why they were after her."
+
+[stg_017.56224]
+Garrod
+"And you know, it was actually Tiffa who said we should tell you this."
+
+[stg_017.56320]
+Loran
+"Huh...?"
+
+[stg_017.56352]
+Tiffa
+"You, as you are now... are the same as I used to be..."
+
+[stg_017.56400]
+Loran
+"I am...?"
+
+[stg_017.56432]
+Tiffa
+"Please don't think that there's no place for you anywhere in the world..."
+
+[stg_017.56496]
+Tiffa
+"Someday, I'm sure, everyone will understand you too."
+
+[stg_017.56576]
+Loran
+"Thank you, Tiffa... And you too, Garrod."
+
+[stg_017.56640]
+Garrod
+"Well... We're in the same boat. We're friends from now on, after all."
+
+[stg_017.56704]
+Garrod
+"King Gainer... Looks like it's back from patrol."
+
+[stg_017.56784]
+Loran
+"The manual is reacting to something? What's happened...?"
+
+[stg_017.56848]
+Garrod
+"It's showing some kinda picture."
+
+[stg_017.56912]
+Loran
+"A person with wings... An angel?"
+
+[stg_017.56944]
+Garrod
+"An angel? You mean like a god?"
+
+[stg_017.56992]
+Tiffa
+"This is... not that... It's something more dangerous..."
+
+[stg_017.57056]
+Gavane
+"...I'd heard that Inglessa's Militia has a lot of powerful mechanical dolls, but it seems its members are women and children."
+
+[stg_017.57168]
+Loran
+"Who... are you?"
+
+[stg_017.57200]
+Gavane
+"I'm Gavane Goonny. Captain of the Suicide Squad of Luzianna."
+
+[stg_017.57280]
+Garrod
+"What's Luzianna?"
+
+[stg_017.57328]
+Loran
+"It's the land next to Inglessa. ...Why have you come from Luzianna to Inglessa's Militia?"
+
+[stg_017.57440]
+Gavane
+"What? Haven't you heard about the joint exercise?"
+
+[stg_017.57504]
+Loran
+"A joint exercise...?"
+
+[stg_017.57552]
+Elchi
+"An exercise...?"
+
+[stg_017.57584]
+Guin
+"Yes, Captain Elchi. First, let me introduce Miss Lily Borjarno."
+
+[stg_017.57664]
+Lily
+"How do you do? I am Lily Borjarno, daughter of the lord of the Luzianna Domain."
+
+[stg_017.57744]
+Guin
+"Luzianna and Inglessa have long been on friendly terms."
+
+[stg_017.57824]
+Elchi
+(Hmm... She looks so very cultured. I have a feeling that a rival's appeared...)
+
+[stg_017.57888]
+Guin
+"Like us, Luzianna is mechanizing its Militia by excavating a Mountain Cycle."
+
+[stg_017.58000]
+Lily
+"From what Lord Guin tells me, Inglessa too has brought in mechanical dolls in earnest..."
+
+[stg_017.58096]
+Lily
+"And so I have come because I should very much like to see it matched with our Luzianna Militia."
+
+[stg_017.58192]
+Gain
+(I expect the young lord wants to show off our strength to his neighbors and the Moonrace, to keep them in check.)
+
+[stg_017.58288]
+{HERO}
+(He's quite the rich man's son. Well... Till we've saved up the money, we've gotta do what our sponsor says.)
+
+[stg_017.58384]
+{HERO}
+(In every world, nobody beats a rich man... as they say.)
+
+[stg_017.58432]
+Guin
+"I should add that the Moonrace wish to send someone to this exercise as well."
+
+[stg_017.58512]
+Dianna
+"Have you settled the matter, Your Excellency?"
+
+[stg_017.58576]
+Guin
+"Yes, Your Excellency. Lieutenant Harry will take part from your side, I believe?"
+
+[stg_017.58672]
+Harry
+"I am in your hands, ladies and gentlemen of the Militia."
+
+[stg_017.58720]
+Gain
+"The captain of Her Excellency the queen's Royal Guard. Go easy on us, please."
+
+[stg_017.58784]
+Kihel
+"Lord Guin... May I accompany them to the exercise?"
+
+[stg_017.58864]
+Guin
+"Then, Kihel, I will ask you to act as recorder."
+
+[stg_017.58928]
+Dianna
+"Lieutenant Harry, something may happen. See to it that Kihel is safe."
+
+[stg_017.59024]
+Harry
+"Certainly, Lady Dianna."
+
+[stg_017.59072]
+Dianna
+"If you please."
+
+[stg_017.59104]
+Kihel
+(Very well done, Kihel...)
+
+[stg_017.59152]
+Dianna
+(To play such a game... Lady Dianna must have been lonely...)
+
+[stg_017.59232]
+Guin
+"The exercise will be held on the plain in the south of Inglessa, about half a day away by the Iron Gear."
+
+[stg_017.59328]
+Elchi
+"Roger. We will leave as soon as we're ready."
+
+[stg_017.59392]
+Dianna
+(Take care, Lady Dianna...)
+
+[stg_017.59440]
+Gauli
+"How was it on your side, Repairman?"
+
+[stg_017.59488]
+{HERO}
+"There seems to be a few folks here and there, but they sure don't look like people from Ameria."
+
+[stg_017.59584]
+Mel
+"Then..."
+
+[stg_017.59616]
+{HERO}
+"Just as we thought, looks like this whole area got thrown here by that twist."
+
+[stg_017.59696]
+Gauli
+"Hmm... Every dog has its day, they say. But to think that we would run into that phenomenon again..."
+
+[stg_017.59776]
+Loran
+"So that's how you were all thrown here from Gallia too."
+
+[stg_017.59856]
+Gainer
+"In our case it was only people and machines, but this time it looks like even the land was thrown here with them."
+
+[stg_017.59968]
+{HERO}
+"With things like this, the exercise is off. For now, let's have the Luzianna folks and the guy with the red glasses go home..."
+
+[stg_017.60096]
+Chill
+"What're you doing, Jiron?"
+
+[stg_017.60128]
+Jiron
+"You can't fight on an empty stomach. I thought I'd grab a bite to eat."
+
+[stg_017.60208]
+Daiku
+"Dried lizard, huh...? Smells good."
+
+[stg_017.60272]
+Jiron
+"Roast it over the fire a little, and it gets even tastier. All right, let's e..."
+
+[stg_017.60368]
+Blume
+"Wh-what the?! Something snatched the dried meat!"
+
+[stg_017.60432]
+Jiron
+"It's fast! Is it an animal?!"
+
+[stg_017.60464]
+???
+"......"
+
+[stg_017.60496]
+Jiron
+"It's not an animal...! A human?!"
+
+[stg_017.60544]
+Apollo
+"It's your own fault for sittin' there gawkin' with your mouth open! The meat's mine!!"
+
+[stg_017.60624]
+Jiron
+"Not a chance!! Like I'm gonna let you have my precious meat!!"
+
+[stg_017.60688]
+Apollo
+"Bring it on! If you can catch me, I'll give it back!!"
+
+[stg_017.60768]
+Jiron
+"You're not getting away! I'll teach you what a grudge over food means!!"
+
+[stg_017.60832]
+Chill
+"Wait, Jirooon!!"
+
+[stg_017.60864]
+Apollo
+"You don't give up, you bastard! Chasin' me all the way here!"
+
+[stg_017.60944]
+Jiron
+"A grudge over food's a scary thing! Come on! Give me back my meat!!"
+
+[stg_017.61008]
+Apollo
+"...No way."
+
+[stg_017.61040]
+Jiron
+"This guy... swallowed it whole!"
+
+[stg_017.61088]
+Apollo
+"Heh heh, how d'you like that? Now you can't get it back."
+
+[stg_017.61152]
+Jiron
+"......"
+
+[stg_017.61184]
+Jiron
+"You win... ...Are you still hungry?"
+
+[stg_017.61248]
+Apollo
+"Y-yeah..."
+
+[stg_017.61280]
+Jiron
+"Come on. We've still got some meat. Let's eat it together."
+
+[stg_017.61344]
+Apollo
+"You sure...?"
+
+[stg_017.61376]
+Jiron
+"I liked the way you eat."
+
+[stg_017.61440]
+Gain
+"And so you hit it off, and a barbecue party got started...?"
+
+[stg_017.61504]
+Rag
+"Well, why not? We can call it part of the investigation."
+
+[stg_017.61568]
+Baron
+"But we feel bad about this. You're giving us such a feast."
+
+[stg_017.61632]
+Baron
+"I'm Baron. And this is my partner, Apollo."
+
+[stg_017.61696]
+Apollo
+"It's the first time I've had it, but man, lizard's good. Ain't there any more?"
+
+[stg_017.61792]
+Blume
+"Hold on! You've eaten for five, and that's still not enough?!"
+
+[stg_017.61872]
+Jiron
+"Why not?! They say there's no bad people among big eaters."
+
+[stg_017.61952]
+Apollo
+"Heh heh... You guys're all right."
+
+[stg_017.62000]
+Chill
+"Eat all you want, Apollo. There's still some meat left."
+
+[stg_017.62064]
+{HERO}
+"So, you two... Go on eating, but listen to me."
+
+[stg_017.62128]
+{HERO}
+"Did you guys maybe hear a strange ringing in your ears?"
+
+[stg_017.62192]
+Baron
+"Yeah, I heard something like that. After that, everything in front of me went all twisted."
+
+[stg_017.62288]
+Mel
+"So you did get thrown here...!"
+
+[stg_017.62336]
+Gainer
+"Do you live in a place like these ruins?"
+
+[stg_017.62416]
+Apollo
+"It ain't 'cause we like it. But there's often food left where a big town used to be."
+
+[stg_017.62528]
+Baron
+"Where do you guys come from? I envy you, having this much food."
+
+[stg_017.62624]
+Sara
+"It looks like these people were thrown here from a really terrible place..."
+
+[stg_017.62704]
+Apollo
+"...Over there! Quit sneakin' around!!"
+
+[stg_017.62768]
+Gainer
+"What?!"
+
+[stg_017.62800]
+Pierre
+"Well, well... Looks like they've found us. That guy's got some instinct."
+
+[stg_017.62880]
+Silvia
+"...You're telling me that this savage is an Element candidate, just like us...?"
+
+[stg_017.62976]
+Apollo
+"Who the hell're you?"
+
+[stg_017.63008]
+Silvia
+"Pierre, what about the savage's aura?"
+
+[stg_017.63072]
+Pierre
+"He shows a higher-dimensional quantum pattern that's like ours too."
+
+[stg_017.63152]
+Baron
+"Who are these people...? They've been saying nothing but nonsense... Are they the police?"
+
+[stg_017.63248]
+Apollo
+"No, they ain't... I smell somethin'... more dangerous...!"
+
+[stg_017.63312]
+Pierre
+"He judges by smell? He's a real savage."
+
+[stg_017.63376]
+Silvia
+"Disgusting! I'll never want to unite with something like that!"
+
+[stg_017.63456]
+Jiron
+"Doesn't look like... they're friends of Apollo and his pal."
+
+[stg_017.63520]
+{HERO}
+"If anything, they look like enemies."
+
+[stg_017.63568]
+Pierre
+"All right, all right, step back. The only one we've got business with is that savage there."
+
+[stg_017.63664]
+Pierre
+"If you bystanders butt in, you'll get burned."
+
+[stg_017.63728]
+Silvia
+"Hey, you... I'm sorry, but would you come with me for a minute?"
+
+[stg_017.63792]
+Apollo
+"Hell no. If you want me that bad, then try and make me!"
+
+[stg_017.63872]
+Silvia
+"Heh... You'll regret it."
+
+[stg_017.63920]
+Apollo
+"I ain't gonna go easy on you 'cause you're a woman!!"
+
+[stg_017.63984]
+Pierre
+"That's some speed he's got."
+
+[stg_017.64032]
+Silvia
+"But he's just an amateur."
+
+[stg_017.64080]
+Apollo
+"She... dodged my punch?!"
+
+[stg_017.64128]
+Silvia
+"Now it's my turn! You'd better dodge it well!!"
+
+[stg_017.64192]
+Apollo
+"Nwoaah!!"
+
+[stg_017.64224]
+Pierre
+"Next up's my Fire Kick! Take that!!"
+
+[stg_017.64288]
+Gainer
+"Who are those people?!"
+
+[stg_017.64336]
+Sara
+"That girl smashed a concrete wall with her punch, and the man made fire come out of his kick!"
+
+[stg_017.64448]
+Gain
+"Is it something like an Overskill...?"
+
+[stg_017.64496]
+Baron
+"A-anyway! We've got to help Apollo!!"
+
+[stg_017.64560]
+Apollo
+"What's that sound?!"
+
+[stg_017.64592]
+Pierre
+"This is bad, it's the Hypno-Sound!"
+
+[stg_017.64640]
+Silvia
+"They're... The Shadow Angels are coming!"
+
+[stg_017.64704]
+Apollo
+"Shadow Angels?!"
+
+[stg_017.64768]
+ 
+  - Earth Rebirth Organization DEAVA, command room -
+
+[stg_017.64816]
+Jerome
+"What's happening with Sirius and the others?! Can't we get them on the monitor?!"
+
+[stg_017.64896]
+Chloe
+"Y-yes, sir! The situation in Ark City, where they should be, is unknown at present!"
+
+[stg_017.64976]
+Kurt
+"Satellite link or any other means, we get nothing but blanks from the whole area! We can't reach them by radio either!"
+
+[stg_017.65088]
+Jerome
+"What in the world is going on?! What's happening in that town?!"
+
+[stg_017.65168]
+Sophia
+"Please calm down, Vice Commander. Making a fuss here won't solve anything."
+
+[stg_017.65264]
+Jerome
+"But...!"
+
+[stg_017.65296]
+Rena
+"...Everyone is far away? Somewhere that is not this world...?"
+
+[stg_017.65360]
+Jerome
+"What do you mean, Rena?"
+
+[stg_017.65408]
+???
+"She means just what she says, I suppose."
+
+[stg_017.65440]
+Jerome
+"Who are you?! When did you get into DEAVA's command room?!"
+
+[stg_017.65520]
+Fudo
+"......"
+
+[stg_017.65536]
+Sophia
+"You were alive?! The Magician of Godspeed... Gen Fudo!"
+
+[stg_017.65600]
+Jerome
+"Fudo...? You don't mean the Fudo who first dug up Aquarion from the undersea ruins off Crete...?"
+
+[stg_017.65712]
+Fudo
+"Call it my greeting. Look."
+
+[stg_017.65744]
+Chloe
+"The monitors are back! Main screen... The situation in Ark City, coming up!"
+
+[stg_017.65824]
+Kurt
+"Aquarion has united!"
+
+[stg_017.65872]
+Jerome
+"Ooh! That's the mightiest Element team, the one I sent!"
+
+[stg_017.65952]
+Fudo
+"...A warlord of the Land of the Rising Sun once said, though one arrow is weak, three arrows put together become an arrow that won't break..."
+
+[stg_017.66080]
+Jerome
+"Motonari Mori... Born in the sixth year of Meio, in Takada, in the province of Aki..."
+
+[stg_017.66160]
+Jerome
+"The lesson of the three unbreakable arrows was given to his three sons, Takamoto, Motoharu and Takakage..."
+
+[stg_017.66256]
+Jerome
+"And to join mind, body and soul of three excellent Elements into one is the secret of the trinity, the Mechanical Angel Aquarion!"
+
+[stg_017.66400]
+Fudo
+"But even three arrows, when an unforeseen, powerful force strikes them..."
+
+[stg_017.66480]
+Fudo
+"Will break!"
+
+[stg_017.66512]
+Jerome
+"!"
+
+[stg_017.66576]
+ 
+                                         - Atlandia -
+
+[stg_017.66624]
+Otoha
+"...Lord Toma..."
+
+[stg_017.66656]
+Toma
+"Otoha... How long have I slept?"
+
+[stg_017.66720]
+Otoha
+"For twelve thousand years."
+
+[stg_017.66752]
+Toma
+"Twelve thousand years... How fares the world below?"
+
+[stg_017.66800]
+Otoha
+"The wingless ones, who foolishly ate the fruit of the tree of knowledge, have made of it a defiled world, too wretched to behold..."
+
+[stg_017.66896]
+Toma
+"The wingless ones... Do they yet defile our dreaming...?"
+
+[stg_017.66960]
+Otoha
+"But with the souls of the wingless ones, the Tree of Life blossoms."
+
+[stg_017.67024]
+Otoha
+"Today again, the souls of wingless ones have been gathered from a distant land."
+
+[stg_017.67088]
+Toma
+"I see..."
+
+[stg_017.67120]
+Otoha
+"Lord Toma, there is one thing more..."
+
+[stg_017.67152]
+Toma
+"What is it...?"
+
+[stg_017.67184]
+Otoha
+"The Solar Wing, who betrayed us, who betrayed even you, Lord Toma..."
+
+[stg_017.67248]
+Toma
+"Has he come back to life...?"
+
+[stg_017.67296]
+Otoha
+"And has taken up battle against us once again."
+
+[stg_017.67344]
+Toma
+"The Solar Wing... I shall look upon his form... once."
+
+[stg_017.67408]
+Otoha
+"But he is now in a distant world..."
+
+[stg_017.67456]
+Toma
+"Neither time nor place has any meaning... So it has been... since paradise fell, a hundred million and two thousand years ago..."
+
+[stg_017.67536]
+Otoha
+"By that abominable battle, Atlandia was cast into an endless prison..."
+
+[stg_017.67616]
+Toma
+"That we may win back our lost world, too, Solar Wing... I would meet thee..."
+
+[stg_017.67696]
+Toma
+"Thee, whom once I loved, and who loved me..."
+
+[stg_017.67744]
+Otoha
+"......"
+
+[stg_017.67760]
+Jiron
+"You came through it all right, Apollo."
+
+[stg_017.67808]
+Apollo
+"Yeah..."
+
+[stg_017.67840]
+Jiron
+"...I'm sorry about Baron, but I'm glad that at least you're safe."
+
+[stg_017.67920]
+Apollo
+"...Baron ain't dead..."
+
+[stg_017.67968]
+Chill
+"Hey, Apollo! There's no lizard meat, but you want something to eat? Donkey Bread's yummy too."
+
+[stg_017.68064]
+Apollo
+"There's lizard meat, all right. I smell it over there..."
+
+[stg_017.68128]
+Jiron
+"Really?! Your nose's amazing!"
+
+[stg_017.68176]
+Chill
+"Then I'll go and buy some! ...So, Apollo... cheer up, okay?"
+
+[stg_017.68256]
+Apollo
+"...Thanks, Chill..."
+

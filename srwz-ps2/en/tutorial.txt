@@ -1,0 +1,8670 @@
+[tutorial.001142]
+Battle
+
+[tutorial.001149]
+Squads
+
+[tutorial.001156]
+Strengthening
+
+[tutorial.001163]
+Other
+
+[tutorial.001170]
+Formations
+
+[tutorial.001195]
+Movement
+
+[tutorial.001208]
+Attacking
+
+[tutorial.001221]
+Ways to Attack
+
+[tutorial.001238]
+Choosing Weapons
+
+[tutorial.001255]
+Defending
+
+[tutorial.001268]
+Hitting
+
+[tutorial.001281]
+Evading
+
+[tutorial.001294]
+Morale
+
+[tutorial.001307]
+Recovering HP and EN
+
+[tutorial.001324]
+Spirit Commands
+
+[tutorial.001345]
+Special Abilities of Units
+
+[tutorial.001368]
+Special Skills of Pilots
+
+[tutorial.001399]
+Credits, EXP, PP and BS
+
+[tutorial.001432]
+Squads
+
+[tutorial.001445]
+Forming Squads
+
+[tutorial.001462]
+Auto Form
+
+[tutorial.001479]
+Swapping Pilots
+
+[tutorial.001496]
+Pilot Training
+
+[tutorial.001519]
+Upgrading Units & Weapons
+
+[tutorial.001542]
+Power Parts
+
+[tutorial.001561]
+Refitting Units
+
+[tutorial.001578]
+SR Points
+
+[tutorial.001599]
+The Bazaar
+
+[tutorial.001614]
+Options
+
+[tutorial.001633]
+Good to Know
+
+[tutorial.001642]
+What is a Formation?
+
+[tutorial.001665]
+What is the Tri Formation?
+
+[tutorial.001694]
+What is the Center Formation?
+
+[tutorial.001725]
+What is the Wide Formation?
+
+[tutorial.001754]
+How do Formations match up?
+
+[tutorial.001783]
+What is movement?
+
+[tutorial.001796]
+How to raise movement? (Spirit Commands)
+
+[tutorial.001839]
+How to raise movement? (Power Parts)
+
+[tutorial.001880]
+How to raise movement? (Move types)
+
+[tutorial.001921]
+What is attacking?
+
+[tutorial.001932]
+How to do more damage? (Spirit Commands)
+
+[tutorial.001977]
+How to do more damage? (Pilot Training)
+
+[tutorial.002024]
+How to do more damage? (Weapons)
+
+[tutorial.002061]
+How to do more damage? (Morale)
+
+[tutorial.002098]
+How to do more damage? (Ways to attack)
+
+[tutorial.002139]
+The ways to attack
+
+[tutorial.002154]
+Attacks of the Tri Formation
+
+[tutorial.002185]
+Attacks of the Center Formation
+
+[tutorial.002218]
+Attacks of the Wide Formation
+
+[tutorial.002249]
+Sup. Attack
+
+[tutorial.002258]
+Counter
+
+[tutorial.002263]
+The kinds of weapons
+
+[tutorial.002274]
+What is a normal attack?
+
+[tutorial.002289]
+What is an All Attack?
+
+[tutorial.002304]
+What is a Tri-Charge?
+
+[tutorial.002325]
+What is a MAP Weapon?
+
+[tutorial.002342]
+What are weapons with added effects?
+
+[tutorial.002361]
+What does damage from the enemy do?
+
+[tutorial.002390]
+How to take less damage? (Morale, Spirits)
+
+[tutorial.002437]
+How to take less damage? (Pilots)
+
+[tutorial.002476]
+How to take less damage? (Units)
+
+[tutorial.002509]
+How to take less damage? (Terrain)
+
+[tutorial.002542]
+How to take less damage? (Ways to defend)
+
+[tutorial.002579]
+What is the hit rate?
+
+[tutorial.002594]
+How to raise the hit rate? (Pilots)
+
+[tutorial.002635]
+How to raise the hit rate? (Units)
+
+[tutorial.002670]
+How to raise the hit rate? (Terrain)
+
+[tutorial.002705]
+How to raise the hit rate? (Distance)
+
+[tutorial.002740]
+How to raise the hit rate? (Ways to attack)
+
+[tutorial.002779]
+What is the evade rate?
+
+[tutorial.002794]
+How to raise the evade rate? (Pilots)
+
+[tutorial.002835]
+How to raise the evade rate? (Units)
+
+[tutorial.002870]
+How to raise the evade rate? (Terrain)
+
+[tutorial.002905]
+How to raise the evade rate? (Distance)
+
+[tutorial.002940]
+How to raise the evade rate? (Ways to evade)
+
+[tutorial.002979]
+What is morale?
+
+[tutorial.002992]
+How to raise morale? (Actions)
+
+[tutorial.003025]
+How to raise morale? (Spirit Commands)
+
+[tutorial.003066]
+How to raise morale? (Special Skills)
+
+[tutorial.003105]
+Which units shine in support?
+
+[tutorial.003134]
+What is repairing?
+
+[tutorial.003147]
+What is resupplying?
+
+[tutorial.003160]
+How to recover HP and EN? (Part 1)
+
+[tutorial.003199]
+How to recover HP and EN? (Part 2)
+
+[tutorial.003238]
+What are Spirit Commands?
+
+[tutorial.003257]
+What is SP?
+
+[tutorial.003270]
+What are units' Special Abilities?
+
+[tutorial.003291]
+Which abilities help in attack?
+
+[tutorial.003320]
+Which abilities help in defense? (Part 1)
+
+[tutorial.003359]
+Which abilities help in defense? (Part 2)
+
+[tutorial.003398]
+Which abilities help in defense? (Part 3)
+
+[tutorial.003437]
+Which abilities help in moving?
+
+[tutorial.003466]
+What are pilots' Special Skills?
+
+[tutorial.003495]
+Which skills help in attack?
+
+[tutorial.003526]
+Which skills help to hit and evade?
+
+[tutorial.003563]
+Which skills help in defense?
+
+[tutorial.003594]
+Which skills help to raise morale?
+
+[tutorial.003631]
+What are credits?
+
+[tutorial.003642]
+What are experience points?
+
+[tutorial.003655]
+What are PP?
+
+[tutorial.003666]
+What are BS?
+
+[tutorial.003677]
+What is a squad?
+
+[tutorial.003688]
+What does the leader do?
+
+[tutorial.003705]
+What do the members do?
+
+[tutorial.003722]
+What is forming squads?
+
+[tutorial.003737]
+Squad tips (Movement)
+
+[tutorial.003762]
+Squad tips (Spirit Commands)
+
+[tutorial.003795]
+Squad tips (Pilot stats)
+
+[tutorial.003830]
+Squad tips (Special Abilities)
+
+[tutorial.003859]
+Squad tips (Relationships)
+
+[tutorial.003888]
+Is there an easy way to form squads?
+
+[tutorial.003915]
+What is swapping pilots?
+
+[tutorial.003930]
+Tips for swapping pilots
+
+[tutorial.003945]
+What is Pilot Training?
+
+[tutorial.003966]
+Training tips (Stats)
+
+[tutorial.003987]
+Training tips (Terrain Rank)
+
+[tutorial.004010]
+Training tips (Special Skills)
+
+[tutorial.004035]
+What is upgrading units?
+
+[tutorial.004050]
+What is upgrading weapons?
+
+[tutorial.004065]
+What are Power Parts?
+
+[tutorial.004082]
+Tips for equipping Power Parts
+
+[tutorial.004103]
+What is refitting?
+
+[tutorial.004118]
+What are SR Points?
+
+[tutorial.004137]
+What is the bazaar?
+
+[tutorial.004150]
+Enjoying the bazaar (Buying)
+
+[tutorial.004177]
+Enjoying the bazaar (Selling)
+
+[tutorial.004204]
+Enjoying the bazaar (Items)
+
+[tutorial.004235]
+The System
+
+[tutorial.004252]
+The Library
+
+[tutorial.004273]
+What if it is too hard to clear?
+
+[tutorial.004302]
+How to restart faster?
+
+[tutorial.004325]
+What is there to enjoy after clearing the game?
+
+[tutorial.004358]
+<Tips for getting the upper hand in battle.>
+
+[tutorial.004405]
+<Tips for making full use of squads.>
+
+[tutorial.004454]
+<Tips for upgrades and Pilot Training.>
+
+[tutorial.004509]
+<Things that fit nowhere else.>
+
+[tutorial.004558]
+Explains what each Formation is like.
+
+[tutorial.004597]
+The details of movement.
+
+[tutorial.004622]
+Ways to do more damage.
+
+[tutorial.004655]
+Explains the various ways to attack.
+
+[tutorial.004682]
+Explains the kinds of weapons.
+
+[tutorial.004711]
+Ways to take less damage.
+
+[tutorial.004746]
+Ways to make your attacks hit more easily.
+
+[tutorial.004785]
+Ways to evade attacks more easily.
+
+[tutorial.004824]
+Explains the ways to raise morale.
+
+[tutorial.004865]
+Ways to recover the points you have lost.
+
+[tutorial.004900]
+How Spirit Commands and SP are related and used.
+
+[tutorial.004939]
+Explains the kinds of Special Abilities units have,
+and the situations each is useful in.
+
+[tutorial.005007]
+Explains the kinds of Special Skills pilots learn,
+and the situations each is useful in.
+
+[tutorial.005083]
+Explains the numbers you need for strengthening units,
+training pilots and using the bazaar.
+
+[tutorial.005167]
+Explains what squads are, and the roles of leader and members.
+
+[tutorial.005220]
+Explains what to watch for when forming squads.
+
+[tutorial.005269]
+The easy way to form squads.
+
+[tutorial.005304]
+Points to note when swapping pilots.
+
+[tutorial.005339]
+Explains Pilot Training,
+and gives some recommendations.
+
+[tutorial.005405]
+Explains spending credits on upgrades that strengthen units.
+
+[tutorial.005462]
+Explains the Power Parts you can equip units with.
+
+[tutorial.005507]
+Explains refitting, which gives a unit another form.
+
+[tutorial.005556]
+Explains SR Points: a challenge to the player.
+
+[tutorial.005615]
+Explains the bazaar you can use during the Intermission.
+
+[tutorial.005670]
+Explains the options, which change the game's settings,
+and the Library, where you can learn more
+about the game.
+
+[tutorial.005775]
+Things that it pays a little to know.
+
+[tutorial.005814]
+Formation / Squad / Tri Formation
+Center Formation / Wide Formation
+
+[tutorial.005936]
+Tri-Charge / Support Defend
+
+[tutorial.005969]
+Squad Attack / Support Defend / Wide Barrier
+
+[tutorial.006014]
+Squad Attack / All Attack
+
+[tutorial.006041]
+How Formations match up
+
+[tutorial.006068]
+Movement / Squad Movement
+Move type / Squad move type / Move cost
+
+[tutorial.006146]
+Spirit Command / Accel / Dash
+
+[tutorial.006183]
+Power Parts / Booster / Mega Booster
+
+[tutorial.006234]
+Move type / Squad move type
+Air / Ground / Sea / Minovsky Craft
+Dustproofing / Screw Module
+
+[tutorial.006357]
+Spirit Command / Pilot Training / Upgrade weapons
+Choosing a weapon / Morale / Ways to attack
+
+[tutorial.006447]
+Spirit Command / Valor / Soul / Pierce
+
+[tutorial.006492]
+Pilot Training / Raise Stats / Learn Skill
+Co-op Attack / Assist Attack / Focused Attack
+
+[tutorial.006588]
+Upgrade / Credits / Melee / Ranged
+Terrain Rank / Trait / Special Effect
+
+[tutorial.006668]
+Morale / Attack Power / Defense
+
+[tutorial.006701]
+Ways to attack / Squad Attack / Support Attack
+Special Effect / Placement Bonus / Armor Down
+
+[tutorial.006797]
+Attack / Normal attack
+
+[tutorial.006820]
+TRI weapon / Tri-Charge
+
+[tutorial.006855]
+Squad Attack / PLA weapon
+
+[tutorial.006884]
+Squad Attack
+
+[tutorial.006897]
+Support Attack
+
+[tutorial.006912]
+Counter / Repeated target modifier
+
+[tutorial.006945]
+Normal attack / All Attack / MAP Weapon
+
+[tutorial.006988]
+Squad Attack / Support Attack
+
+[tutorial.007015]
+Tri-Charge / Focused Attack / Pierce
+
+[tutorial.007058]
+TRI weapon / All Attack / Combinations of pilots
+
+[tutorial.007115]
+Friend or foe / Cannot be countered
+
+[tutorial.007144]
+Trait / Armor Down / Mobility Down
+Sight Down / Special Effect / Barrier Piercing
+Armor / Ignore Size
+
+[tutorial.007265]
+HP / Shot down / Defeat condition / Game over
+
+[tutorial.007318]
+Morale / Spirit Command / Persist / Wall / Spirit
+
+[tutorial.007375]
+Defend / Special Skill / Guard / Blocking
+Shield Defense / Pilot Training
+
+[tutorial.007467]
+Upgrade / Armor / HP / Chobham Armor
+Hybrid Armor / Nanoskin Armor
+
+[tutorial.007571]
+Terrain Rank
+
+[tutorial.007584]
+Special Skill / Special Ability / Support Defend / Shield
+
+[tutorial.007639]
+Spirit Command / Pilot Training / Upgrade
+Power Parts / Size of the target / Terrain Rank
+Distance to the target / Ways to attack / Final hit rate
+
+[tutorial.007792]
+Hit / Instinct / Pilot Training / Spirit Command
+Bullseye / Focus
+
+[tutorial.007870]
+Upgrade / Sight / Power Parts
+VR Helmet / Sensory Helmet / Size
+
+[tutorial.007958]
+Terrain Rank / Pilot Training
+
+[tutorial.007991]
+Distance to the enemy
+
+[tutorial.008006]
+Center Formation / Squad Attack
+
+[tutorial.008051]
+Spirit Command / Pilot Training / Upgrade
+Power Parts / Terrain effect / Terrain Rank
+Distance to the attacker / Ways to evade / Final evade rate
+
+[tutorial.008198]
+Evade / Instinct / Pilot Training / Spirit Command
+Focus / Flash
+
+[tutorial.008280]
+Upgrade / Mobility / Power Parts
+Magnet Coating / Inertial Control System / Size
+
+[tutorial.008382]
+Terrain Rank / Pilot Training
+
+[tutorial.008415]
+Distance to the enemy
+
+[tutorial.008430]
+Tri Formation / Evade
+
+[tutorial.008469]
+Morale / Special Skill / Special Ability
+
+[tutorial.008508]
+Personality / Difficulty / Resupply / Board / Collect
+
+[tutorial.008559]
+Spirit / Drive / Rouse
+
+[tutorial.008588]
+Fighter's Spirit / Morale Boost / Morale+ (Evade)
+Morale+ (Hit) / Morale+ (Damage) / Morale+ (Kill)
+Break Limit / Ace Pilot / Top Ace
+
+[tutorial.008753]
+Repair Device / Resupply Device
+
+[tutorial.008780]
+Repair Device / Mechanic / Leader bonus / HP Recovery
+
+[tutorial.008839]
+Resupply Device / Resupplier / Leader bonus / EN Recovery
+
+[tutorial.008898]
+Spirit Command / Vigor / Trust / Resupply
+Consumable Power Parts / Repair Kit / Propellant Tank
+Cartridge / Nanomachine Unit
+
+[tutorial.009049]
+Terrain effect / Board
+
+[tutorial.009072]
+Spirit Command / Mercy / Fortune / Scan
+Analyze
+
+[tutorial.009132]
+SP / SP cost / SP Up
+
+[tutorial.009171]
+Special Ability
+
+[tutorial.009184]
+Mazin Power / Element System
+
+[tutorial.009225]
+Sword / Blocking / Cut Down
+Shield / Shield Defense
+
+[tutorial.009297]
+Barrier / Reduce / Nullify / I-Field
+Barrier Field / Double Image / Mach Special
+Subspace Entry / Overskill
+
+[tutorial.009438]
+Special Effect / Anti-Spirit Attack / P-type
+All-Disabler
+
+[tutorial.009500]
+Transform / Combine / Separate
+
+[tutorial.009529]
+Special Skill
+
+[tutorial.009544]
+Support Attack / Co-op Attack / Assist Attack / Focused Attack
+Ignore Size / Size
+
+[tutorial.009632]
+Potential / Instinct
+
+[tutorial.009653]
+Blocking / Sword / Shield
+Cut Down / Shield Defense / Support Defend
+
+[tutorial.009739]
+Morale / Fighter's Spirit / Morale Boost / Morale+ (Evade)
+Morale+ (Hit) / Morale+ (Damage) / Morale+ (Kill)
+Break Limit / Ace Pilot / Top Ace
+
+[tutorial.009914]
+Upgrade / Fortune / Bless / Ace Pilot
+
+[tutorial.009975]
+EXP / Pilot level / Gain / Cheer
+Repair / Resupply
+
+[tutorial.010047]
+Pilot Training / Main pilot
+
+[tutorial.010088]
+Breaker / Vulture
+
+[tutorial.010119]
+Squad / Formation / Leader / Member
+
+[tutorial.010170]
+Leader Effect / Support Attack
+
+[tutorial.010197]
+Squad Attack / Tri-Charge / Squad Bonus
+Support Defend / EXP / PP
+
+[tutorial.010283]
+Form Squads
+
+[tutorial.010296]
+Squad Movement / Squad move type
+
+[tutorial.010331]
+Accel / Dash / Pierce / Rouse / Zeal
+
+[tutorial.010380]
+Special Skill / Leader Effect / Support Attack / Support Defend
+
+[tutorial.010437]
+Squad Bonus / Wide Barrier / Repair Device
+Resupply Device / Lifter / Jamming
+
+[tutorial.010537]
+Tri-Charge / Combinations
+
+[tutorial.010572]
+Auto Form
+Basic Order / Balance Order
+
+[tutorial.010630]
+Swap Pilots
+
+[tutorial.010643]
+Swap Pilots / Strong points / Combinations
+Unit stats / Pilot stats / Squad abilities
+
+[tutorial.010729]
+Pilot Training / PP / Raise Stats / Learn Skill
+
+[tutorial.010794]
+Stats / Melee / Ranged / Defense
+Skill / Evade / Hit
+
+[tutorial.010864]
+Terrain Rank
+
+[tutorial.010877]
+Special Skill / Guard / Instinct / Co-op Attack
+Mechanic
+
+[tutorial.010943]
+Upgrade / HP / EN / Armor
+Mobility / Sight
+
+[tutorial.011015]
+Upgrade / Attack power
+
+[tutorial.011046]
+Power Parts / Slots / Bazaar
+
+[tutorial.011089]
+Unit type / Terrain type / Consumable / Special type
+
+[tutorial.011136]
+Refit Parts
+
+[tutorial.011151]
+SR Point / Bonus PP / Change of difficulty
+
+[tutorial.011204]
+Bazaar / BS
+
+[tutorial.011225]
+Bazaar / Power Parts / Units
+
+[tutorial.011262]
+Power Parts / BS / Sale Price / Going rate
+
+[tutorial.011311]
+Items / Bazaar / Side events
+
+[tutorial.011354]
+Settings / Intermission / Battle map / Battle BGM
+Changing the force's name
+
+[tutorial.011436]
+LIBRARY / Robot Library / Characters
+Glossary / Sound Select / Scenario Chart
+Strategy Q&A / Options
+
+[tutorial.011585]
+SR Point / Difficulty / Replay
+
+[tutorial.011628]
+Save / CONTINUE / Soft Reset
+Quick Start
+
+[tutorial.011706]
+New play modes / Clear data
+
+[tutorial.011770]
+A.
+
+[tutorial.011783]
+The three battle styles a squad can take
+
+[tutorial.011828]
+Formations
+
+[tutorial.011853]
+are a new system for squads of two or
+
+[tutorial.011896]
+three units: changing the line-up changes how they fight.
+
+[tutorial.011957]
+ 
+
+[tutorial.011982]
+There are three Formations, and you can change between
+
+[tutorial.012041]
+them as often as you like until the squad ends its turn.
+
+[tutorial.012076]
+Tri Formation
+
+[tutorial.012109]
+Center Formation
+
+[tutorial.012144]
+Wide Formation
+
+[tutorial.012177]
+The enemy uses them as well, so it is important to know what
+
+[tutorial.012236]
+each one is like and how they match up.
+
+[tutorial.012298]
+A.
+
+[tutorial.012311]
+The basic form, for using the Tri-Charge
+
+[tutorial.012352]
+The leader is in front and the members line up straight
+
+[tutorial.012411]
+behind. Every squad sorties in this Formation. Its greatest
+
+[tutorial.012472]
+feature is that it alone can use the
+
+[tutorial.012515]
+Tri-Charge,
+
+[tutorial.012538]
+a kind
+
+[tutorial.012551]
+of combination attack.
+
+[tutorial.012590]
+The members can take part in no other attack, but the leader
+
+[tutorial.012649]
+can protect them. So the members have the advantage in
+
+[tutorial.012710]
+defense. Nothing but Support Defend protects the leader,
+
+[tutorial.012771]
+though, so choose a strong unit that is hard to shoot down.
+
+[tutorial.012832]
+ 
+
+[tutorial.012877]
+Strong points
+
+[tutorial.012890]
+            - Can use the Tri-Charge.
+
+[tutorial.012927]
+- The leader takes all normal attacks.
+
+[tutorial.012982]
+- All Attacks do 20% less damage to the members.
+
+[tutorial.013035]
+ 
+
+[tutorial.013056]
+- Attacks on the members have a final hit rate 20%
+
+[tutorial.013109]
+lower.
+
+[tutorial.013126]
+- Can use Support Defend.
+
+[tutorial.013157]
+Weak points
+
+[tutorial.013170]
+          - Cannot use Squad Attacks.
+
+[tutorial.013203]
+- No Tri-Charge unless the squad has three units.
+
+[tutorial.013256]
+ 
+
+[tutorial.013290]
+A.
+
+[tutorial.013303]
+A Formation well balanced in attack and defense
+
+[tutorial.013354]
+The members come forward, close together.
+
+[tutorial.013413]
+The leader can attack one unit of the enemy squad on top of a
+
+[tutorial.013474]
+Squad Attack on it. And if a unit of the squad has a barrier, its
+
+[tutorial.013535]
+effect covers the whole squad: the
+
+[tutorial.013596]
+Wide Barrier.
+
+[tutorial.013615]
+ 
+
+[tutorial.013638]
+It is the best Formation for aiming at one enemy, but has the
+
+[tutorial.013697]
+weakness that it breaks easily when the members are the
+
+[tutorial.013758]
+target. For leader, choose a unit whose Leader Effect cuts
+
+[tutorial.013819]
+damage or strengthens barriers.
+
+[tutorial.013882]
+Strong points
+
+[tutorial.013895]
+            - Squad Attacks concentrate on one unit.
+
+[tutorial.013940]
+(Members do 50% of normal damage)
+
+[tutorial.013987]
+- The leader's final hit rate is 20% higher in a Squad
+
+[tutorial.014040]
+Attack.
+
+[tutorial.014057]
+- All Attacks do 20% less damage to the leader.
+
+[tutorial.014110]
+ 
+
+[tutorial.014131]
+- Can use the Wide Barrier.
+
+[tutorial.014168]
+- Can use Support Defend.
+
+[tutorial.014199]
+Weak points
+
+[tutorial.014212]
+          - The members are left unguarded.
+
+[tutorial.014266]
+A.
+
+[tutorial.014279]
+A Formation that stands up to All Attacks
+
+[tutorial.014322]
+The leader and the members are spread far apart.
+
+[tutorial.014381]
+That makes the members strong against All Attacks: they take
+
+[tutorial.014442]
+far less damage from them.
+
+[tutorial.014471]
+In a Squad Attack, each of your units attacks a different unit
+
+[tutorial.014530]
+of the enemy squad.
+
+[tutorial.014569]
+Give the squad a leader whose Leader Effect raises the
+
+[tutorial.014628]
+damage of Squad Attacks, and they will do even more.
+
+[tutorial.014689]
+ 
+
+[tutorial.014708]
+Strong points
+
+[tutorial.014721]
+            - Squad Attacks can hit several enemy units.
+
+[tutorial.014776]
+(Members do 80% of normal damage)
+
+[tutorial.014823]
+- All Attacks do 50% less damage to the members.
+
+[tutorial.014876]
+ 
+
+[tutorial.014897]
+Weak points
+
+[tutorial.014910]
+          - Cannot use Support Defend.
+
+[tutorial.014954]
+A.
+
+[tutorial.014967]
+Each Formation beats one and loses to one
+
+[tutorial.015012]
+Each of the three Formations has one it is good against and
+
+[tutorial.015071]
+one it is bad against. It is a triangle, like rock, paper, scissors, and
+
+[tutorial.015132]
+choosing the right Formation can give you the advantage in
+
+[tutorial.015193]
+battle.
+
+[tutorial.015230]
+Tri Formation
+
+[tutorial.015263]
+vs. Center
+
+[tutorial.015286]
+...
+
+[tutorial.015297]
+Good
+
+[tutorial.015310]
+Attack:
+
+[tutorial.015327]
+Your Tri-Charge gets through the Wide Barrier.
+
+[tutorial.015374]
+ 
+
+[tutorial.015389]
+Defense:
+
+[tutorial.015406]
+Support Defend stops the concentrated fire of
+
+[tutorial.015453]
+a Squad Attack.
+
+[tutorial.015468]
+vs. Wide
+
+[tutorial.015489]
+...
+
+[tutorial.015502]
+Bad
+
+[tutorial.015515]
+Attack:
+
+[tutorial.015532]
+Members take only 50% of the damage of a
+
+[tutorial.015577]
+Tri-Charge.
+
+[tutorial.015604]
+Defense:
+
+[tutorial.015621]
+The members at the back are targets too.
+
+[tutorial.015660]
+Center Formation
+
+[tutorial.015695]
+vs. Tri
+
+[tutorial.015716]
+...
+
+[tutorial.015729]
+Bad
+
+[tutorial.015742]
+Attack:
+
+[tutorial.015759]
+Support Defend stops the concentrated fire of
+
+[tutorial.015806]
+your Squad Attack.
+
+[tutorial.015831]
+Defense:
+
+[tutorial.015848]
+A Tri-Charge gets through your Wide Barrier.
+
+[tutorial.015895]
+ 
+
+[tutorial.015910]
+vs. Wide
+
+[tutorial.015931]
+...
+
+[tutorial.015944]
+Good
+
+[tutorial.015957]
+Attack:
+
+[tutorial.015974]
+With no Support Defend, they fall one by one.
+
+[tutorial.016019]
+Defense:
+
+[tutorial.016036]
+If a Squad Attack aims at your members, the
+
+[tutorial.016083]
+Wide Barrier protects them.
+
+[tutorial.016110]
+Wide Formation
+
+[tutorial.016143]
+vs. Tri
+
+[tutorial.016164]
+...
+
+[tutorial.016177]
+Good
+
+[tutorial.016190]
+Attack:
+
+[tutorial.016207]
+The members at the back are targets too.
+
+[tutorial.016244]
+Defense:
+
+[tutorial.016261]
+Members take only 50% of the damage of a
+
+[tutorial.016304]
+Tri-Charge.
+
+[tutorial.016341]
+vs. Center
+
+[tutorial.016364]
+...
+
+[tutorial.016375]
+Bad
+
+[tutorial.016388]
+Attack:
+
+[tutorial.016405]
+You aim at them one by one, but the Wide
+
+[tutorial.016452]
+Barrier protects them.
+
+[tutorial.016473]
+Defense:
+
+[tutorial.016490]
+With no Support Defend, yours fall one by one.
+
+[tutorial.016539]
+Attack an enemy with the Formation that is good against it,
+
+[tutorial.016596]
+and something a little nice may happen.
+
+[tutorial.016650]
+A.
+
+[tutorial.016663]
+It is the distance a squad can move
+
+[tutorial.016702]
+Every unit has a movement, the distance it
+
+[tutorial.016761]
+can move, and a move type, the terrain it can
+
+[tutorial.016822]
+move on. Together they may be written as
+
+[tutorial.016879]
+ 
+
+[tutorial.016892]
+"Movement / Move type".
+
+[tutorial.016919]
+        When units form a
+
+[tutorial.016962]
+squad, the two settle its
+
+[tutorial.016997]
+"Squad Movement / Squad move
+
+[tutorial.017032]
+type".
+
+[tutorial.017045]
+ 
+
+[tutorial.017076]
+When several units form a squad, its movement is the
+
+[tutorial.017135]
+average of theirs, rounded down. This is the Squad
+
+[tutorial.017196]
+Movement. A squad can normally move that far, but
+
+[tutorial.017257]
+rough terrain tends to take more movement to cross.
+
+[tutorial.017318]
+The movement it takes to cross a terrain is called its
+
+[tutorial.017377]
+ 
+
+[tutorial.017388]
+Move cost.
+
+[tutorial.017405]
+ 
+
+[tutorial.017426]
+* In the air, the move cost is always 1.
+
+[tutorial.017498]
+A.
+
+[tutorial.017511]
+There are Spirit Commands for movement
+
+[tutorial.017556]
+Accel
+
+[tutorial.017569]
+   gives Squad Movement +2, and
+
+[tutorial.017598]
+                 Dash
+
+[tutorial.017611]
+                   gives +4. So with
+
+[tutorial.017642]
+a unit that has one of them in each squad, you can advance
+
+[tutorial.017703]
+quickly.
+
+[tutorial.017754]
+Accel
+
+[tutorial.017767]
+Squad Movement +2.
+
+[tutorial.017800]
+Dash
+
+[tutorial.017813]
+Squad Movement +4.
+
+[tutorial.017866]
+A.
+
+[tutorial.017879]
+Adjust movement with Power Parts
+
+[tutorial.017922]
+Some Power Parts raise a unit's movement. The two below
+
+[tutorial.017981]
+are typical, but there are others with that effect.
+
+[tutorial.018042]
+ 
+
+[tutorial.018103]
+ 
+
+[tutorial.018124]
+Booster
+
+[tutorial.018143]
+Movement +1.
+
+[tutorial.018172]
+Mega Booster
+
+[tutorial.018195]
+Movement +2.
+
+[tutorial.018224]
+To raise it well, make the units' movement add up to
+
+[tutorial.018271]
+             a
+
+[tutorial.018292]
+multiple of their number (of 2 with two units, of 3 with 3).
+
+[tutorial.018347]
+ 
+
+[tutorial.018362]
+ 
+
+[tutorial.018426]
+A.
+
+[tutorial.018439]
+The right units change the move type
+
+[tutorial.018488]
+The squad move type
+
+[tutorial.018511]
+          depends on its units:
+
+[tutorial.018538]
+         all of air, sea, land
+
+[tutorial.018557]
+                    
+
+[tutorial.018574]
+or not?
+
+[tutorial.018635]
+The squad move type changes how much movement it takes to
+
+[tutorial.018696]
+cross each terrain.
+
+[tutorial.018723]
+If every unit of the squad has the move type for a terrain,
+
+[tutorial.018784]
+the squad move type is shown in white: it can move there.
+
+[tutorial.018841]
+  Ai
+
+[tutorial.018852]
+   in
+
+[tutorial.018863]
+white means that the squad can take to the air.
+
+[tutorial.018914]
+But if a unit has no move type for a terrain, it is shown in gray:
+
+[tutorial.018973]
+moving is hard. If none of the units can move there it is left
+
+[tutorial.019034]
+blank, and the squad will barely advance, or cannot enter at all.
+
+[tutorial.019095]
+ 
+
+[tutorial.019152]
+Power Parts can change the move type of a unit. We
+
+[tutorial.019211]
+recommend forming squads of units with the same move type,
+
+[tutorial.019272]
+as far as you can, and keeping the squad move type white.
+
+[tutorial.019333]
+ 
+
+[tutorial.019358]
+Minovsky Craft
+
+[tutorial.019387]
+Gives the move type "air".
+
+[tutorial.019422]
+Dustproofing
+
+[tutorial.019439]
+Gives the move type "ground".
+
+[tutorial.019474]
+Screw Module
+
+[tutorial.019503]
+Gives the move type "sea".
+
+[tutorial.019538]
+* Battleships have move types of their own, for the air only or
+
+[tutorial.019599]
+the ground only, and gain no other from the Power Parts
+
+[tutorial.019658]
+above.
+
+[tutorial.019706]
+A.
+
+[tutorial.019719]
+What you need for a quick clear
+
+[tutorial.019764]
+The fastest way to win is to do heavy damage and shoot the
+
+[tutorial.019823]
+enemy down. These are the means of doing heavy damage.
+
+[tutorial.019884]
+ 
+
+[tutorial.019937]
+Spirit Commands
+
+[tutorial.019958]
+Pilot Training
+
+[tutorial.019981]
+Upgrading weapons
+
+[tutorial.019998]
+Choosing a weapon
+
+[tutorial.020017]
+Morale
+
+[tutorial.020030]
+Ways to attack
+
+[tutorial.020058]
+A.
+
+[tutorial.020071]
+Make use of Spirit Commands
+
+[tutorial.020108]
+Some Spirit Commands raise the damage you do directly, and
+
+[tutorial.020167]
+others help you to do it effectively. Use them as you need them,
+
+[tutorial.020228]
+and your damage leaps up.
+
+[tutorial.020289]
+ 
+
+[tutorial.020324]
+But SP is limited, so you must judge when to use them: only
+
+[tutorial.020383]
+against strong enemies, for example.
+
+[tutorial.020434]
+These are the typical commands for damage.
+
+[tutorial.020489]
+Valor
+
+[tutorial.020502]
+Doubles the damage you do to the enemy, once.
+
+[tutorial.020555]
+Soul
+
+[tutorial.020566]
+Multiplies the damage you do to the enemy by 2.5,
+
+[tutorial.020619]
+once.
+
+[tutorial.020632]
+Pierce
+
+[tutorial.020645]
+Cancels the target's defensive skills, and the damage
+
+[tutorial.020698]
+lost to size and to the number of units.
+
+[tutorial.020762]
+A.
+
+[tutorial.020775]
+Strengthen pilots by training them
+
+[tutorial.020812]
+Raise Stats
+
+[tutorial.020831]
+can raise a pilot's Melee and Ranged, and with
+
+[tutorial.020880]
+them the damage of melee and ranged weapons. For each point,
+
+[tutorial.020941]
+the damage done goes up by 0.5% as a rule. Other factors may
+
+[tutorial.021002]
+make this figure larger or smaller.
+
+[tutorial.021063]
+ 
+
+[tutorial.021112]
+And
+
+[tutorial.021127]
+Learn Skill
+
+[tutorial.021150]
+teaches Special Skills that are useful
+
+[tutorial.021189]
+in battle, and that raise the damage you do in certain situations.
+
+[tutorial.021250]
+ 
+
+[tutorial.021281]
+These are the typical Special Skills for it.
+
+[tutorial.021326]
+Co-op Attack
+
+[tutorial.021343]
+    When this pilot takes part in a Support Attack,
+
+[tutorial.021392]
+it is sure to be critical.
+
+[tutorial.021423]
+Assist Attack
+
+[tutorial.021440]
+    When this pilot takes part in a Squad Attack,
+
+[tutorial.021489]
+the damage is 1.2 times that of a normal one.
+
+[tutorial.021526]
+Focused Attack
+
+[tutorial.021543]
+        When this pilot uses an All Attack, 15% is
+
+[tutorial.021592]
+added to the damage that is lost to the number of
+
+[tutorial.021641]
+units in the enemy squad.
+
+[tutorial.021664]
+(2 units: 80% becomes 95%,
+
+[tutorial.021699]
+3 units: 60% becomes 75%)
+
+[tutorial.021742]
+Raise Stats
+
+[tutorial.021761]
+and
+
+[tutorial.021772]
+   Learn Skill
+
+[tutorial.021795]
+are done in the Intermission in
+
+[tutorial.021828]
+Pilot Training.
+
+[tutorial.021851]
+Training
+
+[tutorial.021898]
+costs the
+
+[tutorial.021933]
+PP
+
+[tutorial.021946]
+you win in battles.
+
+[tutorial.021994]
+A.
+
+[tutorial.022007]
+Know your weapons, and attack accordingly
+
+[tutorial.022058]
+The damage you do depends on the attack power of the
+
+[tutorial.022117]
+weapon. During the Intermission, upgrading it (called
+
+[tutorial.022142]
+                                                       Upgrade
+
+[tutorial.022159]
+                                                      )
+
+[tutorial.022196]
+can raise it for the
+
+[tutorial.022213]
+                credits
+
+[tutorial.022226]
+                     you win from enemies.
+
+[tutorial.022275]
+Damage also changes with the pilot's Melee and Ranged
+
+[tutorial.022336]
+stats, so
+
+[tutorial.022359]
+put together a pilot and weapon traits (melee,
+
+[tutorial.022406]
+ranged) that go well with each other.
+
+[tutorial.022437]
+ 
+
+[tutorial.022464]
+What is set for each weapon is its
+
+[tutorial.022497]
+          Terrain Rank,
+
+[tutorial.022514]
+                  the terrain it
+
+[tutorial.022541]
+is good on. The ranks, of which there are
+
+[tutorial.022578]
+             five, are S, A, B, C and
+
+[tutorial.022611]
+-.
+
+[tutorial.022622]
+S does the most damage, and with - you cannot attack that
+
+[tutorial.022681]
+terrain. It is essential to choose a weapon that suits the terrain
+
+[tutorial.022742]
+the target is on.
+
+[tutorial.022801]
+Besides attack power, each weapon has things that set it
+
+[tutorial.022860]
+apart: its
+
+[tutorial.022875]
+    traits
+
+[tutorial.022888]
+      and
+
+[tutorial.022899]
+         Special Effects
+
+[tutorial.022916]
+                   that show what it can do.
+
+[tutorial.022957]
+Consider them when you choose a weapon.
+
+[tutorial.023000]
+Beam weapon
+
+[tutorial.023019]
+Some barriers and armor stop only beam
+
+[tutorial.023062]
+weapons, and others stop all but beam
+
+[tutorial.023105]
+weapons.
+
+[tutorial.023122]
+Pierces barriers
+
+[tutorial.023141]
+Ignores barriers and does its damage.
+
+[tutorial.023186]
+Ignores size
+
+[tutorial.023209]
+Ignores the loss of damage when you
+
+[tutorial.023252]
+attack a larger enemy.
+
+[tutorial.023287]
+Armor (down)
+
+[tutorial.023304]
+Lowers the armor of the enemy it hits by
+
+[tutorial.023345]
+200 for one turn.
+
+[tutorial.023386]
+A.
+
+[tutorial.023399]
+Morale is directly linked to damage
+
+[tutorial.023438]
+As a pilot's
+
+[tutorial.023459]
+morale
+
+[tutorial.023472]
+     goes up, so do the unit's
+
+[tutorial.023509]
+attack
+
+[tutorial.023524]
+and
+
+[tutorial.023535]
+   defense.
+
+[tutorial.023550]
+       Ideally, you fight with your own morale as high as
+
+[tutorial.023603]
+you can get it, and the enemy's lowered. But there are few
+
+[tutorial.023664]
+ways to lower the enemy's morale, so see to it first that your
+
+[tutorial.023727]
+own is high when you attack.
+
+[tutorial.023802]
+A.
+
+[tutorial.023815]
+Make use of the various ways to attack
+
+[tutorial.023858]
+Some ways to attack do more damage than a normal attack.
+
+[tutorial.023917]
+These are the typical examples.
+
+[tutorial.023978]
+ 
+
+[tutorial.023993]
+Squad Attack
+
+[tutorial.024010]
+The leader attacks after the members have attacked
+
+[tutorial.024065]
+with PLA weapons, or together with them. It adds attacks
+
+[tutorial.024122]
+as well as damage, so the enemy's morale tends to go up.
+
+[tutorial.024179]
+Support Attack
+
+[tutorial.024196]
+After the leader's attack and the enemy's counter, the
+
+[tutorial.024251]
+leader of an adjacent squad attacks too. For this, the skill of
+
+[tutorial.024294]
+ 
+
+[tutorial.024311]
+                 
+
+[tutorial.024326]
+of Support Attack is needed, but it can be any weapon.
+
+[tutorial.024379]
+Placement Bonus
+
+[tutorial.024406]
+Unlike the two above, you do not choose this when you
+
+[tutorial.024461]
+attack. Damage is modified as below, by how many of your
+
+[tutorial.024518]
+squads are on the four spaces next to the enemy squad
+
+[tutorial.024575]
+you attack.
+
+[tutorial.024596]
+With
+
+[tutorial.024613]
+2 or 3 of your squads adjacent
+
+[tutorial.024644]
+    Damage +
+
+[tutorial.024663]
+5%
+
+[tutorial.024676]
+With
+
+[tutorial.024693]
+4 of your squads adjacent
+
+[tutorial.024720]
+Damage +10%
+
+[tutorial.024745]
+* The squad that makes the attack is not counted as one of
+
+[tutorial.024802]
+those adjacent.
+
+[tutorial.024825]
+When the Placement Bonus takes effect, above the
+
+[tutorial.024880]
+enemy squad you see
+
+[tutorial.024893]
+                              "Pls"
+
+[tutorial.024912]
+                   and
+
+[tutorial.024931]
+      its value (+5% or
+
+[tutorial.024964]
++10%).
+
+[tutorial.024981]
+ 
+
+[tutorial.025006]
+And with the
+
+[tutorial.025029]
+Armor Down
+
+[tutorial.025050]
+Special Effect, a weapon can
+
+[tutorial.025083]
+lower the target's armor. Use one before you launch a powerful
+
+[tutorial.025144]
+attack, and you will do damage more effectively.
+
+[tutorial.025205]
+ 
+
+[tutorial.025242]
+A.
+
+[tutorial.025255]
+Your Formation decides how you attack
+
+[tutorial.025298]
+The basic attack is by the leader on one enemy,
+
+[tutorial.025349]
+as normal.
+
+[tutorial.025366]
+But with a squad and Formations, you can attack in entirely
+
+[tutorial.025427]
+different ways.
+
+[tutorial.025478]
+So here we explain the ways to attack in each Formation.
+
+[tutorial.025537]
+ 
+
+[tutorial.025568]
+We also explain the
+
+[tutorial.025625]
+ 
+
+[tutorial.025636]
+Support Attack,
+
+[tutorial.025651]
+                which helps an adjacent ally, and the
+
+[tutorial.025694]
+          Counter,
+
+[tutorial.025707]
+                  
+
+[tutorial.025724]
+the answer to an enemy's attack.
+
+[tutorial.025754]
+A.
+
+[tutorial.025767]
+You can use the Tri-Charge, three in one
+
+[tutorial.025810]
+In the Tri Formation you cannot make Squad Attacks.
+
+[tutorial.025869]
+Instead, you can use the
+
+[tutorial.025902]
+TRI weapons
+
+[tutorial.025921]
+   for a
+
+[tutorial.025938]
+Tri-Charge.
+
+[tutorial.025957]
+ 
+
+[tutorial.025970]
+It takes all three units, so if one is shot down or the squad
+
+[tutorial.026027]
+gets smaller some other way, you can no longer use it.
+
+[tutorial.026088]
+ 
+
+[tutorial.026129]
+Note too that the Tri-Charge is an All Attack, and no Support
+
+[tutorial.026188]
+Attack can be added to it.
+
+[tutorial.026250]
+A.
+
+[tutorial.026263]
+A Squad Attack for sniping one at a time
+
+[tutorial.026310]
+In the Center Formation you can concentrate on one unit of
+
+[tutorial.026369]
+the enemy squad with a
+
+[tutorial.026394]
+          Squad Attack.
+
+[tutorial.026411]
+                   Members attack with
+
+[tutorial.026442]
+            
+
+[tutorial.026457]
+PLA weapons
+
+[tutorial.026470]
+                and the leader attacks after them, so you can do
+
+[tutorial.026527]
+more damage than with a normal attack.
+
+[tutorial.026586]
+A.
+
+[tutorial.026599]
+A Squad Attack spread over several enemies
+
+[tutorial.026638]
+In the Wide Formation, a
+
+[tutorial.026673]
+Squad Attack
+
+[tutorial.026690]
+        is the opposite
+
+[tutorial.026715]
+of the Center Formation's: it hits several enemies at once.
+
+[tutorial.026774]
+Each unit attacks the one in the same place as itself:
+
+[tutorial.026829]
+leader
+
+[tutorial.026842]
+against leader, member 1 against enemy member 1, and
+
+[tutorial.026903]
+member 2 against enemy member 2.
+
+[tutorial.026914]
+                                                           But a unit that has no
+
+[tutorial.026973]
+counterpart in the enemy squad cannot take part in the attack.
+
+[tutorial.027034]
+A.
+
+[tutorial.027047]
+An extra attack by the leader next to you
+
+[tutorial.027086]
+When the enemy squad has countered your normal attack
+
+[tutorial.027145]
+or Squad Attack, the leader of a squad next to yours can
+
+[tutorial.027206]
+add an attack: a
+
+[tutorial.027237]
+Support Attack.
+
+[tutorial.027254]
+            Its hit rate is
+
+[tutorial.027279]
+  20%
+
+[tutorial.027294]
+higher, and its damage 75% of normal.
+
+[tutorial.027337]
+ 
+
+[tutorial.027358]
+A Support Attack takes all of the conditions below.
+
+[tutorial.027417]
+ 
+
+[tutorial.027446]
+For the leader who gets support
+
+[tutorial.027477]
+- Has not chosen an All Attack weapon.
+
+[tutorial.027528]
+For the leader who gives support
+
+[tutorial.027557]
+- Has the skill
+
+[tutorial.027578]
+Support Attack,
+
+[tutorial.027595]
+            and has supports left (as
+
+[tutorial.027632]
+many as the level of Support Attack).
+
+[tutorial.027679]
+- Can enter the terrain the supported squad is on.
+
+[tutorial.027736]
+- Has a weapon (a
+
+[tutorial.027763]
+normal weapon
+
+[tutorial.027780]
+           ) in range.
+
+[tutorial.027807]
+- Is not part of the
+
+[tutorial.027836]
+combination attack
+
+[tutorial.027853]
+                 being made.
+
+[tutorial.027884]
+Against a strong enemy, it is essential to take positions that
+
+[tutorial.027943]
+let you get as many Support Attacks as possible. In the end that
+
+[tutorial.028004]
+means surrounding it with units that can give Support Attacks:
+
+[tutorial.028065]
+the Placement Bonus is added as well, and you do damage more
+
+[tutorial.028126]
+effectively.
+
+[tutorial.028170]
+A.
+
+[tutorial.028183]
+Strike back when the enemy attacks
+
+[tutorial.028226]
+If you have a weapon that can reach when you are attacked
+
+[tutorial.028285]
+in the Enemy Phase, you can choose
+
+[tutorial.028308]
+                                  Counter.
+
+[tutorial.028321]
+ 
+
+[tutorial.028354]
+As a rule it is the leader who counters. When the target of
+
+[tutorial.028413]
+the attack is a member and not the leader, the member
+
+[tutorial.028474]
+counters. The other members hit by a Wide Formation Squad
+
+[tutorial.028535]
+Attack or an All Attack take no part in the counter.
+
+[tutorial.028578]
+The exception is a counter with the Tri-Charge: only then can
+
+[tutorial.028637]
+all three units take part.
+
+[tutorial.028678]
+You cannot choose a Squad Attack or a MAP Weapon for a
+
+[tutorial.028737]
+counter.
+
+[tutorial.028758]
+Repeated target modifier
+
+[tutorial.028785]
+A squad attacked again and again in one phase loses 10% of
+
+[tutorial.028844]
+its evade rate for each enemy attack from the second one on.
+
+[tutorial.028907]
+This is called the repeated target modifier, and it applies to
+
+[tutorial.028968]
+friend and enemy alike.
+
+[tutorial.028991]
+It is gone when the next phase begins (Player Phase to Enemy
+
+[tutorial.029050]
+Phase, or the reverse).
+
+[tutorial.029105]
+Attacks in a row
+
+[tutorial.029126]
+Modifier
+
+[tutorial.029141]
+1st
+
+[tutorial.029156]
++-
+
+[tutorial.029167]
+0%
+
+[tutorial.029180]
+2nd
+
+[tutorial.029195]
+-
+
+[tutorial.029206]
+10%
+
+[tutorial.029221]
+3rd
+
+[tutorial.029236]
+-
+
+[tutorial.029247]
+20%
+
+[tutorial.029262]
+4th
+
+[tutorial.029277]
+-
+
+[tutorial.029288]
+30%.
+
+[tutorial.029303]
+ .
+
+[tutorial.029314]
+ .
+
+[tutorial.029325]
+ .
+
+[tutorial.029336]
+ .
+
+[tutorial.029347]
+ .
+
+[tutorial.029358]
+ 
+
+[tutorial.029369]
+20th
+
+[tutorial.029386]
+-190%
+
+[tutorial.029405]
+21st
+
+[tutorial.029422]
+-200% (the most)
+
+[tutorial.029451]
+* It stays at -200% from the 22nd on.
+
+[tutorial.029498]
+Put to use against a strong enemy it works for you. But if you
+
+[tutorial.029557]
+fly alone into a crowd of enemies to do damage with counters,
+
+[tutorial.029614]
+         
+
+[tutorial.029627]
+your evade rate keeps falling with every attack.
+
+[tutorial.029680]
+Always mind where the enemy and your allies are, so that
+
+[tutorial.029739]
+you are not attacked again and again.
+
+[tutorial.029786]
+A.
+
+[tutorial.029799]
+There are three broad kinds of weapons
+
+[tutorial.029842]
+Weapons fall into three kinds, by the number of targets they
+
+[tutorial.029901]
+can attack.
+
+[tutorial.029922]
+Normal weapon
+
+[tutorial.029939]
+Attacks a single enemy.
+
+[tutorial.029968]
+All Attack
+
+[tutorial.029985]
+Attacks a whole squad.
+
+[tutorial.030016]
+MAP Weapon
+
+[tutorial.030035]
+Can attack several enemy squads on the
+
+[tutorial.030078]
+battle map.
+
+[tutorial.030105]
+Apart from their targets, there are weapons with all kinds of
+
+[tutorial.030164]
+features. The next items explain these kinds of weapons.
+
+[tutorial.030225]
+ 
+
+[tutorial.030250]
+A.
+
+[tutorial.030263]
+Aims at one unit of the enemy squad
+
+[tutorial.030298]
+These weapons attack one enemy. If your squad's Formation
+
+[tutorial.030357]
+is Center or Tri, and the enemy's is Center or Wide, you can
+
+[tutorial.030418]
+choose whom to aim at in the squad on the battle preparation
+
+[tutorial.030479]
+screen.
+
+[tutorial.030504]
+Squad Attacks
+
+[tutorial.030521]
+          and
+
+[tutorial.030532]
+             Support Attacks
+
+[tutorial.030549]
+                          go well with them, so
+
+[tutorial.030590]
+they are best for concentrating damage on one unit.
+
+[tutorial.030650]
+A.
+
+[tutorial.030663]
+Weapons that attack the whole squad
+
+[tutorial.030706]
+These weapons can attack all the units of one
+
+[tutorial.030765]
+enemy squad at once. The
+
+[tutorial.030798]
+Tri-Charge,
+
+[tutorial.030821]
+explained in the
+
+[tutorial.030844]
+next item, is an All Attack too.
+
+[tutorial.030865]
+If the enemy squad has only one unit, they do the damage
+
+[tutorial.030924]
+calculated as usual, but with two or three units the damage gets
+
+[tutorial.030985]
+smaller.
+
+[tutorial.031002]
+1 unit in squad
+
+[tutorial.031023]
+100%
+
+[tutorial.031040]
+damage is done.
+
+[tutorial.031075]
+2 units in squad
+
+[tutorial.031096]
+Damage is
+
+[tutorial.031115]
+80% of normal.
+
+[tutorial.031142]
+3 units in squad
+
+[tutorial.031163]
+Damage is
+
+[tutorial.031182]
+60% of normal.
+
+[tutorial.031209]
+If the attacking pilot has learned
+
+[tutorial.031254]
+Focused Attack,
+
+[tutorial.031271]
+            a
+
+[tutorial.031286]
+Special Skill, the damage with two and three units becomes
+
+[tutorial.031347]
+ 
+
+[tutorial.031360]
+95%
+
+[tutorial.031375]
+and
+
+[tutorial.031386]
+   75%.
+
+[tutorial.031401]
+ 
+
+[tutorial.031422]
+And with the Spirit Command
+
+[tutorial.031449]
+              Pierce,
+
+[tutorial.031462]
+                   whatever the number
+
+[tutorial.031499]
+of units, you do
+
+[tutorial.031512]
+                   100%
+
+[tutorial.031529]
+              damage.
+
+[tutorial.031594]
+A.
+
+[tutorial.031607]
+An All Attack with TRI weapons
+
+[tutorial.031646]
+Only when three units are in the Tri Formation
+
+[tutorial.031705]
+can you use
+
+[tutorial.031726]
+Tri-Charge (TRI) weapons
+
+[tutorial.031763]
+for the
+
+[tutorial.031780]
+ 
+
+[tutorial.031793]
+Tri-Charge,
+
+[tutorial.031812]
+which is an All Attack. Its greatest feature is that,
+
+[tutorial.031863]
+though it is one, it loses no damage to the number of units in the
+
+[tutorial.031924]
+enemy squad.
+
+[tutorial.031949]
+The attack power of a Tri-Charge is the average of that
+
+[tutorial.032008]
+of the three units' TRI weapons.
+
+[tutorial.032047]
+With some combinations in
+
+[tutorial.032078]
+the squad, the attack power of the Tri-Charge goes up.
+
+[tutorial.032127]
+ 
+
+[tutorial.032150]
+Try putting together pilots of the same force, or good friends,
+
+[tutorial.032211]
+and see whether it works.
+
+[tutorial.032250]
+A.
+
+[tutorial.032263]
+Attacks any number of squads on the map
+
+[tutorial.032312]
+MAP Weapons
+
+[tutorial.032331]
+     attack every squad inside
+
+[tutorial.032380]
+the area set for the weapon.
+
+[tutorial.032423]
+They do damage to
+
+[tutorial.032450]
+every squad in that area, friend or enemy.
+
+[tutorial.032499]
+ 
+
+[tutorial.032510]
+Some MAP Weapons can tell friend from enemy, and then
+
+[tutorial.032569]
+only the enemies in the area are attacked.
+
+[tutorial.032620]
+While you choose the area, put the cursor on an enemy squad
+
+[tutorial.032679]
+to see the hit rate for it.
+
+[tutorial.032716]
+Unlike All Attacks, MAP Weapons lose no damage to the
+
+[tutorial.032775]
+number of units in the squad. And as
+
+[tutorial.032816]
+a MAP Weapon is not an
+
+[tutorial.032845]
+All Attack weapon,
+
+[tutorial.032868]
+     the damage cut that some Formations give
+
+[tutorial.032915]
+against All Attacks does not apply.
+
+[tutorial.032956]
+MAP Weapons
+
+[tutorial.032979]
+cannot be countered,
+
+[tutorial.033008]
+and that is a great
+
+[tutorial.033033]
+advantage. But many use a lot of EN or have few rounds, so the
+
+[tutorial.033094]
+chances to use them are limited. They will do no worthwhile
+
+[tutorial.033155]
+damage unless the enemies are crowded together, for example.
+
+[tutorial.033216]
+ 
+
+[tutorial.033274]
+A.
+
+[tutorial.033287]
+Attacks that damage more than HP
+
+[tutorial.033336]
+On the weapon screen, a
+
+[tutorial.033359]
+               trait
+
+[tutorial.033372]
+                marked by an
+
+[tutorial.033389]
+                        S
+
+[tutorial.033400]
+                        goes with an
+
+[tutorial.033427]
+          
+
+[tutorial.033440]
+added effect.
+
+[tutorial.033457]
+        When it hits, it does various things to the enemy
+
+[tutorial.033510]
+besides the damage. The effect lasts one turn, up to the same
+
+[tutorial.033571]
+phase of the next turn. That is,
+
+[tutorial.033598]
+                 what is received in the Player
+
+[tutorial.033637]
+Phase lasts until the next Player Phase, and in the Enemy Phase
+
+[tutorial.033698]
+until the next Enemy Phase.
+
+[tutorial.033711]
+ 
+
+[tutorial.033732]
+These are the typical effects.
+
+[tutorial.033771]
+Armor Down
+
+[tutorial.033792]
+Lowers the target's armor by 200, so that
+
+[tutorial.033837]
+you can do more damage.
+
+[tutorial.033880]
+ 
+
+[tutorial.033899]
+Mobility Down
+
+[tutorial.033920]
+Lowers the target's mobility by 30, so that
+
+[tutorial.033963]
+your attacks hit more easily.
+
+[tutorial.034006]
+Sight Down
+
+[tutorial.034027]
+Lowers the target's sight by 30, so that its
+
+[tutorial.034070]
+attacks hit less easily.
+
+[tutorial.034109]
+Added effects may be cancelled by a pilot's Special Skills or a
+
+[tutorial.034168]
+unit's Special Abilities.
+
+[tutorial.034205]
+The ones below are not shown among the traits, but as
+
+[tutorial.034258]
+      
+
+[tutorial.034273]
+Special Effects
+
+[tutorial.034284]
+                      in the details on the weapon screen.
+
+[tutorial.034343]
+Barrier Piercing
+
+[tutorial.034366]
+Weapons with this
+
+[tutorial.034399]
+ignore the
+
+[tutorial.034416]
+  
+
+[tutorial.034427]
+barriers
+
+[tutorial.034440]
+       of the Special Abilities.
+
+[tutorial.034475]
+But
+
+[tutorial.034488]
+they cannot ignore the
+
+[tutorial.034525]
+armor
+
+[tutorial.034540]
+ 
+
+[tutorial.034551]
+abilities.
+
+[tutorial.034594]
+Ignores size
+
+[tutorial.034617]
+Damage normally gets smaller when the
+
+[tutorial.034660]
+enemy unit is larger than yours, but
+
+[tutorial.034703]
+weapons with this feature
+
+[tutorial.034736]
+ignore that
+
+[tutorial.034755]
+when they do damage.
+
+[tutorial.034784]
+ 
+
+[tutorial.034826]
+A.
+
+[tutorial.034839]
+With no HP left, a unit is shot down
+
+[tutorial.034886]
+A unit keeps taking damage,
+
+[tutorial.034915]
+         and when its HP reaches 0 it is
+
+[tutorial.034954]
+shot down.
+
+[tutorial.034969]
+       Losing units lowers your strength, and may make
+
+[tutorial.035024]
+trouble for you in the battles to come.
+
+[tutorial.035079]
+And
+
+[tutorial.035094]
+when a unit named in the defeat condition is shot
+
+[tutorial.035147]
+down, the game is over.
+
+[tutorial.035168]
+ 
+
+[tutorial.035210]
+A.
+
+[tutorial.035223]
+Use morale and Spirit Commands: they matter
+
+[tutorial.035274]
+A pilot's
+
+[tutorial.035295]
+morale
+
+[tutorial.035308]
+     affects damage when attacking, and
+
+[tutorial.035351]
+the damage taken when defending.
+
+[tutorial.035390]
+Morale goes up and down with the outcome of battles,
+
+[tutorial.035449]
+so it changes very slowly. What works for raising it in a
+
+[tutorial.035510]
+hurry is a
+
+[tutorial.035529]
+Spirit Command.
+
+[tutorial.035550]
+ 
+
+[tutorial.035565]
+Besides those that raise morale, there are Spirit Commands
+
+[tutorial.035624]
+that cut damage directly. These are the typical ones.
+
+[tutorial.035685]
+ 
+
+[tutorial.035718]
+Spirit
+
+[tutorial.035731]
+Raises the user's morale by 10.
+
+[tutorial.035780]
+Persist
+
+[tutorial.035793]
+For the one battle in which an attack hits, the
+
+[tutorial.035844]
+damage taken becomes 10.
+
+[tutorial.035871]
+Wall
+
+[tutorial.035884]
+For one turn, the damage taken is cut to a quarter.
+
+[tutorial.035935]
+ 
+
+[tutorial.035962]
+A.
+
+[tutorial.035975]
+Build up pilots by training them
+
+[tutorial.036014]
+Raising the pilot stat
+
+[tutorial.036041]
+Defense
+
+[tutorial.036054]
+        can cut the damage you take
+
+[tutorial.036091]
+from the enemy.
+
+[tutorial.036132]
+For each point of Defense, the damage taken goes down by
+
+[tutorial.036191]
+0.5% as a rule. Other factors may make this figure larger or
+
+[tutorial.036252]
+smaller.
+
+[tutorial.036283]
+And by learning
+
+[tutorial.036310]
+Special Skills
+
+[tutorial.036329]
+  useful in defense, you can
+
+[tutorial.036360]
+cut the damage you take in some situations. These are the
+
+[tutorial.036421]
+typical Special Skills.
+
+[tutorial.036452]
+Guard
+
+[tutorial.036467]
+At morale 130 up,
+
+[tutorial.036492]
+damage taken becomes
+
+[tutorial.036521]
+80%.
+
+[tutorial.036532]
+ 
+
+[tutorial.036553]
+Blocking
+
+[tutorial.036574]
+If the unit has a
+
+[tutorial.036591]
+           shield,
+
+[tutorial.036602]
+                   and only
+
+[tutorial.036637]
+then, triggers
+
+[tutorial.036660]
+it cuts the damage to 40%:
+
+[tutorial.036691]
+a
+
+[tutorial.036706]
+Shield Defense.
+
+[tutorial.036727]
+   It depends on the
+
+[tutorial.036754]
+difference in Skill, but always works if you
+
+[tutorial.036797]
+   
+
+[tutorial.036808]
+Defend.
+
+[tutorial.036819]
+ 
+
+[tutorial.036858]
+Raise Stats
+
+[tutorial.036877]
+and
+
+[tutorial.036888]
+   Learn Skill
+
+[tutorial.036911]
+are done in the Intermission in
+
+[tutorial.036944]
+Pilot Training.
+
+[tutorial.036967]
+Training
+
+[tutorial.037014]
+costs the
+
+[tutorial.037049]
+PP
+
+[tutorial.037062]
+you win in battles.
+
+[tutorial.037098]
+A.
+
+[tutorial.037111]
+With more armor, damage goes down
+
+[tutorial.037152]
+During the Intermission,
+
+[tutorial.037181]
+ upgrades
+
+[tutorial.037198]
+  to a unit's
+
+[tutorial.037219]
+armor
+
+[tutorial.037232]
+    can
+
+[tutorial.037247]
+cut the damage you take from the enemy.
+
+[tutorial.037310]
+Upgrade the
+
+[tutorial.037335]
+HP
+
+[tutorial.037348]
+as well, and the unit will be that much
+
+[tutorial.037389]
+harder to shoot down.
+
+[tutorial.037418]
+Upgrades cost the
+
+[tutorial.037473]
+credits
+
+[tutorial.037486]
+you win in battles on the map.
+
+[tutorial.037513]
+Equipping the unit with Power Parts that raise HP or armor is
+
+[tutorial.037572]
+another good way to cut damage. These are the typical Power
+
+[tutorial.037633]
+Parts.
+
+[tutorial.037676]
+Chobham Armor
+
+[tutorial.037701]
+HP
+
+[tutorial.037714]
++500
+
+[tutorial.037731]
+Armor +100
+
+[tutorial.037752]
+Hybrid Armor
+
+[tutorial.037781]
+HP+1000
+
+[tutorial.037804]
+Armor +150
+
+[tutorial.037825]
+Nanoskin Armor
+
+[tutorial.037852]
+HP+1000
+
+[tutorial.037875]
+Armor +200
+
+[tutorial.037914]
+A.
+
+[tutorial.037927]
+Make use of the terrain
+
+[tutorial.037962]
+The damage you take from the enemy also changes
+
+[tutorial.038021]
+with the
+
+[tutorial.038042]
+Terrain Rank of the unit,
+
+[tutorial.038069]
+      worked out from
+
+[tutorial.038094]
+its own and
+
+[tutorial.038113]
+the pilot's (S, A, B, C, D or -).
+
+[tutorial.038154]
+S gives the
+
+[tutorial.038171]
+highest defense, then the others in order.
+
+[tutorial.038216]
+Terrain Rank
+
+[tutorial.038233]
+S
+
+[tutorial.038244]
+A
+
+[tutorial.038255]
+B
+
+[tutorial.038266]
+C
+
+[tutorial.038277]
+D
+
+[tutorial.038288]
+Points
+
+[tutorial.038305]
+5
+
+[tutorial.038316]
+4
+
+[tutorial.038327]
+3
+
+[tutorial.038338]
+2
+
+[tutorial.038349]
+1
+
+[tutorial.038360]
+Turn the Terrain Ranks of unit and pilot into points with the
+
+[tutorial.038419]
+table above,
+
+[tutorial.038434]
+          add them and halve the sum: the rank with those
+
+[tutorial.038489]
+points is the Terrain Rank of the unit.
+
+[tutorial.038520]
+ 
+
+[tutorial.038541]
+(Fractions are dropped)
+
+[tutorial.038578]
+Some places also have a terrain effect that cuts the damage
+
+[tutorial.038637]
+from the enemy. If there is one close by, put your squads there
+
+[tutorial.038698]
+first.
+
+[tutorial.038747]
+But a squad that is flying does not get this terrain effect.
+
+[tutorial.038806]
+ 
+
+[tutorial.038858]
+A.
+
+[tutorial.038871]
+Actions and squads protect you too
+
+[tutorial.038912]
+When you are attacked, the surest way to cut damage is
+
+[tutorial.038969]
+ 
+
+[tutorial.038980]
+Defend,
+
+[tutorial.038991]
+           which makes the final damage 60%.
+
+[tutorial.039050]
+ 
+
+[tutorial.039067]
+And with a pilot's
+
+[tutorial.039094]
+Special Skills
+
+[tutorial.039113]
+  and the
+
+[tutorial.039130]
+Abilities
+
+[tutorial.039147]
+of units,
+
+[tutorial.039162]
+you can cut the damage from the enemy further still. These are
+
+[tutorial.039223]
+the typical examples.
+
+[tutorial.039272]
+Support Defend
+
+[tutorial.039289]
+        A unit of the same squad takes the damage
+
+[tutorial.039338]
+from the enemy instead, while defending. This
+
+[tutorial.039387]
+takes the Special Skill
+
+[tutorial.039406]
+                 Support Defend.
+
+[tutorial.039423]
+ 
+
+[tutorial.039444]
+Shield
+
+[tutorial.039459]
+A unit with a shield takes only 40% of the damage
+
+[tutorial.039508]
+when you choose Defend, less than an ordinary
+
+[tutorial.039557]
+Defend. An icon on the unit screen shows
+
+[tutorial.039606]
+whether a unit has a shield.
+
+[tutorial.039658]
+A.
+
+[tutorial.039671]
+The chance that an attack will hit
+
+[tutorial.039720]
+Hitting the enemy is one of the most important things in
+
+[tutorial.039779]
+battle. The chance that decides whether an attack hits is the
+
+[tutorial.039840]
+hit rate.
+
+[tutorial.039855]
+  These are the typical ways to raise it.
+
+[tutorial.039912]
+ 
+
+[tutorial.039927]
+Spirit Commands
+
+[tutorial.039948]
+Pilot Training
+
+[tutorial.039971]
+Upgrades
+
+[tutorial.039988]
+Power Parts
+
+[tutorial.040007]
+Size of the target
+
+[tutorial.040032]
+Terrain Rank
+
+[tutorial.040049]
+Distance to the target
+
+[tutorial.040074]
+Ways to attack
+
+[tutorial.040091]
+Here we explain what each of them does.
+
+[tutorial.040146]
+* The final hit rate below is the chance that the attack hits in
+
+[tutorial.040207]
+the end, worked out from the attacker's hit rate and the
+
+[tutorial.040266]
+defender's evade rate.
+
+[tutorial.040283]
+                        Focus
+
+[tutorial.040296]
+                           and others modify it further, so
+
+[tutorial.040343]
+even when the final hit rate works out at 0% you can still
+
+[tutorial.040402]
+raise it to some extent.
+
+[tutorial.040458]
+A.
+
+[tutorial.040471]
+Training and Spirits are the key to hitting
+
+[tutorial.040518]
+Raising the pilot stat
+
+[tutorial.040545]
+Hit
+
+[tutorial.040558]
+raises the hit rate of attacks along
+
+[tutorial.040595]
+with it. Pilots can also learn Special Skills that raise the hit rate
+
+[tutorial.040656]
+directly. These are the typical Special Skills.
+
+[tutorial.040717]
+ 
+
+[tutorial.040754]
+Instinct
+
+[tutorial.040769]
+At morale 130 or more, the final hit and evade rates
+
+[tutorial.040818]
+go up by 10%.
+
+[tutorial.040845]
+Raise Stats
+
+[tutorial.040864]
+and
+
+[tutorial.040875]
+   Learn Skill
+
+[tutorial.040898]
+are done in the Intermission in
+
+[tutorial.040931]
+Pilot Training.
+
+[tutorial.040954]
+Training
+
+[tutorial.041001]
+costs the
+
+[tutorial.041036]
+PP
+
+[tutorial.041049]
+you win in battles.
+
+[tutorial.041076]
+And once you are out on the battle map,
+
+[tutorial.041117]
+     Spirit Commands
+
+[tutorial.041138]
+          can
+
+[tutorial.041153]
+raise the hit rate. These are the typical Spirit Commands that do
+
+[tutorial.041214]
+so.
+
+[tutorial.041249]
+Bullseye
+
+[tutorial.041262]
+For one turn, the hit rate is 100%.
+
+[tutorial.041313]
+Focus
+
+[tutorial.041326]
+For one turn, the final hit and evade rates go up by
+
+[tutorial.041373]
+30%.
+
+[tutorial.041418]
+A.
+
+[tutorial.041431]
+Look at the unit's sight and size
+
+[tutorial.041476]
+During the Intermission,
+
+[tutorial.041505]
+ upgrades
+
+[tutorial.041522]
+  to the unit's
+
+[tutorial.041539]
+       sight
+
+[tutorial.041554]
+    make
+
+[tutorial.041571]
+your attacks hit more easily. Upgrades cost the credits
+
+[tutorial.041632]
+you win in battles on the map:
+
+[tutorial.041671]
+credits
+
+[tutorial.041684]
+     are what it takes.
+
+[tutorial.041711]
+And equipping
+
+[tutorial.041732]
+ Power Parts
+
+[tutorial.041751]
+   can raise a unit's sight as well.
+
+[tutorial.041788]
+These are the typical Power Parts.
+
+[tutorial.041847]
+VR Helmet
+
+[tutorial.041866]
+Unit's sight +10.
+
+[tutorial.041903]
+Sensory Helmet
+
+[tutorial.041926]
+Unit's sight +20.
+
+[tutorial.041963]
+And the larger the
+
+[tutorial.041998]
+size
+
+[tutorial.042013]
+of the enemy unit next
+
+[tutorial.042040]
+to your own, the higher your hit rate. There are five sizes,
+
+[tutorial.042095]
+       3L,
+
+[tutorial.042110]
+2L, L, M and S,
+
+[tutorial.042135]
+and the wider the difference, the larger the
+
+[tutorial.042180]
+modifier.
+
+[tutorial.042234]
+A.
+
+[tutorial.042247]
+Fight on the terrain a unit is good at
+
+[tutorial.042290]
+The hit rate of attacks also changes with
+
+[tutorial.042347]
+the
+
+[tutorial.042362]
+Terrain Rank of the unit,
+
+[tutorial.042389]
+      worked out from its own and
+
+[tutorial.042424]
+   
+
+[tutorial.042437]
+the pilot's (S, A, B, C, D or -).
+
+[tutorial.042474]
+S gives the highest hit rate,
+
+[tutorial.042507]
+then the others in order.
+
+[tutorial.042536]
+Terrain Rank
+
+[tutorial.042553]
+S
+
+[tutorial.042564]
+A
+
+[tutorial.042575]
+B
+
+[tutorial.042586]
+C
+
+[tutorial.042597]
+D
+
+[tutorial.042608]
+Points
+
+[tutorial.042625]
+5
+
+[tutorial.042636]
+4
+
+[tutorial.042647]
+3
+
+[tutorial.042658]
+2
+
+[tutorial.042669]
+1
+
+[tutorial.042680]
+Turn the Terrain Ranks of unit and pilot into points with the
+
+[tutorial.042739]
+table above,
+
+[tutorial.042754]
+          add them and halve the sum: the rank with those
+
+[tutorial.042809]
+points is the Terrain Rank of the unit.
+
+[tutorial.042840]
+ 
+
+[tutorial.042861]
+(Fractions are dropped)
+
+[tutorial.042898]
+You can raise a pilot's Terrain Rank in
+
+[tutorial.042957]
+Pilot Training
+
+[tutorial.042980]
+during the Intermission.
+
+[tutorial.043011]
+A unit's Terrain Rank, like its move type, can be raised by
+
+[tutorial.043070]
+equipping Power Parts.
+
+[tutorial.043130]
+A.
+
+[tutorial.043143]
+Close in, and attacks hit more easily
+
+[tutorial.043188]
+The
+
+[tutorial.043219]
+nearer you are, the easier to hit.
+
+[tutorial.043256]
+When you use a weapon with the P trait, which can attack after
+
+[tutorial.043319]
+moving, try getting as close to the enemy as you can first.
+
+[tutorial.043386]
+A.
+
+[tutorial.043399]
+The Center Formation works well
+
+[tutorial.043444]
+In the Center Formation, a
+
+[tutorial.043493]
+Squad Attack
+
+[tutorial.043510]
+        
+
+[tutorial.043521]
+gives the leader's final hit rate +20%. You cannot use it with an
+
+[tutorial.043582]
+All Attack, but if you combine it with a Support Attack you can
+
+[tutorial.043643]
+expect good damage too.
+
+[tutorial.043706]
+A.
+
+[tutorial.043719]
+The chance to evade an attack
+
+[tutorial.043762]
+Evading the enemy's attack is at times even more important
+
+[tutorial.043821]
+than hitting. The value that decides whether you can evade an
+
+[tutorial.043882]
+attack is the
+
+[tutorial.043899]
+      evade rate.
+
+[tutorial.043914]
+               These are the typical ways to raise it.
+
+[tutorial.043961]
+ 
+
+[tutorial.043986]
+Spirit Commands
+
+[tutorial.044007]
+Pilot Training
+
+[tutorial.044030]
+Upgrades
+
+[tutorial.044047]
+Power Parts
+
+[tutorial.044066]
+Terrain effect
+
+[tutorial.044083]
+Terrain Rank
+
+[tutorial.044100]
+Distance to the attacker
+
+[tutorial.044125]
+Ways to evade
+
+[tutorial.044142]
+Here we explain what each of them does.
+
+[tutorial.044197]
+* Some effects, such as
+
+[tutorial.044238]
+Focus,
+
+[tutorial.044251]
+    change the final
+
+[tutorial.044276]
+evade rate. With an effect that modifies this chance, even
+
+[tutorial.044335]
+when the final hit rate works out at 100% you can still lower it
+
+[tutorial.044394]
+to some extent.
+
+[tutorial.044453]
+ 
+
+[tutorial.044490]
+A.
+
+[tutorial.044503]
+Stats and Spirits raise the evade rate
+
+[tutorial.044552]
+Raising the pilot stat
+
+[tutorial.044579]
+Evade
+
+[tutorial.044592]
+    raises the unit's evade rate along
+
+[tutorial.044629]
+with it. Pilots can also learn Special Skills that raise the evade
+
+[tutorial.044690]
+rate. These are the typical Special Skills.
+
+[tutorial.044751]
+ 
+
+[tutorial.044786]
+Instinct
+
+[tutorial.044801]
+At morale 130 or more, the final hit and evade rates
+
+[tutorial.044850]
+go up by 10%.
+
+[tutorial.044877]
+Raise Stats
+
+[tutorial.044896]
+and
+
+[tutorial.044907]
+   Learn Skill
+
+[tutorial.044930]
+are done in the Intermission in
+
+[tutorial.044963]
+Pilot Training.
+
+[tutorial.044986]
+Training
+
+[tutorial.045033]
+costs the
+
+[tutorial.045068]
+PP
+
+[tutorial.045081]
+you win in battles.
+
+[tutorial.045108]
+And once you are out on the battle map,
+
+[tutorial.045149]
+     Spirit Commands
+
+[tutorial.045170]
+          can
+
+[tutorial.045185]
+raise the evade rate. These are the typical Spirit Commands
+
+[tutorial.045246]
+that do so.
+
+[tutorial.045281]
+Focus
+
+[tutorial.045294]
+For one turn, the final hit and evade rates go up
+
+[tutorial.045341]
+by 30%.
+
+[tutorial.045368]
+Flash
+
+[tutorial.045385]
+Evades the enemy's attack completely, for the
+
+[tutorial.045434]
+next battle only.
+
+[tutorial.045466]
+A.
+
+[tutorial.045479]
+Raise your mobility
+
+[tutorial.045510]
+During the Intermission,
+
+[tutorial.045539]
+ upgrades
+
+[tutorial.045556]
+  to the unit's
+
+[tutorial.045573]
+       mobility
+
+[tutorial.045588]
+         make
+
+[tutorial.045605]
+it easier to evade attacks. Upgrades cost the credits
+
+[tutorial.045666]
+you win in battles on the map:
+
+[tutorial.045705]
+credits
+
+[tutorial.045718]
+     are what it takes.
+
+[tutorial.045745]
+And equipping
+
+[tutorial.045766]
+ Power Parts
+
+[tutorial.045785]
+   can raise a unit's mobility as well.
+
+[tutorial.045822]
+These are the typical Power Parts.
+
+[tutorial.045881]
+Magnet Coating
+
+[tutorial.045912]
+Unit's mobility +10.
+
+[tutorial.045949]
+Inertial Control
+
+[tutorial.045974]
+Unit's mobility +20.
+
+[tutorial.046011]
+And the larger the
+
+[tutorial.046050]
+size
+
+[tutorial.046065]
+of the enemy unit
+
+[tutorial.046088]
+that attacks, the higher your evade rate. There are five sizes,
+
+[tutorial.046147]
+3L, 2L, L, M and S,
+
+[tutorial.046178]
+and the wider the difference, the
+
+[tutorial.046217]
+larger the modifier.
+
+[tutorial.046266]
+A.
+
+[tutorial.046279]
+Use the terrain of the battle map
+
+[tutorial.046316]
+The evade rate also changes with the
+
+[tutorial.046373]
+ 
+
+[tutorial.046384]
+Terrain Rank of the unit,
+
+[tutorial.046409]
+          worked out from its own and
+
+[tutorial.046444]
+       the pilot's
+
+[tutorial.046465]
+(S, A, B, C, D or -).
+
+[tutorial.046494]
+S gives the highest evade rate, then the
+
+[tutorial.046535]
+others in order.
+
+[tutorial.046556]
+Terrain Rank
+
+[tutorial.046573]
+S
+
+[tutorial.046584]
+A
+
+[tutorial.046595]
+B
+
+[tutorial.046606]
+C
+
+[tutorial.046617]
+D
+
+[tutorial.046628]
+Points
+
+[tutorial.046645]
+5
+
+[tutorial.046656]
+4
+
+[tutorial.046667]
+3
+
+[tutorial.046678]
+2
+
+[tutorial.046689]
+1
+
+[tutorial.046700]
+Turn the Terrain Ranks of unit and pilot into points with the
+
+[tutorial.046759]
+table above,
+
+[tutorial.046774]
+          add them and halve the sum: the rank with those
+
+[tutorial.046829]
+points is the Terrain Rank of the unit.
+
+[tutorial.046860]
+ 
+
+[tutorial.046881]
+(Fractions are dropped)
+
+[tutorial.046918]
+You can raise a pilot's Terrain Rank in
+
+[tutorial.046977]
+Pilot Training
+
+[tutorial.047000]
+during the Intermission.
+
+[tutorial.047031]
+A unit's Terrain Rank, like its move type, can be raised by
+
+[tutorial.047090]
+equipping Power Parts.
+
+[tutorial.047162]
+A.
+
+[tutorial.047175]
+Move away, and attacks hit less easily
+
+[tutorial.047224]
+The farther you are from
+
+[tutorial.047255]
+the attacker, the easier to evade.
+
+[tutorial.047292]
+Move squads you do not want shot down far from the enemy,
+
+[tutorial.047353]
+out of its range if you can.
+
+[tutorial.047418]
+A.
+
+[tutorial.047431]
+When it matters, choose Evade
+
+[tutorial.047474]
+In the Tri Formation, the evade rate of the members gets
+
+[tutorial.047533]
++20%.
+
+[tutorial.047576]
+And if you give up the counter, the surest way to raise
+
+[tutorial.047635]
+the evade rate is
+
+[tutorial.047660]
+Evade,
+
+[tutorial.047673]
+     which halves the final hit rate.
+
+[tutorial.047714]
+ 
+
+[tutorial.047754]
+A.
+
+[tutorial.047767]
+An important value for damage in battle
+
+[tutorial.047808]
+Morale
+
+[tutorial.047821]
+    is a pilot stat that affects the damage you do in
+
+[tutorial.047876]
+attack and the damage you take when attacked.
+
+[tutorial.047937]
+Weapons,
+
+[tutorial.047956]
+Special Skills
+
+[tutorial.047975]
+  and
+
+[tutorial.047986]
+     Special Abilities
+
+[tutorial.048003]
+                may need it
+
+[tutorial.048034]
+before you can use them, so raising morale in battle is a top
+
+[tutorial.048095]
+priority.
+
+[tutorial.048110]
+Here we explain some of the ways to raise a pilot's morale.
+
+[tutorial.048169]
+ 
+
+[tutorial.048202]
+A.
+
+[tutorial.048215]
+Battles make morale go up and down
+
+[tutorial.048252]
+With each battle, a pilot's morale goes up or down. What
+
+[tutorial.048311]
+makes it change depends on the pilot's
+
+[tutorial.048372]
+personality.
+
+[tutorial.048385]
+ 
+
+[tutorial.048412]
+A bold pilot gets angry when an ally is shot down, and morale
+
+[tutorial.048471]
+goes up. A timid pilot, on the other hand, shrinks back, and
+
+[tutorial.048532]
+morale goes down.
+
+[tutorial.048581]
+Shooting down an enemy raises morale too, but the
+
+[tutorial.048622]
+                       difficulty
+
+[tutorial.048637]
+                           
+
+[tutorial.048658]
+decides how much: the harder it is (HARD, then NORMAL, then
+
+[tutorial.048719]
+EASY), the less your morale goes up.
+
+[tutorial.048776]
+The commands below also lower morale. Even so, they never
+
+[tutorial.048835]
+bring it below 100.
+
+[tutorial.048896]
+ 
+
+[tutorial.048915]
+Command
+
+[tutorial.048936]
+Resupply
+
+[tutorial.048949]
+         received
+
+[tutorial.048966]
+Morale
+
+[tutorial.048979]
+    -10
+
+[tutorial.048994]
+Going to
+
+[tutorial.049009]
+   Board
+
+[tutorial.049022]
+      or
+
+[tutorial.049037]
+Collect
+
+[tutorial.049050]
+     by ship
+
+[tutorial.049063]
+Morale
+
+[tutorial.049076]
+    -5
+
+[tutorial.049098]
+A.
+
+[tutorial.049111]
+Spirit Commands can raise it at once
+
+[tutorial.049152]
+Spirit Commands
+
+[tutorial.049173]
+     include some that raise morale. With them,
+
+[tutorial.049220]
+you can use powerful weapons and Special Skills that need
+
+[tutorial.049281]
+morale even when the battle map has only just started. These
+
+[tutorial.049342]
+are the typical ones.
+
+[tutorial.049387]
+Spirit
+
+[tutorial.049400]
+Raises the user's morale by 10.
+
+[tutorial.049449]
+Drive
+
+[tutorial.049462]
+Raises the user's morale by 30.
+
+[tutorial.049511]
+Rouse
+
+[tutorial.049524]
+Raises the morale of every pilot in the squad by 5
+
+[tutorial.049573]
+(the user included).
+
+[tutorial.049610]
+A.
+
+[tutorial.049623]
+Special Skills raise morale quickly
+
+[tutorial.049672]
+Among pilots'
+
+[tutorial.049693]
+Special Skills
+
+[tutorial.049712]
+  many have to do with morale. The
+
+[tutorial.049749]
+list is below: choose Special Skills that suit your units, and have
+
+[tutorial.049810]
+them learned.
+
+[tutorial.049863]
+Fighter's Spirit
+
+[tutorial.049878]
+Morale +5 at sortie. Best for pilots of
+
+[tutorial.049919]
+units whose weapons often need
+
+[tutorial.049960]
+morale.
+
+[tutorial.049983]
+Morale Boost
+
+[tutorial.050000]
+Morale +3 at the start of each Player
+
+[tutorial.050041]
+Phase, from the turn after the sortie.
+
+[tutorial.050082]
+Goes well with a style of play that takes
+
+[tutorial.050123]
+its time and proceeds with care.
+
+[tutorial.050164]
+ 
+
+[tutorial.050201]
+Morale+ (Evade)
+
+[tutorial.050224]
+Evading an enemy attack gives morale
+
+[tutorial.050265]
++1, on top of the usual change. Good for
+
+[tutorial.050306]
+pilots who are good at evading.
+
+[tutorial.050347]
+ 
+
+[tutorial.050380]
+Morale+ (Hit)
+
+[tutorial.050403]
+Hitting an enemy gives morale +1, on
+
+[tutorial.050444]
+top of the usual change. We recommend
+
+[tutorial.050485]
+it for pilots who go to the front and
+
+[tutorial.050526]
+counter the enemy's attacks.
+
+[tutorial.050567]
+ 
+
+[tutorial.050592]
+Morale+ (Damage)
+
+[tutorial.050619]
+Taking damage from an enemy gives
+
+[tutorial.050660]
+morale +2, on top of the usual change.
+
+[tutorial.050701]
+Suits pilots of super robots, who take
+
+[tutorial.050742]
+attacks head-on instead of evading
+
+[tutorial.050783]
+them.
+
+[tutorial.050808]
+Morale+ (Kill)
+
+[tutorial.050831]
+When an allied squad shoots down an
+
+[tutorial.050872]
+enemy or wipes out a squad, morale +1,
+
+[tutorial.050913]
+on top of the usual change.
+
+[tutorial.050954]
+Useful whichever pilot learns it.
+
+[tutorial.050995]
+ 
+
+[tutorial.051010]
+Break Limit
+
+[tutorial.051031]
+The limit of morale, normally 150,
+
+[tutorial.051072]
+becomes 170. Works better still with a
+
+[tutorial.051113]
+unit of high attack power.
+
+[tutorial.051150]
+Ace Pilot
+
+[tutorial.051175]
+A pilot with 50 kills or more gets 1.2
+
+[tutorial.051216]
+times the credits for shooting down
+
+[tutorial.051257]
+enemies, and morale +5 at sortie.
+
+[tutorial.051296]
+Top Ace
+
+[tutorial.051317]
+The three of your pilots with
+
+[tutorial.051358]
+the most kills get morale +5
+
+[tutorial.051399]
+at sortie. This effect
+
+[tutorial.051434]
+adds to
+
+[tutorial.051449]
+that of Ace Pilot,
+
+[tutorial.051478]
+so with both of
+
+[tutorial.051499]
+them a pilot may get morale +10.
+
+[tutorial.051540]
+ 
+
+[tutorial.051578]
+A.
+
+[tutorial.051591]
+It takes a Repair or a Resupply Device
+
+[tutorial.051630]
+You cannot win battles just by attacking blindly. At times you
+
+[tutorial.051689]
+will need to repair units that have taken damage, and to
+
+[tutorial.051750]
+resupply units that have run low on EN or ammo.
+
+[tutorial.051811]
+ 
+
+[tutorial.051842]
+Use the two commands for backing up your allies, explained
+
+[tutorial.051901]
+from the next item on, and every other means of recovery to
+
+[tutorial.051962]
+lead your force to victory.
+
+[tutorial.052010]
+A.
+
+[tutorial.052023]
+Recovers the HP of a damaged squad
+
+[tutorial.052062]
+Units with the
+
+[tutorial.052079]
+        Repair Device
+
+[tutorial.052096]
+                 ability can use this command. It
+
+[tutorial.052139]
+repairs the damage of every unit in an adjacent squad or in their
+
+[tutorial.052200]
+own. The higher the level of the repairing pilot, the more HP is
+
+[tutorial.052261]
+recovered.
+
+[tutorial.052324]
+With the skill
+
+[tutorial.052343]
+   Mechanic,
+
+[tutorial.052360]
+    a pilot recovers 1.5 times the usual
+
+[tutorial.052401]
+amount of HP.
+
+[tutorial.052458]
+A squad with a Repair Device also gets a Squad
+
+[tutorial.052517]
+Bonus,
+
+[tutorial.052532]
+HP Recovery:
+
+[tutorial.052549]
+        just after the start of the
+
+[tutorial.052596]
+Player Phase,
+
+[tutorial.052617]
+for each unit in the squad with a Repair Device,
+
+[tutorial.052666]
+every unit recovers 10% of its HP.
+
+[tutorial.052707]
+ 
+
+[tutorial.052746]
+A.
+
+[tutorial.052759]
+Restores lost EN and ammo
+
+[tutorial.052798]
+Units with the
+
+[tutorial.052815]
+        Resupply Device
+
+[tutorial.052832]
+                     ability can use this command.
+
+[tutorial.052875]
+It fully restores the EN and ammo of one unit in an adjacent
+
+[tutorial.052936]
+squad or in their own (but not of the unit that resupplies).
+
+[tutorial.052997]
+ 
+
+[tutorial.053028]
+The unit loses 10 morale
+
+[tutorial.053071]
+when resupplied.
+
+[tutorial.053098]
+This never brings its morale below 100. If it was under 100
+
+[tutorial.053159]
+already, it does not go down any further.
+
+[tutorial.053220]
+ 
+
+[tutorial.053247]
+Normally you can only resupply before moving, but with the
+
+[tutorial.053306]
+skill
+
+[tutorial.053317]
+   Resupplier
+
+[tutorial.053334]
+      a pilot can resupply after moving as well.
+
+[tutorial.053385]
+ 
+
+[tutorial.053410]
+A squad with a Resupply Device also gets a Squad
+
+[tutorial.053469]
+Bonus,
+
+[tutorial.053484]
+EN Recovery:
+
+[tutorial.053501]
+        just after the start of the
+
+[tutorial.053548]
+Player Phase,
+
+[tutorial.053569]
+for each unit in the squad with a Resupply Device,
+
+[tutorial.053618]
+every unit recovers 10% of its EN.
+
+[tutorial.053659]
+ 
+
+[tutorial.053690]
+A.
+
+[tutorial.053703]
+Be prepared for the unexpected
+
+[tutorial.053750]
+Repair and Resupply Devices are not the only means of
+
+[tutorial.053809]
+recovering HP and EN.
+
+[tutorial.053840]
+Spirit Commands
+
+[tutorial.053861]
+Many Spirit Commands recover HP and EN. For HP above
+
+[tutorial.053916]
+all there is a wide variety: some recover the user only,
+
+[tutorial.053973]
+some one unit, some the whole squad and some all allies.
+
+[tutorial.054030]
+These are the typical ones.
+
+[tutorial.054087]
+ 
+
+[tutorial.054138]
+Vigor
+
+[tutorial.054151]
+Recovers 30% of the unit's own maximum HP.
+
+[tutorial.054200]
+ 
+
+[tutorial.054215]
+Trust
+
+[tutorial.054228]
+Recovers 2500 HP of one chosen allied unit.
+
+[tutorial.054277]
+ 
+
+[tutorial.054298]
+Resupply
+
+[tutorial.054311]
+     Fully restores the EN and ammo of one chosen
+
+[tutorial.054360]
+allied unit.
+
+[tutorial.054385]
+Power Parts
+
+[tutorial.054404]
+Some Power Parts recover HP, EN or ammo. These are
+
+[tutorial.054459]
+the typical parts.
+
+[tutorial.054516]
+They are gone once used:
+
+[tutorial.054547]
+ consumables.
+
+[tutorial.054572]
+They can also
+
+[tutorial.054591]
+be used on the other units of the squad, and battleships
+
+[tutorial.054648]
+alone can use them on an adjacent squad.
+
+[tutorial.054705]
+ 
+
+[tutorial.054726]
+Repair Kit
+
+[tutorial.054747]
+Fully recovers HP.
+
+[tutorial.054780]
+Propellant Tank
+
+[tutorial.054807]
+Fully recovers EN.
+
+[tutorial.054840]
+Cartridge
+
+[tutorial.054861]
+Fully restores ammo.
+
+[tutorial.054894]
+Nanomachine Unit
+
+[tutorial.054921]
+At the start of the Player Phase,
+
+[tutorial.054956]
+recovers 10% of maximum HP.
+
+[tutorial.054991]
+ 
+
+[tutorial.055018]
+A.
+
+[tutorial.055031]
+Move to a place where you recover
+
+[tutorial.055076]
+On the battle map,
+
+[tutorial.055103]
+some terrain recovers HP
+
+[tutorial.055144]
+and EN.
+
+[tutorial.055161]
+Units aboard a battleship can recover in the same way.
+
+[tutorial.055214]
+ 
+
+[tutorial.055245]
+Terrain effect
+
+[tutorial.055262]
+Some terrain has an effect that recovers HP or EN. Use it
+
+[tutorial.055317]
+well and battles will go your way. But remember that
+
+[tutorial.055376]
+enemy units get the same effect.
+
+[tutorial.055433]
+ 
+
+[tutorial.055492]
+To see the effect of a terrain, press the X button on it
+
+[tutorial.055547]
+on the map.
+
+[tutorial.055574]
+* A squad that is flying does not get this recovery.
+
+[tutorial.055631]
+ 
+
+[tutorial.055662]
+Boarding
+
+[tutorial.055675]
+Units aboard a battleship
+
+[tutorial.055716]
+recover 15% of
+
+[tutorial.055739]
+maximum HP and EN and all their ammo at the start of the
+
+[tutorial.055796]
+next Player Phase.
+
+[tutorial.055815]
+ 
+
+[tutorial.055832]
+Units taken aboard a battleship
+
+[tutorial.055869]
+lose 5 morale on
+
+[tutorial.055896]
+boarding.
+
+[tutorial.055911]
+    This never brings their morale below 100. If it was
+
+[tutorial.055962]
+under 100 already, it does not go down any further.
+
+[tutorial.056019]
+ 
+
+[tutorial.056074]
+A.
+
+[tutorial.056087]
+They assist in battle in many ways
+
+[tutorial.056130]
+Spirit Commands
+
+[tutorial.056151]
+     do many things, and used well they can
+
+[tutorial.056198]
+decide the tactics on the map. There are 35 kinds, and each pilot
+
+[tutorial.056259]
+has five at most. Not all of them can be used when the game
+
+[tutorial.056322]
+starts: pilots learn them as their levels go up.
+
+[tutorial.056383]
+ 
+
+[tutorial.056440]
+These Spirit Commands do not help in battle directly, but are
+
+[tutorial.056499]
+handy if you use them well.
+
+[tutorial.056540]
+Mercy
+
+[tutorial.056557]
+Even if your damage would bring the enemy's HP
+
+[tutorial.056606]
+to 0, it is left with 10 HP instead of being finished
+
+[tutorial.056655]
+off. Works only when your Skill is higher than the
+
+[tutorial.056704]
+enemy's.
+
+[tutorial.056735]
+Fortune
+
+[tutorial.056748]
+Doubles the credits gained in the next battle.
+
+[tutorial.056797]
+Scan
+
+[tutorial.056810]
+Shows the stats of the chosen enemy squad.
+
+[tutorial.056853]
+Analyze
+
+[tutorial.056866]
+For one turn, lowers the attack power and
+
+[tutorial.056915]
+defense of a whole enemy squad by 10%.
+
+[tutorial.056954]
+A.
+
+[tutorial.056967]
+You cannot use Spirit Commands without it
+
+[tutorial.057014]
+Also called Spirit Points,
+
+[tutorial.057047]
+SP
+
+[tutorial.057060]
+are what you need to use
+
+[tutorial.057091]
+Spirit Commands. To use one on the battle map, the pilot must
+
+[tutorial.057152]
+spend SP. The same Spirit Command costs different pilots
+
+[tutorial.057213]
+different amounts of SP.
+
+[tutorial.057274]
+ 
+
+[tutorial.057287]
+SP increases as the pilot's level goes up.
+
+[tutorial.057348]
+Learning the
+
+[tutorial.057367]
+  SP Up
+
+[tutorial.057386]
+skill can also increase the maximum SP.
+
+[tutorial.057427]
+ 
+
+[tutorial.057454]
+Spirit Commands are powerful, but
+
+[tutorial.057489]
+       SP is not unlimited.
+
+[tutorial.057522]
+ 
+
+[tutorial.057533]
+There are few ways to recover the SP you spend on a battle
+
+[tutorial.057594]
+map: only a handful of Power Parts and Special Skills do it.
+
+[tutorial.057657]
+So choose your moment with care. As
+
+[tutorial.057718]
+a rule, we recommend
+
+[tutorial.057747]
+using them on strong enemies.
+
+[tutorial.057788]
+ 
+
+[tutorial.057834]
+A.
+
+[tutorial.057847]
+The equipment that only some units have
+
+[tutorial.057892]
+They do many things and give units character.
+
+[tutorial.057943]
+Abilities
+
+[tutorial.057960]
+are many, and a good number have an effect in battle. These
+
+[tutorial.058021]
+are the typical ones.
+
+[tutorial.058064]
+- Abilities that help in attack
+
+[tutorial.058097]
+Mazin Power
+
+[tutorial.058118]
+Element System
+
+[tutorial.058145]
+- Abilities that help in defense
+
+[tutorial.058178]
+Sword
+
+[tutorial.058193]
+Shield
+
+[tutorial.058208]
+Barriers
+
+[tutorial.058225]
+Armor
+
+[tutorial.058244]
+Double Image and the like
+
+[tutorial.058259]
+Against added effects
+
+[tutorial.058280]
+Here we explain what each of them does.
+
+[tutorial.058346]
+A.
+
+[tutorial.058359]
+Abilities that raise the damage you do
+
+[tutorial.058404]
+Some of the Special Abilities units have are useful in attack.
+
+[tutorial.058463]
+These are the typical ones.
+
+[tutorial.058514]
+Mazin Power
+
+[tutorial.058535]
+The Special Ability of Mazinger Z and
+
+[tutorial.058574]
+Great Mazinger.
+
+[tutorial.058613]
+Works at morale 130 up:
+
+[tutorial.058646]
+the final
+
+[tutorial.058661]
+damage you do is 1.25 times as high.
+
+[tutorial.058700]
+ 
+
+[tutorial.058721]
+Element System
+
+[tutorial.058748]
+The Special Ability of Aquarion.
+
+[tutorial.058787]
+At morale 130 or more, the
+
+[tutorial.058822]
+Head
+
+[tutorial.058835]
+(the main pilot) gets for each stat
+
+[tutorial.058874]
+(Melee and so on) the highest
+
+[tutorial.058913]
+value among its three pilots.
+
+[tutorial.058952]
+ 
+
+[tutorial.058963]
+The pilot's stats are then replaced
+
+[tutorial.059000]
+by the highest ones, and shown in
+
+[tutorial.059039]
+blue.
+
+[tutorial.059066]
+Many Special Abilities work once morale reaches a certain
+
+[tutorial.059125]
+value. So we recommend raising the morale of units that have
+
+[tutorial.059186]
+them first.
+
+[tutorial.059242]
+A.
+
+[tutorial.059255]
+Abilities that bring out pilots' skills
+
+[tutorial.059304]
+Many of the Special Abilities robots have are useful in
+
+[tutorial.059363]
+defense. From here on we explain the typical ones.
+
+[tutorial.059424]
+ 
+
+[tutorial.059443]
+Sword
+
+[tutorial.059458]
+Units with this show a Sword icon on their
+
+[tutorial.059507]
+ 
+
+[tutorial.059518]
+screen. If the pilot aboard has learned
+
+[tutorial.059569]
+the Special Skill
+
+[tutorial.059594]
+Blocking,
+
+[tutorial.059615]
+there is a certain
+
+[tutorial.059638]
+chance of nullifying an attack
+
+[tutorial.059689]
+by sword or missiles:
+
+[tutorial.059720]
+Cut Down.
+
+[tutorial.059737]
+  The chance
+
+[tutorial.059758]
+depends on the difference in Skill between you and
+
+[tutorial.059809]
+the enemy.
+
+[tutorial.059826]
+Shield
+
+[tutorial.059841]
+Units with this show a Shield icon on their
+
+[tutorial.059890]
+ 
+
+[tutorial.059901]
+screen. If the pilot aboard has learned
+
+[tutorial.059952]
+the Special Skill
+
+[tutorial.059977]
+Blocking,
+
+[tutorial.059998]
+there is a certain
+
+[tutorial.060021]
+chance of cutting the
+
+[tutorial.060072]
+damage taken to 40%:
+
+[tutorial.060101]
+Shield Defense.
+
+[tutorial.060122]
+   The chance
+
+[tutorial.060141]
+depends on the difference in Skill between you and
+
+[tutorial.060192]
+the enemy, but it always works when you choose
+
+[tutorial.060243]
+Defend in battle.
+
+[tutorial.060282]
+A.
+
+[tutorial.060295]
+Abilities that nullify or reduce damage
+
+[tutorial.060342]
+Barriers
+
+[tutorial.060359]
+Barriers either
+
+[tutorial.060390]
+"reduce"
+
+[tutorial.060417]
+or
+
+[tutorial.060428]
+ "nullify"
+
+[tutorial.060443]
+ 
+
+[tutorial.060466]
+damage.
+
+[tutorial.060491]
+The kind that reduces damage always cuts the final
+
+[tutorial.060548]
+damage of attacks with the trait the barrier is set for.
+
+[tutorial.060607]
+ 
+
+[tutorial.060632]
+The kind that nullifies damage makes the
+
+[tutorial.060689]
+final damage 0 when the damage from the
+
+[tutorial.060750]
+enemy is no more than the barrier can stop.
+
+[tutorial.060809]
+If it is more than that, the barrier fails, and
+
+[tutorial.060856]
+100% of the
+
+[tutorial.060877]
+final damage gets through.
+
+[tutorial.060902]
+ 
+
+[tutorial.060925]
+No barrier of either kind works when there is not enough
+
+[tutorial.060982]
+EN.
+
+[tutorial.061017]
+Some barriers can also be equipped as Power Parts. These
+
+[tutorial.061074]
+are the typical ones.
+
+[tutorial.061131]
+I-Field
+
+[tutorial.061152]
+Cuts the damage of ranged beam
+
+[tutorial.061189]
+attacks by 1000. Uses 5 EN when it
+
+[tutorial.061226]
+works.
+
+[tutorial.061259]
+Barrier Field
+
+[tutorial.061286]
+Cuts the damage of all traits by
+
+[tutorial.061323]
+1000. Uses 10 EN when it works.
+
+[tutorial.061360]
+ 
+
+[tutorial.061381]
+* Only in the Center Formation can the effect of a barrier
+
+[tutorial.061438]
+cover the whole squad.
+
+[tutorial.061493]
+Armor
+
+[tutorial.061512]
+Abilities that reduce or nullify the damage taken.
+
+[tutorial.061569]
+Apart from not covering a squad, they do the same as
+
+[tutorial.061628]
+barriers and work the same way. These are the typical ones.
+
+[tutorial.061681]
+Beam Coating
+
+[tutorial.061702]
+Cuts the damage of ranged beam
+
+[tutorial.061739]
+attacks by 700. Uses 5 EN when it
+
+[tutorial.061778]
+works.
+
+[tutorial.061807]
+VPS Armor
+
+[tutorial.061826]
+Cuts all damage but that of beams
+
+[tutorial.061863]
+by 2000. Uses 10 EN when it works.
+
+[tutorial.061900]
+ 
+
+[tutorial.061929]
+Double Image and the like
+
+[tutorial.061944]
+Abilities that work at morale 130 or more, with a certain
+
+[tutorial.062003]
+chance of evading the enemy's attack. These are the typical
+
+[tutorial.062064]
+ones, the units that have them and the chance of each.
+
+[tutorial.062099]
+Mach Special
+
+[tutorial.062124]
+Getter Liger
+
+[tutorial.062149]
+50%
+
+[tutorial.062164]
+Double Image
+
+[tutorial.062177]
+Destiny Gundam
+
+[tutorial.062206]
+50%
+
+[tutorial.062221]
+Subspace Entry
+
+[tutorial.062240]
+Baldios
+
+[tutorial.062261]
+25%
+
+[tutorial.062276]
+Overskill
+
+[tutorial.062299]
+King Gainer
+
+[tutorial.062322]
+30%
+
+[tutorial.062346]
+A.
+
+[tutorial.062359]
+Abilities that stop Special Effects
+
+[tutorial.062398]
+Against added effects
+
+[tutorial.062419]
+These cancel the
+
+[tutorial.062446]
+Special Effects
+
+[tutorial.062463]
+          of enemy attacks.
+
+[tutorial.062494]
+Each of them cancels different Special Effects.
+
+[tutorial.062553]
+These are the typical ones.
+
+[tutorial.062592]
+- Anti-Spirit Attack
+
+[tutorial.062613]
+Cancels those that act on the pilot, by halving stats or
+
+[tutorial.062668]
+lowering morale or SP: the
+
+[tutorial.062699]
+ P-type effects.
+
+[tutorial.062722]
+ 
+
+[tutorial.062741]
+ 
+
+[tutorial.062756]
+- All-Disabler
+
+[tutorial.062785]
+Cancels every Special Effect.
+
+[tutorial.062842]
+A.
+
+[tutorial.062855]
+Abilities that change how units move
+
+[tutorial.062898]
+Some of the Special Abilities affect how a unit moves. These
+
+[tutorial.062957]
+are the typical ones.
+
+[tutorial.063002]
+Transform, Combine, Separate
+
+[tutorial.063027]
+These change the unit into another form on the map. The
+
+[tutorial.063084]
+unit's features change with it, and its move type and
+
+[tutorial.063141]
+movement may change too.
+
+[tutorial.063178]
+A.
+
+[tutorial.063191]
+They turn a battle in your favor
+
+[tutorial.063224]
+Pilots' own
+
+[tutorial.063249]
+Special Skills
+
+[tutorial.063268]
+  come in great number: from
+
+[tutorial.063301]
+some that any pilot can learn to abilities from the original works
+
+[tutorial.063362]
+that nobody else can. From the next item on, we explain them
+
+[tutorial.063423]
+by purpose.
+
+[tutorial.063498]
+A.
+
+[tutorial.063511]
+More attacks and more damage
+
+[tutorial.063556]
+Support Attack
+
+[tutorial.063573]
+The skill of joining in after the attack of an adjacent squad's
+
+[tutorial.063630]
+leader and the enemy's counter. It can be used as many times
+
+[tutorial.063689]
+a turn as its skill level.
+
+[tutorial.063750]
+For more about Support Attacks, see
+
+[tutorial.063785]
+            "4. Ways to Attack",
+
+[tutorial.063818]
+ 
+
+[tutorial.063829]
+"Q5. Support Attack".
+
+[tutorial.063856]
+ 
+
+[tutorial.063889]
+Co-op Attack
+
+[tutorial.063906]
+Used with the
+
+[tutorial.063925]
+    Support Attack
+
+[tutorial.063942]
+               skill. The Support Attacks
+
+[tutorial.063981]
+this pilot takes part in are sure to be
+
+[tutorial.064022]
+critical (1.25 times
+
+[tutorial.064049]
+the damage).
+
+[tutorial.064074]
+We recommend teaching it to pilots with a
+
+[tutorial.064117]
+high level of Support Attack.
+
+[tutorial.064176]
+Assist Attack
+
+[tutorial.064193]
+When this pilot takes part in a Squad Attack, the damage
+
+[tutorial.064250]
+done is
+
+[tutorial.064261]
+         20% higher. It works well when learned by pilots you
+
+[tutorial.064318]
+use as members.
+
+[tutorial.064345]
+Focused Attack
+
+[tutorial.064362]
+When this pilot uses an All Attack, 15% is added to the
+
+[tutorial.064419]
+damage that is lost to the number of units in the squad.
+
+[tutorial.064456]
+                                      To
+
+[tutorial.064489]
+use it well, it is best to teach it to pilots who often use All
+
+[tutorial.064548]
+Attacks.
+
+[tutorial.064569]
+The list below shows the lost damage and the correction.
+
+[tutorial.064616]
+Units in squad
+
+[tutorial.064635]
+Without
+
+[tutorial.064654]
+With the skill
+
+[tutorial.064673]
+1 unit
+
+[tutorial.064686]
+100%
+
+[tutorial.064703]
+100%
+
+[tutorial.064720]
+2 units
+
+[tutorial.064733]
+80%
+
+[tutorial.064748]
+95%
+
+[tutorial.064763]
+3 units
+
+[tutorial.064776]
+60%
+
+[tutorial.064791]
+75%
+
+[tutorial.064806]
+Ignore Size
+
+[tutorial.064831]
+Ignores the damage lost to a difference in size.
+
+[tutorial.064882]
+Normally,
+
+[tutorial.064897]
+when the target's
+
+[tutorial.064930]
+size
+
+[tutorial.064945]
+is larger than your unit's,
+
+[tutorial.064974]
+the damage gets smaller, but not for a unit with a pilot who
+
+[tutorial.065033]
+has this skill. Teach it to pilots of small units (S and M), and you
+
+[tutorial.065092]
+can expect more damage.
+
+[tutorial.065151]
+ 
+
+[tutorial.065210]
+A.
+
+[tutorial.065223]
+There are few, but they surely work
+
+[tutorial.065264]
+Potential
+
+[tutorial.065277]
+As HP goes down, the
+
+[tutorial.065304]
+  hit, evade and critical rates and the
+
+[tutorial.065345]
+defense go up.
+
+[tutorial.065366]
+  As the skill level goes up, it starts to work with
+
+[tutorial.065415]
+less HP lost.
+
+[tutorial.065476]
+Instinct
+
+[tutorial.065491]
+Works at morale 130 up: the
+
+[tutorial.065524]
+ final hit and evade rates go
+
+[tutorial.065557]
+up by 10%.
+
+[tutorial.065576]
+As it is added to the final value, you are sure of at
+
+[tutorial.065625]
+least 10% against any enemy when this skill works.
+
+[tutorial.065684]
+ 
+
+[tutorial.065717]
+Besides Potential and Instinct, other skills improve hitting and
+
+[tutorial.065776]
+evading, but they cannot be learned in
+
+[tutorial.065811]
+             Pilot Training.
+
+[tutorial.065834]
+        These are
+
+[tutorial.065855]
+the typical ones.
+
+[tutorial.065902]
+Newtype
+
+[tutorial.065923]
+Cyber-Newtype
+
+[tutorial.065940]
+Newtype (X)
+
+[tutorial.065967]
+Artificial Newtype
+
+[tutorial.065992]
+Category F
+
+[tutorial.066013]
+SEED
+
+[tutorial.066030]
+Extended
+
+[tutorial.066055]
+Psychic Power
+
+[tutorial.066070]
+Lifting
+
+[tutorial.066093]
+Oversense
+
+[tutorial.066116]
+Genius
+
+[tutorial.066138]
+A.
+
+[tutorial.066151]
+Skills that protect you and your comrades
+
+[tutorial.066194]
+Blocking
+
+[tutorial.066215]
+When a pilot with Blocking is aboard a unit with the
+
+[tutorial.066272]
+Sword or Shield
+
+[tutorial.066295]
+ability, there is a chance of
+
+[tutorial.066340]
+a
+
+[tutorial.066351]
+Cut Down
+
+[tutorial.066368]
+  or
+
+[tutorial.066385]
+Shield Defense.
+
+[tutorial.066406]
+   For both, the chance
+
+[tutorial.066435]
+depends on the difference in Skill between you and the
+
+[tutorial.066494]
+enemy.
+
+[tutorial.066513]
+Cut Down
+
+[tutorial.066530]
+Nullifies certain attacks (by swords,
+
+[tutorial.066573]
+missiles and so on).
+
+[tutorial.066592]
+Shield Defense
+
+[tutorial.066613]
+Cuts the damage from the enemy to 40%.
+
+[tutorial.066656]
+Always works if you choose
+
+[tutorial.066679]
+                    Defend
+
+[tutorial.066692]
+                          in
+
+[tutorial.066717]
+battle.
+
+[tutorial.066738]
+Support Defend
+
+[tutorial.066755]
+When a unit whose pilot has this skill is in the same squad, it
+
+[tutorial.066812]
+takes the enemy's attack instead, while defending. But
+
+[tutorial.066871]
+Support Defend does not work against All Attacks.
+
+[tutorial.066930]
+ 
+
+[tutorial.066970]
+A.
+
+[tutorial.066983]
+Skills that give morale more chances to rise
+
+[tutorial.067028]
+Morale
+
+[tutorial.067041]
+    matters: weapons need it, and it affects attack power
+
+[tutorial.067096]
+and defense. Many Special Skills help to raise it, some every turn
+
+[tutorial.067157]
+by themselves, others at sortie. If you have PP to spare, you will
+
+[tutorial.067218]
+certainly want your pilots to learn them.
+
+[tutorial.067279]
+ 
+
+[tutorial.067340]
+ 
+
+[tutorial.067357]
+For the Special Skills that raise and lower morale, see
+
+[tutorial.067412]
+"9. Morale",
+
+[tutorial.067441]
+ 
+
+[tutorial.067452]
+"Q4. How to raise morale?
+
+[tutorial.067491]
+(Special Skills)".
+
+[tutorial.067518]
+ 
+
+[tutorial.067562]
+A.
+
+[tutorial.067575]
+The money you need to upgrade units
+
+[tutorial.067610]
+Upgrades
+
+[tutorial.067633]
+to units and weapons cost credits. You get
+
+[tutorial.067678]
+credits by shooting down enemies, and there are some ways to
+
+[tutorial.067739]
+get more of them.
+
+[tutorial.067794]
+Spirit Commands
+
+[tutorial.067815]
+Some Spirit Commands raise the credits you gain.
+
+[tutorial.067870]
+ 
+
+[tutorial.067891]
+Fortune
+
+[tutorial.067904]
+  Doubles the credits gained in the next battle.
+
+[tutorial.067953]
+Bless
+
+[tutorial.067966]
+Doubles the credits one chosen allied squad gains
+
+[tutorial.068015]
+in the next battle.
+
+[tutorial.068040]
+These Spirit Commands are used up in one battle. Use
+
+[tutorial.068095]
+them when you are sure you can shoot the enemy down.
+
+[tutorial.068152]
+ 
+
+[tutorial.068169]
+Strong enemies tend to have more credits, so we
+
+[tutorial.068224]
+recommend them for when you defeat an enemy boss or
+
+[tutorial.068281]
+battleship. They also work well when you shoot down many
+
+[tutorial.068338]
+enemies at once with a MAP Weapon.
+
+[tutorial.068377]
+Pilot stats
+
+[tutorial.068400]
+Pilots with 50 kills or more become an
+
+[tutorial.068441]
+"Ace
+
+[tutorial.068464]
+Pilot"
+
+[tutorial.068479]
+and get 1.2 times the credits for
+
+[tutorial.068530]
+shooting down enemies. Some
+
+[tutorial.068565]
+"Leader Effects"
+
+[tutorial.068586]
+     and
+
+[tutorial.068597]
+        
+
+[tutorial.068614]
+"Special Skills"
+
+[tutorial.068629]
+             raise the credits you gain as well. Let
+
+[tutorial.068680]
+characters with these abilities do the shooting down, and
+
+[tutorial.068737]
+you will gain more credits.
+
+[tutorial.068790]
+* The bonus on credits for defeating enemies is never more
+
+[tutorial.068851]
+than double. So note that even an Ace Pilot with Fortune will
+
+[tutorial.068910]
+not get 2.4 times the credits.
+
+[tutorial.068969]
+ 
+
+[tutorial.069002]
+A.
+
+[tutorial.069015]
+Pilots cannot grow without them
+
+[tutorial.069060]
+EXP, experience points,
+
+[tutorial.069085]
+        are gained by hitting an enemy,
+
+[tutorial.069128]
+shooting one down, using the repair and resupply commands on
+
+[tutorial.069189]
+allies, and so on.
+
+[tutorial.069210]
+For every 500 EXP the pilot's level goes up by one. Stats, SP
+
+[tutorial.069269]
+and skill levels go up with it, new Spirit Commands are learned,
+
+[tutorial.069330]
+and little by little the pilot gets better.
+
+[tutorial.069391]
+ 
+
+[tutorial.069428]
+The higher the level of the enemy you attack is
+
+[tutorial.069487]
+above your own, the more EXP you gain. That means
+
+[tutorial.069548]
+that you gain less from enemies of a lower level. And
+
+[tutorial.069607]
+ 
+
+[tutorial.069618]
+when units form a squad, the EXP its members gain is cut to
+
+[tutorial.069679]
+75%.
+
+[tutorial.069692]
+ 
+
+[tutorial.069717]
+There are some ways to gain more EXP.
+
+[tutorial.069776]
+ 
+
+[tutorial.069799]
+Spirit Commands
+
+[tutorial.069820]
+Some Spirit Commands raise the EXP you gain.
+
+[tutorial.069875]
+ 
+
+[tutorial.069902]
+Gain
+
+[tutorial.069915]
+Doubles the EXP gained in the next battle.
+
+[tutorial.069966]
+Cheer
+
+[tutorial.069979]
+Doubles the EXP one chosen allied squad gains in
+
+[tutorial.070028]
+the next battle.
+
+[tutorial.070055]
+These Spirit Commands are used up in one battle. Use
+
+[tutorial.070110]
+them when you are sure you can shoot the enemy down.
+
+[tutorial.070167]
+ 
+
+[tutorial.070184]
+The more levels the enemy has above you, the more
+
+[tutorial.070239]
+EXP you tend to gain, so we recommend them for when
+
+[tutorial.070296]
+you defeat an enemy boss or battleship. They also work
+
+[tutorial.070353]
+well when you shoot down many enemies at once with a
+
+[tutorial.070410]
+MAP Weapon.
+
+[tutorial.070425]
+Repair and resupply
+
+[tutorial.070444]
+Repairing and resupplying allied units gives EXP too. Unlike
+
+[tutorial.070499]
+in an attack, there is
+
+[tutorial.070530]
+no counter,
+
+[tutorial.070561]
+and
+
+[tutorial.070576]
+their greatest advantage is that the EXP is gained in safety.
+
+[tutorial.070633]
+As when you attack an enemy, you gain more EXP by
+
+[tutorial.070690]
+helping allied units with more levels above you.
+
+[tutorial.070747]
+ 
+
+[tutorial.070778]
+A.
+
+[tutorial.070791]
+You need them to train pilots
+
+[tutorial.070832]
+Every enemy unit has a number of
+
+[tutorial.070879]
+PP (Pilot
+
+[tutorial.070900]
+Points)
+
+[tutorial.070923]
+that you get by shooting it down.
+
+[tutorial.070952]
+You can spend the PP you have won in
+
+[tutorial.071009]
+Pilot
+
+[tutorial.071020]
+Training
+
+[tutorial.071041]
+during the Intermission, to improve your pilots.
+
+[tutorial.071090]
+ 
+
+[tutorial.071111]
+When an enemy unit is shot down, only the pilots of the squad
+
+[tutorial.071170]
+that attacked or countered get its PP. But
+
+[tutorial.071231]
+when units form a squad, the PP its members gain is cut to 75%.
+
+[tutorial.071292]
+ 
+
+[tutorial.071305]
+The Spirit Commands
+
+[tutorial.071348]
+Fortune
+
+[tutorial.071361]
+      and
+
+[tutorial.071372]
+         Gain
+
+[tutorial.071385]
+          
+
+[tutorial.071398]
+do not change the PP you get.
+
+[tutorial.071445]
+PP can be gained
+
+[tutorial.071476]
+only by pilots who can be
+
+[tutorial.071513]
+the main pilot of a unit.
+
+[tutorial.071542]
+ 
+
+[tutorial.071567]
+For example, all three of the Getter Team can be the main
+
+[tutorial.071626]
+pilot, so
+
+[tutorial.071645]
+all of them get the same PP, whatever the form.
+
+[tutorial.071696]
+ 
+
+[tutorial.071707]
+But among the members of Blue Fixer
+
+[tutorial.071766]
+only Marin can be the main pilot, so
+
+[tutorial.071809]
+Oliver and Raita
+
+[tutorial.071836]
+cannot get any PP.
+
+[tutorial.071873]
+ 
+
+[tutorial.071898]
+A.
+
+[tutorial.071911]
+For buying and selling at the bazaar
+
+[tutorial.071946]
+BS,
+
+[tutorial.071959]
+short for Blue Stones, is a currency used only at the
+
+[tutorial.072014]
+bazaar.
+
+[tutorial.072043]
+BS are
+
+[tutorial.072060]
+carried by certain pilots (mostly Breakers and
+
+[tutorial.072111]
+Vultures),
+
+[tutorial.072124]
+          and you get them by shooting
+
+[tutorial.072181]
+down their units. Fortune
+
+[tutorial.072238]
+ 
+
+[tutorial.072251]
+or
+
+[tutorial.072262]
+ Gain
+
+[tutorial.072275]
+  does not change the BS you get.
+
+[tutorial.072346]
+A.
+
+[tutorial.072359]
+A group made up of several units
+
+[tutorial.072404]
+In battle, as a rule, you form a
+
+[tutorial.072427]
+                       squad,
+
+[tutorial.072440]
+                           take a
+
+[tutorial.072459]
+                   Formation
+
+[tutorial.072484]
+     and
+
+[tutorial.072499]
+fight. A squad is a group of one to three units, and by their roles
+
+[tutorial.072562]
+they are the
+
+[tutorial.072581]
+   leader
+
+[tutorial.072594]
+       and the
+
+[tutorial.072605]
+                 members.
+
+[tutorial.072618]
+ 
+
+[tutorial.072666]
+A.
+
+[tutorial.072679]
+In front, and strong enough to pull the others
+
+[tutorial.072728]
+The leader
+
+[tutorial.072741]
+            is the key to the squad's attack and
+
+[tutorial.072796]
+defense, and its most important unit.
+
+[tutorial.072857]
+So the best leader is a
+
+[tutorial.072886]
+unit that excels in battle,
+
+[tutorial.072919]
+with high
+
+[tutorial.072936]
+attack power or solid defense, for example.
+
+[tutorial.072971]
+Battle
+
+[tutorial.072984]
+In battle, the leader is at the center and makes the main
+
+[tutorial.073039]
+attack. And mostly it is also the leader who has to face the
+
+[tutorial.073096]
+enemy's attack.
+
+[tutorial.073133]
+Leader Effect
+
+[tutorial.073150]
+Each pilot has a Leader Effect of his or her own. It works
+
+[tutorial.073205]
+only when that pilot is the leader, and can affect the whole
+
+[tutorial.073262]
+squad.
+
+[tutorial.073299]
+Support Attack
+
+[tutorial.073316]
+With the skill
+
+[tutorial.073335]
+   Support Attack,
+
+[tutorial.073352]
+               a leader can support the
+
+[tutorial.073389]
+attack of adjacent units.
+
+[tutorial.073430]
+You can
+
+[tutorial.073445]
+   change the leader freely, even on the battle map,
+
+[tutorial.073496]
+    so
+
+[tutorial.073507]
+change leaders as the situation demands while you use your
+
+[tutorial.073568]
+squads.
+
+[tutorial.073594]
+A.
+
+[tutorial.073607]
+Their role is to assist the leader in many ways
+
+[tutorial.073650]
+The members are there, as a rule, to support the leader.
+
+[tutorial.073709]
+With Spirit Commands, Special Skills, recovery and so on, even
+
+[tutorial.073770]
+units that are weak in battle have many ways to help the squad.
+
+[tutorial.073829]
+Battle
+
+[tutorial.073842]
+Members only take part in a
+
+[tutorial.073877]
+Squad Attack
+
+[tutorial.073894]
+        or a
+
+[tutorial.073905]
+            
+
+[tutorial.073924]
+Tri-Charge.
+
+[tutorial.073937]
+            In a Squad Attack they have only certain
+
+[tutorial.073990]
+weapons to use, and do less damage, but they can either
+
+[tutorial.074047]
+concentrate their fire on one unit or spread their attacks.
+
+[tutorial.074104]
+ 
+
+[tutorial.074135]
+Squad Bonus
+
+[tutorial.074156]
+Repair Device
+
+[tutorial.074173]
+         and
+
+[tutorial.074184]
+            Jamming,
+
+[tutorial.074207]
+among others, work for the
+
+[tutorial.074238]
+whole squad even when a member has them.
+
+[tutorial.074281]
+Support Defend
+
+[tutorial.074298]
+With the skill
+
+[tutorial.074317]
+   Support Defend,
+
+[tutorial.074334]
+                a member can cover units
+
+[tutorial.074371]
+of the same squad against any enemy attack but All
+
+[tutorial.074428]
+Attacks and MAP Weapons.
+
+[tutorial.074453]
+EXP and PP
+
+[tutorial.074474]
+In battle, members gain
+
+[tutorial.074529]
+75% of the leader's
+
+[tutorial.074562]
+EXP and PP. If there is a pilot
+
+[tutorial.074595]
+you want to see grow first, make him or her the leader, not
+
+[tutorial.074652]
+a member.
+
+[tutorial.074698]
+A.
+
+[tutorial.074711]
+There is a theory to combining units
+
+[tutorial.074762]
+During the Intermission and before a sortie, use
+
+[tutorial.074815]
+Form
+
+[tutorial.074830]
+Squads
+
+[tutorial.074841]
+         to form your squads. There are few limits, and you are
+
+[tutorial.074900]
+free to form any squad you like.
+
+[tutorial.074947]
+"I want a squad of nothing but star robots."
+
+[tutorial.074994]
+"I want a squad with a strong Tri-Charge."
+
+[tutorial.075039]
+"I want a squad straight from the original."
+
+[tutorial.075078]
+Go ahead and form your force with aims like these. Making
+
+[tutorial.075137]
+your favorite unit the leader and fighting with its squad is an
+
+[tutorial.075198]
+important part of enjoying the game, too.
+
+[tutorial.075247]
+But if you care so much about that that you neglect what the
+
+[tutorial.075306]
+squad can do, you will not win battles.
+
+[tutorial.075363]
+From the next item on, we give tips on the least you should
+
+[tutorial.075422]
+think of when you form squads.
+
+[tutorial.075482]
+A.
+
+[tutorial.075495]
+Balance how the squad moves
+
+[tutorial.075538]
+When you form a squad, look at how it can move: its
+
+[tutorial.075589]
+    Squad
+
+[tutorial.075606]
+Movement
+
+[tutorial.075617]
+               and
+
+[tutorial.075628]
+                  squad move type.
+
+[tutorial.075651]
+ 
+
+[tutorial.075678]
+Squad Movement
+
+[tutorial.075697]
+This is the average movement of the units in the squad,
+
+[tutorial.075752]
+rounded down. So the simplest and surest way to match it
+
+[tutorial.075809]
+is to build the squad only from units with the same
+
+[tutorial.075866]
+movement.
+
+[tutorial.075897]
+If the average has a fraction, we recommend using
+
+[tutorial.075952]
+Power Parts that raise movement, so that none of it goes
+
+[tutorial.076009]
+to waste.
+
+[tutorial.076038]
+Squad move type
+
+[tutorial.076061]
+This depends on the move types of the units
+
+[tutorial.076116]
+in the squad. For
+
+[tutorial.076139]
+ air, ground and sea,
+
+[tutorial.076162]
+       white letters mean
+
+[tutorial.076191]
+the squad can move, gray that moving is hard, and a
+
+[tutorial.076236]
+                 -
+
+[tutorial.076247]
+                that
+
+[tutorial.076266]
+it is very hard or impossible.
+
+[tutorial.076305]
+The trick when you form squads is to combine units
+
+[tutorial.076360]
+with similar move types, so that the squad moves
+
+[tutorial.076417]
+better.
+
+[tutorial.076438]
+Take care not to form a squad without a
+
+[tutorial.076483]
+single terrain in white in its move type.
+
+[tutorial.076540]
+ 
+
+[tutorial.076559]
+Example 1
+
+[tutorial.076574]
+Units with
+
+[tutorial.076593]
+"Ai Gr -"
+
+[tutorial.076612]
+ 
+
+[tutorial.076627]
+and with
+
+[tutorial.076646]
+"Ai Gr -"
+
+[tutorial.076665]
+ 
+
+[tutorial.076680]
+and with
+
+[tutorial.076699]
+"Ai - -"
+
+[tutorial.076718]
+ 
+
+[tutorial.076733]
+A squad of these three units has the squad move
+
+[tutorial.076784]
+type "Ai
+
+[tutorial.076801]
+Gr -
+
+[tutorial.076814]
+". This shows that it can move in the air
+
+[tutorial.076857]
+and that the ground is hard to move on: it is
+
+[tutorial.076902]
+  a squad
+
+[tutorial.076919]
+for the air
+
+[tutorial.076936]
+  more than the ground.
+
+[tutorial.076967]
+Example 2
+
+[tutorial.076982]
+Units with
+
+[tutorial.077001]
+"Ai Gr -"
+
+[tutorial.077020]
+ 
+
+[tutorial.077035]
+and with
+
+[tutorial.077054]
+"Ai - -"
+
+[tutorial.077073]
+ 
+
+[tutorial.077088]
+and with
+
+[tutorial.077107]
+"- Gr -"
+
+[tutorial.077126]
+ 
+
+[tutorial.077141]
+A squad of these three units has the squad move
+
+[tutorial.077192]
+type "
+
+[tutorial.077205]
+    Ai Gr -
+
+[tutorial.077220]
+    ". In this case
+
+[tutorial.077253]
+both ground
+
+[tutorial.077272]
+and air are hard
+
+[tutorial.077293]
+    to move in, so you can expect great
+
+[tutorial.077334]
+trouble just to get anywhere.
+
+[tutorial.077402]
+A.
+
+[tutorial.077415]
+Share useful Spirit Commands among squads
+
+[tutorial.077464]
+When Spirit Commands work for the whole squad, do not put
+
+[tutorial.077523]
+all the pilots who know them in one, but
+
+[tutorial.077554]
+                       spread them out evenly.
+
+[tutorial.077591]
+         
+
+[tutorial.077602]
+That is the trick. The ones below above all are handy, and you
+
+[tutorial.077663]
+will want at least one pilot with them in every squad.
+
+[tutorial.077710]
+Accel
+
+[tutorial.077723]
+Squad Movement +2, once.
+
+[tutorial.077764]
+Dash
+
+[tutorial.077777]
+Squad Movement +4, once.
+
+[tutorial.077818]
+Pierce
+
+[tutorial.077831]
+Cancels all of these: the target's defensive skills
+
+[tutorial.077886]
+(Double Image, Support Defend and so on), the damage
+
+[tutorial.077939]
+All Attack weapons lose to the number of units, and
+
+[tutorial.077992]
+the damage lost to a difference in size.
+
+[tutorial.078011]
+Few pilots learn them, but
+
+[tutorial.078058]
+Rouse
+
+[tutorial.078071]
+    and
+
+[tutorial.078082]
+       Zeal
+
+[tutorial.078095]
+        
+
+[tutorial.078106]
+also make a squad fight far better.
+
+[tutorial.078170]
+A.
+
+[tutorial.078183]
+Use support skills and Leader Effects
+
+[tutorial.078224]
+Among the pilots'
+
+[tutorial.078249]
+Special Skills
+
+[tutorial.078268]
+  some work to the advantage
+
+[tutorial.078301]
+of the squad. With units that
+
+[tutorial.078362]
+have learned them, your squad
+
+[tutorial.078423]
+can do more. The
+
+[tutorial.078452]
+Leader Effect,
+
+[tutorial.078469]
+          which acts on the whole
+
+[tutorial.078502]
+squad, can also be put to good use if you choose well.
+
+[tutorial.078529]
+Special Skills
+
+[tutorial.078548]
+With both of these in a squad, it can work together with
+
+[tutorial.078603]
+other squads in attack, and in defense it becomes far
+
+[tutorial.078660]
+harder to shoot down.
+
+[tutorial.078683]
+Support Attack
+
+[tutorial.078700]
+       Can add an attack to that of an adjacent
+
+[tutorial.078745]
+allied squad.
+
+[tutorial.078780]
+Support Defend
+
+[tutorial.078797]
+        Can cover units of the same squad
+
+[tutorial.078842]
+against any enemy attack but All Attacks
+
+[tutorial.078887]
+and MAP Weapons.
+
+[tutorial.078906]
+Leader
+
+[tutorial.078923]
+The pilots' Leader Effects act on many things. We
+
+[tutorial.078978]
+recommend choosing the leader to suit the purpose of the
+
+[tutorial.079035]
+squad. By changing leaders, you can use one effect or
+
+[tutorial.079092]
+another.
+
+[tutorial.079131]
+Besides those that make you stronger in battle, some
+
+[tutorial.079186]
+raise the EXP or credits you gain, so you can use them to
+
+[tutorial.079243]
+level up a pilot you want to bring on first.
+
+[tutorial.079286]
+Attack support
+
+[tutorial.079309]
+- Range Up
+
+[tutorial.079328]
+- Attack Up
+
+[tutorial.079351]
+- Critical Up
+
+[tutorial.079374]
+Defense support
+
+[tutorial.079397]
+- Evade Up
+
+[tutorial.079418]
+- Damage Down
+
+[tutorial.079439]
+Movement support
+
+[tutorial.079462]
+- Squad Move Up
+
+[tutorial.079489]
+- Terrain
+
+[tutorial.079508]
+Special effects
+
+[tutorial.079531]
+- EXP Gain Up
+
+[tutorial.079558]
+- Credit Gain Up
+
+[tutorial.079583]
+- Recovery Up
+
+[tutorial.079610]
+A.
+
+[tutorial.079623]
+Use the Wide Barrier and Squad Bonuses
+
+[tutorial.079672]
+Among the
+
+[tutorial.079687]
+        Special Abilities
+
+[tutorial.079704]
+                   of units, there are five that can
+
+[tutorial.079747]
+act on the whole squad, and units with them are
+
+[tutorial.079808]
+strong candidates for any squad. All of them
+
+[tutorial.079869]
+work even if the unit that has them is not the
+
+[tutorial.079930]
+leader. All but the barrier are
+
+[tutorial.079967]
+Squad Bonuses,
+
+[tutorial.079988]
+   a blessing for
+
+[tutorial.080009]
+the whole squad.
+
+[tutorial.080042]
+Barrier
+
+[tutorial.080057]
+An ability that creates a field that reduces or nullifies the
+
+[tutorial.080112]
+enemy's attacks.
+
+[tutorial.080127]
+                  Only in the Center Formation does it
+
+[tutorial.080178]
+become a Wide Barrier that covers the whole squad.
+
+[tutorial.080227]
+ 
+
+[tutorial.080244]
+ 
+
+[tutorial.080261]
+Repair Device
+
+[tutorial.080278]
+If the unit with this is the leader, you can use a command
+
+[tutorial.080333]
+that recovers the HP of all the units in the squad:
+
+[tutorial.080388]
+ 
+
+[tutorial.080399]
+Repair.
+
+[tutorial.080410]
+ 
+
+[tutorial.080431]
+As a Squad Bonus,
+
+[tutorial.080464]
+every unit in the squad
+
+[tutorial.080495]
+recovers HP at the start of the Player Phase: 10% for each
+
+[tutorial.080554]
+unit with a Repair Device.
+
+[tutorial.080569]
+                               Large units are often hit, so we
+
+[tutorial.080620]
+recommend having one of these in the same squad.
+
+[tutorial.080677]
+ 
+
+[tutorial.080698]
+Resupply Device
+
+[tutorial.080715]
+If the unit with this is the leader, you can use a command
+
+[tutorial.080770]
+that restores the EN of all the units in the squad:
+
+[tutorial.080825]
+ 
+
+[tutorial.080836]
+Resupply.
+
+[tutorial.080847]
+ 
+
+[tutorial.080868]
+As a Squad Bonus,
+
+[tutorial.080901]
+every unit in the squad
+
+[tutorial.080932]
+recovers EN at the start of the Player Phase: 10% for each
+
+[tutorial.080991]
+unit with a Resupply Device.
+
+[tutorial.081006]
+                                    We recommend putting it in
+
+[tutorial.081057]
+the same squad as units whose weapons use up a lot of EN.
+
+[tutorial.081110]
+Lifter
+
+[tutorial.081131]
+Adds air to the
+
+[tutorial.081156]
+move type:
+
+[tutorial.081171]
+        with it,
+
+[tutorial.081190]
+it can fly.
+
+[tutorial.081207]
+Team it
+
+[tutorial.081222]
+with units that cannot fly, and they can move more quickly.
+
+[tutorial.081279]
+ 
+
+[tutorial.081312]
+Jamming
+
+[tutorial.081335]
+With such a unit in the squad,
+
+[tutorial.081382]
+the final hit
+
+[tutorial.081399]
+and evade rates of the whole squad get +10%.
+
+[tutorial.081442]
+            Form a
+
+[tutorial.081465]
+squad with units that have a high evade rate, and they will
+
+[tutorial.081522]
+evade attacks more often still.
+
+[tutorial.081578]
+A.
+
+[tutorial.081591]
+Try teaming up those who get along
+
+[tutorial.081640]
+It is interesting, too, to consider how people relate in the
+
+[tutorial.081699]
+original works and recreate it in a squad. Some
+
+[tutorial.081738]
+                   combinations
+
+[tutorial.081761]
+              
+
+[tutorial.081778]
+even change the attack power of the Tri-Charge,
+
+[tutorial.081817]
+                        so try putting
+
+[tutorial.081848]
+together pilots who are good friends, and see on the battle map
+
+[tutorial.081909]
+what comes of it.
+
+[tutorial.081946]
+A.
+
+[tutorial.081959]
+Use the command that forms squads for you
+
+[tutorial.082002]
+Squads can be combined in all sorts of ways. But if you tried to
+
+[tutorial.082061]
+take in everything we have explained so far, it would take you
+
+[tutorial.082124]
+an enormous amount of time just to think of the combinations.
+
+[tutorial.082185]
+ 
+
+[tutorial.082206]
+So there is an easy way, a command called
+
+[tutorial.082253]
+Auto Form.
+
+[tutorial.082270]
+    It is
+
+[tutorial.082283]
+a
+
+[tutorial.082328]
+system that forms
+
+[tutorial.082353]
+your force automatically,
+
+[tutorial.082382]
+   and you can choose between two
+
+[tutorial.082423]
+patterns that work differently.
+
+[tutorial.082454]
+Basic Order
+
+[tutorial.082481]
+Units from the same original work are put together
+
+[tutorial.082536]
+automatically, so that those closest to each other are
+
+[tutorial.082595]
+teamed up. So there tend to be
+
+[tutorial.082612]
+                                      many classic combinations.
+
+[tutorial.082647]
+ 
+
+[tutorial.082672]
+If you use this pattern,
+
+[tutorial.082707]
+all squads already formed
+
+[tutorial.082736]
+are broken up.
+
+[tutorial.082755]
+ 
+
+[tutorial.082780]
+Balance Order
+
+[tutorial.082805]
+Forms squads with an eye to
+
+[tutorial.082836]
+     what they can do. They
+
+[tutorial.082869]
+come out well balanced in Squad Movement, squad move
+
+[tutorial.082926]
+type and Spirit Commands. As for squads you have formed
+
+[tutorial.082983]
+already, you can
+
+[tutorial.083002]
+         choose some to keep, and form new ones
+
+[tutorial.083049]
+only from the units that are left.
+
+[tutorial.083080]
+ 
+
+[tutorial.083103]
+You are free to use the squads this system forms as they
+
+[tutorial.083162]
+are, or to treat it only as a help and arrange them to your liking.
+
+[tutorial.083223]
+Form a force that is all your own, and aim for victory.
+
+[tutorial.083286]
+ 
+
+[tutorial.083338]
+A.
+
+[tutorial.083351]
+Changes the pilot who flies a unit
+
+[tutorial.083392]
+With some units you can change the pilot, using
+
+[tutorial.083435]
+            Swap Pilots.
+
+[tutorial.083452]
+                 In
+
+[tutorial.083469]
+two-seat units with a sub-seat, you can exchange the main and
+
+[tutorial.083530]
+the sub-pilot. But a unit with only a sub-pilot aboard cannot
+
+[tutorial.083591]
+sortie.
+
+[tutorial.083652]
+ 
+
+[tutorial.083683]
+Some combinations of unit and pilot may change what the unit
+
+[tutorial.083742]
+is like, or even how it is best used. The strongest units often
+
+[tutorial.083803]
+come late in the game, so when you get a new unit, try putting
+
+[tutorial.083864]
+another pilot aboard.
+
+[tutorial.083925]
+ 
+
+[tutorial.083962]
+A.
+
+[tutorial.083975]
+Make their strong points stronger
+
+[tutorial.084012]
+When you swap pilots,
+
+[tutorial.084029]
+                      the point is to strengthen what pilot
+
+[tutorial.084080]
+and unit are both good at. For example, a pilot with a high Evade
+
+[tutorial.084141]
+aboard a unit with high mobility makes a unit that evades the
+
+[tutorial.084202]
+enemy's attacks with ease. In the same way you can make units
+
+[tutorial.084263]
+that are all attack or all defense.
+
+[tutorial.084318]
+And if you think of what they do in a squad as well, there is no
+
+[tutorial.084377]
+end to the variations. We give some examples below, so try to
+
+[tutorial.084438]
+find combinations like these for yourself.
+
+[tutorial.084499]
+ 
+
+[tutorial.084520]
+Example 1
+
+[tutorial.084535]
+A unit with a strong All Attack
+
+[tutorial.084570]
++
+
+[tutorial.084581]
+A leader with high Melee and Ranged
+
+[tutorial.084610]
++
+
+[tutorial.084621]
+A member
+
+[tutorial.084634]
+           who has learned Pierce
+
+[tutorial.084661]
+=
+
+[tutorial.084672]
+A squad that can do heavy damage
+
+[tutorial.084701]
+to the whole enemy squad
+
+[tutorial.084724]
+Example 2
+
+[tutorial.084739]
+A unit
+
+[tutorial.084758]
+with a MAP Weapon
+
+[tutorial.084781]
++
+
+[tutorial.084792]
+A leader
+
+[tutorial.084805]
+        who has learned Valor
+
+[tutorial.084832]
++
+
+[tutorial.084843]
+A member
+
+[tutorial.084862]
+who has learned Zeal and Fortune
+
+[tutorial.084889]
+=
+
+[tutorial.084900]
+A squad that sweeps enemies from the best spot
+
+[tutorial.084935]
+and earns credits on top of it
+
+[tutorial.084968]
+Example 3
+
+[tutorial.084983]
+A unit with high armor
+
+[tutorial.085006]
++
+
+[tutorial.085017]
+A leader
+
+[tutorial.085034]
+whose Leader Effect
+
+[tutorial.085053]
+                 is
+
+[tutorial.085064]
+Damage Down
+
+[tutorial.085089]
++
+
+[tutorial.085100]
+A member with a
+
+[tutorial.085129]
+barrier
+
+[tutorial.085144]
+ that nullifies damage
+
+[tutorial.085167]
+=
+
+[tutorial.085178]
+A squad that, in the right Formation,
+
+[tutorial.085209]
+can render enemy attacks harmless
+
+[tutorial.085258]
+A.
+
+[tutorial.085271]
+The means of making your pilots stronger
+
+[tutorial.085318]
+Pilot Training
+
+[tutorial.085341]
+is the system in which you spend
+
+[tutorial.085376]
+    PP,
+
+[tutorial.085389]
+  won by
+
+[tutorial.085404]
+shooting down enemies, to make your pilots grow the way you
+
+[tutorial.085465]
+like.
+
+[tutorial.085484]
+In Pilot Training, you choose between two ways of making a
+
+[tutorial.085543]
+pilot stronger.
+
+[tutorial.085586]
+Raise Stats
+
+[tutorial.085609]
+Learn Skill
+
+[tutorial.085642]
+A.
+
+[tutorial.085655]
+The best kind of training: it acts on battle directly
+
+[tutorial.085700]
+Raise Stats can raise a pilot's stats:
+
+[tutorial.085747]
+"Melee, Ranged,
+
+[tutorial.085770]
+Defense, Skill, Evade and Hit".
+
+[tutorial.085803]
+ 
+
+[tutorial.085840]
+Each stat acts directly on the formulas for the hit rate, the
+
+[tutorial.085901]
+damage done and so on, so you can expect a lot from raising
+
+[tutorial.085962]
+them.
+
+[tutorial.085993]
+But
+
+[tutorial.086008]
+no stat can go above 400,
+
+[tutorial.086039]
+ and beyond that neither
+
+[tutorial.086070]
+levels nor training will raise it.
+
+[tutorial.086122]
+A.
+
+[tutorial.086135]
+Train for where you mostly fight
+
+[tutorial.086174]
+Raise Stats can also raise a pilot's
+
+[tutorial.086219]
+Terrain Rank.
+
+[tutorial.086236]
+        
+
+[tutorial.086251]
+Together with the
+
+[tutorial.086294]
+unit's own Terrain Rank
+
+[tutorial.086317]
+             
+
+[tutorial.086330]
+it makes the
+
+[tutorial.086351]
+Terrain Rank of the unit
+
+[tutorial.086378]
+     as a whole, which affects
+
+[tutorial.086411]
+the hit rate, the evade rate and the defense. Raise it for the
+
+[tutorial.086472]
+terrain on which the pilot's unit mostly fights.
+
+[tutorial.086538]
+A.
+
+[tutorial.086551]
+Teach skills that bring out their character
+
+[tutorial.086594]
+Each pilot can learn six Special Skills at most. All of the skills
+
+[tutorial.086653]
+are powerful, but we recommend learning those that suit the
+
+[tutorial.086714]
+pilot and the unit. These are some examples.
+
+[tutorial.086777]
+ 
+
+[tutorial.086802]
+Guard
+
+[tutorial.086817]
+Suits pilots of units that withstand attacks with
+
+[tutorial.086864]
+a high defense
+
+[tutorial.086897]
+Instinct
+
+[tutorial.086912]
+Suits pilots of units that evade attacks with a
+
+[tutorial.086959]
+high mobility
+
+[tutorial.086994]
+Co-op Attack
+
+[tutorial.087011]
+Suits pilots with a high level of Support Attack
+
+[tutorial.087058]
+ 
+
+[tutorial.087081]
+Mechanic
+
+[tutorial.087098]
+Suits pilots of units with a Repair Device
+
+[tutorial.087145]
+ 
+
+[tutorial.087164]
+Some Special Skills gain levels as the pilot does. The limit is
+
+[tutorial.087223]
+level 9, and how far they grow differs from pilot to pilot.
+
+[tutorial.087284]
+ 
+
+[tutorial.087347]
+When a pilot learns such a skill in Pilot Training,
+
+[tutorial.087408]
+"9 - the highest level it reaches by leveling up"
+
+[tutorial.087463]
+is the
+
+[tutorial.087478]
+number of levels you can add to it.
+
+[tutorial.087525]
+For example, if a pilot's Potential grows to level 7, that makes
+
+[tutorial.087584]
+"9 - 7", and training can add two levels. Even if Potential is still
+
+[tutorial.087645]
+below level 7 when you train it, you cannot add more than two
+
+[tutorial.087706]
+levels.
+
+[tutorial.087767]
+ 
+
+[tutorial.087790]
+* If there is no free slot and you want a pilot to learn a new
+
+[tutorial.087851]
+Special Skill, it can take the place of one learned before. But
+
+[tutorial.087910]
+some, such as the skills that come from the original works,
+
+[tutorial.087969]
+cannot be replaced.
+
+[tutorial.088042]
+A.
+
+[tutorial.088055]
+Improves the unit to make it fight better
+
+[tutorial.088098]
+Upgrading a unit
+
+[tutorial.088115]
+            means more
+
+[tutorial.088130]
+                      "HP, EN, armor, mobility, sight".
+
+[tutorial.088175]
+You do it for credits during the Intermission, in
+
+[tutorial.088236]
+Upgrade Units.
+
+[tutorial.088259]
+Each of them can be upgraded by 10 ranks.
+
+[tutorial.088306]
+ 
+
+[tutorial.088349]
+If you manage to upgrade all five of them by 10 ranks,
+
+[tutorial.088410]
+something happens. See for yourself what it is.
+
+[tutorial.088471]
+ 
+
+[tutorial.088494]
+Here is what to go by when you upgrade each of them.
+
+[tutorial.088555]
+HP
+
+[tutorial.088568]
+With more HP, a unit holds out longer against the enemy's
+
+[tutorial.088623]
+attacks. You will want to upgrade it for any unit that fights
+
+[tutorial.088680]
+at the front, so that it is not shot down.
+
+[tutorial.088721]
+EN
+
+[tutorial.088734]
+With more EN, weapons that use it can be fired more
+
+[tutorial.088789]
+often. And as
+
+[tutorial.088812]
+a unit in the air uses
+
+[tutorial.088855]
+up 10 EN every turn,
+
+[tutorial.088882]
+we recommend it for flying units too.
+
+[tutorial.088921]
+ 
+
+[tutorial.088942]
+Armor
+
+[tutorial.088955]
+With more armor, defense goes up. We recommend
+
+[tutorial.089010]
+upgrading it for units with high armor, to make their strong
+
+[tutorial.089067]
+point stronger.
+
+[tutorial.089086]
+Mobility
+
+[tutorial.089101]
+With more mobility, the evade rate goes up. We
+
+[tutorial.089156]
+recommend upgrading it for units with high mobility, to
+
+[tutorial.089213]
+make their strong point stronger.
+
+[tutorial.089234]
+Sight
+
+[tutorial.089249]
+With more sight, the hit rate goes up. It pays to upgrade
+
+[tutorial.089304]
+it for any unit, so that your attacks are sure to do damage.
+
+[tutorial.089361]
+ 
+
+[tutorial.089402]
+A.
+
+[tutorial.089415]
+Makes weapons do more damage
+
+[tutorial.089464]
+Upgrading weapons
+
+[tutorial.089481]
+                  is the system that raises attack power.
+
+[tutorial.089534]
+During the Intermission,
+
+[tutorial.089563]
+ Upgrade Units
+
+[tutorial.089586]
+lets you do it for
+
+[tutorial.089613]
+credits.
+
+[tutorial.089640]
+An upgrade raises the attack power of all the unit's weapons
+
+[tutorial.089699]
+at once. How much it goes up with each rank differs from
+
+[tutorial.089760]
+weapon to weapon, even for weapons of the same name on
+
+[tutorial.089821]
+different units.
+
+[tutorial.089866]
+A.
+
+[tutorial.089879]
+Powers up the unit that is equipped with them
+
+[tutorial.089920]
+Power Parts
+
+[tutorial.089939]
+  are items that do various things for the unit you
+
+[tutorial.089988]
+equip with them. How many it can take is set for each unit, and
+
+[tutorial.090049]
+within that number you can put them on and take them off
+
+[tutorial.090110]
+freely. They can be bought and sold at the
+
+[tutorial.090145]
+                    bazaar,
+
+[tutorial.090160]
+                      so you can
+
+[tutorial.090189]
+get BS by selling parts you decide you do not need.
+
+[tutorial.090250]
+ 
+
+[tutorial.090282]
+A.
+
+[tutorial.090295]
+Equip units according to their roles
+
+[tutorial.090336]
+Power Parts come in the four kinds below. Each has its uses,
+
+[tutorial.090395]
+so choose parts that suit the unit: unit parts for the front line,
+
+[tutorial.090456]
+for example, and consumables for support.
+
+[tutorial.090517]
+Unit parts
+
+[tutorial.090532]
+They raise what the unit can do: HP, movement,
+
+[tutorial.090587]
+weapons. Movement cannot be raised by upgrades, so the
+
+[tutorial.090644]
+parts that raise it are especially important. The screen
+
+[tutorial.090701]
+where you equip Power Parts also shows the movement of
+
+[tutorial.090758]
+the unit's squad, so we recommend adjusting them to make
+
+[tutorial.090815]
+it go up.
+
+[tutorial.090858]
+Terrain parts
+
+[tutorial.090873]
+They improve the unit's Terrain Rank. On terrain where
+
+[tutorial.090928]
+both pilot and unit have an S, the unit has the advantage
+
+[tutorial.090985]
+in every way. Combine them with
+
+[tutorial.091024]
+Pilot Training
+
+[tutorial.091047]
+to
+
+[tutorial.091060]
+improve your units.
+
+[tutorial.091111]
+Consumables
+
+[tutorial.091126]
+They recover HP, EN or ammo. Use one once
+
+[tutorial.091181]
+and it is gone: it is
+
+[tutorial.091208]
+used up.
+
+[tutorial.091225]
+They can also be used on
+
+[tutorial.091256]
+other units of the squad, so we recommend equipping
+
+[tutorial.091313]
+several units with them as insurance. Battleships alone can
+
+[tutorial.091370]
+use them on an adjacent squad, and that works well too.
+
+[tutorial.091427]
+ 
+
+[tutorial.091462]
+Special parts
+
+[tutorial.091477]
+These mostly act on the pilot. What they do is special,
+
+[tutorial.091532]
+and as you get fewer of them than of the others they are
+
+[tutorial.091589]
+very precious. Whenever you get one, be sure to equip it.
+
+[tutorial.091646]
+ 
+
+[tutorial.091690]
+A.
+
+[tutorial.091703]
+Refit Parts change what a unit can do
+
+[tutorial.091748]
+Some units have their own
+
+[tutorial.091779]
+  Refit Parts.
+
+[tutorial.091798]
+  You can change them
+
+[tutorial.091825]
+during the Intermission in
+
+[tutorial.091870]
+Refit Parts,
+
+[tutorial.091889]
+which
+
+[tutorial.091904]
+turns the unit into one with other features. In most cases, a refit
+
+[tutorial.091965]
+raises the stats or adds weapons, so whenever you get Refit
+
+[tutorial.092026]
+Parts, equip them and see what the unit can do.
+
+[tutorial.092087]
+ 
+
+[tutorial.092122]
+A.
+
+[tutorial.092135]
+The number that sets the game's difficulty
+
+[tutorial.092176]
+SR Point
+
+[tutorial.092197]
+is short for Super Robot Point, and one is set
+
+[tutorial.092244]
+for each scenario. You get it the moment you meet the
+
+[tutorial.092305]
+condition given on the map.
+
+[tutorial.092356]
+The condition for the SR Point can be seen in
+
+[tutorial.092401]
+    Objective,
+
+[tutorial.092418]
+      one
+
+[tutorial.092433]
+of the general commands. While it cannot be shown
+
+[tutorial.092494]
+yet, it says "???". And if you start again after a
+
+[tutorial.092555]
+game over, you cannot get the SR Point, and it says
+
+[tutorial.092616]
+ 
+
+[tutorial.092629]
+"SR Point unavailable".
+
+[tutorial.092662]
+ 
+
+[tutorial.092687]
+Even when one scenario has several battle maps, only one of
+
+[tutorial.092746]
+them has the condition for the SR Point.
+
+[tutorial.092807]
+ 
+
+[tutorial.092848]
+Bonus PP
+
+[tutorial.092869]
+When you get the SR Point, all the pilots out on the
+
+[tutorial.092924]
+map
+
+[tutorial.092939]
+are given 25 PP.
+
+[tutorial.092986]
+It is a
+
+[tutorial.092999]
+bonus for meeting a hard condition.
+
+[tutorial.093056]
+ 
+
+[tutorial.093079]
+Change of difficulty
+
+[tutorial.093100]
+SR Points are given for meeting
+
+[tutorial.093155]
+hard conditions, so as you
+
+[tutorial.093186]
+keep getting them, the
+
+[tutorial.093221]
+game slowly gets harder.
+
+[tutorial.093256]
+The difficulty changes with
+
+[tutorial.093287]
+the share of SR Points you have won so far.
+
+[tutorial.093346]
+You can see the present difficulty in the data window below
+
+[tutorial.093403]
+the general commands.
+
+[tutorial.093440]
+HARD
+
+[tutorial.093467]
+SR Points won:
+
+[tutorial.093496]
+80% or more of all
+
+[tutorial.093521]
+The highest difficulty.
+
+[tutorial.093556]
+Enemy units are
+
+[tutorial.093581]
+upgraded, and the enemy thinks more cleverly.
+
+[tutorial.093634]
+ 
+
+[tutorial.093645]
+Your allies' morale rises less easily all round, which
+
+[tutorial.093696]
+also does its part in making it harder.
+
+[tutorial.093751]
+NORMAL
+
+[tutorial.093784]
+SR Points won: 30 to 79% of all
+
+[tutorial.093831]
+The standard difficulty, and the one the game starts
+
+[tutorial.093882]
+with. The credits and PP you get for shooting down
+
+[tutorial.093935]
+enemies are
+
+[tutorial.093950]
+          1.2 times those of HARD.
+
+[tutorial.093975]
+                     Your allies'
+
+[tutorial.094006]
+morale rises more easily than on HARD.
+
+[tutorial.094053]
+EASY
+
+[tutorial.094082]
+SR Points won:
+
+[tutorial.094111]
+29% of all or less
+
+[tutorial.094136]
+The easiest: scatter the enemy as you go.
+
+[tutorial.094189]
+For shooting down enemies, you get
+
+[tutorial.094232]
+1.5 times the
+
+[tutorial.094253]
+HARD
+
+[tutorial.094266]
+   credits and PP. Your allies' morale rises more
+
+[tutorial.094315]
+easily than on NORMAL.
+
+[tutorial.094346]
+If the game feels too hard, you can also adjust the difficulty
+
+[tutorial.094405]
+by not taking the SR Points.
+
+[tutorial.094466]
+ 
+
+[tutorial.094506]
+A.
+
+[tutorial.094519]
+A place to trade all kinds of things
+
+[tutorial.094560]
+The bazaar
+
+[tutorial.094575]
+        is where you can buy and sell during the
+
+[tutorial.094628]
+Intermission. It is not open in every Intermission, but if you make
+
+[tutorial.094689]
+good use of it, trading Power Parts and buying units, battles get
+
+[tutorial.094750]
+easier.
+
+[tutorial.094803]
+At the bazaar you do not pay in credits:
+
+[tutorial.094844]
+   the currency
+
+[tutorial.094871]
+is BS.
+
+[tutorial.094888]
+You may come upon a bargain at times, so it is a good
+
+[tutorial.094941]
+idea to always keep some BS in hand.
+
+[tutorial.095002]
+ 
+
+[tutorial.095034]
+A.
+
+[tutorial.095047]
+Grow stronger, however far the story has come
+
+[tutorial.095094]
+What the bazaar deals in is
+
+[tutorial.095129]
+Power Parts,
+
+[tutorial.095148]
+   and mobile suits,
+
+[tutorial.095171]
+Walker Machines and other
+
+[tutorial.095202]
+   units.
+
+[tutorial.095215]
+ 
+
+[tutorial.095230]
+Power Parts
+
+[tutorial.095249]
+As a rule, a few kinds are on sale, one of each.
+
+[tutorial.095304]
+But consumable Power Parts may be sold in packs of
+
+[tutorial.095361]
+several.
+
+[tutorial.095400]
+Units
+
+[tutorial.095413]
+You can buy only one unit of each kind, so a unit you
+
+[tutorial.095468]
+have bought will not be on sale at the bazaar again. The
+
+[tutorial.095525]
+same unit in another color counts as another kind.
+
+[tutorial.095582]
+ 
+
+[tutorial.095605]
+What is on sale and the prices change with the scenario. If you
+
+[tutorial.095664]
+find something below the going rate, it may be a good idea to
+
+[tutorial.095725]
+buy it to sell again.
+
+[tutorial.095770]
+A.
+
+[tutorial.095783]
+Turn Power Parts you do not need into BS
+
+[tutorial.095830]
+At the bazaar, you can sell Power Parts for BS.
+
+[tutorial.095889]
+ 
+
+[tutorial.095904]
+The sale prices change with the scenario. If you find a part
+
+[tutorial.095963]
+that sells above the going rate, we recommend selling it, but
+
+[tutorial.096024]
+only if you decide you do not need it.
+
+[tutorial.096075]
+You cannot sell a part while a unit is equipped with it. Take it
+
+[tutorial.096134]
+off the unit first, and then sell it.
+
+[tutorial.096195]
+ 
+
+[tutorial.096220]
+* Once you have sold Power Parts, you can never buy them
+
+[tutorial.096281]
+back. We recommend saving your data just before you sell, to
+
+[tutorial.096340]
+be safe.
+
+[tutorial.096394]
+A.
+
+[tutorial.096407]
+Mysterious items lead to side events
+
+[tutorial.096454]
+At the bazaar, all sorts of
+
+[tutorial.096487]
+items
+
+[tutorial.096504]
+are sometimes put on
+
+[tutorial.096531]
+sale. Items cannot be equipped or used, but
+
+[tutorial.096592]
+just having one may set off a
+
+[tutorial.096627]
+side event,
+
+[tutorial.096648]
+and the story
+
+[tutorial.096671]
+takes an unexpected turn. If you are interested, it is a good idea
+
+[tutorial.096732]
+to buy them when you find them.
+
+[tutorial.096794]
+A.
+
+[tutorial.096807]
+You can change the settings of the game
+
+[tutorial.096842]
+You can change various settings in the game. What you can
+
+[tutorial.096901]
+set during the Intermission and on the battle map is different,
+
+[tutorial.096962]
+but the settings themselves are shared, so we recommend
+
+[tutorial.097023]
+changing them to what suits you.
+
+[tutorial.097066]
+Intermission
+
+[tutorial.097093]
+Battle BGM,
+
+[tutorial.097112]
+ vibration on or off and so on can be set. For
+
+[tutorial.097157]
+the battle BGM in particular, you can set a
+
+[tutorial.097214]
+different piece for each unit, and choose
+
+[tutorial.097271]
+the music you like.
+
+[tutorial.097298]
+Here, and only here, you can also
+
+[tutorial.097337]
+change the name of your force.
+
+[tutorial.097364]
+Battle map
+
+[tutorial.097383]
+Besides what the Intermission offers, you can set the
+
+[tutorial.097438]
+quick commands of the triangle and square buttons, change
+
+[tutorial.097495]
+the display, set Support Defend and so on.
+
+[tutorial.097546]
+A.
+
+[tutorial.097559]
+For when you want to know the game better
+
+[tutorial.097604]
+In the Library, you can learn
+
+[tutorial.097631]
+            Super Robot Wars Z
+
+[tutorial.097662]
+   in more
+
+[tutorial.097681]
+detail. Choose
+
+[tutorial.097740]
+LIBRARY
+
+[tutorial.097763]
+on the title menu, and the Library's menu
+
+[tutorial.097810]
+appears with these items.
+
+[tutorial.097853]
+Robot Library
+
+[tutorial.097876]
+You can read about the units that have appeared in the
+
+[tutorial.097931]
+game. You can also jump straight to the text by pressing
+
+[tutorial.097988]
+the triangle button on the unit screen, or by pressing the
+
+[tutorial.098045]
+SELECT button there for help, putting the cursor on the
+
+[tutorial.098102]
+unit's name and pressing the circle button.
+
+[tutorial.098159]
+ 
+
+[tutorial.098192]
+Characters
+
+[tutorial.098217]
+You can read about the people who have appeared in the
+
+[tutorial.098272]
+game. You can also jump straight to the text by pressing
+
+[tutorial.098329]
+the triangle button on the pilot screen, or by pressing the
+
+[tutorial.098386]
+SELECT button there for help, putting the cursor on the
+
+[tutorial.098443]
+pilot's name or face and pressing the circle button.
+
+[tutorial.098502]
+ 
+
+[tutorial.098555]
+Glossary
+
+[tutorial.098572]
+You can read detailed explanations of the terms that
+
+[tutorial.098627]
+have appeared in the game. For terms shown in purple in
+
+[tutorial.098686]
+the dialogue, or in green in the back log, press the square
+
+[tutorial.098745]
+button to see the explanation. When several terms are
+
+[tutorial.098802]
+shown at once, switch between them with the L1 and R1
+
+[tutorial.098859]
+buttons.
+
+[tutorial.098896]
+Sound Select
+
+[tutorial.098921]
+You can listen to the BGM used in the game.
+
+[tutorial.098978]
+BGM is added when it is used in the game, or as you
+
+[tutorial.099035]
+proceed.
+
+[tutorial.099062]
+Scenario Chart
+
+[tutorial.099087]
+You can see the synopsis of each scenario you have
+
+[tutorial.099142]
+cleared so far. The chart grows as the game proceeds.
+
+[tutorial.099199]
+ 
+
+[tutorial.099232]
+Strategy Q&A
+
+[tutorial.099251]
+This is what you are reading now. It has hints that help
+
+[tutorial.099306]
+you to proceed and to clear the game.
+
+[tutorial.099357]
+* During the Intermission,
+
+[tutorial.099388]
+Options
+
+[tutorial.099407]
+lets you look at the
+
+[tutorial.099436]
+Library too, and go back to the Intermission again.
+
+[tutorial.099495]
+ 
+
+[tutorial.099530]
+A.
+
+[tutorial.099543]
+Give up SR Points and build up your force
+
+[tutorial.099594]
+When the game is so hard that you just cannot get past a
+
+[tutorial.099653]
+certain point, there are ways to deal with it.
+
+[tutorial.099708]
+Do not take SR Points
+
+[tutorial.099741]
+As you win SR Points, the
+
+[tutorial.099796]
+game gets harder. One SR
+
+[tutorial.099853]
+Point is set for each scenario:
+
+[tutorial.099894]
+with 80% or more of
+
+[tutorial.099919]
+them it is HARD,
+
+[tutorial.099944]
+and
+
+[tutorial.099961]
+with less than 30%, EASY.
+
+[tutorial.099990]
+     Go
+
+[tutorial.100003]
+on without winning SR Points, and you can fight with the
+
+[tutorial.100060]
+difficulty kept down.
+
+[tutorial.100103]
+Replay
+
+[tutorial.100120]
+When you meet the defeat condition of a scenario and
+
+[tutorial.100175]
+the game is over, press the circle button to start that
+
+[tutorial.100232]
+battle map again from the beginning. In a replay,
+
+[tutorial.100283]
+you keep
+
+[tutorial.100298]
+the credits, PP, EXP and kills you had won up to just
+
+[tutorial.100355]
+before the game over.
+
+[tutorial.100384]
+So you can take on the same battle
+
+[tutorial.100423]
+map again with pilots of a higher level,
+
+[tutorial.100480]
+and with units and weapons strengthened
+
+[tutorial.100537]
+with the credits you won. You can
+
+[tutorial.100576]
+try as many times as
+
+[tutorial.100603]
+you like, and by doing so build up your force until you can
+
+[tutorial.100660]
+beat strong enemies and hard victory conditions.
+
+[tutorial.100711]
+ 
+
+[tutorial.100722]
+* Guest pilots of that scenario only, and pilots who appear
+
+[tutorial.100779]
+for the first time, keep nothing.
+
+[tutorial.100822]
+In a replay after a game over, you cannot get the SR
+
+[tutorial.100877]
+Point set for that battle map. If the game was over after
+
+[tutorial.100934]
+you had won the SR Point, the replay makes that SR Point
+
+[tutorial.100991]
+void.
+
+[tutorial.101048]
+ 
+
+[tutorial.101098]
+A.
+
+[tutorial.101111]
+Soft Reset, then Quick Start
+
+[tutorial.101156]
+For when you have to break off the game, there is a way to
+
+[tutorial.101215]
+keep the present state of a map: the
+
+[tutorial.101246]
+                    Save
+
+[tutorial.101265]
+          command.
+
+[tutorial.101296]
+When you want to go back to it, choose
+
+[tutorial.101355]
+CONTINUE
+
+[tutorial.101380]
+on the title menu, and you return to where
+
+[tutorial.101425]
+you saved.
+
+[tutorial.101450]
+To get back quickly to where you saved,
+
+[tutorial.101495]
+press START,
+
+[tutorial.101516]
+SELECT, R1, R2, L1 and L2 at once
+
+[tutorial.101577]
+ 
+
+[tutorial.101588]
+to return to the title:
+
+[tutorial.101617]
+a Soft Reset.
+
+[tutorial.101640]
+Then, right after
+
+[tutorial.101665]
+the Soft Reset,
+
+[tutorial.101700]
+hold down SELECT,
+
+[tutorial.101735]
+ 
+
+[tutorial.101748]
+and you go back to where you saved without passing
+
+[tutorial.101805]
+through the title screen: a
+
+[tutorial.101818]
+                                     Quick Start.
+
+[tutorial.101843]
+ 
+
+[tutorial.101898]
+A.
+
+[tutorial.101911]
+New play modes appear
+
+[tutorial.101950]
+When you clear the final stage and the staff roll is over, on
+
+[tutorial.102009]
+the save screen you can save
+
+[tutorial.102042]
+    the game's clear data.
+
+[tutorial.102071]
+ 
+
+[tutorial.102088]
+ 
+
+[tutorial.102119]
+Load
+
+[tutorial.102138]
+it, and
+
+[tutorial.102151]
+   you can start the
+
+[tutorial.102176]
+game in a new mode.
+
+[tutorial.102197]
+            Clear the game yourself to see the details.
+
+[tutorial.102246]
+ 
+

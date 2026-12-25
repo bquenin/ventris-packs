@@ -1,0 +1,1144 @@
+[stg_001.22272]
+Denzel
+"One minute fifteen from scramble to launch. Well, that's a passing grade."
+
+[stg_001.22352]
+Toby
+"Why, thanks. You did work us half to death, after all."
+
+[stg_001.22416]
+Denzel
+"But this is no drill from here on. It's the real thing."
+
+[stg_001.22480]
+Toby
+"Man, oh man... A minute ago I was worrying we'd never see a battlefield. Things sure move fast."
+
+[stg_001.22576]
+Toby
+"But Lutetium Base has next to zero strategic value... What do you suppose they're coming here for?"
+
+[stg_001.22688]
+Denzel
+"No... It has value. We should know that better than anyone."
+
+[stg_001.22768]
+Toby
+"Our Virgolas... And their development data, huh?"
+
+[stg_001.22832]
+Denzel
+"We're the only ones at that base who can fight now. Don't forget it."
+
+[stg_001.22912]
+Toby
+"Roger. Our shoe-fitter {HERO} can't be sent into real combat, after all."
+
+[stg_001.22992]
+Denzel
+"Talk time's over. Here they come...!"
+
+[stg_001.23056]
+Toby
+"Dom look-alikes in skirts, and the green GM types... So it's the AEUG...!"
+
+[stg_001.23136]
+Denzel
+"It looks like the Titans were lured out by a separate force."
+
+[stg_001.23216]
+Toby
+"Damn it...! They're way too gullible! Earth-raised elite rich boys, I tell you!"
+
+[stg_001.23296]
+Apolly
+"Good... The diversion worked."
+
+[stg_001.23328]
+Roberto
+"We used Captain Quattro and the Gundam Mk-II as bait. Of course the Titans would jump at it."
+
+[stg_001.23440]
+Apolly
+"And on top of that, the target comes out to meet us."
+
+[stg_001.23504]
+Roberto
+"If this goes well, we might not just get data, we might capture one."
+
+[stg_001.23584]
+Roberto
+"First the Gundam Mk-II, and now we'll be helping ourselves to these."
+
+[stg_001.23664]
+Apolly
+"Roger that. All units, move in!"
+
+[stg_001.23712]
+Toby
+"What do we do, Chief? They look ready to fight!"
+
+[stg_001.23776]
+Denzel
+"...So it's the AEUG..."
+
+[stg_001.23824]
+Toby
+"My heart's on their side, to be honest..."
+
+[stg_001.23872]
+Denzel
+"Not another word. ...Say it, and I'll shoot."
+
+[stg_001.23936]
+Toby
+"Yes, sir... It's tough being a soldier..."
+
+[stg_001.23984]
+Denzel
+"We're soldiers of the Earth Federation Forces. We hit the AEUG...!"
+
+[stg_001.24048]
+Toby
+"Roger! Well then, let's send 'em packing nice and smooth, and make Lieutenant Emma look good!"
+
+[stg_001.24144]
+{HERO}
+"Chief... Lieutenant..."
+
+[stg_001.24176]
+Denzel
+"Unit 3! {HERO}, is that you?!"
+
+[stg_001.24208]
+{HERO}
+"Chief, Lieutenant Toby! I will fight too!"
+
+[stg_001.24256]
+Toby
+"Fight, she says...! You've never been in real combat!"
+
+[stg_001.24320]
+{HERO}
+"I have cleared the simulations and the mock battles!"
+
+[stg_001.24384]
+{HERO}
+"And I believe I have the basics of the GS Combat Action down!"
+
+[stg_001.24464]
+Denzel
+"You fool! Real combat is something else! Fall back, Lieutenant!"
+
+[stg_001.24528]
+{HERO}
+"Permission to speak! The pilot of the black machine at the core of the enemy force is highly skilled!"
+
+[stg_001.24624]
+{HERO}
+"Moreover, the enemy outnumbers us, and we have the handicap of defending the base!"
+
+[stg_001.24720]
+{HERO}
+"I judged that even a little covering fire would not be unneeded!"
+
+[stg_001.24784]
+Toby
+"Hey... She can read the situation. So they didn't pick you for Glory Star for nothing, huh?"
+
+[stg_001.24896]
+Denzel
+"Tch... It's a sound judgment. ...And for the sake of our mission, we can't afford to be beaten here..."
+
+[stg_001.25008]
+{HERO}
+"Then..."
+
+[stg_001.25024]
+Denzel
+"But I will not have another death in Glory Star! Your orders are to give us cover, and to be our recorder!"
+
+[stg_001.25152]
+Denzel
+"Stay in the rear and record everything around you! And you'll write the report after the battle!"
+
+[stg_001.25248]
+{HERO}
+"Roger!"
+
+[stg_001.25280]
+Toby
+"Heh... Who'd have thought we'd give the Virgola its combat test like this?"
+
+[stg_001.25360]
+{HERO}
+"Lieutenant... I'm sorry for the trouble I'll cause you, but I'll do my best...!"
+
+[stg_001.25440]
+Toby
+"Counting on you, rookie. Don't go dying on us!"
+
+[stg_001.25504]
+{HERO}
+"Y-yes, sir!"
+
+[stg_001.25536]
+Denzel
+"It's as the lieutenant said. Those two Dom look-alikes are the core of the enemy. Focus your attacks on them!"
+
+[stg_001.25648]
+Toby
+"Roger!"
+
+[stg_001.25680]
+Denzel
+"All units, don't forget. The mission of us of Glory Star is to complete this Virgola."
+
+[stg_001.25792]
+Denzel
+"So the top priority is to protect your machine, and to survive!"
+
+[stg_001.25872]
+{HERO}
+(My first real combat...)
+
+[stg_001.25904]
+{HERO}
+(I have to do it... I'm in the military... I'm a soldier...!)
+
+[stg_001.25968]
+Apolly
+"Ngh...! That new model is more than I expected...! I'm pulling out!"
+
+[stg_001.26048]
+Roberto
+"These are no ordinary pilots! We've got to fall back for now!"
+
+[stg_001.26128]
+{HERO}
+"Chief! New machines approaching! It's the AEUG!"
+
+[stg_001.26192]
+Denzel
+"Reinforcements!"
+
+[stg_001.26224]
+Quattro
+"To think they made Apolly and Roberto fall back. That new model... So it's not going to be an easy opponent."
+
+[stg_001.26336]
+Kamille
+"What do we do, Captain Quattro?"
+
+[stg_001.26384]
+Quattro
+"We broke through the Titans to get here. We can't go home empty-handed."
+
+[stg_001.26464]
+{HERO}
+"Is that...?!"
+
+[stg_001.26496]
+Denzel
+"The RX-178 that was stolen at Green Noa...!"
+
+[stg_001.26560]
+{HERO}
+"But the Gundam Mk-II was supposed to be in Titans colors..."
+
+[stg_001.26640]
+Toby
+"The AEUG must've repainted it. Heh... A Gundam's just gotta be in three colors."
+
+[stg_001.26752]
+Denzel
+"Don't get excited over nonsense, Toby! I take it they're the unit that was out there as a diversion for the Titans."
+
+[stg_001.26864]
+{HERO}
+"Then they broke through Lieutenant Jerid's team to reach Lutetium Base...!"
+
+[stg_001.26944]
+Denzel
+"Exactly, Lieutenant. They're likely better than the last ones."
+
+[stg_001.27024]
+Toby
+"Tch... A red machine and an ace in a Gundam. It's like taking on Char Aznable and Amuro Ray!"
+
+[stg_001.27152]
+Denzel
+"Then face them ready for exactly that! First we pick one of the two, and attack!"
+
+[stg_001.27248]
+Denzel
+"Lieutenant, cover us!"
+
+[stg_001.27296]
+{HERO}
+"R-roger!"
+
+[stg_001.27328]
+Quattro
+"Don't push yourself, Kamille. We've confirmed the enemy's strength, so the bare minimum of the mission is done."
+
+[stg_001.27424]
+Quattro
+"Depending on the damage, we pull back."
+
+[stg_001.27472]
+Kamille
+"Understood."
+
+[stg_001.27504]
+Kamille
+(If that new model is completed, it'll add to the Titans' strength... I have to stop that, if nothing else...!)
+
+[stg_001.27600]
+Kamille
+"Ngh...!"
+
+[stg_001.27632]
+Quattro
+"Are you all right, Kamille?!"
+
+[stg_001.27680]
+Kamille
+"I-I'm fine! I'm sorry, but I'm pulling out!"
+
+[stg_001.27744]
+{HERO}
+"The Gundam Mk-II belongs to the Federation Forces! We'll be taking it back!"
+
+[stg_001.27824]
+Toby
+"H-hey! Don't get carried away!"
+
+[stg_001.27872]
+Denzel
+"Come back, Lieutenant! Don't chase him!!"
+
+[stg_001.27920]
+Kamille
+"Coming in like that...! That's careless!"
+
+[stg_001.27968]
+{HERO}
+"Aah!!"
+
+[stg_001.28000]
+Denzel
+"Lieutenant!!"
+
+[stg_001.28032]
+Kamille
+"That's what you get for coming out here!"
+
+[stg_001.28080]
+Toby
+"You bastard! I won't let you do any more!!"
+
+[stg_001.28128]
+Kamille
+"Still coming?!!"
+
+[stg_001.28160]
+Denzel
+"Uoooooh!!"
+
+[stg_001.28192]
+{HERO}
+"Chief!!"
+
+[stg_001.28224]
+Kamille
+"What is this?!"
+
+[stg_001.28256]
+Quattro
+"Get away, Kamille! It's dangerous!!"
+
+[stg_001.28304]
+Denzel
+"Space is... twisting?!"
+
+[stg_001.28352]
+Toby
+"This is bad, Chief! This ain't normal!"
+
+[stg_001.28416]
+{HERO}
+"Aaaaaaaah!!"
+
+[stg_001.28464]
+Quattro
+"So they're not flying a new model for nothing...!"
+
+[stg_001.28528]
+Kamille
+"Captain Quattro!"
+
+[stg_001.28560]
+Quattro
+"The Rick Dias can still move. We pull back here."
+
+[stg_001.28624]
+{HERO}
+"If I bring down the commander's machine, I can break the AEUG's morale!"
+
+[stg_001.28704]
+Toby
+"You idiot! Stop, {HERO}! He's more than you can handle!"
+
+[stg_001.28768]
+Denzel
+"Get back, Lieutenant! He can still move!"
+
+[stg_001.28816]
+Quattro
+"A pilot who doesn't hesitate. But...!"
+
+[stg_001.28880]
+Quattro
+"You're not bad, but you lack experience."
+
+[stg_001.28928]
+Quattro
+"I'll finish it here, for certain...!"
+
+[stg_001.28976]
+Quattro
+"You'd shield the recruit...!"
+
+[stg_001.29008]
+Quattro
+"What is this?!"
+
+[stg_001.29040]
+Kamille
+"Get away, Captain! I don't know what's going on, but it's dangerous!!"
+
+[stg_001.29120]
+Denzel
+(The AEUG, an organization born to stand against the Titans, who are getting the Federation Forces in their grip...)
+
+[stg_001.29216]
+Denzel
+(It's true. At this rate, the military will be run by the Titans before long...)
+
+[stg_001.29312]
+Denzel
+"But right now, our mission is to protect the base and the Virgolas...! There's no need to think beyond that!"
+
+[stg_001.29424]
+Toby
+"You picked this fight, so I won't go easy! Regret that you ever messed with Glory Star!!"
+
+[stg_001.29536]
+{HERO}
+"I have to do it...! A soldier's meaning is in fighting!"
+
+[stg_001.29600]
+Denzel
+"The way he moves... So the rumor that he's the Red Comet come again isn't just talk...!"
+
+[stg_001.29680]
+Quattro
+"Good reactions... Is it the machine... No, it's the pilot's skill."
+
+[stg_001.29744]
+Denzel
+"Whether you're the real one or not, I owe the Red Comet from the One Year War...! I can't lose!"
+
+[stg_001.29856]
+Quattro
+"Rough, but it moves well. Is this machine closer to completion than we expected?"
+
+[stg_001.29952]
+Toby
+"This is no time for your elegant commentary! Save the rest for the next world!"
+
+[stg_001.30032]
+Quattro
+"This one moves differently from the other two..."
+
+[stg_001.30080]
+{HERO}
+"I can do it too...! There must be something I can do...!"
+
+[stg_001.30144]
+Quattro
+"And it's not coordinating with the others... Is the pilot a recruit?"
+
+[stg_001.30224]
+Denzel
+"That I, of the Federation Forces, should ever fight a Gundam...!"
+
+[stg_001.30304]
+Kamille
+"He's strong...! Is this how a battle-hardened soldier moves...?!"
+
+[stg_001.30368]
+Toby
+"This is my chance...! I'll take it back here and shove it in Jerid's face!"
+
+[stg_001.30464]
+Kamille
+"He's fast...! He moves more like a real fighter than the Titans do!"
+
+[stg_001.30528]
+{HERO}
+"If I take back this machine, I can make the Titans acknowledge our strength...!"
+
+[stg_001.30624]
+Kamille
+"I can't let you beat me for reasons of your own!"
+
+[stg_001.30688]
+{HERO}
+"The war with the Vega Star Alliance is in its final phase! I don't want to hear that from people who throw society into chaos!"
+
+[stg_001.30800]
+Kamille
+"You soldiers who only follow orders! You're right next to the Titans, can't you see how dangerous they are?!"
+
+[stg_001.30896]
+{HERO}
+"I-I am a soldier! To fight here and now is my mission!"
+
+[stg_001.33888]
+ 
+                           - Lutetium Base, corridor -
+
+[stg_001.33936]
+Jerid
+"Hey, you there..."
+
+[stg_001.33968]
+{HERO}
+"...Do you mean me, sir?"
+
+[stg_001.34000]
+Jerid
+"That's right. ...That uniform. You're one of 《Glory Star》?"
+
+[stg_001.34096]
+{HERO}
+"I am 2nd Lieutenant {HERO_FULL}."
+
+[stg_001.34128]
+{HERO}
+"I belong to 《Glory Star》, the Tactics Research Team of the lunar garrison. I was assigned ten days ago."
+
+[stg_001.34224]
+Kacricon
+"So there's a little missy like this mixed in with the famous Right Stuff."
+
+[stg_001.34304]
+Kacricon
+"What are you, their mascot? Gonna be a cheerleader?"
+
+[stg_001.34368]
+{HERO}
+"......"
+
+[stg_001.34384]
+Jerid
+"Hmph... That frightened face... So you know who we are."
+
+[stg_001.34464]
+{HERO}
+"...I take it that you are with the 《Titans》."
+
+[stg_001.34512]
+Jerid
+"That's right. I'm 1st Lieutenant Jerid Messa. This is 1st Lieutenant Kacricon Cacooler."
+
+[stg_001.34608]
+{HERO}
+"...Then, Lieutenant. For what purpose did you stop me?"
+
+[stg_001.34688]
+Kacricon
+"Hmph... You don't have the first idea how to talk in the military, do you?"
+
+[stg_001.34784]
+Jerid
+"I knew it, 'playing with dolls' suits this lot just fine."
+
+[stg_001.34864]
+{HERO}
+"...Are you referring to Glory Star's mission, sir?"
+
+[stg_001.34960]
+Jerid
+"...This is a good chance. Let me teach something to a half-baked soldier who plays house in the rear."
+
+[stg_001.35040]
+Jerid
+"The Earth Federation Forces are at war. With that Vega Star Alliance from space, and with that damned 《AEUG》."
+
+[stg_001.35152]
+Kacricon
+"A weapon only has meaning on the battlefield, and a soldier only has a reason to exist when he shoots down the enemy."
+
+[stg_001.35280]
+Jerid
+"Next to real combat, testing new weapons is a game."
+
+[stg_001.35360]
+Kacricon
+"If you've got something to say, go ahead and talk back, Lieutenant."
+
+[stg_001.35440]
+Kacricon
+"That is, if you've got the guts to defy us of the 《Titans》."
+
+[stg_001.35536]
+Jerid
+"Hmph... You've got yourselves a grand name, 《Glory Star》, but you're just common soldiers."
+
+[stg_001.35648]
+Jerid
+"In short, don't act so big. It's we, the Titans, who will decide how this war goes."
+
+[stg_001.35760]
+{HERO}
+"...I......"
+
+[stg_001.35792]
+Emma
+"What are you two doing?"
+
+[stg_001.35840]
+Kacricon
+"Tch... Here comes a pain in the neck."
+
+[stg_001.35888]
+Jerid
+"Just what it looks like, Lieutenant. I was only teaching this amateur missy the ways of the military."
+
+[stg_001.35984]
+Toby
+"Oh yeah...? And is one of those ways showing off that first-class bluffing the 《Titans》 are so good at?"
+
+[stg_001.36096]
+Kacricon
+"Who the hell are you...?"
+
+[stg_001.36128]
+Toby
+"You think I'm gonna stand by while you pick on our precious rookie?"
+
+[stg_001.36208]
+Toby
+"Take 《Glory Star》 lightly and you'll get hurt, Mr. Earth-raised Elite."
+
+[stg_001.36304]
+Jerid
+"Hmph... Another amateur. Her playmate for the dolls, I suppose."
+
+[stg_001.36384]
+Jerid
+"A coward who never stands on a battlefield, defying the 《Titans》? Don't make me laugh."
+
+[stg_001.36480]
+Toby
+"Well, well... If it isn't 1st Lieutenant Jerid Messa, who so kindly gave the new Gundam to the 《AEUG》."
+
+[stg_001.36592]
+Toby
+"That's an elite unit for you! Handing the enemy a brand-new model without a second thought. How very generous..."
+
+[stg_001.36688]
+Jerid
+"You bastard!"
+
+[stg_001.36720]
+Denzel
+"...Stop it, Lieutenant Toby. Keep your nose out of another unit's operations."
+
+[stg_001.36800]
+Toby
+"Yes, sir, Chief..."
+
+[stg_001.36832]
+Denzel
+"I apologize, Lieutenant Jerid. I'll answer for my subordinate's misconduct."
+
+[stg_001.36912]
+Jerid
+"Tch..."
+
+[stg_001.36944]
+Kacricon
+(So this man is Captain Denzel Hammer... The leader of 《Glory Star》...)
+
+[stg_001.37040]
+Emma
+"I'm sorry about that. They had no business picking a fight with you."
+
+[stg_001.37104]
+{HERO}
+"No... I'm..."
+
+[stg_001.37136]
+Toby
+"You're so stiff, {HERO}. You're carrying the name 'Glory Star,' so act a little prouder."
+
+[stg_001.37232]
+{HERO}
+"Yes, sir..."
+
+[stg_001.37248]
+Emma
+"You're the 3rd of 《Glory Star》, 2nd Lieutenant {HERO_FULL}, right?"
+
+[stg_001.37312]
+{HERO}
+"Y-yes, ma'am."
+
+[stg_001.37328]
+Emma
+"I'm 1st Lieutenant Emma Sheen..."
+
+[stg_001.37360]
+Emma
+"Captain Denzel and Lieutenant Toby were just showing me around the base. Would you like to join us?"
+
+[stg_001.37472]
+{HERO}
+"I..."
+
+[stg_001.37488]
+Emma
+"That call... An emergency summons for the 《Titans》?!"
+
+[stg_001.37552]
+Kacricon
+"Looks like they've caught the 《AEUG》 by the tail."
+
+[stg_001.37632]
+Jerid
+"Let's go, Kacricon, Emma. Today's the day we crush them...!"
+
+[stg_001.37712]
+{HERO}
+"U-um... Lieutenant Jerid..."
+
+[stg_001.37744]
+Jerid
+"Just wait, Lieutenant. We'll show you people what the 《Titans》 can really do!"
+
+[stg_001.37840]
+{HERO}
+"Come back safely, all of you..."
+
+[stg_001.37872]
+Toby
+"Do your best out there, 《Titans》."
+
+[stg_001.37936]
+Denzel
+"Toby. Don't make fun of friendly forces as they launch."
+
+[stg_001.38000]
+Denzel
+"Even if they are conceited, sheltered, simple-minded greenhorns who are all talk."
+
+[stg_001.38096]
+Toby
+"Heh heh... Chief. You're really pissed off, aren't you?"
+
+[stg_001.38176]
+Denzel
+"Of course I am. Anyone who calls my people amateurs can go and get their ●● sucked dry by Ares, the god of war."
+
+[stg_001.38288]
+{HERO}
+"Th-their ●●..."
+
+[stg_001.38320]
+Toby
+"Chief... You're scaring {HERO} off."
+
+[stg_001.38368]
+Denzel
+"Oh, excuse me. Was that sexual harassment, Lieutenant?"
+
+[stg_001.38432]
+{HERO}
+"N-no, sir! I have no idea what you could possibly mean..."
+
+[stg_001.38496]
+Denzel
+"Hahahahaha. Good reaction, Lieutenant."
+
+[stg_001.38560]
+{HERO}
+"Th-thank you, sir."
+
+[stg_001.38592]
+Denzel
+"Listen, Lieutenant. We are 《Glory Star》... We were chosen for a vital mission."
+
+[stg_001.38688]
+Denzel
+"Follow the gifts that only you have, and never forget your pride in them."
+
+[stg_001.38768]
+{HERO}
+"Roger, sir."
+
+[stg_001.38784]
+Toby
+"All right, while the 《Titans》 go and meet the 《AEUG》, shall we get on with our own job?"
+
+[stg_001.38896]
+Denzel
+"Yeah... There are some gorgeous beauties waiting for us in the hangar."
+
+[stg_001.39008]
+ 
+                            - Lutetium Base, hangar -
+
+[stg_001.39056]
+Denzel
+"Virgola Unit 1, all green. The tuning is perfect. How's Unit 2, Toby?"
+
+[stg_001.39152]
+Toby
+"No problems. My little sweetheart's in a good mood again today."
+
+[stg_001.39216]
+{HERO}
+"No problems with Unit 3 either."
+
+[stg_001.39248]
+Denzel
+"The technical staff say that the Carvers are all tuned too."
+
+[stg_001.39328]
+Toby
+"The all-range multipurpose weapon system, 'Gunnery Carver'... That's one greedy piece of equipment."
+
+[stg_001.39424]
+Denzel
+"Don't joke, Toby."
+
+[stg_001.39456]
+Denzel
+"Our mission is to make the Gunnery Carver practical, and to complete the art of fighting with it, the 'GS Combat Action.'"
+
+[stg_001.39584]
+Toby
+"And our little Virgolas are tuned specially to use that Gunnery Carver, right?"
+
+[stg_001.39696]
+Denzel
+"Once a machine that uses the Gunnery Carver goes into standard mass production, the Federation Forces' strength will leap up."
+
+[stg_001.39792]
+Denzel
+"Not that the Carver's tests have more than just begun."
+
+[stg_001.39872]
+Toby
+"It's a long way to the goal, huh...?"
+
+[stg_001.39920]
+Denzel
+"My Unit 1 is tuned mainly for bombardment, the lieutenant's Unit 2 for mid-range melee, and Star 3's Unit 3 for close combat."
+
+[stg_001.40048]
+Denzel
+"Those are their special uses. Each Gunnery Carver is also fitted with basic weapons for melee and shooting."
+
+[stg_001.40176]
+Toby
+"And when our tests are over, the special data of all three gets combined, and it can handle every range. That's the plan, huh?"
+
+[stg_001.40304]
+Denzel
+"Exactly. And Unit 1, as the master of the system, will combine the data of all the units."
+
+[stg_001.40416]
+Toby
+"In other words, Units 2 and 3 are the assist that gets Unit 1 completed?"
+
+[stg_001.40512]
+Denzel
+"Can't put your heart into it, Lieutenant?"
+
+[stg_001.40560]
+Toby
+"No way! You don't get a mission this fun very often!"
+
+[stg_001.40624]
+Toby
+"I'll get you some top-notch data. So intense, the chief who uses it will wish he'd never been born."
+
+[stg_001.40752]
+Denzel
+"Good grief, you really are..."
+
+[stg_001.40800]
+Toby
+"What's up, {HERO}? Something worrying you?"
+
+[stg_001.40848]
+{HERO}
+"No..."
+
+[stg_001.40864]
+Toby
+"No good! You're a terrible actress! It's written all over your face!"
+
+[stg_001.40944]
+Denzel
+"Lieutenant, looking after your mental state is an important duty for a soldier too. If it'll make you feel better, let it out."
+
+[stg_001.41056]
+Toby
+"Is it maybe what the Titans said to you?"
+
+[stg_001.41136]
+Toby
+"Bull's-eye, huh...? It's cute how serious you are, but it's working against you."
+
+[stg_001.41216]
+{HERO}
+"...The Earth Federation is at war with the Vega Star Alliance, invaders from another star..."
+
+[stg_001.41280]
+{HERO}
+"And at the same time it faces a new enemy, the AEUG, an anti-Federation organization."
+
+[stg_001.41360]
+Toby
+"An enemy, huh...? The AEUG's not so much anti-Federation as anti-Titans, though..."
+
+[stg_001.41456]
+{HERO}
+"In an emergency like this, I wondered whether someone like me has any meaning..."
+
+[stg_001.41536]
+Denzel
+"2nd Lieutenant {HERO_FULL}! Attention!"
+
+[stg_001.41584]
+{HERO}
+"S-sir! Yes, sir!"
+
+[stg_001.41616]
+Denzel
+"We are the proud Tactics Research Team of the lunar garrison... known as Glory Star! Recite its mission!"
+
+[stg_001.41728]
+{HERO}
+"Our mission...! To test the next main mass-produced machine, and to research tactics!"
+
+[stg_001.41808]
+Denzel
+"The completion of a mass-produced machine will decide the course of the war. As I've told you, that project is a vital military mission."
+
+[stg_001.41936]
+Denzel
+"Do you have a complaint about that?"
+
+[stg_001.41984]
+{HERO}
+"No, sir! I am aware of its importance!"
+
+[stg_001.42048]
+Denzel
+"...Then don't be impatient. People should start with what's their own size."
+
+[stg_001.42144]
+{HERO}
+"But, Chief... To be told such things, all but insults..."
+
+[stg_001.42224]
+{HERO}
+"Never mind me, but you and the lieutenant have your achievements..."
+
+[stg_001.42304]
+Toby
+"Hey, hey, you think too much of me. I just racked up a little score on Dr. Hell's and the Mycenae's small fry..."
+
+[stg_001.42416]
+Toby
+"Don't lump me in with the chief, who lived through the One Year War."
+
+[stg_001.42480]
+Denzel
+"You overrate me too, Toby. My record's nothing to be proud of. It's just been gathering dust."
+
+[stg_001.42592]
+Denzel
+"...That's how it is, Lieutenant. Whether we stand on the battlefield or not, we're fighting our own fight."
+
+[stg_001.42704]
+Denzel
+"You were assigned to Glory Star because your careful piloting was valued..."
+
+[stg_001.42800]
+Denzel
+"But if you think you're not fighting just because you're not firing a gun, you're badly mistaken."
+
+[stg_001.42896]
+Denzel
+"And these being the times they are, we could be dragged into real combat any day."
+
+[stg_001.43008]
+{HERO}
+"...Yes, sir..."
+
+[stg_001.43024]
+Toby
+"Anyway, the life of a test pilot's not as easy as the Titans make out."
+
+[stg_001.43120]
+Toby
+"Fact is, while we were developing this very Virgola, Michael, the one before you, died on duty."
+
+[stg_001.43232]
+{HERO}
+"Oh..."
+
+[stg_001.43248]
+Toby
+"What, Chief? You hadn't told her?"
+
+[stg_001.43312]
+Denzel
+"No... well... you see... I thought it'd only make her uneasy..."
+
+[stg_001.43392]
+Toby
+"Going by that reaction, keeping quiet had the opposite effect."
+
+[stg_001.43472]
+Denzel
+"Sorry, Lieutenant. I admit that you weren't told enough beforehand..."
+
+[stg_001.43552]
+Denzel
+"But..."
+
+[stg_001.43584]
+{HERO}
+"I'm all right, Chief. I believe that I am prepared for it too."
+
+[stg_001.43648]
+{HERO}
+"And even if it's only been ten days, I've grown rather fond of the Virgola myself."
+
+[stg_001.43744]
+Toby
+"Listen to her talk...!"
+
+[stg_001.43808]
+{HERO}
+"...And I have nowhere else to go."
+
+[stg_001.43872]
+Denzel
+"...What happened to Michael was an unfortunate accident... But so that his sacrifice isn't wasted, we have to finish the Virgola."
+
+[stg_001.44008]
+{HERO}
+"Yes, sir."
+
+[stg_001.44032]
+Denzel
+"I can't hear you, Lieutenant! ●●... I mean, put some guts into it!"
+
+[stg_001.44104]
+{HERO}
+"Yes, sir!"
+
+[stg_001.44128]
+Toby
+"OK! That's a good answer. And while we're at it, an order from your sub-chief."
+
+[stg_001.44208]
+Toby
+"Don't call me by my rank. Call me Toby."
+
+[stg_001.44272]
+{HERO}
+"Oh, um... That's..."
+
+[stg_001.44304]
+Denzel
+"Don't mind the lieutenant's jokes. He tries to drop the formalities even with me, his superior officer."
+
+[stg_001.44400]
+Toby
+"It's meant to show my respect and adoration, though."
+
+[stg_001.44448]
+Denzel
+"The only time you respect me is when it's time to pay for the drinks...!"
+
+[stg_001.44528]
+Toby
+"That's not true! There's also when I put in for leave, and when they work out the bonuses!"
+
+[stg_001.44608]
+Toby
+"And so, please let me respect you again tonight, Captain Denzel Hammer!"
+
+[stg_001.44688]
+Denzel
+"You've got nerve, asking to be treated right to my face..."
+
+[stg_001.44736]
+Denzel
+"Lieutenant, how about you? I'll at least stand you a beer."
+
+[stg_001.44800]
+{HERO}
+"N-no, sir...! I'll have to decline."
+
+[stg_001.44864]
+Denzel
+"...That's right, you're still underage."
+
+[stg_001.44928]
+{HERO}
+"I'm sorry, sir."
+
+[stg_001.44960]
+Denzel
+"No need to apologize for your age. Chest out, Lieutenant. You're hunching."
+
+[stg_001.45040]
+Denzel
+"Tomorrow we start operating tests, Level C. Read the Gunnery Carver manual again."
+
+[stg_001.45152]
+{HERO}
+"Sir! Yes, sir!"
+
+[stg_001.45200]
+Toby
+"That's...! That's the alarm for an intrusion into the warning line!"
+
+[stg_001.45264]
+Denzel
+"This is bad... The garrison of this base is out with the Titans, chasing the AEUG..."
+
+[stg_001.45360]
+Toby
+"Chief...!"
+
+[stg_001.45392]
+Denzel
+"We may get scrambled! To the hangar, Toby!"
+
+[stg_001.45472]
+{HERO}
+"...The Virgolas are going to launch..."
+

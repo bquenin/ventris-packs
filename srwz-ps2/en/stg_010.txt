@@ -1,0 +1,956 @@
+[stg_010.17536]
+Geraba
+"After a scare like that, even that damn cocky brat'll leave the Gundam behind."
+
+[stg_010.17616]
+Geraba
+"If I bring that home, even Brother Horla's gonna praise me!"
+
+[stg_010.17696]
+Geraba
+"Wh-what's that noise?!"
+
+[stg_010.17744]
+Breaker
+"Brother Geraba! Looks like somebody's gonna use a mike!"
+
+[stg_010.17808]
+Geraba
+"A mike, not a radio?! What damn nobody's gonna start making a speech here?!"
+
+[stg_010.17920]
+???
+"Aah, aah... Mike test, mike test. The weather today is fine... The rain in Spain stays mainly in the plain..."
+
+[stg_010.18032]
+Geraba
+"Who the hell is it?! Quit screwing around!!"
+
+[stg_010.18096]
+???
+"Ahem... You can rest easy with us! Honest service and a smiling staff are our pride. We're the wandering Repairmen of Beater Service..."
+
+[stg_010.18224]
+Breaker
+"Beater Service?!"
+
+[stg_010.18272]
+???
+"At our service, we take on repairs and improvements for every kind of machine, from Hovergies to Landships..."
+
+[stg_010.18384]
+???
+"However, if you get in our way, we'll be pleased to smash you with all we've got."
+
+[stg_010.18464]
+{HERO}
+"With this Gunleon here!"
+
+[stg_010.18496]
+Breaker
+"Th-this is bad, Brother! That guy's...!"
+
+[stg_010.18560]
+Geraba
+"What?! He somebody famous?!"
+
+[stg_010.18608]
+{HERO}
+"Heh... The name's {HERO_FULL}. But folks call me..."
+
+[stg_010.18656]
+Breaker
+"He's The Crusher!! He's the worst there is!"
+
+[stg_010.18736]
+{HERO}
+"You bastard... You called me by that name!"
+
+[stg_010.18784]
+Breaker
+"Wh-why's The Crusher going up against us?!"
+
+[stg_010.18880]
+{HERO}
+"That's twice you called me by that name!"
+
+[stg_010.18928]
+Breaker
+"Eek...! The Crusher's mad!"
+
+[stg_010.18992]
+{HERO}
+"I told you, don't call me by that name!!"
+
+[stg_010.19040]
+Breaker
+"It's a-all over... We've made an enemy of The Crusher...!"
+
+[stg_010.19136]
+{HERO}
+"Please... I'm begging you, drop that name..."
+
+[stg_010.19200]
+Mel
+"Oh boy... I'm not responsible, you know. When you call Darling by that name..."
+
+[stg_010.19280]
+Geraba
+"Damn it! The Crusher or whatever the hell he is, if he gets in our way, we'll just smash him!"
+
+[stg_010.19392]
+Geraba
+"Here I come, The Crusher! I'm gonna beat you and get that Gundam!"
+
+[stg_010.19488]
+{HERO}
+"How dare you... You called me by that name seven times...!"
+
+[stg_010.19552]
+Mel
+"Hold on, Darling! It's eight! I think!"
+
+[stg_010.19616]
+Breaker
+"Hold on, mister, little lady! It's only six!"
+
+[stg_010.19696]
+Geraba
+"You were counting?!"
+
+[stg_010.19744]
+{HERO}
+"I won't sweat the small stuff! You called me by that name, so you bastards, the whole lot of you..."
+
+[stg_010.19840]
+{HERO}
+"I'm gonna tear you down!!"
+
+[stg_010.19872]
+Garrod
+"Garrod Ran, the blazing Mobile Suit pilot, is here!"
+
+[stg_010.19936]
+Geraba
+"That brat knows how to pilot a Mobile Suit?!"
+
+[stg_010.20000]
+Garrod
+"Don't you underestimate me 'cause I'm a kid! I've been through plenty of scrapes like this one!"
+
+[stg_010.20112]
+{HERO}
+"You up to it, hungry boy?"
+
+[stg_010.20144]
+Garrod
+"The old man's child bride treated me to a meal, so no problem!"
+
+[stg_010.20224]
+{HERO}
+"I've got two mistakes to correct. First, I ain't an old man, I'm a grown man."
+
+[stg_010.20304]
+{HERO}
+"And second, Mel's not my wife. Don't get that wrong, boy."
+
+[stg_010.20384]
+Mel
+"We haven't registered the marriage yet, that's all."
+
+[stg_010.20432]
+{HERO}
+"That's not the point!"
+
+[stg_010.20464]
+Garrod
+"Then I've got something to say too. I'm no brat and no boy... I'm Garrod Ran!"
+
+[stg_010.20576]
+{HERO}
+"Okay, Garrod. You're riding a legendary Gundam, so I'm gonna be counting on you."
+
+[stg_010.20672]
+Garrod
+"Leave it to me! First I'll work off the price of that meal!"
+
+[stg_010.20736]
+Garrod
+"Here I come, Breakers! I'll show you the skill I got beating Vultures, and what a Gundam can do!"
+
+[stg_010.20832]
+Geraba
+"D-damn iiiiiit!!"
+
+[stg_010.20880]
+{HERO}
+"Relax. I ain't gonna take your life too."
+
+[stg_010.20928]
+Garrod
+"But hey, mister... You're not very popular, are you? Your men've all run away."
+
+[stg_010.21008]
+Mel
+"Good one, Darling! That's my man! Lovey-dovey!"
+
+[stg_010.21072]
+{HERO}
+"Shut up, Mel! It's 'cause you talk that kind of nonsense that no good women come near me!"
+
+[stg_010.21168]
+Mel
+"What are you talking about? You're a married man!"
+
+[stg_010.21216]
+Geraba
+"Damn it! Then I'll take it out on the bazaar, and smash the place up!"
+
+[stg_010.21296]
+Garrod
+"Oh crap! He can still move!"
+
+[stg_010.21360]
+{HERO}
+"That bastard, he's gone nuts!"
+
+[stg_010.21392]
+Geraba
+"This is what happens when you cross Horla's gang! Take that!"
+
+[stg_010.21456]
+Geraba
+"F-from that far off, he aimed at just me, dead on..."
+
+[stg_010.21520]
+{HERO}
+"Uoooooooh!! This is the finisher!!"
+
+[stg_010.21568]
+Geraba
+"Wh-what kind of repairman...? You're a wrecker... The Crusher...!"
+
+[stg_010.21648]
+Garrod
+"If he can still get off a parting shot, he must've bailed out."
+
+[stg_010.21712]
+{HERO}
+"That damn bastard! Mouthing off right to the very end!"
+
+[stg_010.21776]
+Mel
+"Whoa there, Darling! Whoa, whoa, whoa, whoa!"
+
+[stg_010.21856]
+{HERO}
+"I ain't a horse!"
+
+[stg_010.21888]
+Garrod
+"But man, what a shot. To land a whole string of 'em dead on from that far..."
+
+[stg_010.21984]
+Gain
+"......"
+
+[stg_010.22016]
+Mel
+"Darling... Could that man be...?"
+
+[stg_010.22064]
+{HERO}
+"A crack sniper who rides a Silhouette Machine... So that's the 'Black Southern Cross'..."
+
+[stg_010.22144]
+Garrod
+"You're good! That's a first-class emergency repair!"
+
+[stg_010.22192]
+{HERO}
+"I ain't a wandering Repairman for nothing."
+
+[stg_010.22256]
+{HERO}
+"I'll fix the damage! You let 'em have it, Garrod!"
+
+[stg_010.22320]
+Garrod
+"Right! I can't afford to go down in a place like this either!"
+
+[stg_010.22400]
+{HERO}
+"Let's go, Gunleon! We're tearing down these thugs, the whole lot of 'em!"
+
+[stg_010.22464]
+Mel
+"Get 'em, Darling! Go, gooo!"
+
+[stg_010.22528]
+{HERO}
+"No money, so you go and rob folks! Looks like bad guys are bad inside the head too!"
+
+[stg_010.22608]
+Geraba
+"Tch! The Crusher! I'll make you sorry you stuck your nose in where it don't belong!"
+
+[stg_010.22704]
+{HERO}
+"They call me The Heat! Don't call me by that name!"
+
+[stg_010.22768]
+Geraba
+"Shut up, The Crusher! If you get in our way, I'll smash you!"
+
+[stg_010.22864]
+{HERO}
+"...Say, are you doing that on purpose, to get me mad?"
+
+[stg_010.22928]
+Geraba
+"So you finally got it! You dimwit!"
+
+[stg_010.22992]
+Mel
+"Whaaat?! He was?!"
+
+[stg_010.23040]
+Geraba
+"There's somebody even slower!"
+
+[stg_010.23088]
+{HERO}
+"Looks like a plain teardown's too good for you...!"
+
+[stg_010.23152]
+{HERO}
+"For you it's the Big Teardown! I'll take you apart to the last screw!!"
+
+[stg_010.23216]
+Garrod
+"I got caught up in something crazy and ended up all the way out here, but I'm getting back to Tiffa, I swear!"
+
+[stg_010.23328]
+Garrod
+"And for that, like I'm gonna let myself get beat in a place like this!!"
+
+[stg_010.23392]
+Geraba
+"Boy! Hand over that Gundam, and I'll at least let you live!"
+
+[stg_010.23472]
+Garrod
+"No way! This is like the bond between me and Tiffa!"
+
+[stg_010.23552]
+Geraba
+"You're the one who tried to sell it!"
+
+[stg_010.23616]
+Garrod
+"Things are different now! With this GX, I'm getting back to Tiffa, no matter what!!"
+
+[stg_010.23712]
+Garrod
+"I'm not handing it over to a crook like you, mister!!"
+
+[stg_010.26400]
+Breaker
+"Come on, miss... I've been telling you, haven't I? This one's a real find, a treasure."
+
+[stg_010.26496]
+Mel
+"Hmm... It just looks like a plain old camera to me..."
+
+[stg_010.26576]
+Breaker
+"What are you saying?! Take a good look with those big round eyes of yours! It's a luxury article, with the Siberian Railway's mark."
+
+[stg_010.26688]
+Breaker
+"See...? It's got the logo right here too."
+
+[stg_010.26736]
+Mel
+"You're right...!"
+
+[stg_010.26768]
+Breaker
+"Word is they're doing some big excavation up around Siberia."
+
+[stg_010.26848]
+Breaker
+"And they fix up the stuff from before the Great Cataclysm that they find there, and sell it to the public."
+
+[stg_010.26944]
+Mel
+"Really?!"
+
+[stg_010.26976]
+Breaker
+"As you know, miss, sometimes there's real treasure mixed in with the stuff from before the Great Cataclysm."
+
+[stg_010.27088]
+Breaker
+"This came to me through a back channel, and I was gonna put it in today's bazaar... but I'll sell it to you as a special favor."
+
+[stg_010.27200]
+Mel
+"And... how much is it?"
+
+[stg_010.27232]
+Breaker
+"200 in Blue Stones, or 20,000 in gold. And that's a big discount already."
+
+[stg_010.27328]
+Mel
+"Then... maybe I'll buy it... I did want a camera..."
+
+[stg_010.27408]
+???
+"Hold it right there!"
+
+[stg_010.27440]
+Mel
+"Darling!"
+
+[stg_010.27472]
+{HERO}
+"Sheesh, what are you doing...? You gonna waste the money we worked so hard for?"
+
+[stg_010.27552]
+Mel
+"It's not a waste! My memory notebook'd be easier to follow with photos in it!"
+
+[stg_010.27648]
+Breaker
+"...Miss... who might this be?"
+
+[stg_010.27696]
+Mel
+"I'm sorry. This is my husband."
+
+[stg_010.27744]
+{HERO}
+"Who's your husband?!"
+
+[stg_010.27776]
+{HERO}
+"I'm {HERO_FULL}. Sub-leader of Beater Service, the wandering Repairmen..."
+
+[stg_010.27856]
+{HERO}
+"But folks call me The Heat."
+
+[stg_010.27904]
+Breaker
+"Beater Service...?! Then you're that The Cru..."
+
+[stg_010.27984]
+{HERO}
+"Huuuh?"
+
+[stg_010.28000]
+Breaker
+"N-no! Nothing at all!"
+
+[stg_010.28048]
+{HERO}
+"Anyhow, let's have a look. At this camera that's such a great find."
+
+[stg_010.28128]
+Breaker
+"It's a treasure, a hundred percent real. You've got my own guarantee!"
+
+[stg_010.28208]
+{HERO}
+"Hmph... You can fool Mel, but you can't fool me. This is a barefaced fake!"
+
+[stg_010.28304]
+Breaker
+"What?! No way!"
+
+[stg_010.28336]
+{HERO}
+"Siberian Railway mark, my ass! It's spelled 'SIBERIA' here!"
+
+[stg_010.28432]
+{HERO}
+"Siberia's spelled 'CIVELIA'! Go wash your face with gasoline and try again!!"
+
+[stg_010.28512]
+Breaker
+"H-hey, wait a minute! Mister?!"
+
+[stg_010.28560]
+{HERO}
+"Hang around here, and my spanner's gonna spit fire, you bastard!!"
+
+[stg_010.28640]
+Breaker
+"E-eeeeeeeek!!"
+
+[stg_010.28688]
+{HERO}
+"Heh... Two-bit swindler. He got so scared of me, he left his camera behind."
+
+[stg_010.28768]
+{HERO}
+"Mel, throw that junk away already."
+
+[stg_010.28832]
+Mel
+"Darling..."
+
+[stg_010.28856]
+{HERO}
+"What?"
+
+[stg_010.28880]
+Mel
+"'SIBERIA' is the right way to spell Siberia."
+
+[stg_010.28944]
+{HERO}
+"No way...!"
+
+[stg_010.28960]
+Mel
+"......"
+
+[stg_010.28992]
+{HERO}
+"...Never mind that! I made a find too! Come on, Mel! This way!"
+
+[stg_010.29088]
+Mel
+"Honestly... Everything's brute force with you..."
+
+[stg_010.29136]
+Mel
+"I'm sorry, Mr. Breaker... I'll pay you the next time I see you, so let me use this camera."
+
+[stg_010.29264]
+ 
+                             - Zora, bazaar grounds -
+
+[stg_010.29312]
+Garrod
+"Step right up, ladies and gentlemen! Here it comes at last, for the first time anywhere! The star of this bazaar!"
+
+[stg_010.29424]
+Geraba
+"Boy... Is that star the thing under the sheet behind you?"
+
+[stg_010.29504]
+Garrod
+"That's right! You've got a good eye, old man!"
+
+[stg_010.29568]
+Geraba
+"O-old man...?"
+
+[stg_010.29600]
+Breaker
+"Kinda big for a Silhouette Machine... A Walker Machine, or a Mobile Suit, maybe..."
+
+[stg_010.29712]
+Breaker
+"I bet he hauled some beat-up Mobile Suit over here from the Amerian Continent, hoping to strike it rich."
+
+[stg_010.29824]
+Breaker
+"Now the 《Innocent》 are gone, there sure are a lot more guys in this kind of shady business."
+
+[stg_010.29936]
+Garrod
+"Good old Breakers, you've seen it all! You're close! It's true, I'm from Ameria!"
+
+[stg_010.30048]
+Garrod
+"But this one's in a whole other class from the junk you find around here! And now, let me show it to you!!"
+
+[stg_010.30144]
+Geraba
+"Th-this can't be...?!"
+
+[stg_010.30192]
+Garrod
+"Gundam for sale!"
+
+[stg_010.30224]
+Breaker
+"Th-the Gundam? That's the top of the top, even among Ameria's Mobile Suits!"
+
+[stg_010.30336]
+Breaker
+"I-I've heard the rumors too! They say a Gundam knocks down twelve Mobile Suits in three minutes!"
+
+[stg_010.30448]
+Breaker
+"And cuts missiles right in two!"
+
+[stg_010.30496]
+Breaker
+"The way I heard it, just one of 'em stopped a big war!"
+
+[stg_010.30576]
+Breaker
+"No, no! A Gundam's a machine of the devil, and where it's been, they say not one blade of grass ever grows again!"
+
+[stg_010.30688]
+Geraba
+"I heard the pillars of fire that rained down in the southern sky 15 years ago were a Gundam's doing too."
+
+[stg_010.30768]
+Garrod
+"Right! And that very same Gundam is right before your eyes!"
+
+[stg_010.30848]
+Geraba
+"Boy! How'd you get your hands on this Gundam?!"
+
+[stg_010.30928]
+Garrod
+"It's a tale to make you weep, in the hearing and the telling... Well, it's a long one, so that comes later!"
+
+[stg_010.31040]
+Garrod
+"I haven't got much time either! Let's start the bidding!!"
+
+[stg_010.31104]
+Breaker
+"2,000 in Blue Stones!"
+
+[stg_010.31152]
+Garrod
+"You've gotta be kidding! The one and only Gundam, for just 2,000?!"
+
+[stg_010.31232]
+Breaker
+"300,000 in gold!"
+
+[stg_010.31280]
+Breaker
+"320,000 in gold... No, 330,000!"
+
+[stg_010.31344]
+Geraba
+"400,000 in gold! In Blue Stones, I'll pay 4,200!"
+
+[stg_010.31424]
+Garrod
+"I've got a living to make here! If you're only looking, go home!"
+
+[stg_010.31504]
+Garrod
+"600,000 in gold! I'm not selling for less than that!"
+
+[stg_010.31584]
+Geraba
+"Grrr... Boy...!"
+
+[stg_010.31616]
+Breaker
+"What'll we do, Mr. Geraba? If we bring that home, I bet Brother Horla'd be real happy, but..."
+
+[stg_010.31728]
+Geraba
+"I know...! Now there's only one thing to do."
+
+[stg_010.31792]
+Breaker
+"Heh heh... Got it. Then I'll go round up some of the local guys."
+
+[stg_010.31872]
+Garrod
+"Come on, anybody else?! The one and only Gundam, for 600,000! It's a bargain!!"
+
+[stg_010.31968]
+{HERO}
+"Boy, I'm gonna take a little look at this."
+
+[stg_010.32016]
+Garrod
+"Wh-who're you?! Don't touch my GX without asking!!"
+
+[stg_010.32080]
+{HERO}
+"...It's a good machine all right. But it... ain't been getting any decent maintenance, has it?"
+
+[stg_010.32160]
+Garrod
+"...You in the trade?"
+
+[stg_010.32192]
+{HERO}
+"You could say so... So here's the deal, I'll buy it off you for 500."
+
+[stg_010.32272]
+Garrod
+"What the heck?! I said 600,000 is the lowest, didn't I?!"
+
+[stg_010.32352]
+{HERO}
+"In exchange... I'll fix this thing up right, and hire you while I'm at it. You've got no place to go and no friends, right?"
+
+[stg_010.32480]
+Garrod
+"Huh...?"
+
+[stg_010.32512]
+{HERO}
+"I know. You were... 'thrown' here, weren't you?"
+
+[stg_010.32576]
+Garrod
+"Old man... Who are you?"
+
+[stg_010.32608]
+{HERO}
+"I ain't an old man. I'm {HERO_FULL}, but folks call me..."
+
+[stg_010.32672]
+{HERO}
+"Wh-what the hell?!"
+
+[stg_010.32704]
+Mel
+"It's terrible, Darling! The Breakers've brought out Walker Machines and are attacking us!"
+
+[stg_010.32800]
+Mel
+"It looks like that Gundam's what they're after!"
+
+[stg_010.32848]
+Garrod
+"Damn it! Like I'd let them have my Gundam for free!"
+
+[stg_010.32912]
+{HERO}
+"Hold it, hungry boy. You haven't had a decent meal in two or three days, have you?"
+
+[stg_010.33008]
+Garrod
+"Y-yeah..."
+
+[stg_010.33040]
+{HERO}
+"It must be some kinda fate that we met. So leave it to this old man... I mean to me, {HERO}..."
+
+[stg_010.33136]
+{HERO}
+"The wandering Repairman, The Heat!"
+
+[stg_010.33216]
+Mel
+"Thank you very much for protecting the bazaar!"
+
+[stg_010.33280]
+Gain
+"It's nothing to thank me for. I'd have been in trouble too, if they'd wrecked the place where I was about to eat."
+
+[stg_010.33392]
+{HERO}
+"Well said, chief. You're a cool one."
+
+[stg_010.33440]
+{HERO}
+"I'm {HERO_FULL}, sub-leader of Beater Service, the wandering Repairmen..."
+
+[stg_010.33520]
+{HERO}
+"Better known as The Heat."
+
+[stg_010.33552]
+Garrod
+(Whoa... This guy's sweltering...!)
+
+[stg_010.33584]
+Gain
+(The Heat... The name fits the man...)
+
+[stg_010.33632]
+Mel
+"I'm Mel Beater, the acting leader of Beater Service..."
+
+[stg_010.33712]
+Mel
+"And I'm Darling's honey too."
+
+[stg_010.33760]
+{HERO}
+"Yeah, yeah... I'm tired of denying it. Just let it go in one ear and out the other, it's a kid's joke."
+
+[stg_010.33856]
+Gain
+"Roger that. ...I envy you, to have so charming a wife."
+
+[stg_010.33936]
+Mel
+"Oh my... You flatterer!"
+
+[stg_010.33968]
+{HERO}
+"...Give me a break... Sheesh..."
+
+[stg_010.34000]
+Garrod
+"Looks like you've got it tougher than you'd think."
+
+[stg_010.34064]
+Gain
+"Joking aside... Are there many of that sort around here?"
+
+[stg_010.34144]
+{HERO}
+"Pretty many. The guys the Innocent had hired all lost their jobs and turned into bandits."
+
+[stg_010.34240]
+Gain
+"It seems to be the same everywhere outside the Railway's territory."
+
+[stg_010.34288]
+{HERO}
+"But that was some shooting, just what I'd expect of the Black Southern Cross. Even better than they say."
+
+[stg_010.34368]
+Garrod
+"Black Southern Cross?"
+
+[stg_010.34400]
+{HERO}
+"It's what people call this fella here. You saw the marks of the bullets he put in that Walker Machine, didn't you?"
+
+[stg_010.34512]
+Garrod
+"I get it! It's a cross, so the Southern Cross!"
+
+[stg_010.34576]
+Gain
+"It seems my name's fairly well known as well. ...I'm Gain Bijou. Well... call it fate, and glad to know you."
+
+[stg_010.34688]
+{HERO}
+"So what brings a famous man like you here? Don't tell me there's gonna be an 《Exodus》 around here?"
+
+[stg_010.34768]
+Garrod
+"An 《Exodus》?"
+
+[stg_010.34800]
+Gain
+"You don't know about the Exodus... and you ride a Gundam... Then you're... from the Amerian Continent?"
+
+[stg_010.34912]
+Garrod
+"Sort of... But I was born in the south of Ameria... around the wasteland."
+
+[stg_010.34992]
+Mel
+"Oh, right, Garrod! You're gonna tell us how you came to be on this continent!"
+
+[stg_010.35088]
+Garrod
+"There's not much to..."
+
+[stg_010.35120]
+Mel
+"That's why I treated you to a meal! Hurry up and talk!"
+
+[stg_010.35200]
+Garrod
+"O-okay! I got it, so calm down!"
+
+[stg_010.35264]
+Garrod
+"...But I'm warning you... What I'm gonna tell you now is just what I saw. If you can't believe it, that's not my problem."
+
+[stg_010.35376]
+{HERO}
+"Yeah..."
+
+[stg_010.35392]
+Garrod
+"That day I was fighting in the GX, in the wasteland of the Amerian Continent..."
+
+[stg_010.35472]
+Garrod
+"Then there was like a strange ringing in my ears... and the world in front of me started to twist."
+
+[stg_010.35568]
+Gain
+"The world twisted?"
+
+[stg_010.35600]
+Garrod
+"I don't really get it either... But it looks like I got caught up in that, and got thrown here."
+
+[stg_010.35728]
+{HERO}
+"...Garrod, that twisting you got caught up in, have you ever heard any other stories like that?"
+
+[stg_010.35840]
+Garrod
+"No... I've never seen or heard of anything like it."
+
+[stg_010.35888]
+{HERO}
+"I see..."
+
+[stg_010.35904]
+Garrod
+"So I managed to find out that this is the Gallia Continent, and I wanted to get back to Ameria, but..."
+
+[stg_010.36016]
+{HERO}
+"You had no money and nearly dropped dead on the road... so you figured you'd sell the Gundam?"
+
+[stg_010.36096]
+Garrod
+"There was no other way."
+
+[stg_010.36144]
+Gain
+"That works out nicely... You're just what I took you for, boy."
+
+[stg_010.36208]
+Gain
+"Garrod, was it? I'll guide you to somewhere near Ameria."
+
+[stg_010.36288]
+Garrod
+"R-really?!"
+
+[stg_010.36320]
+Gain
+"I don't tell lies. Of course, it can't be entirely free of charge."
+
+[stg_010.36416]
+Garrod
+"I'll do it! I'll do anything! If I can get home, I'll do anything at all!"
+
+[stg_010.36496]
+Gain
+"Okay. Then we have a contract."
+
+[stg_010.36544]
+{HERO}
+"Hey, hey... You're taking on a job with a kid who doesn't know a thing?"
+
+[stg_010.36608]
+Gain
+"It's not that. It looks like my next job's going to be a rather big one, so I've been looking for helpers I can rely on."
+
+[stg_010.36720]
+Gain
+"{HERO}, while we're at it, won't you help me with my work? I could use your skill as a Repairman."
+
+[stg_010.36832]
+Mel
+"Helping the Black Southern Cross? Then that means...?!"
+
+[stg_010.36896]
+{HERO}
+"Being a Contractor for an Exodus, huh...?"
+

@@ -1,0 +1,1688 @@
+[stg_034.37120]
+Toby
+"Is this the point he named...?"
+
+[stg_034.37168]
+{HERO}
+"What is Asakim's intention, I wonder? He wished to make contact with us, but..."
+
+[stg_034.37248]
+Toby
+"I don't imagine that he'd offer us a deal at this point."
+
+[stg_034.37312]
+{HERO}
+"Is it... a trap?"
+
+[stg_034.37344]
+Toby
+"...I was prepared for it, but it looks that way. Here they come!"
+
+[stg_034.37408]
+Chiram Soldier
+"There was a weak reaction, so I moved the unit out, but it seems that it's not the Singularity in question."
+
+[stg_034.37504]
+Chiram Soldier
+"What shall we do, Captain? Contact the main force and wait for instructions?"
+
+[stg_034.37584]
+Chiram Soldier
+"There's no need for that. As there was a reaction, we destroy the machines and capture those people."
+
+[stg_034.37680]
+Toby
+"Are they... going to fight?!"
+
+[stg_034.37712]
+{HERO}
+"If the Chiram have come here, does that mean that man is one of the Chiram too?"
+
+[stg_034.37792]
+Toby
+"I don't know... But it's too good to be a coincidence."
+
+[stg_034.37856]
+Toby
+"We'd better assume that he set us up."
+
+[stg_034.37912]
+{HERO}
+"Then..."
+
+[stg_034.37936]
+Toby
+"Pull yourself together, {HERO}! In that case, we just beat them and drag Asakim himself out!"
+
+[stg_034.38032]
+{HERO}
+"Yes, sir...!"
+
+[stg_034.38048]
+Toby
+"Listen, you soldiers of the Chiram...! If you come at us, I'll show no mercy! We've got something that we have to do!"
+
+[stg_034.38160]
+{HERO}
+"Enemy readings are gone. All machines have been shot down."
+
+[stg_034.38208]
+Toby
+"You've gotten better, {HERO}. The Virgola's happy too."
+
+[stg_034.38272]
+{HERO}
+"N-no...! I'm sorry for being a burden to you, as always..."
+
+[stg_034.38352]
+Toby
+"No, no. By now you're carrying the 'Glory Star' on your back splendidly."
+
+[stg_034.38432]
+Toby
+"You're doing just fine as my partner."
+
+[stg_034.38480]
+{HERO}
+"Toby..."
+
+[stg_034.38496]
+Toby
+"But don't let your guard down...! It looks like the one we want is here!"
+
+[stg_034.38560]
+{HERO}
+"Shelling...?! Where on earth is it coming from?!"
+
+[stg_034.38608]
+Toby
+"Watch out, {HERO}! It looks like the one we want is here!"
+
+[stg_034.38672]
+Asakim
+"A mere platoon of the Chiram was not even enough to clear the way, it seems."
+
+[stg_034.38736]
+{HERO}
+"Asakim Dowen!"
+
+[stg_034.38768]
+Toby
+"Asakim! What did you call us out here for?!"
+
+[stg_034.38832]
+Asakim
+"Let us say... that it is to give you a trial."
+
+[stg_034.38896]
+{HERO}
+"What for?! Why are you after us, and why did you kill the Chief?!"
+
+[stg_034.38976]
+Asakim
+"He was an existence that was needed, and at the same time an existence that was not."
+
+[stg_034.39056]
+Asakim
+"By dying, he shows his value to the fullest... That is about what your Chief was, I suppose."
+
+[stg_034.39136]
+Toby
+"You bastaaard!!"
+
+[stg_034.39168]
+{HERO}
+"Wait, Toby! Everyone's come for us!"
+
+[stg_034.39216]
+Kappei
+"You're treating us like strangers, {HERO}, and you too, Toby!"
+
+[stg_034.39280]
+Eiji
+"That Denzel took care of us too, you know."
+
+[stg_034.39344]
+Luna
+"If you're out to avenge him, we'll help you as well!"
+
+[stg_034.39408]
+{HERO}
+"Everyone..."
+
+[stg_034.39424]
+Kamille
+"It's true that Glory Star is the two of you, but..."
+
+[stg_034.39504]
+Koji
+"Right now you're members of {SQUAD}! Don't go carrying it all by yourselves!"
+
+[stg_034.39584]
+Toby
+"They're going to make me cry, those guys..."
+
+[stg_034.39632]
+Renton
+"Eureka..."
+
+[stg_034.39664]
+Eureka
+"I'll move Nirvash... Renton, please navigate."
+
+[stg_034.39744]
+Renton
+"But... Eureka... It looks like you're not feeling well..."
+
+[stg_034.39808]
+Eureka
+"I'm all right... I'm all right, so don't worry about me when you don't need to..."
+
+[stg_034.39888]
+Renton
+"O... okay..."
+
+[stg_034.39920]
+Asakim
+"Sorrowful Maiden... So you have found new ties in this world... That is convenient."
+
+[stg_034.40016]
+Toby
+"What's that supposed to mean?!"
+
+[stg_034.40064]
+Asakim
+"Everything is the path to the Great Ultimate..."
+
+[stg_034.40096]
+Holland
+"That crow bastard! Is he the one who drove us to the Trading Point in Gallia?!"
+
+[stg_034.40176]
+Maaie
+"We know him too!"
+
+[stg_034.40208]
+Lieea
+"Those things came out when we picked up Kei, too!"
+
+[stg_034.40272]
+Toby
+"So these filthy crows are your henchmen, Asakim! They suit you!"
+
+[stg_034.40352]
+Asakim
+"Howl as you please. For you are nothing but a sacrifice."
+
+[stg_034.40416]
+Quattro
+"Those flying machines are coming for us...! All units, intercept them!"
+
+[stg_034.40496]
+Athrun
+"The enemy's strength is unknown, so don't chase them too far."
+
+[stg_034.40560]
+Toby
+"{HERO}! We leave the crows to the others and go for Asakim!"
+
+[stg_034.40640]
+{HERO}
+"Roger, Toby!"
+
+[stg_034.40672]
+Asakim
+"That is good. Now, shall we begin?"
+
+[stg_034.40720]
+Toby
+"That's as far as you go, Asakim! I'll have you spit out everything before you die!"
+
+[stg_034.40800]
+Asakim
+"......"
+
+[stg_034.40832]
+{HERO}
+"That machine... It can still move!"
+
+[stg_034.40864]
+Toby
+"After him, {HERO}! We settle everything right here!"
+
+[stg_034.40920]
+{HERO}
+"Yes, sir!"
+
+[stg_034.40944]
+Asakim
+"Have you tasted a moment's victory...? Then fall from there into the abyss."
+
+[stg_034.41024]
+Toby
+"What?!"
+
+[stg_034.41056]
+Asakim
+"Unfortunately, the Shurouga does not crumble so easily. It stands in the gap, between the present world and the phantom world."
+
+[stg_034.41152]
+Asakim
+"And... it is a step ahead on the way to the Great Ultimate."
+
+[stg_034.41216]
+Toby
+"{HERO}, evade! Hurry!!"
+
+[stg_034.41264]
+{HERO}
+"Toby!!"
+
+[stg_034.41296]
+Asakim
+"Now... hold despair in that breast of yours..."
+
+[stg_034.41344]
+Asakim
+"It is about time..."
+
+[stg_034.41376]
+{HERO}
+"Asakim Dowen, are you going to run away?!"
+
+[stg_034.41440]
+Asakim
+"That is right... You will chase me, as your feelings lead you... And then..."
+
+[stg_034.41520]
+Asakim
+"This Shurouga is of a different nature from your machines, you see... It is a step ahead on the way to the Great Ultimate."
+
+[stg_034.41616]
+Asakim
+"Now... hold despair in that breast of yours."
+
+[stg_034.41664]
+Toby
+"Sor...ry... Chief... {HERO}..."
+
+[stg_034.41704]
+Kei
+"{HERO}!!"
+
+[stg_034.41728]
+Amuro
+"It's no good! We won't make it in time from this position!"
+
+[stg_034.41776]
+Asakim
+"It is a path that I have walked too! Now, how far will you fall?!"
+
+[stg_034.41856]
+{HERO}
+"Nooooooooo!!"
+
+[stg_034.41888]
+Toga
+"What's that machine?!"
+
+[stg_034.41920]
+Lowen
+"This is Lowen General! I will cover you!"
+
+[stg_034.41984]
+Asakim
+"...We have been interrupted."
+
+[stg_034.42016]
+{HERO}
+"No...! D-don't... come near me..."
+
+[stg_034.42048]
+Asakim
+"{HERO_FULL}. You are a sacrifice to the demon king... You must go on offering those tears to me."
+
+[stg_034.42128]
+{HERO}
+"Ah... aah..."
+
+[stg_034.42160]
+Asakim
+"Your body and your heart are mine already. I will not allow you to die as you please."
+
+[stg_034.42240]
+Koji
+"He's going to run for it?!"
+
+[stg_034.42272]
+Kappei
+"He killed Denzel and Toby! Like we'd let him get away!!"
+
+[stg_034.42368]
+Lunamaria
+"Machines other than the crows have come out too!"
+
+[stg_034.42416]
+Asakim
+"You have come for me, Rand."
+
+[stg_034.42464]
+Rand
+"Of course I have, brother. When I hear that you're in a pinch, I can't leave you be!"
+
+[stg_034.42544]
+Asakim
+"I am sorry. I leave this place to you."
+
+[stg_034.42592]
+Toshiya
+"Damn it! Are you gonna get in our way?!"
+
+[stg_034.42640]
+Rand
+"Sorry about this, guys...! As long as I'm here, you ain't getting Asakim!"
+
+[stg_034.42720]
+Eiji
+"You bastard! If you're one of his friends, I won't go easy on you!"
+
+[stg_034.42800]
+Rand
+"That's my line! Any enemy of his, I'm gonna crush!"
+
+[stg_034.42864]
+Lowen
+"I have taken the woman of your group into my protection. It appears that she is unconscious."
+
+[stg_034.42960]
+Quattro
+"I thank you, Captain Lowen."
+
+[stg_034.43008]
+Lowen
+"I will cover you as well! Please intercept the enemy machines without delay!"
+
+[stg_034.43072]
+Athrun
+"Roger. We thank you for your cooperation."
+
+[stg_034.43120]
+Shinn
+"Who... on earth are they...?! A new enemy...?!"
+
+[stg_034.43184]
+Rand
+"Here I come, you lot! Anybody who gets in Asakim's way, I'm gonna tear down, one after the other!!"
+
+[stg_034.43280]
+Emma
+"It looks like there won't be any more reinforcements."
+
+[stg_034.43328]
+Shinn
+"But still..."
+
+[stg_034.43360]
+Kappei
+"Damn it... He'd been with us all the way from our old world..."
+
+[stg_034.43456]
+Toshiya
+"Don't cry, Kappei... Crying won't bring Toby back..."
+
+[stg_034.43520]
+Kappei
+"But still! The old guy's gone, and now Toby's gone too! What's {HERO} supposed to do?!"
+
+[stg_034.43608]
+Koji
+"{HERO}..."
+
+[stg_034.43632]
+Luna
+"Glory Star... She's the only one left..."
+
+[stg_034.43696]
+Lowen
+"...I will hand her over to you. I request permission to land."
+
+[stg_034.43760]
+Quattro
+"Roger, Captain Lowen. I thank you for your cooperation."
+
+[stg_034.43824]
+Renton
+"...No coolness, no drama. People die, just like that... People I know, and people I don't..."
+
+[stg_034.43936]
+Renton
+"So this... this is war...? This is..."
+
+[stg_034.44000]
+Eureka
+"That's right... And we're in the middle of it too..."
+
+[stg_034.44064]
+Renton
+"{HERO}..."
+
+[stg_034.44096]
+Rand
+"Tch! It ain't funny if the repairman gets himself shot down! I'm falling back here!"
+
+[stg_034.44176]
+Toshiya
+"Is he one of that Asakim guy's friends...?"
+
+[stg_034.44240]
+Julie
+"As those crows are here too, it seems that the man isn't acting alone."
+
+[stg_034.44336]
+Chiram Soldier
+"They may not have the power of those two, but it seems that there are a certain number of small Singularities in this world."
+
+[stg_034.44448]
+Chiram Soldier
+"If we capture those too, they'll be a strength for the Chiram...! We'll have you!"
+
+[stg_034.44528]
+Asakim
+"{HERO_FULL}. I shall give you a new path."
+
+[stg_034.44576]
+{HERO}
+"What is this man saying?!"
+
+[stg_034.44624]
+Asakim
+"You have the fortune and the makings... I shall be the one to invite you."
+
+[stg_034.44688]
+Toby
+"Asakim! Did you call us out here to crush us all at once?!"
+
+[stg_034.44768]
+Asakim
+"You settled nicely into a good position. But you were not lucky."
+
+[stg_034.44848]
+Toby
+"That's enough of your hints...! I'll crush you here, and make you tell us everything!"
+
+[stg_034.44944]
+Asakim
+"Can you do it, I wonder? A sacrifice who does nothing but swing around a fake?"
+
+[stg_034.45008]
+Toby
+"I'll do it...! On the pride of Glory Star!"
+
+[stg_034.45072]
+Rand
+"ZAFT, the AEUG, Breakers, and they've even got super robots...!"
+
+[stg_034.45168]
+Rand
+"That Asakim's sure up against a troublesome bunch!"
+
+[stg_034.45248]
+Lowen
+"This Chaos Leo is a machine made to protect order in a world in confusion!"
+
+[stg_034.45344]
+Lowen
+"I will show you that power now!"
+
+[stg_034.45408]
+ 
+                                - Argama, mess hall -
+
+[stg_034.45456]
+Renton
+(...Sis... I looked up Del Cielo on the UN, and I found out something shocking.)
+
+[stg_034.45552]
+Renton
+(Ciudades del Cielo... The capital in the sky... The holy place of Vodarac...)
+
+[stg_034.45632]
+Renton
+(They say that it was destroyed by a special unit of the Forces of the United Federation of Predgio Towers...)
+
+[stg_034.45712]
+Eureka
+"So you know about Del Cielo now..."
+
+[stg_034.45760]
+Eureka
+"......"
+
+[stg_034.45792]
+Renton
+"Eureka... Do you and Holland know that lady, Tiptory?"
+
+[stg_034.45888]
+Renton
+"It looked like Holland was worried that she might do you some harm..."
+
+[stg_034.46000]
+Eureka
+"It can't be helped... I'd deserve it if she did..."
+
+[stg_034.46064]
+Renton
+"What do you mean, deserve it...?"
+
+[stg_034.46096]
+Eureka
+"It can't be helped!"
+
+[stg_034.46128]
+Eureka
+"...Because I killed a whole lot of people in Del Cielo..."
+
+[stg_034.46208]
+Eureka
+"To exterminate the people who lived in that city... That was the mission that we, the SOF, had been given..."
+
+[stg_034.46304]
+Renton
+"SOF?! What's that...?"
+
+[stg_034.46352]
+Eureka
+"The unit that Holland and I were in... It's a special unit of the military..."
+
+[stg_034.46416]
+Renton
+"Then... you can't mean...! What Gekkostate used to be...?!"
+
+[stg_034.46496]
+Eureka
+"That's right... Just a unit of killers, who'd do anything if they were ordered to..."
+
+[stg_034.46576]
+Renton
+"...So the rumor that Holland and the others had deserted from the military was true..."
+
+[stg_034.46656]
+Renton
+"But why?! Why did you do something like that...?!"
+
+[stg_034.46720]
+Eureka
+"...There was no reason. I just carried it out... That was my proof that I could be me."
+
+[stg_034.46816]
+Eureka
+"And... back then, there was nothing I could believe in but Nirvash and Holland."
+
+[stg_034.46912]
+Eureka
+"So if Holland told me to fight, I fought..."
+
+[stg_034.46976]
+Renton
+"No way... Then the one who commanded that operation was..."
+
+[stg_034.47056]
+Eureka
+"The leader of our team, the SOF First Mobile Unit, was... Holland."
+
+[stg_034.47136]
+Renton
+"......"
+
+[stg_034.47168]
+Eureka
+"And it was during that operation that I found Maurice and the others."
+
+[stg_034.47248]
+Renton
+"But... But you couldn't help it, right? Burning a town is part of war too, and you were a soldier..."
+
+[stg_034.47360]
+Eureka
+"You don't understand!"
+
+[stg_034.47392]
+Renton
+"Oh..."
+
+[stg_034.47424]
+Eureka
+"I don't know about the others, but I'm still fighting a war, even now."
+
+[stg_034.47504]
+Eureka
+"What we do isn't a game or a sport. When we fight, human beings are hurt, and they die..."
+
+[stg_034.47616]
+Eureka
+"Maybe you haven't noticed, Renton... but you're taking part in it too, in this war."
+
+[stg_034.47728]
+Eureka
+"I mean to atone for the crimes we committed, in whatever way I can... But more than that, we have to survive..."
+
+[stg_034.47840]
+Eureka
+"We have to survive and fulfill our mission. For that, I'll do anything."
+
+[stg_034.47936]
+Renton
+"Then did you bring me along from Bellforest just to make me fight, Eureka...?!"
+
+[stg_034.48048]
+Eureka
+"That's right. Because without you, Nirvash doesn't move the way it should."
+
+[stg_034.48128]
+Renton
+"...!"
+
+[stg_034.48160]
+Eureka
+"Because without Nirvash, we can't fulfill our mission..."
+
+[stg_034.48240]
+Renton
+"What the heck is that?!"
+
+[stg_034.48272]
+Renton
+"If you're tied down by that mission, you're no different from a soldier who follows orders!"
+
+[stg_034.48352]
+Renton
+"...That's not how it is, Eureka. You saved Maurice and the others at Del Cielo..."
+
+[stg_034.48448]
+Renton
+"From that time on, you must have stopped being someone who just obeys the military's orders."
+
+[stg_034.48528]
+Eureka
+"Have I... changed...?"
+
+[stg_034.48576]
+Renton
+"Mrs. Tiptory said so too, remember?"
+
+[stg_034.48640]
+Eureka
+"...Maybe I have changed... Maybe I've changed, ever since you came..."
+
+[stg_034.48752]
+Renton
+"Wait, Eureka! Eurekaaa!"
+
+[stg_034.48816]
+{HERO}
+"What's the matter, Renton? Eureka went rushing out at an amazing speed..."
+
+[stg_034.48912]
+Toby
+"Did you... get inspired by Gainer and rush things too much?"
+
+[stg_034.48976]
+Renton
+"It's nothing like that... I don't know what's going on either..."
+
+[stg_034.49056]
+Renton
+(I don't know... I don't know why, but I... I want to be of help to Eureka...)
+
+[stg_034.49152]
+Renton
+(Because that's what I chose...!)
+
+[stg_034.49200]
+Renton
+"Excuse me, Miss {HERO}! I'm going after Eureka!"
+
+[stg_034.49264]
+{HERO}
+"Wait, Renton...!"
+
+[stg_034.49296]
+Toby
+"Leave him be, {HERO}. It's not something that gets better because the people around them meddle."
+
+[stg_034.49384]
+{HERO}
+"But..."
+
+[stg_034.49408]
+Kamille
+"It looks like Renton... was looking something up on the UN."
+
+[stg_034.49488]
+{HERO}
+"I wonder if that's the reason that something happened between him and Eureka..."
+
+[stg_034.49552]
+Emma
+"But why did that boy... come all the way to the Argama for it?"
+
+[stg_034.49632]
+Katz
+"That's true. Isn't there a UN terminal on the Gekko-Go?"
+
+[stg_034.49712]
+Kamille
+"From what I've heard, it seems that Gekkostate doesn't like to use the UN."
+
+[stg_034.49808]
+Katz
+"When it's so useful once you've mastered it... I don't really get those people."
+
+[stg_034.49872]
+{HERO}
+"That's right. If they published 'ray=out' on the UN as well, I think they would have more readers..."
+
+[stg_034.49968]
+Toby
+"That's enough chatter. We've got our own mission to carry out."
+
+[stg_034.50040]
+{HERO}
+"Yes, sir..."
+
+[stg_034.50064]
+Kamille
+"Then, Toby... It's a bit sudden, but shall we get started?"
+
+[stg_034.50128]
+Toby
+"Yeah... Go ahead, Kamille."
+
+[stg_034.50176]
+Emma
+"Can you really find this Asakim, the man you're after, on the UN?"
+
+[stg_034.50256]
+Toby
+"Apart from the general news that runs on it, the UN has spaces where anyone who's connected can write what they like..."
+
+[stg_034.50368]
+Toby
+"If we comb through those, we may get a report of somebody who's seen him."
+
+[stg_034.50432]
+Reccoa
+"The chances don't look very good..."
+
+[stg_034.50464]
+{HERO}
+"But we have no other means..."
+
+[stg_034.50512]
+Toby
+"There's no information about anything like him on ZAFT's or Emaan's networks either, so we're clutching at straws."
+
+[stg_034.50624]
+Emma
+"But that man... What is his purpose in going after you?"
+
+[stg_034.50688]
+Katz
+"Isn't he after the prototypes that Glory Star uses?"
+
+[stg_034.50768]
+{HERO}
+"We thought of that as well, but then we do not know why he shot down the Chief..."
+
+[stg_034.50864]
+Toby
+"If he were after the Virgola, he'd try to capture it, not destroy it. So that's not very likely."
+
+[stg_034.50960]
+Reccoa
+"That's true... And at this point it no longer has any meaning as a prototype for the next mass-production model, either."
+
+[stg_034.51040]
+Toby
+"But maybe the Virgola's got some secret that even we don't know about."
+
+[stg_034.51136]
+Toby
+"So I've asked to have that side looked into."
+
+[stg_034.51200]
+Emma
+"So that's why Dr. Kazami and the others were here on the Argama."
+
+[stg_034.51280]
+{HERO}
+"But whether it has any value or not, completing the Virgola is a mission that we are still carrying out."
+
+[stg_034.51376]
+Emma
+"For Captain Denzel's sake?"
+
+[stg_034.51408]
+{HERO}
+(Because that is the very meaning of my life, which the Chief gave to me...)
+
+[stg_034.51488]
+Toby
+"As for what Asakim's after, we just have to catch him and make him confess."
+
+[stg_034.51552]
+Toby
+"And for that, we've got to find out where he is, whatever it takes..."
+
+[stg_034.51632]
+Kamille
+"...No good..."
+
+[stg_034.51664]
+{HERO}
+"How is it, Kamille?"
+
+[stg_034.51696]
+Kamille
+"I made the search conditions as broad as I could, but I didn't find any information that looked like it."
+
+[stg_034.51792]
+Toby
+"I see... Thanks, Kamille. Sorry to have kept you at it."
+
+[stg_034.51872]
+Kamille
+"No... I'm sorry I couldn't be of any help."
+
+[stg_034.51936]
+{HERO}
+"No... It's all right. It was mostly like a gamble anyway."
+
+[stg_034.52000]
+Toby
+"{HERO} and I'll take our time and keep at it. Thanks to everybody else, too."
+
+[stg_034.52080]
+Reccoa
+"Then, Toby... We'll be going, but don't overdo it, all right?"
+
+[stg_034.52160]
+{HERO}
+"......"
+
+[stg_034.52176]
+Toby
+"Now then... Let's go on looking for Asakim, I guess..."
+
+[stg_034.52240]
+Toby
+"If it was too much even for Kamille, I can't see it going well for us, though."
+
+[stg_034.52336]
+Toby
+"What's the matter, {HERO}? Aren't you feeling well?"
+
+[stg_034.52384]
+{HERO}
+"Um... Er..."
+
+[stg_034.52416]
+Toby
+"What's the matter? ...There's nobody here but me. If something's troubling you, let's hear it."
+
+[stg_034.52512]
+Toby
+"The Chief used to say it too, right? That mental care's important."
+
+[stg_034.52576]
+{HERO}
+"Then I will tell you..."
+
+[stg_034.52608]
+{HERO}
+"...It is about that Overman the other day, the one that read our hearts..."
+
+[stg_034.52672]
+Toby
+"Ah... Yeah, that thing..."
+
+[stg_034.52704]
+{HERO}
+"Toby... You heard the voice of my heart, didn't you...?"
+
+[stg_034.52768]
+Toby
+"Mm... Well, yeah..."
+
+[stg_034.52800]
+Toby
+"......"
+
+[stg_034.52832]
+{HERO}
+"...Please, say something..."
+
+[stg_034.52880]
+Toby
+"Mm... Let's see..."
+
+[stg_034.52912]
+Toby
+"Um... Well... To be honest, I was happy about it..."
+
+[stg_034.52976]
+Toby
+"But you know, {HERO}... Um... How do I put it...? I... The way things are now, I really can't..."
+
+[stg_034.53056]
+{HERO}
+"I-it's all right...! It's just that... I have these feelings, all on my own..."
+
+[stg_034.53120]
+{HERO}
+"But I..."
+
+[stg_034.53152]
+{HERO}
+"A message over the UN line...?!"
+
+[stg_034.53200]
+Toby
+"What's this...?!"
+
+[stg_034.53264]
+ 
+                                  - Argama, hangar -
+
+[stg_034.53312]
+Amuro
+"How is it, Dr. Kazami? Is there anything unusual about the Virgola?"
+
+[stg_034.53392]
+Kazami
+"Mobile Suits are outside my field, but this machine... Apart from its high responsiveness, there's nothing worth special mention."
+
+[stg_034.53488]
+Julie
+"But that responsiveness is astonishing. You could call this a machine that reflects its pilot's skill directly."
+
+[stg_034.53616]
+Kazami
+"That's true. The Virgola's drive parts are so flexible and expandable that they'd answer any pilot's demands."
+
+[stg_034.53728]
+Astonaige
+"In that respect, it's just what you'd expect of the next mass-production model."
+
+[stg_034.53792]
+Amuro
+"Yeah... It has no quirks, and satisfies whoever pilots it. You could say that's this machine's character."
+
+[stg_034.53872]
+Koji
+"To put it the other way around, the Virgola turns into something else to match the skill of the pilot who rides it."
+
+[stg_034.53968]
+Amuro
+"If you leave aside that it's a weapon, this response must make it fun to ride."
+
+[stg_034.54064]
+Koji
+"For now, I guess our answer to Toby is 'no problem.'"
+
+[stg_034.54144]
+Julie
+"I guess so. I don't think there's any reason for anyone to be after this machine itself."
+
+[stg_034.54224]
+Kazami
+"Not the machine, no..."
+
+[stg_034.54256]
+Amuro
+"What do you mean, Doctor?"
+
+[stg_034.54304]
+Toby
+"Move aside, Captain Amuro! I'm taking the Virgola out!"
+
+[stg_034.54368]
+Amuro
+"We're on standby now, Toby! Has something happened?!"
+
+[stg_034.54432]
+Toby
+"It's him...! That Asakim's called us out!"
+
+[stg_034.54496]
+Koji
+"Asakim, the one who killed Captain Denzel...?!"
+
+[stg_034.54544]
+{HERO}
+"That man has made contact with us through the UN!"
+
+[stg_034.54608]
+Toby
+"Let's go, {HERO}! Even if it's a trap, we've got no choice but to walk into it!"
+
+[stg_034.54688]
+{HERO}
+"Roger!"
+
+[stg_034.54720]
+Koji
+"H-hey! Wait, Toby! {HERO}!!"
+
+[stg_034.54784]
+{HERO}
+"Guuuh!!"
+
+[stg_034.54816]
+???
+"......"
+
+[stg_034.54848]
+{HERO}
+"A... Are you...?!"
+
+[stg_034.54880]
+Asakim
+"That is right... I am Asakim Dowen."
+
+[stg_034.54944]
+{HERO}
+"Where is Toby?! What happened to Toby?!"
+
+[stg_034.54992]
+Asakim
+"Toby Watson vanished, together with that unsightly doll."
+
+[stg_034.55056]
+{HERO}
+"Toby... Toby!!"
+
+[stg_034.55088]
+{HERO}
+"Noooooooo!!"
+
+[stg_034.55120]
+Asakim
+"Yes... That voice... It has a beautiful ring. That is what I wanted to hear."
+
+[stg_034.55200]
+Asakim
+"Now you are the only one left, {HERO_FULL}..."
+
+[stg_034.55248]
+{HERO}
+"You...! First the Chief, and then even Toby!!"
+
+[stg_034.55312]
+Asakim
+"What is that look in your eyes? All that you are permitted to do is cry and scream."
+
+[stg_034.55408]
+Asakim
+"Now, offer me your tears of despair."
+
+[stg_034.55456]
+{HERO}
+"Guuuh!"
+
+[stg_034.55472]
+Asakim
+"First I shall carve pain and terror into your flesh."
+
+[stg_034.55536]
+{HERO}
+"S-stop...! Please, stop iiiiit!!"
+
+[stg_034.55600]
+Asakim
+"Despair, {HERO}. Carve sorrow into your heart."
+
+[stg_034.55664]
+Asakim
+"You are not permitted to forget. Fill yourself with the sorrow of having had those dear to you taken away."
+
+[stg_034.55744]
+Asakim
+"Ha ha ha ha ha! Yes, that is it! Truly, a scream of supreme bliss!"
+
+[stg_034.55824]
+Asakim
+"The hour of the black prison is about to come to you! Suffer, lament, writhe, and then!"
+
+[stg_034.55904]
+{HERO}
+"Help me! Someone! Someoooooone!!"
+
+[stg_034.55952]
+Asakim
+"You will go on falling, with a sorrow in your arms that is too much to bear! Ah ha ha ha ha!"
+
+[stg_034.56048]
+{HERO}
+"...Where am I...?"
+
+[stg_034.56080]
+Mischa
+"Don't move... You've had a great shock, both in body and in mind."
+
+[stg_034.56176]
+{HERO}
+"Ngh... Uh..."
+
+[stg_034.56208]
+Mischa
+"You're aboard the Argama... I'm Mischa, the Gekko-Go's doctor."
+
+[stg_034.56288]
+{HERO}
+"Where is Toby...?! Where is Toby Watson?!"
+
+[stg_034.56336]
+Mischa
+"...They say that they couldn't recover his body..."
+
+[stg_034.56384]
+Mischa
+"...Don't think of anything now, and rest. That's all I can tell you as a doctor..."
+
+[stg_034.56480]
+{HERO}
+"...Yes, sir..."
+
+[stg_034.56496]
+Mischa
+"Lieutenant Emma and the others are in the next room. If anything happens, call them. ...Well then, excuse me."
+
+[stg_034.56608]
+{HERO}
+"...Toby... Chief..."
+
+[stg_034.56640]
+{HERO}
+"The only one left... is me..."
+
+[stg_034.56672]
+{HERO}
+"...Uuh... uh... Why me...? Uuh..."
+
+[stg_034.56752]
+Bright
+"...The New Federation Forces have formed a special unit to target us?"
+
+[stg_034.56832]
+Lowen
+"ZAFT's Minerva and the AEUG's Argama can be called the symbols of the two forces..."
+
+[stg_034.56928]
+Lowen
+"As the King Beal's special machines, which do not obey the Federation, are cooperating with them, you are naturally the top-priority target."
+
+[stg_034.57056]
+Heizaemon
+"That is true. On the tactical level, a concentration of force as great as this one is hardly conceivable."
+
+[stg_034.57152]
+Talia
+"Is that unit organized around the Titans?"
+
+[stg_034.57232]
+Lowen
+"There are members of the Titans, but they say that special units of the old Federation Forces and the old Alliance have been gathered as well."
+
+[stg_034.57360]
+Jamil
+(It's very likely that the Frost brothers, who are after Tiffa, have been assigned to it too...)
+
+[stg_034.57456]
+Talia
+"I see... So the Federation has done the same thing that we did when we formed {SQUAD}."
+
+[stg_034.57536]
+Lowen
+"Further, in order to keep the anti-Titans faction down, they are to use a unit name from the old Alliance, 'Phantom Pain.'"
+
+[stg_034.57664]
+Quattro
+"If they think of even such things, I sense that they won't be easy to deal with. They look to be a tough enemy."
+
+[stg_034.57776]
+Bright
+"So apart from their overall strategy, they mean to crush us, who are in their way, with a force concentrated on a single point..."
+
+[stg_034.57872]
+Guin
+"But if we defeat those elite troops, it will break the New Federation's morale, and give courage to those who oppose it."
+
+[stg_034.57984]
+Shaya
+"Hmmm... We hadn't really thought that far..."
+
+[stg_034.58048]
+Elchi
+"For us and the people of Emaan, it's enough if the Exodus we were hired for succeeds."
+
+[stg_034.58160]
+Bright
+"But the person who commands such a unit must be quite a big shot."
+
+[stg_034.58240]
+Lowen
+"The commander is Colonel Paptimus Scirocco..."
+
+[stg_034.58288]
+Lowen
+"His detailed background is unknown, but as Jamitov Hymem recommended him, he is thought to be from the same world as he is."
+
+[stg_034.58400]
+Bright
+"Captain Quattro... Does the name mean anything to you?"
+
+[stg_034.58448]
+Quattro
+"No... I haven't heard of him either."
+
+[stg_034.58496]
+Lowen
+"But I am told that in some quarters he is called 'the man back from Jupiter.'"
+
+[stg_034.58576]
+Quattro
+"Back from Jupiter... There's something unfathomable about the mentality of people who have lived in that world of high gravity."
+
+[stg_034.58688]
+Jamil
+"It seems certain that he's a tough man."
+
+[stg_034.58736]
+Lowen
+"We too are looking for more detailed information on him and on Phantom Pain. I intend to report to you as soon as we learn anything."
+
+[stg_034.58864]
+Holland
+"You... If you're one of the Federation's people, do you know anything about a man called Dewey?"
+
+[stg_034.58960]
+Lowen
+"Would that be Colonel Dewey Novac, the commander of the Ageha Squad?"
+
+[stg_034.59040]
+Holland
+"That's probably him. Has he been assigned to Phantom Pain too?"
+
+[stg_034.59120]
+Lowen
+"No... It appears that the Ageha Squad will continue to act independently."
+
+[stg_034.59184]
+Bright
+"But as the Ageha Squad's target is Gekkostate, it's possible that the two units will fight side by side."
+
+[stg_034.59296]
+Holland
+"It could happen. That man'll use any means there is to achieve his own ends."
+
+[stg_034.59408]
+Talia
+"You seem to know a lot about him. An old acquaintance?"
+
+[stg_034.59472]
+Holland
+"...Though all I've got are memories that are no fun."
+
+[stg_034.59520]
+Elchi
+"So that means there are two super-strong Federation units out to get us?!"
+
+[stg_034.59616]
+Gengoro
+"In that case, asking Japan to cooperate becomes more and more important."
+
+[stg_034.59696]
+Elchi
+"B-but... what if that bunch attacks us before that...?!"
+
+[stg_034.59760]
+Shaya
+"Can't you do something about it, Captain Lowen?"
+
+[stg_034.59824]
+Lowen
+"Ph-Phantom Pain and the Ageha Squad have both only just been formed, so I believe that it will be some time before they act...!"
+
+[stg_034.59936]
+Elchi
+"Ah, thank goodness! Then we can relax for now!"
+
+[stg_034.60000]
+Lowen
+"I-if you are relieved, then would the two of you please move a little further away from me?"
+
+[stg_034.60096]
+Elchi
+"You really are bad with women, aren't you, Captain Lowen?"
+
+[stg_034.60160]
+Shaya
+"What a strange man... To treat the likes of me as a woman."
+
+[stg_034.60224]
+Lowen
+"I-I am aware that the women of Emaan lose their ability as women at eighteen, but..."
+
+[stg_034.60320]
+Lowen
+"As I see it, you are more than enough of a woman...!"
+
+[stg_034.60384]
+Shaya
+"Heh heh... Thank you, Captain. When I hear that, the Multiverse isn't so bad after all."
+
+[stg_034.60480]
+Lowen
+"Our activities as Chimera are to support you from the shadows, but we are thinking of rising up one day."
+
+[stg_034.60576]
+Lowen
+"The Chaos Leo that I pilot was also developed as part of Chimera's own fighting force."
+
+[stg_034.60672]
+Kazami
+"So you have a development route separate from what the military officially adopts."
+
+[stg_034.60736]
+Lowen
+"At present we can only help with funds and the like, but once our forces are ready, we will be able to support you directly as well."
+
+[stg_034.60864]
+Heizaemon
+"But, Captain... Is it not about time that you confided in us?"
+
+[stg_034.60960]
+Lowen
+"Confided what, sir?"
+
+[stg_034.60992]
+Heizaemon
+"The leader of Chimera, your organization."
+
+[stg_034.61056]
+Lowen
+"......"
+
+[stg_034.61088]
+Kazami
+"I suspect that it's the person who made the Blue Fixer independent of the Federation Forces."
+
+[stg_034.61168]
+Jamil
+"Our relationship is built on trust, so there are things that we want to know. Won't you tell us?"
+
+[stg_034.61280]
+Lowen
+"...I understand. It is as Captain Jamil says, and I too trust you all."
+
+[stg_034.61392]
+Lowen
+"Our leader is Brigadier General Edel Bernal."
+
+[stg_034.61456]
+Talia
+"Edel Bernal...?! I never thought it would be someone of that stature..."
+
+[stg_034.61520]
+Holland
+"Who the hell's that? Sounds like a woman from the name..."
+
+[stg_034.61584]
+Bright
+"She's one of the influential people in the New Federation Forces. She's in charge of supply lines and infrastructure rather than frontline strategy."
+
+[stg_034.61696]
+Talia
+"I believe I heard that her work in setting up the UN was recognized, and that she was promoted to Brigadier General."
+
+[stg_034.61776]
+Guin
+"It is reassuring that a person with such power is cooperating with us."
+
+[stg_034.61840]
+Lowen
+"General Edel is prepared to stake everything for the sake of order in the Multiverse."
+
+[stg_034.61936]
+Talia
+"That's certainly true... She pulls off a feat like this one by taking the risk on herself."
+
+[stg_034.62032]
+Lowen
+"General Edel too wishes to meet all of you someday. And I believe that the time is not far off."
+
+[stg_034.62160]
+Heizaemon
+"Understood. Please convey our gratitude to the General."
+
+[stg_034.62224]
+Lowen
+"I will. Let us fight on together, as comrades who are concerned for the future of this world."
+
+[stg_034.62320]
+Arthur
+"Excuse me."
+
+[stg_034.62352]
+Talia
+"What's the matter, Arthur?"
+
+[stg_034.62400]
+Arthur
+"I have a report. It seems that {HERO_FULL} has disappeared."
+
+[stg_034.62464]
+Bright
+"That's absurd...! She shouldn't be in any state to move yet...!"
+
+[stg_034.62528]
+Lowen
+"{HERO_FULL}... The woman whom I took into my protection...?"
+
+[stg_034.62592]
+{HERO}
+"Chief... Toby..."
+
+[stg_034.62624]
+Amuro
+"{HERO}..."
+
+[stg_034.62640]
+{HERO}
+"Captain Amuro... Everyone..."
+
+[stg_034.62672]
+Lunamaria
+"Let's go back, Miss {HERO}... You're injured too..."
+
+[stg_034.62752]
+Shinn
+"...The dead don't come back, even if you cry..."
+
+[stg_034.62800]
+Kamille
+"Stop it, Shinn... Right now, she..."
+
+[stg_034.62848]
+{HERO}
+"It is all right, Kamille... Thank you too, Shinn... I know that... as well..."
+
+[stg_034.62944]
+{HERO}
+"But... But right now, that is... all I have..."
+
+[stg_034.62992]
+Lowen
+"No... There is something that you can do as well."
+
+[stg_034.63056]
+Amuro
+"You are...?"
+
+[stg_034.63088]
+Lowen
+"I am Captain Lowen General, of the New Earth Federation Forces' Chimera Squad."
+
+[stg_034.63168]
+Kamille
+"You're the one who helped us in the battle just now."
+
+[stg_034.63232]
+Emma
+"We thank you for your cooperation, Captain."
+
+[stg_034.63280]
+Lowen
+"Miss {HERO}... There must be something that you can do besides crying."
+
+[stg_034.63360]
+{HERO}
+"That's..."
+
+[stg_034.63376]
+Lowen
+"And that is to become strong."
+
+[stg_034.63408]
+{HERO}
+"Strong..."
+
+[stg_034.63424]
+Lowen
+"If you have something that you must accomplish, become strong for its sake. That is my wish, as the one who saved you."
+
+[stg_034.63536]
+Shinn
+"It's like he says, Miss {HERO}... I... joined ZAFT for that too..."
+
+[stg_034.63616]
+Koji
+"Same here. I had things I wanted to protect, and things I couldn't lose to, so I tried to become strong."
+
+[stg_034.63712]
+Kappei
+"That's right! Me too... It's the same with all of us!"
+
+[stg_034.63760]
+{HERO}
+"But the Virgola... has been shot down..."
+
+[stg_034.63808]
+Amuro
+"...If we combine the parts of your machine and Toby's, we can restore it."
+
+[stg_034.63888]
+{HERO}
+"My machine and Toby's..."
+
+[stg_034.63920]
+Koji
+"We'll fix it, no matter what...! So you... you get strong, {HERO}."
+
+[stg_034.64000]
+Amuro
+"The Virgola will take that strength on for you. ...{HERO}, everything depends on you."
+
+[stg_034.64080]
+Lowen
+"...It is time. If you will excuse me."
+
+[stg_034.64144]
+{HERO}
+"Captain Lowen..."
+
+[stg_034.64176]
+Lowen
+"Miss {HERO}... We will look into that man called Asakim on our side as well."
+
+[stg_034.64272]
+Lowen
+"When we next meet, please show me a you who has become strong. ...Well then, excuse me."
+
+[stg_034.64368]
+{HERO}
+"...I am sorry... Please leave me alone, just for a little while..."
+
+[stg_034.64424]
+Emma
+"{HERO}..."
+
+[stg_034.64448]
+{HERO}
+"...I will be back in one hour... No, in thirty minutes... So please..."
+
+[stg_034.64512]
+Amuro
+"All right... We'll go ahead and start on the Virgola's repairs..."
+
+[stg_034.64592]
+Lunamaria
+"...We'll be waiting for you, Miss {HERO}..."
+
+[stg_034.64640]
+{HERO}
+"Chief... Toby... I will... try to do it..."
+
+[stg_034.64688]
+{HERO}
+"I will become strong... together with the Virgola, without fail... and avenge... the two of you... So..."
+
+[stg_034.64784]
+{HERO}
+"Just for today... let me cry..."
+
+[stg_034.64848]
+Asakim
+"...Is that you, Ziene...? The system in question is ready."
+
+[stg_034.64928]
+Ziene
+"Thank you very much. Please leave the transfer to me."
+
+[stg_034.65008]
+Ziene
+"All the same, you are a frightening man... To violate that woman's whole body and mind."
+
+[stg_034.65088]
+Asakim
+"I only left a wound. Now she will live on in fear of my shadow..."
+
+[stg_034.65184]
+Asakim
+"And when next she meets me..."
+
+[stg_034.65232]
+Ziene
+"Asakim Dowen... Even the sight of you with your eyes ablaze with cruelty is beautiful..."
+
+[stg_034.65328]
+Asakim
+"Ziene... Prepare a stage, to cast that woman down into despair."
+
+[stg_034.65408]
+Asakim
+"The path that we desire will be opened by her tears. She may become the 'key.'"
+
+[stg_034.65504]
+Ziene
+"To be killed, with a chance of two in three, or to taste bottomless despair, with one in three... I wonder which is the happier."
+
+[stg_034.65616]
+Asakim
+"Happiness is needed in neither. What she needs is..."
+
+[stg_034.65696]
+Asakim
+"the Infinite Prison... Nothing but that."
+

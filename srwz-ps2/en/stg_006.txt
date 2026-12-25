@@ -1,0 +1,2314 @@
+[stg_006.39680]
+Alex
+"What are those things?!"
+
+[stg_006.39728]
+Alliance Soldier
+"They're different from the unknowns in the Tokai district!"
+
+[stg_006.39792]
+Alex
+"This is terrible! At this rate, Tokyo... the whole Earth will fall to the invaders!!"
+
+[stg_006.39888]
+Alex
+"Damn it! I'm getting out!!"
+
+[stg_006.39936]
+Tsukikage
+"Dr. Quinstein...! What are those?!"
+
+[stg_006.39984]
+Quinstein
+"They are clearly a different group from the unknowns of the other day."
+
+[stg_006.40064]
+Tsukikage
+"Good heavens... The Earth is being attacked by one alien race after another...!"
+
+[stg_006.40144]
+Fitzgerald
+"Are those the Zeravire that you speak of...?!"
+
+[stg_006.40208]
+Sandman
+"They are. And mankind must prepare the power to resist them."
+
+[stg_006.40304]
+Tsukikage
+"That's the machine that appeared at Suruga Bay!"
+
+[stg_006.40352]
+Kappei
+"Uh, calling Beal I. This is Kappei... It doesn't look like it's the Gaizok attacking Tokyo."
+
+[stg_006.40464]
+Ichitaro
+"We see it on our monitor too. It seems you're right."
+
+[stg_006.40544]
+Kappei
+"Shoot... Grandpa told me to come and scout, but looks like I struck out."
+
+[stg_006.40624]
+Heizaemon
+"You fool! A city is being attacked, and you act as if it were nothing to do with you!"
+
+[stg_006.40704]
+Heizaemon
+"They may not be the Gaizok, but they are enemies of mankind all the same!"
+
+[stg_006.40800]
+Kappei
+"I know, I know! I wasn't gonna just scout and go home anyway!"
+
+[stg_006.40880]
+Duke
+"We'll help you, Kappei!"
+
+[stg_006.40912]
+Kappei
+"It's the good spacemen!"
+
+[stg_006.40960]
+Koji
+"That's not what we are, Kappei!"
+
+[stg_006.41008]
+Kappei
+"Sorry, sorry! You guys aren't from space, you're from another world, right?!"
+
+[stg_006.41104]
+{HERO}
+"That boy... Does he understand how serious this is...?"
+
+[stg_006.41168]
+Toby
+"Well, it beats getting crushed by stress."
+
+[stg_006.41232]
+Denzel
+"But that kind of nerve... You can't explain it just by saying that he doesn't know fear."
+
+[stg_006.41344]
+Kappei
+"So you guys came to help again?"
+
+[stg_006.41408]
+Koji
+"I guess so. We owe your family for feeding us, too."
+
+[stg_006.41488]
+Duke
+"And we can't stand by while invaders burn down a city...!"
+
+[stg_006.41584]
+Kappei
+"All right! Then let's get this over with quick and go home!"
+
+[stg_006.41664]
+Denzel
+"Lieutenants! We're facing an unknown enemy! We fight in formation!"
+
+[stg_006.41744]
+Toby
+"You can do it, right, {HERO}? Or do you want to go over the formations again?"
+
+[stg_006.41840]
+{HERO}
+"I..."
+
+[stg_006.41856]
+{HERO}
+"{HERO} chooses"
+"1. Hear about formations"
+"2. Skip the talk about formations"
+
+[stg_006.41952]
+{HERO}
+"Please, Chief."
+
+[stg_006.41984]
+Denzel
+"Mobile weapons form squads of three machines and use three formations."
+
+[stg_006.42064]
+Denzel
+"That is, the Tri Formation, the Center Formation and the Wide Formation."
+
+[stg_006.42176]
+Denzel
+"In the Tri Formation, the squad members drop back and support the squad leader."
+
+[stg_006.42288]
+Denzel
+"In this formation you can also use the Tri-Charge, an attack by all three machines at once."
+
+[stg_006.42400]
+Denzel
+"What we call an All Attack does less damage when the enemy squad is made up of several machines..."
+
+[stg_006.42512]
+Denzel
+"But a Tri-Charge does its full damage no matter how many of the enemy there are."
+
+[stg_006.42624]
+Denzel
+"And as a rule, you sortie in this formation."
+
+[stg_006.42704]
+Toby
+"So we're in Tri Formation right now."
+
+[stg_006.42768]
+Denzel
+"In the Center Formation, the squad members keep the enemy in check, and the squad's attacks are all focused on one enemy."
+
+[stg_006.42880]
+Denzel
+"In the Wide Formation, on the other hand, each machine of the squad attacks an enemy of its own."
+
+[stg_006.42976]
+Toby
+"In other words, Center works best against a lone machine, and Wide against a squad with several of 'em."
+
+[stg_006.43088]
+Denzel
+"Each formation has its own character, but you can learn the rest in actual combat."
+
+[stg_006.43184]
+Denzel
+"This time the enemy is moving as single machines. The best plan is to focus our attacks in the Center Formation."
+
+[stg_006.43296]
+{HERO}
+"Understood!"
+
+[stg_006.43328]
+Koji
+"All right! Hikaru, Maria! We'll fight in formation too!"
+
+[stg_006.43408]
+Hikaru
+"Roger, Koji!"
+
+[stg_006.43440]
+Maria
+"Koji! If you ever want to trade places as squad leader, I'm ready!"
+
+[stg_006.43520]
+Kappei
+"Hey, Daisuke! Can we make a formation too?"
+
+[stg_006.43600]
+Duke
+"Squads are made up before the sortie. The two of us will fight as single machines."
+
+[stg_006.43680]
+Kappei
+"Alriiight! Sorry to keep you waiting, bad spacemen! I'm gonna get rid of you now!!"
+
+[stg_006.43760]
+Eiji
+"H-hold on, you! What are you gonna do with me, dragging me to a place like this?!"
+
+[stg_006.43856]
+Toga
+"Never mind that. Hurry, put this on."
+
+[stg_006.43904]
+Eiji
+"Damn it! What the hell is going on?!"
+
+[stg_006.43952]
+{HERO}
+"I'll be all right, Chief! I'll show you what I learned in the simulations!"
+
+[stg_006.44032]
+Denzel
+"I'm expecting good things of you, Lieutenant!"
+
+[stg_006.44080]
+Toby
+"Damn...! They got past us!"
+
+[stg_006.44128]
+Denzel
+"This is bad! The people in that hotel haven't been evacuated yet!"
+
+[stg_006.44208]
+{HERO}
+"Chief! Over the sea to the east!"
+
+[stg_006.44240]
+Tesera
+"Gran Divas ready to launch."
+
+[stg_006.44288]
+Raven
+"Sandman, all preparations are complete!"
+
+[stg_006.44336]
+Sandman
+"Gran Knights, sortie!"
+
+[stg_006.44384]
+Koji
+"Look! Something's coming out of that ship!"
+
+[stg_006.44432]
+Hikaru
+"A robot, fighters and tanks...?"
+
+[stg_006.44480]
+Fitzgerald
+"Sandman! Is that the power of mankind you have prepared?!"
+
+[stg_006.44560]
+Sandman
+"It is. They are the Gran Knights... our hope."
+
+[stg_006.44640]
+Eiji
+"Wh-whoa! What the hell is this?! Let me out of heeeere!"
+
+[stg_006.44720]
+Luna
+"Hey! Don't go touching the controls any old how!"
+
+[stg_006.44768]
+Eiji
+"Who the hell are you?!"
+
+[stg_006.44800]
+Luna
+"Your machine is being controlled from here, so just sit there and be good!"
+
+[stg_006.44896]
+Eiji
+"You show up out of nowhere and boss me around?!"
+
+[stg_006.44944]
+Luna
+"You don't have to yap at me. I said I'll explain later! Why can't you be a little calmer, like Toga?"
+
+[stg_006.45056]
+Eiji
+"Toga?"
+
+[stg_006.45088]
+Luna
+"The boy in Gran Kaiser. That blue machine."
+
+[stg_006.45152]
+Toga
+"......"
+
+[stg_006.45168]
+Eiji
+"Toga... That airhead's in that thing?"
+
+[stg_006.45216]
+Toga
+"All units. I will take the front. G-Striker and G-Attacker, take the enemies in the air."
+
+[stg_006.45312]
+Eiji
+"What's with you?! Don't you go giving me orders!"
+
+[stg_006.45376]
+Mizuki
+"Yes, yes, complaints come later. You just follow me."
+
+[stg_006.45440]
+Eiji
+"H-hold on! I...!"
+
+[stg_006.45488]
+Toga
+"G-Driller, take the enemies to the north."
+
+[stg_006.45520]
+Luna
+"Roger! Let's go, Eina!"
+
+[stg_006.45568]
+Eina
+"Y-yes! I'll do my best!"
+
+[stg_006.45616]
+Marinia
+"Gravitons normal in all Gran Divas."
+
+[stg_006.45680]
+Tuile
+"Good luck, Eina! You're fighting for all us maids!"
+
+[stg_006.45744]
+Tesera
+"Tuile, no private talk during an operation."
+
+[stg_006.45808]
+Tuile
+"Yes, ma'am..."
+
+[stg_006.45840]
+Raven
+"Good... The Gran Fortress will withdraw. We'll monitor the battle. The rest is up to you, Toga."
+
+[stg_006.45936]
+Toga
+"Roger."
+
+[stg_006.45968]
+Maria
+"They're gone..."
+
+[stg_006.46000]
+Duke
+"That blue robot seems to be on our side, but..."
+
+[stg_006.46064]
+Denzel
+"We'll have to leave the hotel to him! We hit the enemies in front of us!"
+
+[stg_006.46160]
+Sandman
+(I am counting on you, Toga... And on all of you, Gran Knights...)
+
+[stg_006.46224]
+Toby
+"Well, that's the lot of 'em for now."
+
+[stg_006.46272]
+Denzel
+"Let's go home before we get caught up in any more trouble."
+
+[stg_006.46336]
+Kappei
+"Shoot... We save the city, and then it's like we're running away. I don't like it."
+
+[stg_006.46416]
+Luna
+"Toga! We did it too!"
+
+[stg_006.46464]
+Mizuki
+"We managed here as well. Eiji seems to have gotten a little used to the G-Attacker too."
+
+[stg_006.46560]
+Eiji
+"You people... Dragging me into this without even asking...!"
+
+[stg_006.46624]
+Toga
+"Save the talk for later. The next ones are coming from the sky."
+
+[stg_006.46672]
+Koji
+"This time it's a big one!"
+
+[stg_006.46720]
+Denzel
+"That must be the core of the enemy's force."
+
+[stg_006.46768]
+Mizuki
+"Then it isn't over until we take that down."
+
+[stg_006.46832]
+Eina
+"Ah! Master Toga!"
+
+[stg_006.46864]
+Toga
+"Gran Kaiser's attack isn't working...!"
+
+[stg_006.46912]
+Toga
+"Gwaaaaaah!!"
+
+[stg_006.46944]
+Sandman
+"......"
+
+[stg_006.46976]
+???
+"The battle seems to be going against us, Sandman. Shall I go out?"
+
+[stg_006.47040]
+Sandman
+"Your Sun is not sufficiently tuned yet. We can only leave this to them."
+
+[stg_006.47120]
+Sandman
+"And if they are to fall here, they could never win the battles that are to come."
+
+[stg_006.47216]
+???
+"That's true..."
+
+[stg_006.47248]
+Fitzgerald
+(How familiar he is with him... Is this young man a friend of Sandman's...?)
+
+[stg_006.47328]
+Mizuki
+"If Gran Kaiser's attacks don't work..."
+
+[stg_006.47392]
+Eina
+"W-we're going to do it, aren't we? That...!"
+
+[stg_006.47440]
+Sandman
+"Gran Knights, God Combine!"
+
+[stg_006.47488]
+Toga
+"Roger!"
+
+[stg_006.47504]
+Mizuki
+"You're falling behind, Eiji! Match our movements!"
+
+[stg_006.47584]
+Luna
+"Do it right! You're a boy, aren't you? Pull yourself together!"
+
+[stg_006.47664]
+Eiji
+"I told you, quit bossing me around! Just who the hell are you people...?!"
+
+[stg_006.47744]
+Luna
+"Look out! It's coming!!"
+
+[stg_006.47792]
+Eiji
+"W-we're done for?!"
+
+[stg_006.47824]
+Mizuki
+"Covering fire? But from whom?!"
+
+[stg_006.47872]
+???
+"......"
+
+[stg_006.47904]
+Luna
+"What's that plane?!"
+
+[stg_006.47936]
+Eina
+"There was no machine like that in the simulatiooons!"
+
+[stg_006.48032]
+Sandman
+"That is the G-Shadow."
+
+[stg_006.48080]
+Luna
+"G-Shadow? Who's flying it...?"
+
+[stg_006.48128]
+Mizuki
+"Nobody ever told us there was a fifth machine..."
+
+[stg_006.48176]
+Sandman
+"When Gran Kaiser and all the Gran Divas God Combine, God Gravion is complete."
+
+[stg_006.48288]
+Toga
+"Roger. God Combining with G-Shadow."
+
+[stg_006.48336]
+Mizuki
+"You get into formation too, Eiji, quickly!"
+
+[stg_006.48384]
+Eiji
+"R-right!"
+
+[stg_006.48416]
+Toga
+"Here we go!!"
+
+[stg_006.48448]
+Koji
+"Wh-what the hell is that?!"
+
+[stg_006.48480]
+{HERO}
+"They all docked, with the blue robot as the core?!"
+
+[stg_006.48544]
+Toby
+"No way! That just docked with my heart too!"
+
+[stg_006.48608]
+Sandman
+"That is the trump card of us, the Earthgertz, the shield and spear that guard the Earth, God Gravion..."
+
+[stg_006.48704]
+Fitzgerald
+"God Gravion..."
+
+[stg_006.48752]
+Sandman
+"Yes... The Super Heavyweight God, God Gravion. The hope of mankind, in which strength... and beauty are united."
+
+[stg_006.48864]
+Eiji
+"Wh-what...? What's going on...?"
+
+[stg_006.48928]
+Mizuki
+"Calm down, Eiji. Toga will do the piloting."
+
+[stg_006.48992]
+Sandman
+"Gran Knights. Above all, watch the critical value of the graviton cycle."
+
+[stg_006.49088]
+Eiji
+"Critical value?"
+
+[stg_006.49120]
+Sandman
+"When it reaches criticality, the God Combination is undone by force. After that you cannot God Combine again until the next sortie."
+
+[stg_006.49232]
+Sandman
+"By my calculation, the gravitons will reach criticality in three minutes."
+
+[stg_006.49296]
+Toga
+"Roger. I will settle it in three minutes."
+
+[stg_006.49344]
+Mizuki
+"Luna, Eina... You aren't scared, are you?"
+
+[stg_006.49392]
+Luna
+"I-I'm not scared!"
+
+[stg_006.49424]
+Eina
+"I-I'm a little scared!"
+
+[stg_006.49472]
+Mizuki
+"Remember the simulations. If anything happens, I'll back you up."
+
+[stg_006.49552]
+Eina
+"Please doooo..."
+
+[stg_006.49600]
+Mizuki
+(The G-Shadow... Who's in it...? It can't be... Ayaka...)
+
+[stg_006.49664]
+Toby
+"What do we do, Chief? We can't very well go home like this, huh?"
+
+[stg_006.49744]
+Denzel
+"We leave the giant to the giant, and hit the small fry around it. Is that all right with you, Grendizer team, Kappei?"
+
+[stg_006.49856]
+Kappei
+"Fine with me! I wanna see what that blue thing can do now that it's gotten big!"
+
+[stg_006.49952]
+Duke
+(Both Kappei's Zambo Ace and that robot are far outside the bounds of this world's technology...)
+
+[stg_006.50064]
+Duke
+(Could it be that both Kappei's family and they...?)
+
+[stg_006.50112]
+Toga
+"I will quickly annihilate the enemy."
+
+[stg_006.50144]
+Eina
+"Master Toga! One minute to graviton criticality!"
+
+[stg_006.50208]
+Eiji
+"Do something, you airhead! Finish it off in this one minute!"
+
+[stg_006.50288]
+Toga
+"I know that without being told."
+
+[stg_006.50336]
+Eina
+"Graviton cycle critical! The God Combination is being undone!"
+
+[stg_006.50392]
+Toga
+"!"
+
+[stg_006.50416]
+Sandman
+"The operation has failed... Now hope has fallen to earth..."
+
+[stg_006.50480]
+Luna
+"We did it! That's Toga for you!"
+
+[stg_006.50528]
+Hikaru
+"Duke Fleed, the enemies around us seem to have retreated too."
+
+[stg_006.50592]
+Duke
+"So that giant was the enemy's trump card after all."
+
+[stg_006.50656]
+Kappei
+"Not bad, you blue robot! I've really taken a liking to you!"
+
+[stg_006.50736]
+Denzel
+"But power like that... is dangerous in its own way."
+
+[stg_006.50792]
+{HERO}
+"Oh..."
+
+[stg_006.50816]
+Denzel
+"It means the military will have its eye on them, just as it does on us."
+
+[stg_006.50880]
+Toby
+"Tch... Speak of the devil. Here they come."
+
+[stg_006.50944]
+Koji
+"The Alliance Forces...!"
+
+[stg_006.50976]
+Maria
+"What's with them...?! If they're coming to help, they should come sooner!"
+
+[stg_006.51040]
+Duke
+"That's not it, Maria. They're here to capture us."
+
+[stg_006.51104]
+Maria
+"Huh...?!"
+
+[stg_006.51136]
+Sandman
+"Thank you for coming, gentlemen of the Alliance Forces."
+
+[stg_006.51200]
+Luna
+"Sandman...! Why are you welcoming the military?!"
+
+[stg_006.51264]
+Mizuki
+"Quiet, Luna."
+
+[stg_006.51296]
+Sandman
+"What do you think of God Gravion, and of the power that we have prepared?"
+
+[stg_006.51392]
+Fitzgerald
+"Then you're saying that even those unidentified machines are under your control...?!"
+
+[stg_006.51488]
+Sandman
+"Yes. The other day I sent them out as a demonstration."
+
+[stg_006.51568]
+Sandman
+"They will be formally unveiled in the near future. Please wait just a little while until then."
+
+[stg_006.51664]
+Fitzgerald
+"Y-yes... If you say so..."
+
+[stg_006.51728]
+Djibril
+(This man... He means to come forward as their guardian...!)
+
+[stg_006.51792]
+Djibril
+(Was that why he showed off such wealth and power, to keep us from interfering...?!)
+
+[stg_006.51888]
+Djibril
+(Klein Sandman... I shall have to investigate this man thoroughly.)
+
+[stg_006.51968]
+Sandman
+"Now let us go home, Gran Knights. Dawn will soon be breaking."
+
+[stg_006.52048]
+Koji
+"What do we do, Captain Denzel? Slip away in the confusion again?"
+
+[stg_006.52128]
+Denzel
+"......"
+
+[stg_006.52160]
+Duke
+"Captain, let's do as this man Sandman says."
+
+[stg_006.52240]
+Denzel
+"...You're right. I'm curious about him too, and about that blue robot."
+
+[stg_006.52336]
+Hikaru
+"Kappei... Hadn't you better go back to Beal I?"
+
+[stg_006.52416]
+Kappei
+"You've gotta be kidding, Hikaru. Now that it's finally getting fun, don't leave me out of it!"
+
+[stg_006.52528]
+Toby
+"Man, what a handful of a kid... Make sure you call your grandpa and your mom."
+
+[stg_006.52624]
+Eiji
+"Klein Sandman... So Ayaka's at that guy's place..."
+
+[stg_006.52704]
+Sandman
+"Then, Gran Knights... Withdraw."
+
+[stg_006.52768]
+Luna
+"Toga! We're all set here! Let 'em have it!"
+
+[stg_006.52848]
+Eiji
+"H-hold on! First explain to me what this giant robot is!"
+
+[stg_006.52944]
+Luna
+"Ooh! You just don't give up! I'll tell you everything you want to know later, so do your part for now!"
+
+[stg_006.53056]
+Mizuki
+"Luna's right, Eiji. First we deal with the enemy in front of us."
+
+[stg_006.53136]
+Eiji
+"A-all right! I don't wanna die either!"
+
+[stg_006.53200]
+Eina
+"Then, Master Toga! Please!"
+
+[stg_006.53248]
+Toga
+"All right."
+
+[stg_006.53280]
+Eiji
+"Wh-what's with this guy...? The minute he gets into a robot, he turns all cold..."
+
+[stg_006.53376]
+Mizuki
+(But still, the pilot of the G-Shadow... Who on earth is it...?)
+
+[stg_006.53456]
+Duke
+"That enemy clearly has a technology different from that of this world's Earth...!"
+
+[stg_006.53552]
+Duke
+"So that band are aliens too... And invaders who are after the Earth...!"
+
+[stg_006.53616]
+Kappei
+"Those guys sure look like something different from the Gaizok!"
+
+[stg_006.53680]
+Kappei
+"But hey! I've been stuck at the bottom of the sea all this time and I'm fed up! I'm gonna let loose!!"
+
+[stg_006.53776]
+{HERO}
+"T-to run into yet another new enemy...!"
+
+[stg_006.53824]
+Toby
+"No time to be surprised, {HERO}! Looks like they're aliens!"
+
+[stg_006.53904]
+Denzel
+"The lieutenant's right! The Alliance Forces have no know-how against this kind of enemy, so we have to fight!"
+
+[stg_006.54016]
+{HERO}
+"Y-yes, sir! I'll do my very best too!"
+
+[stg_006.54096]
+ 
+                                     - Beal I, bridge -
+
+[stg_006.54144]
+Heizaemon
+"...I see. I believe I now understand your situation."
+
+[stg_006.54208]
+Daisuke
+"You believe our story?"
+
+[stg_006.54256]
+Heizaemon
+"With such robots shown to me before my very eyes, I can hardly do otherwise."
+
+[stg_006.54336]
+Heizaemon
+"Though there are also people who would refuse to accept it even so..."
+
+[stg_006.54416]
+Daisuke
+"......"
+
+[stg_006.54432]
+Ichitaro
+"But visitors from another world... It's just like science fiction."
+
+[stg_006.54512]
+Hanae
+"To think that all this should happen while Father's away..."
+
+[stg_006.54576]
+Hanae
+"I just don't understand what's going on any more...!"
+
+[stg_006.54656]
+Kappei
+"I'm the same, Mom! They stuck me in the ancestors' treasure, and before I knew it, I was in a battle!"
+
+[stg_006.54784]
+Hikaru
+"The ancestors' treasure...?"
+
+[stg_006.54816]
+Koji
+"You mean Zambo Ace?"
+
+[stg_006.54864]
+Heizaemon
+"Kappei, do not say what need not be said."
+
+[stg_006.54912]
+Kappei
+"A-all right, Grandpa..."
+
+[stg_006.54960]
+Denzel
+"Mr. Kamikita. First of all, allow me to thank you for taking us in."
+
+[stg_006.55072]
+Heizaemon
+"......"
+
+[stg_006.55104]
+Denzel
+"We must think of what lies ahead. I'd like you to tell us about those unknowns... the Gaizok."
+
+[stg_006.55216]
+Heizaemon
+"...We are still looking into that ourselves. At present there is nothing I can tell you."
+
+[stg_006.55296]
+Koji
+"Then tell us about this Beal I and Zambo Ace."
+
+[stg_006.55376]
+Koji
+"What do you mean by the ancestors' treasure?"
+
+[stg_006.55440]
+Heizaemon
+"That is something I cannot speak of."
+
+[stg_006.55488]
+Kappei
+"Don't be so stiff, Grandpa! Koji and the others helped save everybody in town!"
+
+[stg_006.55600]
+Heizaemon
+"No."
+
+[stg_006.55632]
+Maria
+"Why not?! If you were steering this ship, you must have known about it!"
+
+[stg_006.55728]
+Daisuke
+"Stop it, Maria. ...I'm sorry, Mr. Heizaemon."
+
+[stg_006.55808]
+Kappei
+"What, are you OK with that, Duke?!"
+
+[stg_006.55872]
+Daisuke
+"It's all right, Kappei. I'm sure Mr. Heizaemon has his reasons."
+
+[stg_006.55952]
+Daisuke
+(The strong will in those eyes... It must be something very serious...)
+
+[stg_006.56032]
+{HERO}
+"Chief... What should we do from now on...?"
+
+[stg_006.56096]
+Toby
+"We really have escaped now, after all. I bet the Alliance Forces are after us."
+
+[stg_006.56192]
+Denzel
+"But if the military catches us, they'll seize our machines... and at worst they'll use them as part of their own force."
+
+[stg_006.56320]
+Ichitaro
+"In some quarters they say the mood for another war is growing, so that's quite possible."
+
+[stg_006.56416]
+{HERO}
+"Another war?"
+
+[stg_006.56432]
+Heizaemon
+"In this world, two years ago, there was a great war between the Naturals and the Coordinators."
+
+[stg_006.56544]
+Koji
+"What are these Naturals and Coordinators? It seems to mean an awful lot in this world..."
+
+[stg_006.56672]
+Kappei
+"You don't even know that?! Coordinators are, uh... people who've had their genes messed with."
+
+[stg_006.56784]
+Ichitaro
+"Hey, Kappei. Koji and the others come from another world, so of course they don't know."
+
+[stg_006.56880]
+Kappei
+"Oh, right."
+
+[stg_006.56912]
+Heizaemon
+"As Kappei says, Coordinators are people whose genes were adjusted before birth, and Naturals are people who have not been so treated."
+
+[stg_006.57056]
+{HERO}
+"People whose genes were adjusted, and people whose genes were not..."
+
+[stg_006.57120]
+Heizaemon
+"Thanks to that treatment, the Coordinators have great physical ability, and many other powers."
+
+[stg_006.57232]
+Daisuke
+"And that became the cause of the trouble."
+
+[stg_006.57280]
+Heizaemon
+"Yes. The Naturals feared and loathed them, because their abilities were greater than their own..."
+
+[stg_006.57376]
+Heizaemon
+"And they put the PLANTs, the Space Colonies where they live, under the strictest control."
+
+[stg_006.57456]
+Heizaemon
+"But that made the Coordinators rebel, and they formed ZAFT, a military to defend themselves."
+
+[stg_006.57568]
+Heizaemon
+"Then some of the hawks on the Alliance side ran wild, and there was war."
+
+[stg_006.57648]
+Denzel
+"So that's why both ZAFT and the Alliance Forces asked us first if we were Naturals or Coordinators."
+
+[stg_006.57760]
+{HERO}
+"But the war is over, isn't it...?"
+
+[stg_006.57808]
+Heizaemon
+"Yes, it is. It ended when the hawks at the head of PLANT and of the Alliance both died in battle."
+
+[stg_006.57904]
+Heizaemon
+"After that... the two sides made peace with the Junius Treaty, but human nature does not change so easily."
+
+[stg_006.58016]
+Denzel
+"The feud between Naturals and Coordinators didn't go away... is that it?"
+
+[stg_006.58096]
+Heizaemon
+"To forget what had happened, and the prejudice, the history was too heavy, and the shock of war too great."
+
+[stg_006.58208]
+Heizaemon
+"When the people of this world show fear and loathing of the unknown, and of those who are different from themselves..."
+
+[stg_006.58320]
+Heizaemon
+"I imagine that is the reason."
+
+[stg_006.58368]
+Toby
+"So the way they treated us was one example of that."
+
+[stg_006.58416]
+Heizaemon
+"And both camps are building up strength for another war. ...Into the midst of that, you came."
+
+[stg_006.58528]
+Denzel
+"So we could be the joker in that fight."
+
+[stg_006.58608]
+Heizaemon
+"I imagine that those from your world who appeared in space are being treated the same by ZAFT."
+
+[stg_006.58720]
+Denzel
+"But doesn't the same go for you, who have such advanced technology in your hands?"
+
+[stg_006.58816]
+Ichitaro
+"Grandfather..."
+
+[stg_006.58848]
+Heizaemon
+"...So much has happened, you must all be tired. We have prepared rooms for you."
+
+[stg_006.58944]
+Toby
+"We appreciate the thought, but..."
+
+[stg_006.58992]
+Heizaemon
+"Have no fear. We will not hand you over to the military while you sleep."
+
+[stg_006.59088]
+Heizaemon
+"You should go back to your own world as soon as you can. That is what I think."
+
+[stg_006.59168]
+Daisuke
+"Thank you for your consideration."
+
+[stg_006.59200]
+Heizaemon
+"Umee, Hanae. Show them the way."
+
+[stg_006.59264]
+Umee
+"Yes, yes. Now, everyone... This way, please."
+
+[stg_006.59328]
+Umee
+"I don't know whether it'll be to your taste, but there's food ready too."
+
+[stg_006.59408]
+Maria
+"Thank you, Grandma!"
+
+[stg_006.59456]
+Denzel
+"Then we'll accept your kindness and leave you for now."
+
+[stg_006.59520]
+Ichitaro
+"Grandfather... If we're going to fight the Gaizok, shouldn't we ask those people for their help too...?"
+
+[stg_006.59632]
+Kappei
+"Ichi's right. You weren't very nice, Grandpa."
+
+[stg_006.59696]
+Heizaemon
+"...They are strangers here. The war with the Gaizok must be fought by us, the Jin family."
+
+[stg_006.59792]
+Kappei
+"Why?! The ancestors' treasure's great and all, but it doesn't have to be us who fight!"
+
+[stg_006.59888]
+Heizaemon
+"Even if the Gaizok destroyed the star of our forefathers?"
+
+[stg_006.59968]
+Kappei
+"What do you mean by that?!"
+
+[stg_006.60016]
+Heizaemon
+"This Beal and Zambo Ace were left to us by our ancestors... the people of Planet Beal."
+
+[stg_006.60096]
+Ichitaro
+"Th-then we are...?!"
+
+[stg_006.60128]
+Kappei
+"We're spacemen?!"
+
+[stg_006.60160]
+Heizaemon
+"Our distant ancestors were."
+
+[stg_006.60192]
+Kappei
+"Is that for real...?"
+
+[stg_006.60224]
+Heizaemon
+"Long, long ago, our ancestors of Planet Beal had their home destroyed by the Gaizok, and fled to this Earth."
+
+[stg_006.60336]
+Heizaemon
+"And they began to live as people of the Earth. Their descendants are us, the Jin family."
+
+[stg_006.60432]
+Kappei
+"So we're gonna fight those guys to avenge our ancestors?"
+
+[stg_006.60496]
+Heizaemon
+"No. It is to keep this Earth from meeting the same fate as Planet Beal."
+
+[stg_006.60576]
+Heizaemon
+"For that, our ancestors left us this power."
+
+[stg_006.60624]
+Ichitaro
+"But..."
+
+[stg_006.60656]
+Heizaemon
+"Ichitaro, Kappei. It is not only the Gaizok that we must fight from now on."
+
+[stg_006.60752]
+Ichitaro
+"Oh..."
+
+[stg_006.60768]
+Heizaemon
+"We may have to fight this very world."
+
+[stg_006.60848]
+Heizaemon
+"That is the destiny of us, the Jin family. We cannot drag others into it."
+
+[stg_006.60944]
+Kappei
+"I'll do it, Grandpa! I don't really get this ancestor stuff, but they picked the fight, and I'm in!"
+
+[stg_006.61056]
+Ichitaro
+"It's not such a simple matter, Kappei...!"
+
+[stg_006.61120]
+Heizaemon
+"But things have already begun to move. There is no way to stop them."
+
+[stg_006.61200]
+Heizaemon
+"Ichitaro, have the Kamies in Tokyo and the Kamikitas in Shinshu report their situation."
+
+[stg_006.61280]
+Ichitaro
+"Y-yes, sir!"
+
+[stg_006.61312]
+Heizaemon
+"Now that the Alliance Forces have their eye on us, we must hurry..."
+
+[stg_006.61424]
+ 
+                                - Hotel, party room -
+
+[stg_006.61472]
+Fitzgerald
+"......"
+
+[stg_006.61504]
+Copeland
+"Quite a guest list, Fitzgerald."
+
+[stg_006.61568]
+Copeland
+"Not only I, the President of the Atlantic Federation, but heads of governments, politicians, top brass, and heads of combines and companies."
+
+[stg_006.61696]
+Fitzgerald
+"To gather such connections, rent a whole luxury hotel, and hold such a magnificent party... I'm simply amazed."
+
+[stg_006.61824]
+Raven
+"I am glad that you are enjoying yourselves, Your Excellency President Copeland, Councilman Fitzgerald."
+
+[stg_006.61920]
+Fitzgerald
+"You are the host's secretary..."
+
+[stg_006.61984]
+Raven
+"My name is Raven. I am pleased to make your acquaintance."
+
+[stg_006.62048]
+Copeland
+"But isn't this a little rude? A secretary comes to greet us instead of the host, and with a mask on his face too..."
+
+[stg_006.62176]
+Copeland
+"Do you think this is a masked ball for you alone?"
+
+[stg_006.62224]
+Raven
+"Forgive me. But it is my master's order, and I may not take it off."
+
+[stg_006.62320]
+Fitzgerald
+"Is there some reason for it?"
+
+[stg_006.62368]
+Raven
+"I leave that to your imagination."
+
+[stg_006.62416]
+Copeland
+"So when will this master of yours show himself?"
+
+[stg_006.62480]
+Fitzgerald
+"What kind of man is he? I hear he's a mysterious millionaire with an immense fortune who doesn't like to be seen in public..."
+
+[stg_006.62608]
+Copeland
+"And I hear he lives on a lake, far from anywhere people live."
+
+[stg_006.62672]
+Copeland
+"And that when it will soon be a year since we began to settle Io, the moon of Jupiter... How eccentric."
+
+[stg_006.62768]
+Raven
+"...He will be here shortly. Please wait just a little longer."
+
+[stg_006.62832]
+Djibril
+"......"
+
+[stg_006.62864]
+???
+"Have you gathered information on our host, Djibril?"
+
+[stg_006.62944]
+Djibril
+"According to our informant, I am sorry to say, we have found neither his history nor who is behind him."
+
+[stg_006.63040]
+???
+"But since members of ours have been invited as well..."
+
+[stg_006.63120]
+Djibril
+"I don't think there is any need to worry. Copeland aside, Fitzgerald has nothing to do with us."
+
+[stg_006.63232]
+Djibril
+"It must be that they invited our 'public' faces, and this is mere coincidence."
+
+[stg_006.63328]
+???
+"...I hope you're right."
+
+[stg_006.63360]
+Djibril
+"To be safe, I have Mobile Suits standing by outside, in the name of security."
+
+[stg_006.63440]
+???
+"...By the way, what is the situation in space?"
+
+[stg_006.63488]
+???
+"If the report by Tsukikage of the Blue Fixer is correct, we should see the ships that appeared in space as 'Etrangers' too."
+
+[stg_006.63600]
+Djibril
+"Phantom Pain reports that one of the two groups of Etrangers, visitors from another world, has been taken in by ZAFT."
+
+[stg_006.63728]
+???
+"What...?!"
+
+[stg_006.63760]
+Djibril
+"In the past few months, various Etrangers have been found and reported..."
+
+[stg_006.63840]
+Djibril
+"But this is the first time that weapons have appeared."
+
+[stg_006.63920]
+???
+"And ZAFT got hold of them...! So they too had learned of the Etrangers...?!"
+
+[stg_006.64016]
+Djibril
+"But please don't worry. We have made contact with the side that is hostile to the ship ZAFT took in."
+
+[stg_006.64112]
+Djibril
+"Neo Lorrnoke reports that they have come to an agreement of sorts."
+
+[stg_006.64192]
+???
+"Then...?"
+
+[stg_006.64224]
+Djibril
+"They are not barbarians either. In return for our protection, they have promised us a certain amount of cooperation."
+
+[stg_006.64336]
+???
+"So the harvest is even... Then the Etrangers we let get away at Suruga Bay matter all the more."
+
+[stg_006.64448]
+Djibril
+"We must hurry. In the past few days, one surveillance satellite after another has been destroyed in orbit by someone."
+
+[stg_006.64576]
+???
+"Those Coordinators... So they're making their move at last?"
+
+[stg_006.64640]
+Djibril
+"It is a good opportunity. Let us use the confusion to secure that facility in South America."
+
+[stg_006.64720]
+???
+"Forces opposed to the Alliance might use it, and conspire with the Coordinators. Hurry."
+
+[stg_006.64816]
+Djibril
+"I understand. That road to the heavens ought to be managed by us, after all..."
+
+[stg_006.64944]
+ 
+                           - Hotel, service entrance -
+
+[stg_006.64992]
+Reika
+"...Stop right there!"
+
+[stg_006.65024]
+Reika
+"That outfit... You're a guest from the party. So what are you doing in a place like this?"
+
+[stg_006.65104]
+Reika
+"Can't answer, it seems. Are you lost? A thief? An assassin? ...Or maybe in the same line of work as me?"
+
+[stg_006.65200]
+Beauty
+"That'll do. Miss Reika Sanjo of the ICPO."
+
+[stg_006.65264]
+Reika
+"You know my name...?! Who are you?!"
+
+[stg_006.65328]
+Beauty
+"The gorgeous assistant of the mysterious millionaire you're after."
+
+[stg_006.65408]
+???
+"...Who calls herself 'gorgeous'...?"
+
+[stg_006.65456]
+Reika
+"That voice...!"
+
+[stg_006.65488]
+Beauty
+"Oh my, are you a boy?!"
+
+[stg_006.65536]
+???
+"Sorry! But I can't let you catch me! For Ayaka's sake too!"
+
+[stg_006.65632]
+Beauty
+"A flash grenade! Well, aren't you something...!"
+
+[stg_006.65696]
+Reika
+"He left us a wig and silicone pads... So he was dressed up as a woman after all."
+
+[stg_006.65792]
+Reika
+"Never mind him. You... are going to answer my questions."
+
+[stg_006.65840]
+Beauty
+"What about? You came all the way from the ICPO, but you won't find the third-generation phantom thief here."
+
+[stg_006.65952]
+Reika
+"The Storm..."
+
+[stg_006.65984]
+Beauty
+"......"
+
+[stg_006.66016]
+Reika
+"It's no use playing dumb. This past year a huge source of funds suddenly appeared..."
+
+[stg_006.66096]
+Reika
+"And I already know that the mysterious millionaire who owns it is at this hotel today."
+
+[stg_006.66192]
+Beauty
+"Not bad... Now I really can't let you through."
+
+[stg_006.66288]
+Reika
+"Then I'll just have to force my way through...!"
+
+[stg_006.66352]
+Beauty
+"Hello...? ...Whaaat?! You're kidding!!"
+
+[stg_006.66416]
+Reika
+"Huh...?"
+
+[stg_006.66448]
+Beauty
+"A-all right, I get it! So don't be so mean to meeee!"
+
+[stg_006.66544]
+Reika
+"Wh-what's with you...?"
+
+[stg_006.66592]
+Beauty
+"...Oh, well. You, come with me."
+
+[stg_006.66656]
+Beauty
+"The ICPO's target... my dear darling, seems to have taken an interest in you."
+
+[stg_006.66768]
+Reika
+"The Storm, in me...?"
+
+[stg_006.66848]
+ 
+                              - Hotel, monitor room -
+
+[stg_006.66896]
+Luna
+"Hmm hmm. So that's Eiji Shigure."
+
+[stg_006.66960]
+Mizuki
+"Hee hee... Quite a cute little boy. And he looked good dressed as a woman too."
+
+[stg_006.67040]
+Luna
+"But he looks kinda dumb..."
+
+[stg_006.67072]
+Eina
+"What shall we do, Miss Mizuki?"
+
+[stg_006.67120]
+Mizuki
+"First of all, catch him. We don't want him making trouble. Tell Cookie of the combat team."
+
+[stg_006.67216]
+Eina
+"Y-yes, ma'am! I'll do my very best too!"
+
+[stg_006.67280]
+Luna
+"Oh... You'd better not, Eina. If you mess up again, it'll be a lot of trouble."
+
+[stg_006.67360]
+Eina
+"I'm sorry, Miss Luna..."
+
+[stg_006.67392]
+Luna
+"Don't worry, don't worry. Being clumsy's part of your charm, Eina."
+
+[stg_006.67472]
+Eina
+"Y-yes! Thank you!"
+
+[stg_006.67520]
+Mizuki
+"Now then... Where is our playmate in this game of tag off to...?"
+
+[stg_006.67584]
+Luna
+"Oh no, wait! The room he's about to go into is...!"
+
+[stg_006.67672]
+Eiji
+"!"
+
+[stg_006.67696]
+Eiji
+"Hey, you! I wanna ask you something!"
+
+[stg_006.67760]
+Toga
+"You're..."
+
+[stg_006.67776]
+Eiji
+"Oh..."
+
+[stg_006.67792]
+Toga
+"You're... the same as me."
+
+[stg_006.67824]
+Eiji
+"Huh?"
+
+[stg_006.67856]
+Toga
+"So they really do exist. Boys, I mean."
+
+[stg_006.67920]
+Eiji
+"Wh-what are you talking about?!"
+
+[stg_006.67952]
+Toga
+"But your skin looks harder than mine."
+
+[stg_006.67984]
+Eiji
+"Don't touch me!!"
+
+[stg_006.68016]
+Toga
+"Oops..."
+
+[stg_006.68048]
+Eiji
+"This guy... He dodged my punch...?!"
+
+[stg_006.68096]
+Toga
+"I'm Toga. And you?"
+
+[stg_006.68128]
+Eiji
+"Why, you!"
+
+[stg_006.68160]
+Toga
+"Hahaha, over here, over here!"
+
+[stg_006.68192]
+Eiji
+"Damn it! He won't stay still!"
+
+[stg_006.68240]
+Toga
+"Say, what's your name? Why are you here?"
+
+[stg_006.68304]
+Eiji
+"...Where's Ayaka?!"
+
+[stg_006.68336]
+Toga
+"Huh...?"
+
+[stg_006.68352]
+Eiji
+"I'm looking for Ayaka!"
+
+[stg_006.68400]
+Toga
+"Ayaka..."
+
+[stg_006.68432]
+Raven
+"Thank you for waiting."
+
+[stg_006.68480]
+Raven
+"And now Klein Sandman, one of the hosts of today's party, will say a few words to you all."
+
+[stg_006.68592]
+Djibril
+"The mysterious millionaire, Klein Sandman..."
+
+[stg_006.68656]
+???
+"The man whose fortune, they say, moves even the economy of the Earth Sphere..."
+
+[stg_006.68736]
+Djibril
+"I don't like it..."
+
+[stg_006.68784]
+Sandman
+"...Honored guests, I thank you from my heart for accepting our invitation this evening."
+
+[stg_006.68880]
+Sandman
+"I am Klein Sandman."
+
+[stg_006.68928]
+Sandman
+"There is something I must first tell you all."
+
+[stg_006.68992]
+Sandman
+"This Earth is in mortal danger!"
+
+[stg_006.69040]
+Copeland
+"O-on what grounds do you say such a thing...?!"
+
+[stg_006.69120]
+Sandman
+"Please look at this."
+
+[stg_006.69168]
+???
+"Scenes of a battle? CG, I suppose..."
+
+[stg_006.69216]
+Djibril
+"No, they're not...! This is how the military's surveillance satellites were attacked!"
+
+[stg_006.69296]
+Sandman
+"At this moment, the Earth is about to come under attack by an enemy from outer space."
+
+[stg_006.69392]
+Fitzgerald
+"Ridiculous! Did you bring us here to show us this prank of a film?!"
+
+[stg_006.69488]
+Copeland
+"This is most unpleasant! I am leaving!"
+
+[stg_006.69536]
+Copeland
+"An emergency call?!"
+
+[stg_006.69584]
+Copeland
+"Wh-what?! A large number of unknowns coming down from beyond the atmosphere?! And heading for Tokyo?!"
+
+[stg_006.69696]
+Fitzgerald
+"The enemy in that film...?!"
+
+[stg_006.69744]
+Sandman
+"The enemy comes from galactic latitude zero. As one of the great cities of the Earth, this Tokyo is naturally a target."
+
+[stg_006.69856]
+Sandman
+"Together with a friend, I have been preparing measures to stand up to this enemy."
+
+[stg_006.69936]
+Copeland
+"Measures...?"
+
+[stg_006.69968]
+Sandman
+"Mankind must unite all its strength to fight this terrible enemy. I ask you all for your understanding and your cooperation."
+
+[stg_006.70096]
+Djibril
+(That man... Is he looking at us...?)
+
+[stg_006.70144]
+Fitzgerald
+"How do you come to know about the enemy? What on earth are they?!"
+
+[stg_006.70240]
+Sandman
+"They are the Zeravire..."
+
+[stg_006.70304]
+ 
+              - Saint-Germain Castle, command room -
+
+[stg_006.70352]
+Eiji
+"Whoaaaa!"
+
+[stg_006.70384]
+Brigitta
+"Hey! Be good and hold still!"
+
+[stg_006.70432]
+Eiji
+"S-stop it! Don't take my clothes off! Perverts! Lechers!!"
+
+[stg_006.70512]
+Anya
+"You can say what you like, but we have to examine you properly, to see that nothing's wrong with you!"
+
+[stg_006.70624]
+Eiji
+"Anyway, where is this place?! And who the hell are you people?!"
+
+[stg_006.70704]
+Cecile
+"This is Saint-Germain Castle, Master Sandman's castle."
+
+[stg_006.70768]
+Anya
+"And we have been told to look after you, Master Eiji."
+
+[stg_006.70848]
+Eiji
+"Look after me?!"
+
+[stg_006.70880]
+Brigitta
+"That's right! I'm Brigitta!"
+
+[stg_006.70928]
+Anya
+"I'm Anya. Pleased to meet you."
+
+[stg_006.70992]
+Cecile
+"I'm Cecile..."
+
+[stg_006.71024]
+Eiji
+"L-let me go! There's something I've gotta do!"
+
+[stg_006.71088]
+Mizuki
+"...If he's that lively, I guess there's nothing to worry about."
+
+[stg_006.71152]
+Luna
+"At least he passes on sturdiness."
+
+[stg_006.71200]
+Eiji
+"You people...!"
+
+[stg_006.71232]
+Mizuki
+"Then let me introduce myself properly. I'm Mizuki Tachibana, pilot of the G-Striker."
+
+[stg_006.71328]
+Eiji
+"G-Striker?"
+
+[stg_006.71360]
+Mizuki
+"It's the same type of machine as the G-Attacker you were in."
+
+[stg_006.71424]
+Luna
+"I'm next. I'm Luna Gusuku, pilot of the G-Driller."
+
+[stg_006.71520]
+Eina
+"My name is Eina."
+
+[stg_006.71552]
+Eina
+"I'm a maid in Master Toga's service, but I ride in the G-Driller too, together with Miss Luna."
+
+[stg_006.71664]
+Eiji
+"Toga?! That guy who's either an airhead or thinks he's somebody, I can't tell which?!"
+
+[stg_006.71744]
+Luna
+"What's that supposed to mean?! We backed you up, and you don't even have a word of thanks for us?!"
+
+[stg_006.71824]
+Eiji
+"Shut up! I don't remember asking you to!"
+
+[stg_006.71888]
+Luna
+"What are you talking about?! If you hadn't pulled yourself together, we all might have been killed!"
+
+[stg_006.71984]
+Eiji
+"Like I care!"
+
+[stg_006.72016]
+Toga
+"Hi, Eiji. I'm happy to see you again."
+
+[stg_006.72064]
+Eiji
+"You...!"
+
+[stg_006.72096]
+Sandman
+"That will do, Gran Knights."
+
+[stg_006.72144]
+Eiji
+"Wh-who are you, old man?!"
+
+[stg_006.72192]
+Raven
+"This is Klein Sandman, the master of this castle."
+
+[stg_006.72256]
+Eiji
+"So this guy's Sandman...!"
+
+[stg_006.72304]
+Sandman
+"I am honored to meet you, Eiji Shigure."
+
+[stg_006.72352]
+Eiji
+"So it's you! The one Ayaka's letter was about!"
+
+[stg_006.72416]
+Eiji
+"Where's Ayaka?! Give Ayaka... Give me back my sister!!"
+
+[stg_006.72480]
+Raven
+"!"
+
+[stg_006.72496]
+Eiji
+"Gah!"
+
+[stg_006.72528]
+Raven
+"I am Raven. As long as I am his aide, I will not permit any rudeness to him."
+
+[stg_006.72624]
+Eiji
+"Ngh... You bastard!!"
+
+[stg_006.72656]
+Toga
+"Say, you talked about her before. Is Ayaka your sister?"
+
+[stg_006.72736]
+Eiji
+"Yeah, that's right..."
+
+[stg_006.72768]
+Mizuki
+"......"
+
+[stg_006.72800]
+Sandman
+"That letter you are carrying was sent by me, Eiji Shigure."
+
+[stg_006.72880]
+Eiji
+"Huh...?"
+
+[stg_006.72912]
+Sandman
+"We are the Earthgertz..."
+
+[stg_006.72960]
+Eiji
+"Earthgertz?"
+
+[stg_006.72992]
+Sandman
+"The organization that I created to protect mankind from the menace of the Zeravire."
+
+[stg_006.73072]
+Eiji
+"By Zeravire, you mean those things that attacked Tokyo?! Who the hell... are you...?"
+
+[stg_006.73168]
+Sandman
+"To pilot the Gran Divas, the machines of which your G-Attacker is one..."
+
+[stg_006.73264]
+Sandman
+"One must have in one's body a special enzyme called the G-Factor."
+
+[stg_006.73344]
+Eiji
+"G... what?"
+
+[stg_006.73376]
+Luna
+"G-Factor! That much you can remember the first time!"
+
+[stg_006.73440]
+Eiji
+"Shut up! I'm not asking you!"
+
+[stg_006.73504]
+Sandman
+"You may think of the G-Factor as an inborn ability to adapt to the gravity cycle in the body."
+
+[stg_006.73600]
+Sandman
+"Your sister... and you as well, have the G-Factor."
+
+[stg_006.73664]
+Eiji
+"I do...?!"
+
+[stg_006.73696]
+Sandman
+"We chose you to be the pilot of the G-Attacker."
+
+[stg_006.73760]
+Sandman
+"And so that you would come to this castle of your own accord, we lured you with a false letter."
+
+[stg_006.73840]
+Eiji
+"......"
+
+[stg_006.73872]
+Luna
+"Really we wanted to put you in the G-Attacker first, and check your aptitude."
+
+[stg_006.73952]
+Mizuki
+"We never thought the Zeravire would come right in the middle of it."
+
+[stg_006.74032]
+Sandman
+"It was not a beautiful way to do it. For that I apologize."
+
+[stg_006.74096]
+Sandman
+"But even if I had explained, I do not suppose you would have believed me."
+
+[stg_006.74176]
+Sandman
+"That monsters like those, beyond human understanding, are after mankind."
+
+[stg_006.74256]
+Eiji
+"...You're lying."
+
+[stg_006.74280]
+Luna
+"Oh..."
+
+[stg_006.74304]
+Eiji
+"You're lying! Ayaka's always told me everything!"
+
+[stg_006.74384]
+Eiji
+"There's no way she'd be working in a crazy place like this without telling me!"
+
+[stg_006.74464]
+Raven
+"Everyone... has a public face and a hidden one."
+
+[stg_006.74512]
+Eiji
+"Then bring her out! She's here, isn't she?! I'll ask her myself!"
+
+[stg_006.74608]
+Mizuki
+"...She's missing."
+
+[stg_006.74640]
+Eiji
+"Huh...?!"
+
+[stg_006.74672]
+Mizuki
+"She disappeared during training... and we still haven't found her. We're worried too."
+
+[stg_006.74752]
+Eiji
+"No... Like I'd believe a story like that!"
+
+[stg_006.74800]
+Sandman
+"Then look for yourself, with your own eyes."
+
+[stg_006.74864]
+Toga
+"Then I'll show you around Saint-Germain Castle, Eiji."
+
+[stg_006.74944]
+Eiji
+"Shut up, airhead! Don't go touching me like we're friends!"
+
+[stg_006.75008]
+Luna
+"Say, Sandman... Who was in that G-Shadow just now?"
+
+[stg_006.75088]
+Sandman
+"I am sorry, but that must wait. I have guests waiting."
+
+[stg_006.75152]
+Luna
+"...Ooh! He never tells us anything that matters!"
+
+[stg_006.75232]
+Mizuki
+"Who on earth could be in it...?"
+
+[stg_006.75280]
+Raven
+"I am sure Sandman has something profound in mind. All we do is believe in him."
+
+[stg_006.75408]
+ 
+                        - Inside Saint-Germain Castle -
+
+[stg_006.75456]
+Sandman
+"...I am sorry to have kept you waiting."
+
+[stg_006.75520]
+Denzel
+"Not at all, Mr. Sandman. First of all, let me thank you for helping us."
+
+[stg_006.75632]
+Sandman
+"No... It is I who must apologize, for dragging you all into this without your leave."
+
+[stg_006.75728]
+Kappei
+"But man, you're really something, mister! A huge castle and a robot like that, how rich are you?!"
+
+[stg_006.75856]
+Sandman
+"Thank you, Kappei."
+
+[stg_006.75904]
+Kappei
+"Huh? How come you know my name?"
+
+[stg_006.75968]
+Sandman
+"...There is a tie between your family and me."
+
+[stg_006.76016]
+Sandman
+"And, if you will forgive me, I have also looked into our guests from another world."
+
+[stg_006.76096]
+{HERO}
+"Oh...!"
+
+[stg_006.76112]
+Toby
+"I get it. So you're not just some rich guy."
+
+[stg_006.76176]
+Koji
+"If you know that much about us, I'll speak plainly, Mr. Sandman."
+
+[stg_006.76272]
+Koji
+"We owe you for helping us. But if you mean to use our strength for yourself, we've got our own ideas about that...!"
+
+[stg_006.76400]
+Sandman
+"Use it?"
+
+[stg_006.76432]
+Toby
+"With that giant robot and all of us put together, you could play for some pretty high stakes."
+
+[stg_006.76528]
+Sandman
+"It is true that ruling the world would not be just a dream."
+
+[stg_006.76600]
+Koji
+"...!"
+
+[stg_006.76624]
+Sandman
+"But my companions and I have only one wish."
+
+[stg_006.76688]
+Daisuke
+"And what is that wish?"
+
+[stg_006.76720]
+Sandman
+"To protect this star, and all its people, from the hands of evil."
+
+[stg_006.76784]
+Denzel
+"Hrm...?!"
+
+[stg_006.76816]
+Toby
+"Well, that's a surprise! You mean you use your own money to be a champion of justice?"
+
+[stg_006.76912]
+Sandman
+"It is for that that the Earthgertz and Gravion exist."
+
+[stg_006.76992]
+{HERO}
+"Gravion... So that's that robot's name..."
+
+[stg_006.77056]
+Sandman
+"Do you find it strange?"
+
+[stg_006.77088]
+Maria
+"No! It's wonderful!"
+
+[stg_006.77120]
+Koji
+"Yeah, not many people can say something like that."
+
+[stg_006.77168]
+Sandman
+"Thank you. I believe that we shall become good friends."
+
+[stg_006.77232]
+Kappei
+"Hmm... To me it sounds so fine that it's kinda fishy."
+
+[stg_006.77296]
+Hikaru
+"K-Kappei! You mustn't say that to someone who's helped us!"
+
+[stg_006.77376]
+Sandman
+"No... What Kappei says is only natural. I do not expect to win your trust so easily either."
+
+[stg_006.77488]
+Sandman
+"But believe one thing: I wish to keep your strength from being taken over by the Alliance Forces as they are now."
+
+[stg_006.77600]
+Sandman
+"First, let me help you all get back safely to Suruga Bay."
+
+[stg_006.77680]
+Kappei
+"Thanks. I'll leave that part up to you."
+
+[stg_006.77744]
+Toby
+"Well, that's fine for Kappei... But we don't really have to go back there, do we?"
+
+[stg_006.77840]
+Denzel
+"Hmm... You have a point."
+
+[stg_006.77872]
+Maria
+"How about we just stay here at this castle instead?"
+
+[stg_006.77936]
+Koji
+"Not a bad idea. That old man over there treats us like outsiders..."
+
+[stg_006.78016]
+Daisuke
+"But... it's a fact that we are strangers to this world..."
+
+[stg_006.78096]
+Hikaru
+"...As long as we're in this world, wherever we are is only a place to stay for a while..."
+
+[stg_006.78176]
+{HERO}
+(A place where I belong...)
+
+[stg_006.78208]
+Daisuke
+(Strangers... If that is what we are...)
+
+[stg_006.78272]
+Daisuke
+(Klein Sandman... He too may be the same...)
+
+[stg_006.78336]
+Sandman
+"I will have rooms prepared. First recover from your fatigue. The rest can wait until then."
+
+[stg_006.78432]
+Daisuke
+"Thank you."
+
+[stg_006.78496]
+ 
+                     - Saint-Germain Castle, balcony -
+
+[stg_006.78544]
+Sandman
+"...So this is where you were..."
+
+[stg_006.78592]
+???
+"...Uncle..."
+
+[stg_006.78624]
+Sandman
+"It is several years now since I took you in, when you had lost your memory..."
+
+[stg_006.78704]
+???
+"Yes, sir..."
+
+[stg_006.78736]
+Sandman
+"And again, I must make you suffer..."
+
+[stg_006.78816]
+???
+"No..."
+

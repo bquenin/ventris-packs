@@ -1,0 +1,2194 @@
+[stg_013.35072]
+Garrod
+"The moon's out. So I can use the Satellite Cannon too."
+
+[stg_013.35152]
+Garrod
+(We're far apart, but Tiffa's heart is in the GX, after all.)
+
+[stg_013.35232]
+Gauli
+"{HERO}, is the enemy really coming?"
+
+[stg_013.35280]
+{HERO}
+"Yeah, my gut tells me so."
+
+[stg_013.35328]
+Bello
+"Is something that vague good enough?!"
+
+[stg_013.35376]
+Gainer
+"But if the Railway's captain has sneaked into the Yapan Ceiling, then their operation has already begun."
+
+[stg_013.35488]
+Gainer
+"I think it's very likely that the enemy will attack to back him up."
+
+[stg_013.35552]
+{HERO}
+"Right! That's it, boy! Thanks for the explanation!"
+
+[stg_013.35616]
+Sara
+(Is he amazing, or is he a fool? I just can't make that man out...)
+
+[stg_013.35696]
+Garrod
+"Anyhow, looks like it wasn't for nothing that we sortied!"
+
+[stg_013.35776]
+Mel
+"There's quite a lot of 'em!"
+
+[stg_013.35824]
+{HERO}
+"From the look of it, the Railway's thrown every last Breaker it hired at us."
+
+[stg_013.35920]
+Gauli
+"Sara, Bello! We fight in formation. If you do it like in training, you can do it!"
+
+[stg_013.36016]
+Sara
+"Understood, Captain Gauli! You'll be fine too, won't you, Bello?!"
+
+[stg_013.36080]
+Bello
+"H-hold on a second...! Um..."
+
+[stg_013.36128]
+Bello
+"Bello chooses"
+"1. Hear about formations"
+"2. Skip the talk about formations"
+
+[stg_013.36240]
+Bello
+"Captain Gauli! Just to be sure, please explain it one more time!"
+
+[stg_013.36320]
+Gauli
+"Listen carefully. When mobile weapons form a squad of three, they can use three formations."
+
+[stg_013.36432]
+Gauli
+"Namely... the Tri Formation, the Center Formation and the Wide Formation."
+
+[stg_013.36544]
+Gauli
+"In the Tri Formation, the squad members drop back and support the squad leader."
+
+[stg_013.36640]
+Gauli
+"In this formation you can use the Tri-Charge, an attack by all three machines at once."
+
+[stg_013.36736]
+Gauli
+"What's called an All Attack does less damage when the enemy squad is made up of several machines..."
+
+[stg_013.36848]
+Gauli
+"But the Tri-Charge deals its damage no matter how many enemies there are."
+
+[stg_013.36944]
+Gauli
+"And as a rule, you sortie in this formation."
+
+[stg_013.37024]
+Sara
+"So we're in the Tri Formation right now too."
+
+[stg_013.37088]
+Gauli
+"In the Center Formation, the squad members keep the enemy in check, and the squad's attacks are all focused on one enemy."
+
+[stg_013.37200]
+Gauli
+"In the Wide Formation, on the other hand, each machine of the squad attacks an enemy of its own."
+
+[stg_013.37296]
+Sara
+"In other words, Center's good against a single machine, and Wide's good against a squad of several."
+
+[stg_013.37408]
+Gauli
+"Each formation has its own character, and you can learn the rest in real combat."
+
+[stg_013.37504]
+Gauli
+"This time the enemy is moving as single machines. The best plan is to focus our attacks in the Center Formation."
+
+[stg_013.37616]
+Bello
+"Roger!"
+
+[stg_013.37648]
+Garrod
+"And of course formations have nothing to do with us, since we fight alone."
+
+[stg_013.37728]
+{HERO}
+"Jiron and the others are after the Railway's captain! We'll clear up the enemy by ourselves!"
+
+[stg_013.37808]
+Horla
+"Put some spirit into it, Geraba! If we beat them here, Kejinan, the new captain, will take us on for good!"
+
+[stg_013.37920]
+Geraba
+"Got it, Brother Horla!"
+
+[stg_013.37968]
+Horla
+"Ngh... Without a Landship, I can't tell him to call me Captain...!"
+
+[stg_013.38048]
+Horla
+"But it's farewell to patience and humiliation! From today, my days of glory begin!!"
+
+[stg_013.38144]
+Bello
+"Okay! No problem! I'll show you what I learned in training!"
+
+[stg_013.38208]
+{HERO}
+(Come on, Gain...! If they drag this out, we'll be in a bit of trouble here...!)
+
+[stg_013.38304]
+Garrod
+"It's the Iron Gear!"
+
+[stg_013.38352]
+Elchi
+"Sorry to keep you waiting, everyone! The Iron Gear's here!"
+
+[stg_013.38432]
+{HERO}
+"Hold it, Miss Elchi! What about the Railway's captain?!"
+
+[stg_013.38512]
+Elchi
+"Jiron and Gain should have caught him in the hangar by now."
+
+[stg_013.38576]
+Kotsett
+"Um... miss. It looks like there's some trouble in that hangar..."
+
+[stg_013.38672]
+Sara
+"A Railway Overman came out of the Iron Gear!"
+
+[stg_013.38752]
+Gauli
+"Tch! So these were only a decoy, while somebody came to pick up Yassaba!"
+
+[stg_013.38832]
+Gain
+"Sorry! I let Yassaba get away!"
+
+[stg_013.38880]
+Jiron
+"Look, Gain! There's something wrong with him!"
+
+[stg_013.38944]
+Yassaba
+"You saved my life. Well done, Kejinan."
+
+[stg_013.39008]
+Kejinan
+"...Shut up. From today, this Rushrod's my Overman."
+
+[stg_013.39088]
+Yassaba
+"Kejinan, you bastard! You're gonna betray me?!"
+
+[stg_013.39152]
+Kejinan
+"If I bring your dead body home, I'll be captain automatically. So I'm gonna have you die right here."
+
+[stg_013.39264]
+Eifa
+"Mister...!"
+
+[stg_013.39296]
+Yassaba
+"Wait! M-money... I'll pay you!"
+
+[stg_013.39344]
+Yassaba
+"You know that I always carry a lot of money on me, don't you? I'll give you all of it!"
+
+[stg_013.39440]
+Kejinan
+"Ohhh...?"
+
+[stg_013.39472]
+Yassaba
+"If you let me go, I'll never show my face to you again!"
+
+[stg_013.39552]
+Kejinan
+"...All right. I'll open the cockpit, so hand over the money."
+
+[stg_013.39632]
+Kejinan
+"You sure carry a lot...! Is this one of the perks of being captain too?"
+
+[stg_013.39712]
+Yassaba
+"Heeere, Kejinan! Money! Catch!!"
+
+[stg_013.39776]
+Kejinan
+"Ah! Hey! Don't throw wads of bills around like that!"
+
+[stg_013.39840]
+Chill
+"Rag! Money! That Overman's throwing money around!"
+
+[stg_013.39920]
+Rag
+"Whatever's going on, we can't pass this up! Come on, Blume, Daiku!"
+
+[stg_013.40000]
+Blume
+"Roger! That money's ours!"
+
+[stg_013.40048]
+Jiron
+"Hey, wait! Rag!!"
+
+[stg_013.40080]
+Kejinan
+"Whoa! I'm f-falling!!"
+
+[stg_013.40128]
+Yassaba
+"Kejinan! I'm taking the Rushrod back!!"
+
+[stg_013.40192]
+Kejinan
+"Eeek! Help me!!"
+
+[stg_013.40240]
+Kejinan
+"Aah, my Overman...!"
+
+[stg_013.40288]
+Yassaba
+"It's not yours! It's mine!! You remember this, Kejinan!!"
+
+[stg_013.40368]
+Yassaba
+"An Overman's only for a man who has the strength!!"
+
+[stg_013.40432]
+Enge
+"Oh dear... So he blew it after all."
+
+[stg_013.40480]
+Jaboli
+"I could see how it would end."
+
+[stg_013.40528]
+Yassaba
+"Kejinan! You tried to kill me, so I guess you're ready to face the music!"
+
+[stg_013.40608]
+Kejinan
+"N-no, Captain! I was... that bastard Horla put me up to it!!"
+
+[stg_013.40704]
+Horla
+"Wh-what are you saying?!"
+
+[stg_013.40752]
+Horla
+"You're the one who told me to keep the People busy while you killed Yassaba!"
+
+[stg_013.40848]
+Kejinan
+"Shut up, you hick! You're gonna lie, with those droopy eyes?!"
+
+[stg_013.40912]
+Horla
+"What was that, bandy legs?! You just don't have what it takes to be captain!!"
+
+[stg_013.40992]
+Jaboli
+"What an ugly quarrel..."
+
+[stg_013.41024]
+Yassaba
+"I don't give a damn about that now! Horla, Kejinan! If you don't wanna die, fight for your lives!"
+
+[stg_013.41120]
+Yassaba
+"If you take care of the People, I'll forgive your stupidity!"
+
+[stg_013.41200]
+Kejinan
+"R-roger!"
+
+[stg_013.41232]
+Kejinan
+"Move over! I'm piloting this Dogozzo!"
+
+[stg_013.41296]
+Jiron
+"I don't really get it, but it looks like the whole cast's here now...!"
+
+[stg_013.41360]
+Gain
+"All-out war, on both sides...!"
+
+[stg_013.41408]
+Yassaba
+"That's right! Overman with the hair! Black Southern Cross!"
+
+[stg_013.41488]
+Yassaba
+"Gundam and The Crusher, Gauli Team and Breakers! I'll take on every last one of you!!"
+
+[stg_013.41600]
+Eifa
+"Mister..."
+
+[stg_013.41632]
+Yassaba
+"Close your eyes for just a little while, little lady. It'll be over soon."
+
+[stg_013.41712]
+Eifa
+"Y-yeah..."
+
+[stg_013.41744]
+Yassaba
+"I'll do it...! I'll do it!! I'll beat everybody who's in my way, and make 'em all admit my strength!!"
+
+[stg_013.41840]
+Yassaba
+"Even in dire straits, I'll open up the way!!"
+
+[stg_013.41904]
+Elchi
+"If that's how you want it, then I accept your challenge!"
+
+[stg_013.41968]
+Gainer
+"Siberian Railway...! I'm going to settle this...!"
+
+[stg_013.42032]
+Gainer
+"That Overman can't fight anymore! This match is over!!"
+
+[stg_013.42112]
+Jiron
+"We beat your captain, so it's our win!!"
+
+[stg_013.42160]
+Eifa
+"M-Mister...!"
+
+[stg_013.42192]
+Yassaba
+"Nwoooooooh! I'm...! Like hell I'm weak!!"
+
+[stg_013.42272]
+Eifa
+"Mister! Can't you stop it?! Can't you stop time?!"
+
+[stg_013.42352]
+Yassaba
+"I'll stop it! I'll stop this reality!! Ugh... grr... rrgh... uooh...!"
+
+[stg_013.42448]
+Eifa
+"Hey, mister... let's stop this and go home..."
+
+[stg_013.42512]
+Yassaba
+"Ngh... Like I've got any home to go to...!"
+
+[stg_013.42576]
+Eifa
+"You could come on the Exodus with me."
+
+[stg_013.42640]
+Yassaba
+"The Exodus?!"
+
+[stg_013.42672]
+Eifa
+"Where the Indus is, there's a really, really big river, and they say elephants and rhinos bathe in it! It's my homeland..."
+
+[stg_013.42784]
+Yassaba
+"Homeland, huh...?"
+
+[stg_013.42816]
+Elchi
+"He can still move?!"
+
+[stg_013.42864]
+Blume
+"Then we just finish him off!"
+
+[stg_013.42912]
+Gain
+"Don't...! He has a girl in there with him, as a hostage."
+
+[stg_013.42976]
+Gain
+"And he has no strength left to resist."
+
+[stg_013.43024]
+Jiron
+"He's gone..."
+
+[stg_013.43056]
+{HERO}
+"...Ain't you being a little soft?"
+
+[stg_013.43088]
+Gain
+"Perhaps I am..."
+
+[stg_013.43120]
+Gainer
+"Then you let him get away on purpose...?"
+
+[stg_013.43200]
+Gain
+"Well, I can't very well make that little hostage cry."
+
+[stg_013.43264]
+Gainer
+"I don't... really understand."
+
+[stg_013.43296]
+{HERO}
+"Well... Let's just say there's a bit of a story behind it. On the enemy's side too."
+
+[stg_013.43360]
+Gainer
+"...Even so, I can't accept this kind of thing."
+
+[stg_013.43424]
+Sara
+"But it looks like this will keep the Railway quiet for a while."
+
+[stg_013.43504]
+Bello
+"Yeah. Then here's to our victory...!"
+
+[stg_013.43568]
+Sara
+"Gauli Team, hey, hey, hooo!!"
+
+[stg_013.43616]
+Chill
+"Hooo!"
+
+[stg_013.43648]
+Garrod
+"Hooo!"
+
+[stg_013.43680]
+Gainer
+(This is the one thing I can't do...! Not even if it's Sara who leads the cheer...)
+
+[stg_013.43760]
+Horla
+"Damn iiiit! Remember this, Jiron!! I'll be back, I sweaaar!!"
+
+[stg_013.43856]
+Elchi
+"It's amazing... It's about to blow up, and he can still get out all those lines..."
+
+[stg_013.43936]
+Jiron
+"He's had years and years of practice at playing the loser."
+
+[stg_013.44000]
+Geraba
+"D-dabn iiiit! We cub all the way to Siberia, and we still get this kinda part!!"
+
+[stg_013.44080]
+Garrod
+"Was that old guy crying?"
+
+[stg_013.44128]
+{HERO}
+"Poor guy... If he'd stayed in Zora, his snot wouldn't have turned into icicles when he cried."
+
+[stg_013.44224]
+Kejinan
+"Oh, no! Even if I bail out now, Captain Yassaba's gonna half kill me!"
+
+[stg_013.44320]
+Kejinan
+"Th-then all I can do is pray the captain doesn't make it back! I'm counting on you, Yapan!!"
+
+[stg_013.44416]
+Enge
+"C-Captain Yassaba! Kejinan just talked me into it!!"
+
+[stg_013.44512]
+Enge
+"So please let me off the punishment and the demoootion!!"
+
+[stg_013.44576]
+Kejinan
+"Enge, you bastard! You'd sell me out to save your own skin?!"
+
+[stg_013.44640]
+Kejinan
+"Now there's nothing for it but to fight! Here I come, Yapan! Die for me!!"
+
+[stg_013.44736]
+Jaboli
+"I d-don't want to end in the middle of nowhere in Siberiaaa! I'm bailing out!"
+
+[stg_013.44832]
+Sara
+"What are you saying?! That's exactly why we're going on the Exodus!"
+
+[stg_013.44912]
+Gain
+"Save your breath. To the Railway, the People of the domes are like worker ants who bring in their money."
+
+[stg_013.45024]
+Gain
+"That's why they won't allow any Exodus. And they don't give it a thought if that system kills people..."
+
+[stg_013.45152]
+Geraba
+"The Crusher! Today you're the one who's gonna get wrecked!!"
+
+[stg_013.45232]
+{HERO}
+"Time and again you take the trouble to make me mad, but today's the last time...! So clean out your ears and listen!!"
+
+[stg_013.45344]
+{HERO}
+"They call me The Heat! If you can't remember that, I'll tear you down to the last screw!!"
+
+[stg_013.45440]
+Geraba
+"Shut up! It's 'cause you're like that that they call you The Crusher!!"
+
+[stg_013.45536]
+Geraba
+"Gundam brat! Today I'm gonna get my hands on that machine!"
+
+[stg_013.45616]
+Garrod
+"You can't fight me and the GX with a half-baked attitude like that!"
+
+[stg_013.45696]
+Garrod
+"Besides, the fortune says I'll see Tiffa again! Like I'd get beat in a place like this!!"
+
+[stg_013.45808]
+Gauli
+"Sara, Bello! The secret of fighting in formation is for the three of us to move as one!"
+
+[stg_013.45904]
+Sara
+"Roger, Captain! Let's show the Railway what the Gauli Team can do!"
+
+[stg_013.45984]
+Bello
+"All right! I'm raring to go too!!"
+
+[stg_013.46048]
+Gauli
+"Gauli Team, chaaarge!!"
+
+[stg_013.46080]
+Sara
+"Hooo!!"
+
+[stg_013.46112]
+Yassaba
+"Overman with the hair! I'll beat you, and prove my strength!"
+
+[stg_013.46208]
+Gainer
+"For a reason like that?! I'm not your stepping stone!!"
+
+[stg_013.46272]
+Yassaba
+"Shut up!!"
+
+[stg_013.46304]
+Yassaba
+"The ones who go on an Exodus, and the ones who stand in my way, all of 'em, aaall of 'em! I'll crush 'em!!"
+
+[stg_013.46400]
+Gain
+"There seems to be some twisted story behind you, Yassaba Jin."
+
+[stg_013.46464]
+Yassaba
+"Black Southern Cross! You bastard, you were listening to us!"
+
+[stg_013.46544]
+Gain
+"...But there'll be no sympathy. As the Contractor, I'll make this Exodus... succeed, without fail!"
+
+[stg_013.46640]
+Yassaba
+"Like I'm gonna let you! I stake my honor and my pride on it!!"
+
+[stg_013.46704]
+Yassaba
+"Out of the way, Breaker! If you block my path, I'll smash you!!"
+
+[stg_013.46800]
+Jiron
+"No, you don't! We're not gonna just stand by and let you through!"
+
+[stg_013.46880]
+Yassaba
+"Damn it! You bastard, how much are they paying you?! It doesn't pay to lose your life over money!!"
+
+[stg_013.46992]
+Jiron
+"It's true... I'm fighting you because they hired me."
+
+[stg_013.47056]
+Jiron
+"But inside me, I can't forgive the way the Railway does things! So I can fight for real!"
+
+[stg_013.47168]
+Yassaba
+"Then you'll get no mercy! Don't regret this, Breaker!!"
+
+[stg_013.47248]
+Jiron
+"Uooooooh!! I'm on the Exodus tooooo!!"
+
+[stg_013.47328]
+Rag
+"That's the Railway's captain! Beat him, and there's money in it!!"
+
+[stg_013.47408]
+Yassaba
+"Damn it! You hick, blinded by money!!"
+
+[stg_013.47472]
+Rag
+"What's wrong with that?! We're fighting for money... to stay alive!"
+
+[stg_013.47568]
+Rag
+"I won't have a Railway bastard, who only thinks of squeezing money out of the People, tell me what's what!!"
+
+[stg_013.47712]
+ 
+                                 - Iron Gear, hangar -
+
+[stg_013.47760]
+Kotsett
+"Good work! That's all the machines serviced!"
+
+[stg_013.47824]
+Cona
+"You're the best, Mr. Kotsett. You're brilliant as a mechanic!"
+
+[stg_013.47904]
+Kotsett
+"Heh heh heh, quit flattering me! Praise won't get you anything."
+
+[stg_013.47968]
+{HERO}
+"But with you here, looks like we'll be able to do something about the Bachclon's engine trouble too."
+
+[stg_013.48064]
+Kotsett
+"That said, Silhouette Engines aren't my field... The most I can do is to be Cona's assistant."
+
+[stg_013.48176]
+Cona
+"Hey, you'll help out too, won't you, {HERO}?"
+
+[stg_013.48224]
+{HERO}
+"Yeah... There's nothing I can't fix. I don't carry the sign of Beater Service for show."
+
+[stg_013.48336]
+Kotsett
+"Don't talk so big. Compared to the Chief, you're still a greenhorn."
+
+[stg_013.48416]
+{HERO}
+"That's harsh. Well... if you compare me to the Chief, I can't argue."
+
+[stg_013.48480]
+Cona
+"Hey, who's this Chief?"
+
+[stg_013.48512]
+{HERO}
+"My master... Though he's more than that to me..."
+
+[stg_013.48576]
+Kotsett
+"Well, anyway... Let's start on the Bachclon's repairs tomorrow, for now."
+
+[stg_013.48672]
+Cona
+"Roger! I'll ask the Gauli Team to lend us some hands."
+
+[stg_013.48736]
+{HERO}
+"The Railway's captain got beat in the last battle too. So they should keep quiet for a bit."
+
+[stg_013.48832]
+Kotsett
+"But are you sure? That guy... he looked like the type to hold a grudge."
+
+[stg_013.48912]
+Cona
+"Yeah... I bet he'll get stubborn about it and attack us."
+
+[stg_013.48976]
+{HERO}
+"If he does, then The Heat here's gonna land a hot one on him...!"
+
+[stg_013.49056]
+Cona
+(That's not hot, it's sweltering...)
+
+[stg_013.49104]
+Kotsett
+"Then let's call it a day. Fatman! Tidy up those tools you've left lying around!"
+
+[stg_013.49216]
+Fatman
+"......"
+
+[stg_013.49248]
+Cona
+"Good night, Fatman."
+
+[stg_013.49280]
+Fatman
+"...?"
+
+[stg_013.49312]
+Fatman
+"!"
+
+[stg_013.49344]
+???
+"Hmph... Easy as pie. How can they go on an Exodus with guards like this?"
+
+[stg_013.49440]
+???
+"Fine by me. It makes my job easier too."
+
+[stg_013.49504]
+???
+"Just you wait, Adette. I'm gonna help you with your mission."
+
+[stg_013.49616]
+ 
+                         - Yapan Ceiling, high school -
+
+[stg_013.49664]
+Sara
+"Hmm... So you got caught up in that twisting of space, Garrod, and came to this continent..."
+
+[stg_013.49760]
+Garrod
+"That's how it is. And I'm helping Gain with his work so I can get back to Ameria."
+
+[stg_013.49856]
+Bello
+"Yapan, where we're headed, is on the far eastern edge of this continent."
+
+[stg_013.49936]
+Sara
+"And if you go even further east from there, there's a route across to Ameria."
+
+[stg_013.50016]
+Chill
+"Hey, Mel. Where's Yapan?"
+
+[stg_013.50080]
+Mel
+"Yapan's a legendary island that's said to be on the eastern edge of this Gallia Continent."
+
+[stg_013.50176]
+Mel
+"They say that before the Great Cataclysm, there were lots of super rich mechanical giants there..."
+
+[stg_013.50272]
+Mel
+"And that they fought tigers and dragons and carp and swallows."
+
+[stg_013.50336]
+Jiron
+"Wow... That's amazing!"
+
+[stg_013.50368]
+Rag
+"Is it far from here?"
+
+[stg_013.50400]
+Mel
+"The dry region in the middle of the Gallia Continent's Zora, where everybody on the Iron Gear used to be..."
+
+[stg_013.50480]
+Mel
+"And right now we're crossing Siberia, the snowfields in the north."
+
+[stg_013.50560]
+Blume
+"This is gonna be a pretty long trip."
+
+[stg_013.50608]
+Mel
+"And with the Railway getting in our way, it won't be a comfortable one either."
+
+[stg_013.50688]
+Ana
+"But really! You know about so many things, Lady Mel!"
+
+[stg_013.50768]
+Mel
+"Well, I've traveled all over the place, and I keep a proper record in my memory notebook."
+
+[stg_013.50864]
+Ana
+"Memory notebook?"
+
+[stg_013.50896]
+Mel
+"It's like a diary, and it's our account book, customer register and work log too. Filling it in is my job."
+
+[stg_013.51008]
+Ana
+"And you're still so young... That's admirable. I truly respect you."
+
+[stg_013.51088]
+Mel
+"Ummm... Princess Ana. Young... How old do you think I am?"
+
+[stg_013.51168]
+Ana
+"You must be older than me, of course? By a year or two, perhaps?"
+
+[stg_013.51248]
+Mel
+"!"
+
+[stg_013.51264]
+Bello
+"But it's really something. You could still be hanging on to your parents at that age, and you travel all over."
+
+[stg_013.51376]
+Mel
+"Don't treat me like a little kid! I'm 16 already!"
+
+[stg_013.51456]
+Gainer
+"Whaaaaat?!"
+
+[stg_013.51488]
+Sara
+"I w-was sure you were 12 or 13!"
+
+[stg_013.51536]
+Mel
+"That hurts, you know..."
+
+[stg_013.51584]
+Gainer
+"I-I'm sorry, um..."
+
+[stg_013.51632]
+Mel
+"Just kidding! I'm totally used to that reaction."
+
+[stg_013.51712]
+Mel
+"I get told the same thing wherever I go, so it's got silly to feel down about it."
+
+[stg_013.51808]
+Jiron
+"...Still no clue about the Chief?"
+
+[stg_013.51872]
+Mel
+"Yeah..."
+
+[stg_013.51904]
+Gainer
+"The Chief...?"
+
+[stg_013.51936]
+Mel
+"Yeah... Darling and me are looking for my papa, who was the leader of Beater Service..."
+
+[stg_013.52032]
+Mel
+"Papa was Darling's master, and everybody called him the Chief."
+
+[stg_013.52112]
+Ana
+"So that's how it is..."
+
+[stg_013.52144]
+Mel
+"Please don't make that face. I'm having a pretty good time every day, you know! I'm fine, just fine!"
+
+[stg_013.52240]
+Blume
+"So now you get it, Garrod? Getting home to Ameria's gonna be no ordinary trouble."
+
+[stg_013.52320]
+Garrod
+"...Looks like it. Even if the Exodus works out, it's still a long way to Ameria."
+
+[stg_013.52416]
+Daiku
+"The Innocent ruled over us, so people on this continent never had much to do with other regions."
+
+[stg_013.52528]
+Daiku
+"That's why ways to travel long distances, like airplanes, never got developed."
+
+[stg_013.52608]
+Garrod
+"So there's nothing for it but to go overland..."
+
+[stg_013.52672]
+Sara
+"Why don't you go on the Exodus with us, and just live in Yapan after that?"
+
+[stg_013.52768]
+Bello
+"How about helping Gain and being a Contractor? You've got the skill, you'd do just fine."
+
+[stg_013.52880]
+Chill
+"Hey, come along with us! A Breaker who uses a Gundam's cool!"
+
+[stg_013.52976]
+Garrod
+"Thanks... But I've... got to get home, no matter what."
+
+[stg_013.53056]
+Rag
+"There's a story behind it?"
+
+[stg_013.53088]
+Garrod
+"...There's a girl I've just gotta see..."
+
+[stg_013.53136]
+Gainer
+"A... girl?"
+
+[stg_013.53184]
+Garrod
+"Yeah... I'd do anything to see that girl again."
+
+[stg_013.53264]
+Mel
+"I get it, Garrod. I know that feeling."
+
+[stg_013.53328]
+Gainer
+(Everyone has a reason of their own to be traveling... Does Gain have one too...?)
+
+[stg_013.53408]
+Mamado
+"What's this...? The classroom isn't your hangout."
+
+[stg_013.53472]
+Sara
+"We're sorry, Mr. Mamado. We were just going."
+
+[stg_013.53536]
+Rag
+"Then how about we go and tease them about the Bachclon's repairs?"
+
+[stg_013.53616]
+Bello
+"...Say... Wanna go and get our fortunes told?"
+
+[stg_013.53664]
+Mel
+"Our fortunes...?"
+
+[stg_013.53696]
+Bello
+"There's an alley near the school where the fortune-tellers hang out."
+
+[stg_013.53760]
+Bello
+"Let's go there and have it all told, the Exodus, Garrod's girl, and the person Mel's looking for!"
+
+[stg_013.53872]
+Blume
+"Sounds more fun than looking at Kotsett's scowl and {HERO}'s sweltering face."
+
+[stg_013.53968]
+Garrod
+"You're right... Since we're at it, let's go!"
+
+[stg_013.54064]
+ 
+                          - Siberian Railway, station -
+
+[stg_013.54112]
+Horla
+"Captain Yassaba's sneaked into the Yapan Ceiling all by himself?!"
+
+[stg_013.54192]
+Enge
+"Don't shout like that."
+
+[stg_013.54240]
+Kejinan
+"The captain hates to lose like nobody else. I bet he means to wreck 'em from the inside, to get back at 'em for shaming him."
+
+[stg_013.54368]
+Jaboli
+"And besides, he wants to look good in front of Lady Adette, who slipped in there before him."
+
+[stg_013.54464]
+Horla
+"You're telling me he went just for that?"
+
+[stg_013.54512]
+Enge
+"With that captain it's quite possible. He seems to have been real shocked that he lost to that Overman with the hair."
+
+[stg_013.54624]
+Kejinan
+"Heh... Mighty sensitive, for a face like that. He's always throwing his weight around, so he can't live down that he ran."
+
+[stg_013.54752]
+Kejinan
+"It'd be better if he just never came back."
+
+[stg_013.54816]
+Enge
+"If that happens, the next captain would be..."
+
+[stg_013.54864]
+Kejinan
+"Well, that'd be me."
+
+[stg_013.54896]
+Horla
+"I can't let that pass... I'm gonna report what you just said to Captain Yassaba."
+
+[stg_013.54992]
+Kejinan
+"Don't make such a scary face. I'm not saying this without having thought about it."
+
+[stg_013.55088]
+Horla
+"What do you mean?"
+
+[stg_013.55120]
+Kejinan
+"You want it too, don't you? Money, connections, power..."
+
+[stg_013.55200]
+Kejinan
+"If you help the next captain, you'll get your share of the good stuff."
+
+[stg_013.55280]
+Horla
+"...If you've got a plan, then let's hear it."
+
+[stg_013.55328]
+Enge
+"You catch on quick, pal. You'll go far, I bet."
+
+[stg_013.55392]
+Jaboli
+"It's never going to work, I think..."
+
+[stg_013.55456]
+Kejinan
+"Jaboli! Don't you go telling tales!"
+
+[stg_013.55520]
+Jaboli
+"Yes, yes... Please do whatever you like."
+
+[stg_013.55584]
+Kejinan
+"Heh heh... Just you wait. When I'm captain, it'll be too late to come cozying up to me."
+
+[stg_013.55696]
+ 
+                                - The Yapan Ceiling -
+
+[stg_013.55744]
+Eifa
+"...Welcome. Whose fortune shall I tell first?"
+
+[stg_013.55808]
+Jiron
+(Is a fortune-teller this young gonna be any good?)
+
+[stg_013.55856]
+Sara
+(We've got no choice. There are lines for all the other popular fortune-tellers.)
+
+[stg_013.55936]
+Daiku
+(But this kid... She's got bruises all over her.)
+
+[stg_013.55984]
+Bello
+(I bet the boss of the fortune-tellers punishes her. For not earning enough...)
+
+[stg_013.56064]
+Eifa
+"Um...?"
+
+[stg_013.56096]
+Garrod
+"Then do mine first."
+
+[stg_013.56144]
+Garrod
+"I'm Garrod Ran. Tell me if I can get back to Tiffa."
+
+[stg_013.56224]
+Eifa
+"Certainly. Then please tell me the date and the time of your birth."
+
+[stg_013.56304]
+Garrod
+"I don't know the exact time, but if it's okay to go by what I do know..."
+
+[stg_013.56400]
+Gainer
+"So the girl you like is called Tiffa, Garrod."
+
+[stg_013.56464]
+Garrod
+"Yeah, she's as cute as they come! And when she looks at me with those eyes, I just wanna protect her."
+
+[stg_013.56576]
+Garrod
+"You know what that's like... don't you, Gainer?"
+
+[stg_013.56624]
+Gainer
+"......"
+
+[stg_013.56656]
+Sara
+"What's the matter, Gainer? What are you grinning about?"
+
+[stg_013.56720]
+Gainer
+"I-it's nothing!"
+
+[stg_013.56768]
+Garrod
+(Sheesh... This guy just can't make up his mind...)
+
+[stg_013.56816]
+Eifa
+"...I have the result. 'The awaited one shall come in an unexpected place'..."
+
+[stg_013.56896]
+Eifa
+"Garrod, you will meet this Tiffa again in an unexpected way."
+
+[stg_013.56992]
+Garrod
+"Really?!"
+
+[stg_013.57024]
+Eifa
+"It's just that..."
+
+[stg_013.57056]
+Garrod
+"Just that what?"
+
+[stg_013.57088]
+Eifa
+"...'Dark clouds gather on the road ahead'... It seems that the future the two of you will meet is going to be a hard one..."
+
+[stg_013.57200]
+Garrod
+"Thanks, little lady! As for the hard part, me and Tiffa'll get through it together, you'll see!"
+
+[stg_013.57312]
+Gainer
+"Confidence, without any grounds... He's so carefree..."
+
+[stg_013.57360]
+Jiron
+"Why not? It's better to believe in the good part, just for starters."
+
+[stg_013.57440]
+Gainer
+"You're optimists, you people from Zora..."
+
+[stg_013.57504]
+Jiron
+"Yeah. But if you can't tell whether it'll turn out good or bad, then I'll believe in the good."
+
+[stg_013.57600]
+Jiron
+"Is that strange?"
+
+[stg_013.57632]
+Gainer
+"I see what you're saying, but I can't take things as simply as that."
+
+[stg_013.57712]
+Eifa
+"Who is next, please?"
+
+[stg_013.57760]
+Rag
+"Have yours told, Mel."
+
+[stg_013.57808]
+Mel
+"O-okay... Then tell me about my papa, who's gone missing."
+
+[stg_013.57888]
+Eifa
+"Then please tell me about him."
+
+[stg_013.57936]
+Mel
+"His name's Cielo Beater. He's the leader of Beater Service, the Repairmen."
+
+[stg_013.58016]
+Garrod
+"So there were really three of you in Beater Service?"
+
+[stg_013.58096]
+Mel
+"Yeah... Papa and me and Darling... Papa was Gunleon's pilot too."
+
+[stg_013.58192]
+Eifa
+"Please tell me about the time when your father went missing."
+
+[stg_013.58256]
+Mel
+"It was four years ago... We were traveling all over, working as Repairmen..."
+
+[stg_013.58336]
+Mel
+"But one day... in the wasteland, we ran into a twisting of space..."
+
+[stg_013.58400]
+Gainer
+"Then that's...?!"
+
+[stg_013.58432]
+Garrod
+"Your old man got caught up in that twisting, just like me?!"
+
+[stg_013.58512]
+Mel
+"...I don't know... When I came to, Papa wasn't in Gunleon's cockpit..."
+
+[stg_013.58608]
+Mel
+"So Darling and me... we work as Repairmen, and look for Papa."
+
+[stg_013.58688]
+Sara
+"So that memory notebook you keep, Mel, is for writing down what happens on that trip."
+
+[stg_013.58768]
+Garrod
+"And that's why you were interested in me, since I got thrown the same way."
+
+[stg_013.58848]
+Jiron
+"I hope you find some clue about your old man... even a little one."
+
+[stg_013.58912]
+Mel
+"Thank you, Jiron."
+
+[stg_013.58944]
+Eifa
+"...I have the result..."
+
+[stg_013.58992]
+Mel
+"And...?!"
+
+[stg_013.59024]
+Eifa
+"I'm sorry... I couldn't make much of it..."
+
+[stg_013.59088]
+Bello
+"What's that supposed to mean, little lady?!"
+
+[stg_013.59136]
+Eifa
+"Well... I did get a result... but it was 'You make your future yourself'..."
+
+[stg_013.59232]
+Sara
+"You're right, you could take that in a good way or in a bad way..."
+
+[stg_013.59312]
+Eifa
+"I'm sorry... I'll try once more."
+
+[stg_013.59376]
+Mel
+"Thank you... But that's enough."
+
+[stg_013.59424]
+Chill
+"Mel..."
+
+[stg_013.59456]
+Mel
+"It's like Jiron said just now, if I can't tell whether it's good or bad, I'll believe in the good."
+
+[stg_013.59568]
+Mel
+"And just like Garrod said, Darling and me are gonna find Papa together, you'll see!"
+
+[stg_013.59664]
+Rag
+"That's the spirit, Mel. We're rooting for you too."
+
+[stg_013.59728]
+Mel
+"Yeah!"
+
+[stg_013.59760]
+Chill
+"Huh...? Where's Princess Ana?"
+
+[stg_013.59792]
+Jiron
+"Come to think of it, I don't see her. Or those three little followers of hers..."
+
+[stg_013.59856]
+Bello
+"Did she get lost or something?"
+
+[stg_013.59904]
+Sara
+"This is no time to be so carefree! She may not look it, but she's an important hostage!"
+
+[stg_013.60016]
+Gainer
+"Let's split up and look for her! If something happens to Ana, it's serious!"
+
+[stg_013.60096]
+Jiron
+"Got it! Let's go, everybody!"
+
+[stg_013.60144]
+Eifa
+"Um..."
+
+[stg_013.60176]
+Eifa
+"This is just when you ought to rely on my fortune-telling..."
+
+[stg_013.60256]
+Ana
+"...Let go of me! Snatching people away like this... Who on earth are you?!"
+
+[stg_013.60352]
+Adette
+"I apologize for the rough treatment. I'm Adette Kistler of the Siberian Railway Guard."
+
+[stg_013.60464]
+Adette
+"...I'll take you to your papa."
+
+[stg_013.60512]
+Ana
+"Papa...? You mean my father...? Then did you slip into the Yapan Ceiling to bring me back?"
+
+[stg_013.60624]
+Adette
+"That's right. We can't launch an all-out attack while there's a hostage."
+
+[stg_013.60720]
+Adette
+"Come, playing at Exodus is over. Let's go home."
+
+[stg_013.60800]
+Ana
+"I-I'm not...!"
+
+[stg_013.60832]
+Adette
+"Don't give me trouble. Get a move on!"
+
+[stg_013.60896]
+Linxes
+"Squeak!!"
+
+[stg_013.60928]
+Adette
+"What the?! What are these things?!"
+
+[stg_013.60976]
+Lioubov
+"P-Princess! This way, while you can!!"
+
+[stg_013.61024]
+Ana
+"Lioubov! Did you come to the Yapan Ceiling too?!"
+
+[stg_013.61104]
+Lioubov
+"I came after you with all my might!"
+
+[stg_013.61152]
+Lioubov
+"I'm your tutor, and I'm also charged with looking after you! Wherever you may be, I'll protect you!"
+
+[stg_013.61280]
+Adette
+"A mere tutor?! Don't you get in the Railway's way!!"
+
+[stg_013.61344]
+Gain
+"That's far enough, my lovely assassin from the Railway."
+
+[stg_013.61408]
+Adette
+"Black Southern Cross...! Gain Bijou!"
+
+[stg_013.61472]
+{HERO}
+"And {HERO_FULL}'s here too, alias The Heat!"
+
+[stg_013.61520]
+Adette
+"Tch! And your friend the wrecker with you!"
+
+[stg_013.61568]
+{HERO}
+"Lady...! That name's over the line, by a hair!"
+
+[stg_013.61632]
+Gain
+"Wait, {HERO}... Leave this to me."
+
+[stg_013.61680]
+Adette
+"How did you know that I was here?"
+
+[stg_013.61728]
+Gain
+"You're one to talk, after knocking Fatman out with one blow."
+
+[stg_013.61792]
+Adette
+"That wasn't me!"
+
+[stg_013.61824]
+Gain
+"Never mind. At any rate, we were looking for the intruder, and keeping guard around Princess Ana too."
+
+[stg_013.61920]
+Adette
+"...Kill me!"
+
+[stg_013.61952]
+{HERO}
+"That's some resolve, just 'cause you can't get away...!"
+
+[stg_013.62000]
+Gain
+"If you'd go so far as to die, won't you bear my children instead?"
+
+[stg_013.62064]
+Lioubov
+"Goodness!"
+
+[stg_013.62096]
+Adette
+"That's not the thing to be thinking about, is it?"
+
+[stg_013.62144]
+Gain
+"A man is always thinking about that."
+
+[stg_013.62184]
+{HERO}
+"Same here."
+
+[stg_013.62208]
+Linxes
+"!"
+
+[stg_013.62224]
+Ana
+"Is that how it is?"
+
+[stg_013.62256]
+Adette
+"...What simple men..."
+
+[stg_013.62288]
+{HERO}
+"I'd like it better if you called us honest."
+
+[stg_013.62320]
+Gain
+"Well... Now that that's taken the sting out of things, I'll ask you to come with us."
+
+[stg_013.62384]
+???
+"You're not getting Adeeeette!!"
+
+[stg_013.62432]
+{HERO}
+"Wh-what the hell?!"
+
+[stg_013.62464]
+Adette
+"Captain Yassaba! So you're the intruder who sneaked in here!"
+
+[stg_013.62544]
+Yassaba
+"Right! I meant to beat the crap out of these guys from the inside, but things've changed!"
+
+[stg_013.62640]
+Yassaba
+"Run, Adette! I'll handle this!!"
+
+[stg_013.62704]
+Adette
+"Thank you. You really are the strong man I took you for!"
+
+[stg_013.62784]
+{HERO}
+"The pretty lady got away!"
+
+[stg_013.62832]
+Gain
+"{HERO}! Look after the Princess and her tutor! I'll deal with this one!"
+
+[stg_013.62896]
+{HERO}
+"You got it! Leave them to me!"
+
+[stg_013.62944]
+Ana
+"Do be careful, Gain!"
+
+[stg_013.62992]
+Gain
+"Thank you for your concern, Princess!"
+
+[stg_013.63040]
+Yassaba
+"Black Southern Cross...! You gave me a bitter pill to swallow last time too!"
+
+[stg_013.63120]
+Gain
+"I'm sorry, but that's my job."
+
+[stg_013.63168]
+Yassaba
+"Then my job's to cut down the ones who go on an Exodus! I'll make you sorry you stayed here alone!!"
+
+[stg_013.63280]
+Gain
+"...Who said that I'd deal with you alone?"
+
+[stg_013.63344]
+Jiron
+"So this is the Railway's captain...!"
+
+[stg_013.63392]
+Rag
+"Wow... He sure looks mean."
+
+[stg_013.63440]
+Blume
+"But is he serious? Barging in here all by himself?"
+
+[stg_013.63504]
+Daiku
+"Be careful. It means he's that sure of himself."
+
+[stg_013.63568]
+Chill
+"If we all go at him, he's not so scary!"
+
+[stg_013.63616]
+Yassaba
+"Wh-what?!"
+
+[stg_013.63648]
+Gain
+"These good people grew up in Zora. When it comes to being rough, they're a match for the Railway."
+
+[stg_013.63728]
+Gain
+"Let's go, Jiron! Pin him down!!"
+
+[stg_013.63792]
+Jiron
+"Right!"
+
+[stg_013.63824]
+Yassaba
+"N-nwoooooooh!!"
+
+[stg_013.63872]
+Yassaba
+"...So this is the Landship's hangar...! Now I just steal a machine and get out."
+
+[stg_013.63968]
+Eifa
+"Are you okay, mister?"
+
+[stg_013.64016]
+Yassaba
+"Sorry about this, little lady. Making you show me the way all the way here."
+
+[stg_013.64096]
+Yassaba
+"But are you sure? You hid me from the ones who were after me, but..."
+
+[stg_013.64176]
+Yassaba
+"I'm with the Railway. I'm trying to stop your Exodus."
+
+[stg_013.64272]
+Eifa
+"But you're a good man, aren't you, mister?"
+
+[stg_013.64320]
+Yassaba
+"Huuuh?"
+
+[stg_013.64352]
+Eifa
+"It's worse to chase one person around with a whole lot of people."
+
+[stg_013.64416]
+Yassaba
+"Heh heh heh... You've got that right... ...You tell fortunes, little lady?"
+
+[stg_013.64496]
+Eifa
+"Yeah... I'm not very good at it, though..."
+
+[stg_013.64544]
+Yassaba
+"That's handy. Tell me mine."
+
+[stg_013.64592]
+Eifa
+"Then when's your birthday?"
+
+[stg_013.64640]
+Yassaba
+"That's a secret of the unit, you know. Well... I'll tell you, as a special favor. Lend me your ear."
+
+[stg_013.64736]
+Eifa
+"...Then what time were you born?"
+
+[stg_013.64784]
+Yassaba
+"My mama never told me that."
+
+[stg_013.64832]
+Eifa
+"Your mama...? That's your mother, isn't it?"
+
+[stg_013.64896]
+Yassaba
+"Don't look so surprised. I used to be a kid once too."
+
+[stg_013.64976]
+Yassaba
+"But they say my father went on an Exodus before I was born..."
+
+[stg_013.65056]
+Eifa
+"......"
+
+[stg_013.65088]
+Yassaba
+"It's a laugh, ain't it? The captain of the Railway Guard's own father dumped his wife and son and went on an Exodus."
+
+[stg_013.65184]
+Yassaba
+"That's why I can't forgive the ones who go on an Exodus."
+
+[stg_013.65264]
+Eifa
+"So that's why..."
+
+[stg_013.65312]
+Yassaba
+"Little lady, what about your folks?"
+
+[stg_013.65360]
+Eifa
+"...They say they died when I was little. Now the boss who runs the fortune-tellers takes care of me."
+
+[stg_013.65472]
+Yassaba
+"Are those bruises all over you... from this boss of yours?"
+
+[stg_013.65552]
+Eifa
+"I... don't earn very much..."
+
+[stg_013.65600]
+Yassaba
+"What a goddamn lowlife...! I'll beat the crap out of him for you!"
+
+[stg_013.65696]
+Eifa
+"But I have to stay in this Yapan Ceiling to go on the Exodus."
+
+[stg_013.65792]
+Yassaba
+"But listen...!"
+
+[stg_013.65824]
+Eifa
+"...My ancestors were from the Indus... So I'd like to go there."
+
+[stg_013.65920]
+Yassaba
+"......"
+
+[stg_013.65952]
+Yassaba
+"...All right...! Leave it all to me!"
+
+[stg_013.66016]
+Eifa
+"Huh...?"
+
+[stg_013.66048]
+Yassaba
+"I'll take you there, little lady!"
+
+[stg_013.66112]
+Gain
+"...I can't let you do that, Railway man."
+
+[stg_013.66160]
+Yassaba
+"Black Southern Cross! You bastard, were you listening?!"
+
+[stg_013.66224]
+Gain
+"Yes, I was..."
+
+[stg_013.66256]
+Gain
+"Come, give back the girl, and let yourself be tied up quietly."
+
+[stg_013.66320]
+Jiron
+"Taking a hostage's dirty, Railway!"
+
+[stg_013.66368]
+Yassaba
+"N-no! She's no hostage! I'm...!"
+
+[stg_013.66432]
+Blume
+"What the?! An Overman's crashed into the Iron Gear!"
+
+[stg_013.66512]
+Gain
+"They've come to pick up Yassaba!"
+
+[stg_013.66544]
+Yassaba
+"Here's my chance! I'm out of here!!"
+
+[stg_013.66592]
+Eifa
+"Wait, mister! I've got the result of your fortune!"
+
+[stg_013.66656]
+Yassaba
+"Let me hear it, little lady!"
+
+[stg_013.66704]
+Eifa
+"'In dire straits, the way shall open'! It says that when you're in trouble, a chance will come!"
+
+[stg_013.66800]
+Yassaba
+"...All right! Little lady! You come with me!! The Indus or wherever, I'll take you there!"
+
+[stg_013.66912]
+Eifa
+"Yes, sir!"
+
+[stg_013.66944]
+Chill
+"That girl...! She went off with that scary man!"
+
+[stg_013.67008]
+Rag
+"What in the world's going on?!"
+
+[stg_013.67056]
+Gain
+"After him! We can't leave him on the loose!!"
+
+[stg_013.67120]
+Sara
+"What's the matter, Gainer? Aren't you feeling well?"
+
+[stg_013.67184]
+Gainer
+"...I just can't accept what Gain did..."
+
+[stg_013.67248]
+Rag
+"That he didn't finish off that Yassaba, you mean?"
+
+[stg_013.67312]
+Gainer
+"I know that there was a hostage... But then... he could have cornered him and got the girl back, and then..."
+
+[stg_013.67424]
+Blume
+"But hey, that fortune-telling girl... It looked like she went with him of her own accord."
+
+[stg_013.67504]
+Gainer
+"But still..."
+
+[stg_013.67536]
+Jiron
+"Then do you think we should've killed that man Yassaba, Gainer?"
+
+[stg_013.67632]
+Gainer
+"That's not what I mean...!"
+
+[stg_013.67680]
+Gainer
+"Then let me ask you something. Are you on the Railway's side, Jiron?"
+
+[stg_013.67760]
+Jiron
+"I hate the Railway. ...But I don't hate that Yassaba."
+
+[stg_013.67840]
+Gainer
+"Huh...?"
+
+[stg_013.67872]
+Jiron
+"Sure, I know he's an enemy to the people who go on the Exodus."
+
+[stg_013.67968]
+Jiron
+"But once I knew how he's lived, I somehow couldn't hate him anymore."
+
+[stg_013.68048]
+Sara
+"You mean you felt sorry for Yassaba because of how he grew up?"
+
+[stg_013.68096]
+Jiron
+"...It's not that... I can't put it well, but I thought, he and us, we're just on different sides..."
+
+[stg_013.68208]
+Jiron
+"So once the fight's been settled, I don't feel like going out of my way to take his life."
+
+[stg_013.68288]
+Gainer
+"...I can't accept that, for a reason like that."
+
+[stg_013.68336]
+Rag
+"Well... With the way Jiron explains it, you can't ask anybody to understand."
+
+[stg_013.68400]
+Blume
+"But hey... Couldn't you be a little more flexible too?"
+
+[stg_013.68496]
+Gainer
+"Flexible...?"
+
+[stg_013.68528]
+Daiku
+"He means, loosen up. There are things in this world that you can't settle by logic."
+
+[stg_013.68608]
+Kotsett
+"Hey, you lot! You're in the way of the maintenance!! If you've got nothing to do here, then clear out!"
+
+[stg_013.68704]
+{HERO}
+"Whoa there! Anybody who wrecked his machine helps with the repairs as punishment!"
+
+[stg_013.68800]
+Jiron
+"See you, Gainer. If you do nothing but think, your head's gonna get heavy."
+
+[stg_013.68896]
+Gainer
+"...Easy for you to say..."
+
+[stg_013.68944]
+Mamado
+"They're a tough bunch."
+
+[stg_013.68976]
+{HERO}
+"Well... That's the best thing about 'em."
+
+[stg_013.69024]
+{HERO}
+"In Zora, you can't get by if you ain't tough, body and soul."
+
+[stg_013.69104]
+Mamado
+"So their boldness is backed up by a strong will..."
+
+[stg_013.69184]
+{HERO}
+"They went through a lot too, in the fight with the Innocent."
+
+[stg_013.69248]
+Gainer
+"A lot of what...?"
+
+[stg_013.69280]
+{HERO}
+"The Innocent used to rule Zora. And if you trace back why that rule broke down, it was 'cause one man wouldn't let go..."
+
+[stg_013.69392]
+{HERO}
+"That man's name's Jiron Amos. It all started when he broke the 'Three-Day Law.'"
+
+[stg_013.69488]
+Gainer
+"The 'Three-Day Law'... You can commit any crime, and if you get away for three days, you aren't guilty, right?"
+
+[stg_013.69584]
+{HERO}
+"That's right. But he kept on chasing the man who killed his parents, and he wouldn't quit."
+
+[stg_013.69664]
+{HERO}
+"And of course he didn't care one bit that the guy'd been on the run for more than three days."
+
+[stg_013.69728]
+Gainer
+"And how did that lead to the end of the Innocent's rule?"
+
+[stg_013.69808]
+{HERO}
+"You don't know Zora, so you probably can't imagine it, but..."
+
+[stg_013.69872]
+{HERO}
+"Back then, breaking a law that the Innocent had laid down was unthinkable."
+
+[stg_013.69952]
+{HERO}
+"Then, while they were hanging around with Jiron, a lot of folks started to notice..."
+
+[stg_013.70032]
+{HERO}
+"That the laws of the Innocent were just made up, for no reason at all."
+
+[stg_013.70112]
+Gainer
+"And so the people of Zora learned how the rule over them worked, and fought to win their freedom..."
+
+[stg_013.70224]
+{HERO}
+"Well... Jiron himself, who they made their standard-bearer, was just going with the flow, by the look of it."
+
+[stg_013.70304]
+{HERO}
+"Even so, in that fight he started to think about all kinds of things, in his own way."
+
+[stg_013.70416]
+Gainer
+"...So you approve of what Gain did too, just like Jiron?"
+
+[stg_013.70496]
+{HERO}
+"Me? Well, let's see... Hate the crime, not the man... something like that?"
+
+[stg_013.70576]
+Gainer
+"...Never mind. It was a mistake to ask you."
+
+[stg_013.70640]
+{HERO}
+"Ouch, that's harsh..."
+
+[stg_013.70672]
+Mamado
+"...You could say that that man Yassaba is also a victim of the system called the Exodus..."
+
+[stg_013.70768]
+Gainer
+"The system called the Exodus...?"
+
+[stg_013.70816]
+Mamado
+"That's right... And that system sometimes even kills people."
+
+[stg_013.70880]
+Mamado
+"Master Charlet... no, Gain's parents were killed by it as well..."
+
+[stg_013.70960]
+Gainer
+"Gain's... parents...?"
+
+[stg_013.71008]
+{HERO}
+"Yo... So this is where you were, chief."
+
+[stg_013.71056]
+Gain
+"{HERO}..."
+
+[stg_013.71088]
+{HERO}
+"Don't look so cold, Charlet Feriebe."
+
+[stg_013.71152]
+Gain
+"...Mamado?"
+
+[stg_013.71184]
+{HERO}
+"Yeah... I hear the teacher used to serve the ducal house of Feriebe, in the Domepolis Wubbus."
+
+[stg_013.71280]
+{HERO}
+"But Wubbus's Exodus failed, and the lord, the duke's house, was abolished..."
+
+[stg_013.71376]
+Gain
+"And the son is now an Exodus Contractor, as you see."
+
+[stg_013.71440]
+{HERO}
+"Sorry... The teacher was explaining one example of the world's 'stories' to the boy..."
+
+[stg_013.71520]
+{HERO}
+"And I happened to get a share of it."
+
+[stg_013.71568]
+Gain
+"I see. So young Gainer couldn't accept it after all..."
+
+[stg_013.71648]
+Gain
+"Well... We both have our stories. ...It must be hard... to go on traveling in search of someone, with a little one in tow."
+
+[stg_013.71744]
+{HERO}
+"What the...? I wasted an apology. So you'd heard about my 'story' too."
+
+[stg_013.71840]
+Gain
+"By the time you're our age, everybody's got a scar or two."
+
+[stg_013.71920]
+{HERO}
+"You said it. Well... That's all part of who I am now, too."
+
+[stg_013.71984]
+{HERO}
+"That Yassaba... You think he'll make his Exodus...?"
+
+[stg_013.72032]
+Gain
+"Who knows? The rest is no concern of ours."
+
+[stg_013.72096]
+{HERO}
+"But it's a good enough excuse for a drink. Join me."
+
+[stg_013.72160]
+Gain
+"Okay. Then let's drink to the Exodus of a free man, Yassaba Jin."
+
+[stg_013.72240]
+{HERO}
+"By the way... ain't we forgetting something? In all of today's fuss..."
+
+[stg_013.72304]
+Gain
+"You'll remember it once you've got some vodka in you. Let's go."
+
+[stg_013.72368]
+{HERO}
+"Yeah. Tonight we forget about babysitting, and drink."
+
+[stg_013.72448]
+Yassaba
+"Let's see... The Indus is in this direction, right?"
+
+[stg_013.72512]
+Eifa
+"Will it be okay, mister? This Overman..."
+
+[stg_013.72576]
+Yassaba
+"The Rushrod's taken a real beating too, but it can still fly and carry the two of us."
+
+[stg_013.72688]
+Yassaba
+"Well, the cockpit hatch is busted, though. Are you cold, little lady?"
+
+[stg_013.72784]
+Eifa
+"I'm fine, I can stand it. And it's really hot at the Indus, not like Siberia!"
+
+[stg_013.72880]
+Eifa
+"And they say elephants and rhinos bathe in the river."
+
+[stg_013.72944]
+Yassaba
+"That right, that right?! Then let's be off on our Exodus to the Indus, before we freeze!"
+
+[stg_013.73056]
+Eifa
+"Yeah!"
+

@@ -1,0 +1,2388 @@
+[stg_027.50784]
+Arthur
+"Captain... Did you move up our departure because you heard that message from the Desert Tiger?"
+
+[stg_027.50896]
+Talia
+"The Argama seems to have received the same information. I don't think it can be just a prank."
+
+[stg_027.50992]
+Meyrin
+"That man called Kai Shiden... Can we trust him?"
+
+[stg_027.51072]
+Talia
+"He's unknown as a journalist, but he seems to be an old acquaintance of Captain Bright's."
+
+[stg_027.51168]
+Arthur
+"Come to think of it, I heard from Apolly... that Captain Bright is famous in the world they came from."
+
+[stg_027.51280]
+Talia
+"I hear that in a war in that world some years ago, he was the captain of a ship that achieved astonishing results."
+
+[stg_027.51376]
+Talia
+"They say that most of the crew of that ship... were civilians who came aboard by the course of events..."
+
+[stg_027.51456]
+Talia
+"And that the ace pilot was a boy of only sixteen."
+
+[stg_027.51520]
+Arthur
+"Wow... It's just like the Archangel in our world."
+
+[stg_027.51600]
+Meyrin
+"Was the Archangel a ship like that?"
+
+[stg_027.51680]
+Talia
+"For the most part, yes."
+
+[stg_027.51712]
+Talia
+"It involves some matters that ZAFT doesn't want made public either, so a lot of the information is kept secret..."
+
+[stg_027.51824]
+Meyrin
+"The radar's reacting! It's... the Federation Forces!"
+
+[stg_027.51888]
+Arthur
+"No way...! To think they'd attack right at the edge of Orb's territorial waters!"
+
+[stg_027.51968]
+Talia
+(Don't tell me that the Desert Tiger's warning...)
+
+[stg_027.52016]
+Bright
+"Tch...! They timed it to our departure from the country!"
+
+[stg_027.52096]
+Bright
+"Send out the Mobile Suits! We'll fight back!"
+
+[stg_027.52160]
+Apolly
+"Those are flying machines we're up against!"
+
+[stg_027.52208]
+Roberto
+"And to top it off, they've got a new model of Mobile Armor!"
+
+[stg_027.52272]
+Ben
+"It's just as the information said. Thanks to that, we could lie in wait and deploy our troops."
+
+[stg_027.52368]
+Buran
+"We're fully prepared, then. ...As a game, that makes it a bit less interesting."
+
+[stg_027.52464]
+Buran
+"But if we can't get results after everything's been set up for us like this, we'll be a laughingstock. All units, don't forget it."
+
+[stg_027.52576]
+Shinn
+"......"
+
+[stg_027.52592]
+Rey
+"Can you do it, Shinn?"
+
+[stg_027.52624]
+Shinn
+"...It doesn't bother me at all that we stopped at Orb."
+
+[stg_027.52688]
+Shinn
+"I'm a member of ZAFT now. I'm not one of that country's people, who hide behind the name of peace...!"
+
+[stg_027.52784]
+Rey
+"All right... But don't overdo it."
+
+[stg_027.52832]
+Kamille
+(Shinn's more worked up than he needs to be... Is he really all right...?)
+
+[stg_027.52912]
+Quattro
+"The difference in strength is plain, so we'll intercept the enemies that come near while we defend the battleships."
+
+[stg_027.53008]
+Talia
+"Arthur, prepare the Tannhäuser. If it comes to that, we'll open a way out with it."
+
+[stg_027.53104]
+Arthur
+"Yes, ma'am...!"
+
+[stg_027.53136]
+Buran
+"No hard feelings, AEUG. You're not going to lose to us, but to politics."
+
+[stg_027.53232]
+Buran
+"It should be about time..."
+
+[stg_027.53264]
+Meyrin
+"There are troops approaching from the rear! They're..."
+
+[stg_027.53328]
+Meyrin
+"It's the Orb military!!"
+
+[stg_027.53360]
+Talia
+"Orb sent its military to a place like this?!"
+
+[stg_027.53408]
+Arthur
+"I'm sure they came to stop a battle close to their territorial waters!"
+
+[stg_027.53472]
+Bright
+"They fired at us?!"
+
+[stg_027.53520]
+Torres
+"There's no mistake! The Orb military is clearly targeting this ship and the Minerva!"
+
+[stg_027.53616]
+Baba
+"Colonel Todaka, from now on we will support the New Federation Forces."
+
+[stg_027.53680]
+Todaka
+"...Side with the military that burned our country in the last war, and shoot the ships that tried so hard to save the Earth from Junius Seven, is it...?"
+
+[stg_027.53808]
+Todaka
+"It may be what those above decided, but I'd say that this is what they call ingratitude."
+
+[stg_027.53904]
+Todaka
+"Maybe that word doesn't exist in the world of politics..."
+
+[stg_027.53952]
+Baba
+"Colonel Todaka..."
+
+[stg_027.53984]
+Todaka
+"Captain Baba, don't aim our attacks at the cockpits or the engines."
+
+[stg_027.54064]
+Baba
+"But that would go against the Assembly's decision..."
+
+[stg_027.54096]
+Todaka
+"Who cares? I'm not a politician."
+
+[stg_027.54144]
+Baba
+"...Yes, sir."
+
+[stg_027.54176]
+Bright
+"Captain Gladys, what is this?!"
+
+[stg_027.54224]
+Talia
+"It must be just as the Desert Tiger and Kai Shiden said."
+
+[stg_027.54288]
+Talia
+"I can only conclude that Orb has bent its own principles and allied itself with the New Federation."
+
+[stg_027.54384]
+Bright
+"That explains it all. The New Federation Forces deploying just as we left Orb's territorial waters..."
+
+[stg_027.54480]
+Bright
+"And the puzzling talks in Orb, and what the Orb military was doing...!"
+
+[stg_027.54560]
+Quattro
+"So Orb has sold us out...!"
+
+[stg_027.54608]
+Shinn
+"!"
+
+[stg_027.54624]
+Lunamaria
+"No way...! We're completely caught in a pincer attack!"
+
+[stg_027.54688]
+Emma
+"If we turn back, Orb will throw all its forces at us!"
+
+[stg_027.54768]
+Talia
+"Prepare to activate the Tannhäuser! Since we can't fall back, the Minerva will open a way out!"
+
+[stg_027.54864]
+Arthur
+"R-roger! Preparing to activate the Tannhäuser!"
+
+[stg_027.54928]
+Buran
+"So they're going to use the positron cannon...! We'll bring that one out too!"
+
+[stg_027.54992]
+Kamille
+"A Mobile Armor...!"
+
+[stg_027.55040]
+Buran
+"The Federation Forces have to deal with the aliens as well, not just with ZAFT and the AEUG."
+
+[stg_027.55136]
+Buran
+"From now on, transformable machines like this Asshimar, which seeks even higher mobility..."
+
+[stg_027.55216]
+Buran
+"And Mobile Armors that combine great firepower with great defense will be the main force on the battlefield."
+
+[stg_027.55312]
+Ben
+"But to think that we'd be testing a machine built by a company of the old Earth Alliance..."
+
+[stg_027.55392]
+Buran
+"We're both getting the cold shoulder from the Titans, after all."
+
+[stg_027.55456]
+Buran
+"That Phantom Pain, or whatever it is, is being reorganized, so I guess it was our turn for the time being."
+
+[stg_027.55568]
+Meyrin
+"The enemy Mobile Armor is approaching this ship!"
+
+[stg_027.55616]
+Talia
+"If it latches on to us, it's all over! Arthur, activate the Tannhäuser! We'll mow down the enemy unit along with it!"
+
+[stg_027.55728]
+Arthur
+"Activating the Tannhäuser! Shifting to firing line control! Target, the enemy Mobile Armor!"
+
+[stg_027.55824]
+Shinn
+"No way...! It reflected... the Tannhäuser?!"
+
+[stg_027.55888]
+Apolly
+"What a defense that thing has! That Mobile Armor!"
+
+[stg_027.55952]
+Roberto
+"Damn it! A thick wall in front, and Orb behind us!"
+
+[stg_027.56032]
+Quattro
+"All units, restore the formation! We'll defend the battleships and try to break through at one point!"
+
+[stg_027.56112]
+Kamille
+"Unless we take down that Mobile Armor, there's no way out...!"
+
+[stg_027.56192]
+Shinn
+"Damn it! Not here... Not in a place like this!!"
+
+[stg_027.56240]
+Reccoa
+"The durability of that Mobile Armor is off the scale...!"
+
+[stg_027.56304]
+Roberto
+"And on top of that, there's that saucer Mobile Armor too! This is bad!"
+
+[stg_027.56400]
+Buran
+"So this is where it's decided...! Zamza-Zah, recover your posture!!"
+
+[stg_027.56464]
+Shinn
+"Even with that barrier, if I can just get in close...!"
+
+[stg_027.56528]
+Kamille
+"Stop it, Shinn! It's too reckless!!"
+
+[stg_027.56576]
+Rey
+"Shinn!"
+
+[stg_027.56592]
+Federation Soldier
+"Fool! Don't think that this Zamza-Zah is a machine that only has defense!"
+
+[stg_027.56672]
+Shinn
+"Gwaaaaaah!!"
+
+[stg_027.56704]
+Lunamaria
+"Shinn! Get away!!"
+
+[stg_027.56752]
+Federation Soldier
+"This is the end for you!!"
+
+[stg_027.56784]
+Federation Soldier
+"Ngh! They hit the blind spot of the Positron Reflector!"
+
+[stg_027.56848]
+Emma
+"A black Mk-II! Is it the Titans?!"
+
+[stg_027.56896]
+Quattro
+"Amuro...?"
+
+[stg_027.56928]
+Amuro
+"Katz! Hold on tight!"
+
+[stg_027.56976]
+Katz
+"Y-yes, sir!"
+
+[stg_027.57008]
+Emma
+"A Rick Dias! Reinforcements from 《Karaba》?!"
+
+[stg_027.57072]
+Federation Soldier
+"Th-this guy...! Who is he?!"
+
+[stg_027.57120]
+Kamille
+"Amazing...! He's getting around to the barrier's blind spot and attacking...!"
+
+[stg_027.57200]
+Shinn
+"Ah... aah..."
+
+[stg_027.57232]
+Amuro
+"You in the Gundam! Fall back while you can!"
+
+[stg_027.57296]
+Shinn
+"I..."
+
+[stg_027.57312]
+Amuro
+"Hurry up! Do you want to die?!"
+
+[stg_027.57360]
+Shinn
+"I'll fight... I'm going to fight... I won't be protected by somebody, or rely on somebody... I'll fight... with my own strength..."
+
+[stg_027.57456]
+Shinn
+"That's why I...!!"
+
+[stg_027.57488]
+Shinn
+"Uoooooooooh!!"
+
+[stg_027.57536]
+Federation Soldier
+"You're half dead already! And you still won't go down?!"
+
+[stg_027.57584]
+Amuro
+"He dodged it at that distance...?!"
+
+[stg_027.57632]
+Shinn
+"Minerva! Meyrin! Give me the Deuterion Beam!"
+
+[stg_027.57696]
+Shinn
+"And get the Leg Flyer and the Sword Silhouette ready for launch!!"
+
+[stg_027.57776]
+Meyrin
+"Shinn...?!"
+
+[stg_027.57808]
+Shinn
+"Hurry! You can do it, right?!"
+
+[stg_027.57840]
+Talia
+"Meyrin! Do as Shinn says!"
+
+[stg_027.57888]
+Meyrin
+"Deuterion chamber, standby! The target tracking system has acquired the Impulse!"
+
+[stg_027.58000]
+Meyrin
+"Firing the Deuterion Beam!"
+
+[stg_027.58048]
+Talia
+"Next, launch the Silhouette!"
+
+[stg_027.58096]
+Federation Soldier
+"H-he's fast!"
+
+[stg_027.58128]
+Shinn
+"Uwaaaaaah!!"
+
+[stg_027.58160]
+Federation Soldier
+"Th-this guy...!"
+
+[stg_027.58192]
+Amuro
+"That pilot, his movements suddenly changed...?"
+
+[stg_027.58256]
+Quattro
+"Is that... Amuro Ray?"
+
+[stg_027.58288]
+Amuro
+"That's right, Char. I came from 《Karaba》 to back you up."
+
+[stg_027.58368]
+Quattro
+"...Roger. Please join up with us."
+
+[stg_027.58416]
+Amuro
+(Did I just call him Char...?)
+
+[stg_027.58464]
+Amuro
+"I'm Captain Amuro Ray. I'm in your hands."
+
+[stg_027.58512]
+Lunamaria
+"Amuro Ray, the legendary ace pilot...?!"
+
+[stg_027.58592]
+Rey
+"The Federation's White Meteor... I've heard that name."
+
+[stg_027.58656]
+Amuro
+"Introductions can wait. First we break out of this situation...! We're following that Gundam!"
+
+[stg_027.58752]
+Kamille
+"Shinn...! Answer me, Shinn! Can you do it?!"
+
+[stg_027.58816]
+Shinn
+"I'll do it...! The Federation and Orb too...! I will!!"
+
+[stg_027.58880]
+Federation Soldier
+"I-impossible! The Zamza-Zah... to a mere Mobile Suit...!"
+
+[stg_027.58944]
+Buran
+"With the Zamza-Zah gone, that's as far as we go. All units, retreat."
+
+[stg_027.59024]
+Reccoa
+"The Federation Forces and Orb are pulling back..."
+
+[stg_027.59072]
+Shinn
+"You started it yourselves, and now you do as you pleeease?!"
+
+[stg_027.59136]
+Amuro
+"Stop it!!"
+
+[stg_027.59168]
+Kamille
+"He stopped Shinn's attack?!"
+
+[stg_027.59216]
+Federation Soldier
+"N-now's the chance, fall back!"
+
+[stg_027.59264]
+Shinn
+"Why...? Why did you stop my attack?!"
+
+[stg_027.59312]
+Amuro
+"The other pilot had lost the will to fight and was already falling back."
+
+[stg_027.59376]
+Shinn
+"But!"
+
+[stg_027.59408]
+Amuro
+"Cool your head! Do you want to be a murderer?!"
+
+[stg_027.59472]
+Rey
+"Be careful. Something else is still coming...!"
+
+[stg_027.59520]
+Lunamaria
+"Aliens?!"
+
+[stg_027.59552]
+Talia
+"The Conflict Zone is thin over the Pacific. It's also an area where the aliens are very active."
+
+[stg_027.59632]
+Meyrin
+"Captain! A new reading! It's Toshiya and the others!"
+
+[stg_027.59696]
+Garrod
+"Are you all right, everybody?!"
+
+[stg_027.59728]
+Lunamaria
+"For the moment! But those guys are..."
+
+[stg_027.59792]
+Oliver
+"Those transparent saucers belong to Aldebaran of S-1. As you can see, they've joined hands with Eldar."
+
+[stg_027.59904]
+Bright
+"And that giant robot...?"
+
+[stg_027.59952]
+Marin
+"This is Baldios. It's the power to crush Aldebaran."
+
+[stg_027.60032]
+Raita
+"Though the main pilot's a hateful alien from the enemy's side."
+
+[stg_027.60096]
+Toshiya
+"Is this the time to say stuff like that, Raita?! Eldar and Aldebaran are right in front of us!"
+
+[stg_027.60192]
+Leats
+"What shall we do, Lady Aphrodia? It is not only God Sigma and the others; there is a military of the Earthlings as well."
+
+[stg_027.60288]
+Aphrodia
+"We annihilate them, of course! To exterminate the Earthlings should be to Eldar's profit too."
+
+[stg_027.60384]
+Leats
+"Understood. All units, begin the attack!"
+
+[stg_027.60432]
+Arthur
+"I knew it, they're attacking...!"
+
+[stg_027.60480]
+Talia
+"There's no time to get flustered! All units, fight back!"
+
+[stg_027.60544]
+Amuro
+"Can you do it? If you can't, stay back."
+
+[stg_027.60592]
+Shinn
+"Who says I can't?! ...I can fight... I'm going to fight!"
+
+[stg_027.60640]
+Shinn
+"Whether I'm up against the Federation, or Orb, or aliens!!"
+
+[stg_027.60704]
+Kamille
+"Shinn..."
+
+[stg_027.60736]
+Leats
+"Tch! Just as Lord Teral feared, the Earthlings are steadily growing stronger!"
+
+[stg_027.60832]
+Leats
+"The next time, we too shall throw in our forces and pay you back for today!"
+
+[stg_027.60928]
+Aphrodia
+"Ngh...! Just as Supreme Leader Gattler feared, the Earthlings are building up their forces!"
+
+[stg_027.61024]
+Aphrodia
+"Marin! And you, Earthlings! The next time, I will defeat you and nip your resistance in the bud!"
+
+[stg_027.61136]
+Apolly
+"Good grief... They've gone home, for the time being."
+
+[stg_027.61200]
+Roberto
+"I wondered how it would turn out when we got a second battle in a row."
+
+[stg_027.61264]
+Torres
+"Captain Bright, the Freeden says that they'll join up with us soon too."
+
+[stg_027.61344]
+Bright
+"I see... But we've been worn down quite badly..."
+
+[stg_027.61424]
+Talia
+"An alliance between Orb and the New Federation... Our position looks like it will only get harder from now on."
+
+[stg_027.61520]
+Arthur
+"But if Shinn does as well as he did today, I'm sure we'll be all right."
+
+[stg_027.61600]
+Talia
+"...So that's the power of the Impulse, or rather, of that boy."
+
+[stg_027.61664]
+Talia
+"Why that machine was entrusted to Shinn and not to Rey... It had always seemed a little strange to me, but..."
+
+[stg_027.61776]
+Talia
+"Did he know about all this...? Chairman Dullindal..."
+
+[stg_027.61856]
+Arthur
+"That may be so. The Chairman's a specialist in DNA analysis, after all."
+
+[stg_027.61952]
+Talia
+"But what happened today with Orb... It seems to have been a great shock to Shinn..."
+
+[stg_027.62048]
+Lunamaria
+"Shinn..."
+
+[stg_027.62080]
+Shinn
+"What country of peace...? What... 'never intervening in the conflicts of others'...?"
+
+[stg_027.62144]
+Rey
+"......"
+
+[stg_027.62160]
+Shinn
+"Uoooooooooooh!!"
+
+[stg_027.62208]
+Amuro
+"Sorrow and anger... That cry... It's his very soul..."
+
+[stg_027.62272]
+Baba
+"We've done everything we can. We retreat here!"
+
+[stg_027.62336]
+Buran
+"Damn it! Is the Asshimar still not fully adjusted?!"
+
+[stg_027.62400]
+Buran
+"I'm falling back...! I leave the rest to you!"
+
+[stg_027.62448]
+Ben
+"This is bad...! If we lose the Garuda, it'll affect our future strategy as well!"
+
+[stg_027.62528]
+Ben
+"This plane will fall back! We leave the rest to the Zamza-Zah!"
+
+[stg_027.62592]
+Baba
+"Forgive me...! We have to protect our homeland... we have to protect Orb...!"
+
+[stg_027.62672]
+Baba
+"Even if that means straying from the right path, it's the duty of a soldier of Orb!"
+
+[stg_027.62752]
+Shinn
+"Damn it! Wasn't Orb supposed to stay neutral?!"
+
+[stg_027.62816]
+Shinn
+"Answer me! Is this how a country of peace does things?!"
+
+[stg_027.62880]
+Buran
+"The AEUG's commander unit, is it?! Then I'll finish it here!"
+
+[stg_027.62944]
+Quattro
+"A transformable Mobile Armor that can fly even inside the atmosphere...!"
+
+[stg_027.63008]
+Quattro
+"The machine's formidable, but the pilot's skilled too...! If I let up, he'll get me!"
+
+[stg_027.63088]
+Kamille
+"So the Federation has completed a transformable machine too!"
+
+[stg_027.63136]
+Buran
+"What's the matter? Can't you keep up with the speed of this Asshimar?!"
+
+[stg_027.63216]
+Kamille
+"The armor's thick too...! If I aim at it, it has to be the one moment when it transforms, before the armor plates close!"
+
+[stg_027.63312]
+Shinn
+"The speed of this thing...! Is it faster than the Force Impulse?!"
+
+[stg_027.63376]
+Buran
+"Of course it is! No machine that puts versatility first can beat this Asshimar!"
+
+[stg_027.63456]
+Buran
+"Here I come, ZAFT! Fighting under gravity has ways of its own, and I'll teach them to you!"
+
+[stg_027.63536]
+Buran
+"Tch! The way this one moves, he's no ordinary pilot!"
+
+[stg_027.63600]
+Katz
+"A-Amuro...!"
+
+[stg_027.63632]
+Amuro
+"Don't worry, Katz. Even after a break, my body remembers for me...!"
+
+[stg_027.63712]
+Amuro
+"I came back to the battlefield of my own will...! I'll do it, just you watch!"
+
+[stg_027.63776]
+Leats
+"We have found you, God Sigma! For the sake of all the people of Eldar, we shall crush you!"
+
+[stg_027.63872]
+Julie
+"It looks like there's no mistake that Eldar's targeting God Sigma!"
+
+[stg_027.63968]
+Kiraken
+"What's that mean, Julie?! Did you or the doctor do something to make Eldar hold a grudge?!"
+
+[stg_027.64064]
+Toshiya
+"The reason's got nothing to do with it! Whoever attacks Io, and then attacks the Earth, is our enemy!"
+
+[stg_027.64160]
+Toshiya
+"Come on if you're coming, Eldar! I'll turn the tables on you!"
+
+[stg_027.64224]
+Marin
+"I won't let you get away, Aphrodia! You're Gattler's right hand, and I'll bring you down here!"
+
+[stg_027.64320]
+Aphrodia
+"Silence, traitor! As the first step in the conquest of the Earth, I will crush you and that robot of yours!"
+
+[stg_027.64432]
+Oliver
+"Marin! What are you talking about with the enemy commander?!"
+
+[stg_027.64496]
+Raita
+"You...! So you were an enemy spy after all!"
+
+[stg_027.64560]
+Marin
+"Shut up, both of you! She's my enemy!"
+
+[stg_027.64624]
+Marin
+"Here I come, Aphrodia! You dragged S-1 into war, and I'll never forgive you for it!!"
+
+[stg_027.64752]
+ 
+- Orb, office of the chief representative, conference room -
+
+[stg_027.64800]
+Talia
+"...Then do you mean to say that Orb cannot accept PLANT's request for cooperation?"
+
+[stg_027.64896]
+Cagalli
+"......"
+
+[stg_027.64928]
+Yuna
+"I should think that goes without saying. Orb's principle is never to intervene in the conflicts of other countries."
+
+[stg_027.65024]
+Bright
+"But the New Earth Federation is trying to annex self-governing cities and independent states by force, in the name of order in the Earth Sphere."
+
+[stg_027.65152]
+Bright
+"At this rate, Orb too will be drawn into that conflict before long."
+
+[stg_027.65248]
+Unato
+"So Chairman Dullindal is telling us to join hands with ZAFT and fight the New Earth Federation?"
+
+[stg_027.65344]
+Talia
+"No, he isn't. The Chairman too is well aware that taking a direct part in the fighting would go against Orb's principles."
+
+[stg_027.65456]
+Talia
+"We only ask that you, as a neutral country, approve of our activities and give us limited permission to call at your port for supplies."
+
+[stg_027.65568]
+Yuna
+"I'd rather not be made a member of ZAFT little by little like that, thank you very much."
+
+[stg_027.65664]
+Talia
+"...Do you people too believe that the fall of Junius Seven was ZAFT's doing?"
+
+[stg_027.65760]
+Yuna
+"Surely not...! Our own Representative of Orb was there, so we know how it came about."
+
+[stg_027.65872]
+Yuna
+"But by now, the truth of that affair and so on no longer matters at all."
+
+[stg_027.65952]
+Yuna
+"The Multiverse exists, as a fact. And within it, Orb must search for a way to survive."
+
+[stg_027.66064]
+Bright
+(Yuna Roma Seiran... Of the Seirans, one of the five great noble families of Orb, and son of Prime Minister Unato...)
+
+[stg_027.66176]
+Bright
+(I'd heard that the power of the five families is immense in Orb, but the way this man behaves... It's as if he himself were the head of state...)
+
+[stg_027.66320]
+Yuna
+"Orb's course in this Multiverse has already been decided by the Assembly. ...Isn't that right, Cagalli?"
+
+[stg_027.66416]
+Cagalli
+"Y-yeah..."
+
+[stg_027.66448]
+Talia
+(Representative Athha... How she's changed since she came home to Orb... What happened to her...?)
+
+[stg_027.66544]
+Talia
+(So the Seiran family already has Orb's Assembly in its grasp, and she, who should be the Representative, is no more than an ornament...?)
+
+[stg_027.66656]
+Unato
+"That we allowed you to call at our port this time is by way of thanks for the help that our Representative once received from you."
+
+[stg_027.66768]
+Yuna
+"As the negotiations have broken down, please leave at once when you've finished taking on the minimum of supplies."
+
+[stg_027.66864]
+Bright
+"...Very well. But we'll be making our request in this matter again, at a later date and in another place."
+
+[stg_027.66976]
+Talia
+"Then, Representative Athha... if you will excuse us."
+
+[stg_027.67040]
+Cagalli
+"I'm sorry that I couldn't be of any help, Captain Gladys..."
+
+[stg_027.67104]
+Talia
+"...Where is Mr. Alex now?"
+
+[stg_027.67152]
+Yuna
+"He resigned from his post as the Representative's bodyguard. He no longer has anything to do with Orb."
+
+[stg_027.67248]
+Talia
+"I thought that for him and his friends, who lost the place they could go home to in the last war, there was nowhere to be but here in Orb..."
+
+[stg_027.67360]
+Yuna
+"Ah... I forgot to mention it, but I believe that Orb will be holding a celebration in the near future."
+
+[stg_027.67456]
+Bright
+"Is there some happy event?"
+
+[stg_027.67504]
+Yuna
+"Please wait a little for the announcement on that. But I think you'll be quite astonished."
+
+[stg_027.67600]
+Bright
+"I see... Then we'll look forward to it."
+
+[stg_027.67664]
+Cagalli
+"Ah..."
+
+[stg_027.67680]
+Yuna
+"They've finally gone home for us, Cagalli."
+
+[stg_027.67728]
+Unato
+"PLANT's Dullindal is getting desperate too. The old Alliance has become a part of the Federation, and he seems to see its forces as quite a threat."
+
+[stg_027.67856]
+Yuna
+"Well, all that ZAFT has gained is the AEUG's forces, after all."
+
+[stg_027.67936]
+Unato
+"On top of that, with Break the World, public opinion leans against PLANT."
+
+[stg_027.68032]
+Yuna
+"Dullindal was too slow to act. When both the world and Orb are changing at such an amazing speed."
+
+[stg_027.68144]
+Cagalli
+"Yuna..."
+
+[stg_027.68176]
+Yuna
+"I won't hear any objections at this point, Cagalli. That matter was approved by the Assembly."
+
+[stg_027.68272]
+Cagalli
+"But it goes against Orb's principles."
+
+[stg_027.68336]
+Unato
+"And will you burn the country again? As your father, Lord Uzumi, did?"
+
+[stg_027.68416]
+Cagalli
+"That's...!"
+
+[stg_027.68448]
+Unato
+"What we must never do a second time... is to let this country burn again."
+
+[stg_027.68528]
+Yuna
+"Orb is going to change as well. To suit this world."
+
+[stg_027.68592]
+Yuna
+"More to the point, have you finished choosing your dress? The day of the ceremony will be here soon, you know."
+
+[stg_027.68672]
+Yuna
+"You don't have to worry about a thing. I'm here for you, after all."
+
+[stg_027.68752]
+Yuna
+"How surprised the world will be. The marriage of Orb's Representative, and the news of the alliance with the New Federation..."
+
+[stg_027.68848]
+Unato
+"Though the day when those captains of ZAFT and the AEUG see it will never come."
+
+[stg_027.68928]
+Cagalli
+(Athrun... Where are you...? Things have gotten to the point where I can't do anything about them alone...)
+
+[stg_027.69024]
+Cagalli
+(At this rate, both Orb and the world...)
+
+[stg_027.69088]
+ 
+                                 - Orb, military port -
+
+[stg_027.69136]
+Maria
+"...Are you from that ZAFT ship?"
+
+[stg_027.69184]
+Talia
+"Y-yes... And you are?"
+
+[stg_027.69232]
+Maria
+"Thank you for saving us from danger the other day."
+
+[stg_027.69312]
+Maria
+"I'm Maria Bernes of Morgenroete, shipbuilding section B. I'm in charge of the repairs of this ship."
+
+[stg_027.69424]
+Talia
+"So you were on that transport plane... I'm Talia Gladys, captain of the Minerva."
+
+[stg_027.69520]
+Talia
+"To think that you'd be in charge of the Minerva's repairs... It's a strange stroke of fate."
+
+[stg_027.69600]
+Maria
+"...But is that all right with you? To leave ZAFT's newest ship in Orb's hands?"
+
+[stg_027.69680]
+Talia
+"To run the ship in perfect condition is a captain's duty above everything else."
+
+[stg_027.69760]
+Maria
+"The ship's safety before its secrets... I understand your way of thinking very well."
+
+[stg_027.69840]
+Talia
+"We never know what lies ahead, after all. We have to do everything we can now."
+
+[stg_027.69920]
+Maria
+"That's true. We too can only do what we think now and believe in."
+
+[stg_027.70000]
+Maria
+"And if we find out later that it was a mistake... then we'll cry and get angry when it comes to that, and think about what to do next."
+
+[stg_027.70096]
+Talia
+"Well, that's true..."
+
+[stg_027.70128]
+Maria
+"And... I was given a message addressed to you. It's in this letter."
+
+[stg_027.70208]
+Talia
+"A message...?"
+
+[stg_027.70240]
+Talia
+"...'A piece caught between black ones is turned over and becomes black. Get out at once, Minerva'... ...Who is this from?"
+
+[stg_027.70352]
+Maria
+"I wonder...? But I was told, if you should doubt the message, to give you this name."
+
+[stg_027.70448]
+Maria
+"Andrew Waltfeld..."
+
+[stg_027.70496]
+Talia
+"The Desert Tiger... The man who commanded ZAFT's troops in Africa in the last war..."
+
+[stg_027.70576]
+Talia
+"I've heard that he defected to Orb at the end of the war and fought as one of its own..."
+
+[stg_027.70672]
+Maria
+"In any case, I've given you the message. All I can do now is pray for your good luck, Captain."
+
+[stg_027.70752]
+Talia
+"Thank you... That Mobile Suit, the Desert Tiger... This is a strange country..."
+
+[stg_027.70848]
+Maria
+"But this place isn't a paradise either. The shadow that covers the world is about to swallow up this country as well..."
+
+[stg_027.70960]
+Talia
+"......"
+
+[stg_027.71008]
+Quattro
+"...Then Axis too has come from the asteroid belt as far as the space near the Earth?"
+
+[stg_027.71104]
+???
+"It seems that Break the World had an enormous effect on outer space too, but they managed to get here somehow."
+
+[stg_027.71216]
+Quattro
+"How will Haman act in this situation?"
+
+[stg_027.71264]
+???
+"I don't know anything definite, but at the very least, she doesn't seem to intend to go along with the New Earth Federation's wishes."
+
+[stg_027.71376]
+Quattro
+"Axis is where the remnants of Zeon live. It's only natural, if you think about it."
+
+[stg_027.71456]
+Quattro
+"You've had a hard time of it too. It must have been quite an effort to get through the Conflict Zone and descend to the Earth."
+
+[stg_027.71552]
+???
+"That is my duty as the liaison officer."
+
+[stg_027.71600]
+???
+"Also, please read through this report. Whenever you have time will be fine."
+
+[stg_027.71696]
+Quattro
+"A material related to the Psycommu...?"
+
+[stg_027.71744]
+???
+"Yes, sir... Our group of researchers discovered it in a piece of structural material that was drifting through space."
+
+[stg_027.71856]
+???
+"It was what one could call the finished form... of that material which is being researched in Axis too."
+
+[stg_027.71936]
+Quattro
+"So a relic has drifted here from a world where people had the same idea as we did, and completed it..."
+
+[stg_027.72032]
+???
+"It seems that the research has leapt ahead, thanks to that discovery."
+
+[stg_027.72112]
+Quattro
+"I see... So the Psycho-Frame will be completed."
+
+[stg_027.72176]
+Quattro
+"And... how is the investigation going that I asked you for personally?"
+
+[stg_027.72256]
+???
+"It has been confirmed that a person who seems to be him exists in this world."
+
+[stg_027.72336]
+???
+"However, it appears that he's being held in custody by the New Federation Forces."
+
+[stg_027.72416]
+Quattro
+"In custody? I'd heard that in the world before, even he was given a fair amount of freedom in his life..."
+
+[stg_027.72528]
+???
+"The details are unknown, but the New Federation is said to be more sensitive about Newtypes than the old world, and to do various experiments."
+
+[stg_027.72656]
+Quattro
+"It's as if they were treating mutants... So a world in chaos robs people even of their morals..."
+
+[stg_027.72768]
+Quattro
+"Keep on watching what goes on around him. If need be, I mean to take drastic measures."
+
+[stg_027.72864]
+???
+"Yes, sir, Colonel."
+
+[stg_027.72896]
+Quattro
+(Colonel, is it...? ...How long must he and I go on dragging the curse of the One Year War behind us...?)
+
+[stg_027.73024]
+ 
+                                        - Orb, city -
+
+[stg_027.73072]
+Lunamaria
+"Kamille... Did you find Shinn?"
+
+[stg_027.73120]
+Kamille
+"No luck over here. What about you, Rey?"
+
+[stg_027.73184]
+Rey
+"I've tried calling him, but there's still no answer."
+
+[stg_027.73232]
+Kamille
+"I see..."
+
+[stg_027.73264]
+Emma
+"This Orb is the country where Shinn was born, isn't it? Maybe he wants to be alone for a while."
+
+[stg_027.73360]
+Reccoa
+"That's right. You've all got some free time for once, so why don't you enjoy the town a little?"
+
+[stg_027.73456]
+Kamille
+"...But Shinn... looked like he was brooding over something."
+
+[stg_027.73536]
+Lunamaria
+"It's my fault... I brought up Orb without thinking of how Shinn feels... That's why... that's why..."
+
+[stg_027.73632]
+Rey
+"He lost his family in this land in the last war... That wound is still there now."
+
+[stg_027.73728]
+Kamille
+"Anyway, let's look for him. It might be dangerous to leave him on his own right now."
+
+[stg_027.73824]
+Todaka
+"Those uniforms... You're members of ZAFT, aren't you?"
+
+[stg_027.73872]
+Rey
+"We are. Is there something we can do for you?"
+
+[stg_027.73920]
+Todaka
+"My name is Todaka. I'm a soldier of this country, with the rank of colonel."
+
+[stg_027.73984]
+Todaka
+"A little while ago I saw a boy in the same uniform as you, near the memorial."
+
+[stg_027.74064]
+Lunamaria
+"That's Shinn! I'm sure it's Shinn!"
+
+[stg_027.74112]
+Kamille
+"The memorial... Along the coast...! Let's go too!"
+
+[stg_027.74176]
+Rey
+"Colonel Todaka, I'm very sorry, but please excuse us."
+
+[stg_027.74256]
+Todaka
+"H-hey... You three..."
+
+[stg_027.74288]
+Emma
+"We're very sorry, Colonel Todaka. I apologize for their rudeness in their place."
+
+[stg_027.74368]
+Todaka
+"No... I don't mind that, but there's something I wanted to ask."
+
+[stg_027.74448]
+Emma
+"If we'll do, we'll answer in their place."
+
+[stg_027.74512]
+Todaka
+"The boy they called Shinn... He's a soldier of ZAFT, so why was he at the memorial?"
+
+[stg_027.74608]
+Todaka
+"It's for those who died in the battle for Orb in the last war..."
+
+[stg_027.74688]
+Reccoa
+"I haven't heard the details... but he was born in Orb, and they say that he lost his family in the fighting."
+
+[stg_027.74800]
+Reccoa
+"I hear that he crossed over to PLANT afterward and joined ZAFT."
+
+[stg_027.74880]
+Todaka
+"I see..."
+
+[stg_027.74912]
+Todaka
+(I thought there was a resemblance. So he is the boy from that day, after all...)
+
+[stg_027.74992]
+Kai
+"I've finally found you, Colonel Todaka."
+
+[stg_027.75040]
+Todaka
+"...You again? However much you stick to me, you'll hear nothing from my lips."
+
+[stg_027.75120]
+Kai
+"I don't expect to get to hear about what the military's up to myself."
+
+[stg_027.75200]
+Kai
+"So won't you talk to me a little? About how the romance between the Representative and that rich kid's going to turn out."
+
+[stg_027.75280]
+Todaka
+"You're persistent too. There ought to be an announcement from the government in the near future. Wait for that."
+
+[stg_027.75376]
+Kai
+"I see... I can take it that you're confirming my scoop, then."
+
+[stg_027.75456]
+Todaka
+"Do as you like..."
+
+[stg_027.75488]
+Kai
+"...That's as good as having it confirmed."
+
+[stg_027.75536]
+Reccoa
+"Kai Shiden... So you were in Orb too."
+
+[stg_027.75600]
+Kai
+"Well, yeah... Reccoa Londe... I didn't think I'd meet you again in a place like this, of all people."
+
+[stg_027.75696]
+Emma
+"Do you know each other, Lieutenant Reccoa?"
+
+[stg_027.75744]
+Reccoa
+"...He's a journalist. He helped me on my solo mission, right after Break the World."
+
+[stg_027.75840]
+Kai
+"Well, I'm not much more than a hack who's after scoops. Nice to meet you."
+
+[stg_027.75920]
+Emma
+"Your solo mission... That was the secret investigation of the New Federation when it was first founded, wasn't it?"
+
+[stg_027.76000]
+Reccoa
+"Yes..."
+
+[stg_027.76032]
+Emma
+"Is something the matter, Lieutenant?"
+
+[stg_027.76064]
+Reccoa
+"...It's nothing."
+
+[stg_027.76096]
+Kai
+"But you people... you're AEUG, aren't you? I'm telling you this for your own good... You'd better leave the country soon."
+
+[stg_027.76192]
+Emma
+"What do you mean, Kai?"
+
+[stg_027.76240]
+Kai
+"This country's no country of peace... No... I guess I should say it soon won't be anymore..."
+
+[stg_027.76368]
+ 
+                     - Orb, memorial to the war dead -
+
+[stg_027.76416]
+Shinn
+(Dad, Mom, Mayu... I'm... back...)
+
+[stg_027.76480]
+Shinn
+(After that... a man from Orb's military helped me, and I crossed over to PLANT...)
+
+[stg_027.76560]
+Shinn
+(Now... I'm fighting to get rid of war...)
+
+[stg_027.76624]
+Shinn
+(So that there won't be any more people like we were then...)
+
+[stg_027.76688]
+???
+"...You're..."
+
+[stg_027.76720]
+Shinn
+"...Ah... Are you... from this country?"
+
+[stg_027.76768]
+???
+"Yeah..."
+
+[stg_027.76800]
+Shinn
+"Is this... a memorial?"
+
+[stg_027.76832]
+???
+"Yeah, it seems to be. I don't really know..."
+
+[stg_027.76896]
+???
+"It's my first time here too. My first time coming here properly, by myself..."
+
+[stg_027.76976]
+???
+"...The flowers finally bloomed, but they've been hit by the waves, so they'll wither again..."
+
+[stg_027.77056]
+Shinn
+"Maybe it means that you can't cover it up..."
+
+[stg_027.77104]
+???
+"Oh..."
+
+[stg_027.77120]
+Shinn
+"However beautifully they bloom, people just blow them away again..."
+
+[stg_027.77184]
+???
+"Are you...?"
+
+[stg_027.77216]
+Shinn
+"I'm sorry... ...I said something strange... I'll... be going now."
+
+[stg_027.77280]
+Kira
+"......"
+
+[stg_027.77296]
+Lacus
+"Kira... Who was he...?"
+
+[stg_027.77328]
+Kira
+"I don't know... But... before I came... his heart was crying..."
+
+[stg_027.77408]
+Lacus
+"So he too sheds tears for the past..."
+
+[stg_027.77488]
+ 
+             - Supreme Council, the Chairman's office -
+
+[stg_027.77536]
+Athrun
+"Orb has formed an alliance with the New Federation?!"
+
+[stg_027.77600]
+Dullindal
+"It hasn't been officially announced yet, but we've already confirmed joint operations by the two."
+
+[stg_027.77696]
+Athrun
+"That can't be..."
+
+[stg_027.77728]
+Dullindal
+"Regrettably, it's a fact. Representative Athha... or rather, Orb's Assembly has chosen to side with the New Federation."
+
+[stg_027.77840]
+Athrun
+(Cagalli... So you couldn't keep the Seiran family in check...)
+
+[stg_027.77904]
+Dullindal
+"But it's certain that this will speed up the confusion of the world even more."
+
+[stg_027.77984]
+Dullindal
+"Orb had great power even among the third countries, and now that it has moved, there will be no small effect on the others."
+
+[stg_027.78096]
+Athrun
+"But... no, even so... Please, Chairman! We mustn't just shoot at each other out of nothing but anger and hatred!"
+
+[stg_027.78224]
+Athrun
+"If that happens, the world will be all fighting again, with nothing to be gained by it...!"
+
+[stg_027.78336]
+Athrun
+"Please... anything but that!"
+
+[stg_027.78384]
+Dullindal
+"......"
+
+[stg_027.78416]
+Athrun
+"The culprits who made that Junius Seven fall said that my father... that Patrick Zala was the one who was right..."
+
+[stg_027.78528]
+Athrun
+"But that way is no good! With my father's way of doing things, the world will be filled with hatred again!"
+
+[stg_027.78640]
+Dullindal
+"...Did you leave Representative Athha's side and come back to PLANT to atone for your father's sins?"
+
+[stg_027.78752]
+Athrun
+"......"
+
+[stg_027.78784]
+Dullindal
+"The first wish of Chairman Zala, and of those terrorists too, was one and the same... It was to protect our PLANT."
+
+[stg_027.78880]
+Dullindal
+"Of course, I can't approve of their means..."
+
+[stg_027.78944]
+Dullindal
+"That's precisely why we have to protect PLANT... and this world, by another way."
+
+[stg_027.79056]
+Athrun
+"Yes, sir..."
+
+[stg_027.79088]
+Dullindal
+"They are they, and Chairman Zala is Chairman Zala. And you are you."
+
+[stg_027.79168]
+Dullindal
+"Whoever's son you may be, you mustn't feel indebted for such a thing. You yourself have nothing of the sort to bear."
+
+[stg_027.79296]
+Athrun
+"Chairman..."
+
+[stg_027.79328]
+Dullindal
+"You wanted to stop the flames of war, which are about to become a great fire once more, and you came here. That's who you are."
+
+[stg_027.79440]
+Dullindal
+"Then that alone is enough. Stop taking it all on yourself alone."
+
+[stg_027.79520]
+Dullindal
+"But it makes me happy, Athrun. That you've come to us like this..."
+
+[stg_027.79616]
+Dullindal
+"It's that feeling in each and every person that will surely save the world."
+
+[stg_027.79680]
+Dullindal
+"You may think me a dreamer, but that's what I believe."
+
+[stg_027.79760]
+Athrun
+"...Yes, sir."
+
+[stg_027.79792]
+Dullindal
+"Although in the matter of that girl, I ended up a little embarrassed..."
+
+[stg_027.79904]
+Athrun
+"You mean that 'Lacus'...?"
+
+[stg_027.79952]
+Dullindal
+"Yes..."
+
+[stg_027.80016]
+Dullindal
+"This is today's concert."
+
+[stg_027.80064]
+Dullindal
+"Even you, who spent so long at her side, must have taken her for the real Lacus Clyne for a moment."
+
+[stg_027.80176]
+Athrun
+"Yes, sir... But... why have someone stand in for her while she's missing...?"
+
+[stg_027.80240]
+Dullindal
+"PLANT needs the charisma of Lacus Clyne."
+
+[stg_027.80320]
+Dullindal
+"A single word from her can take away the people's anxiety better than any speech of mine."
+
+[stg_027.80416]
+Dullindal
+"At this concert too, she's telling the citizens that the Council is working for the stability of the world."
+
+[stg_027.80528]
+Athrun
+"But..."
+
+[stg_027.80560]
+Dullindal
+"I think it's a foolish thing to do myself... But right now, I need her power. Just as I need yours."
+
+[stg_027.80688]
+Athrun
+"Mine...?"
+
+[stg_027.80720]
+Meer
+"Aaah! So this is where you were!"
+
+[stg_027.80768]
+Athrun
+"Uh... You're...?"
+
+[stg_027.80800]
+Meer
+"You were watching the video of today's concert! I'm so happy!"
+
+[stg_027.80896]
+Meer
+"How was it? Was I like her?"
+
+[stg_027.80944]
+Meer
+"Was I... no good...?"
+
+[stg_027.80976]
+Athrun
+"N-no... It's not that, but..."
+
+[stg_027.81024]
+Meer
+"Yes? Really?!"
+
+[stg_027.81056]
+Athrun
+"Yes, you're very much like her. Well, you're almost no different from the real one."
+
+[stg_027.81136]
+Meer
+"Yaaay! I'm so haaappy! Thank goodness! If you say so, Athrun, then I'm really...!!"
+
+[stg_027.81248]
+Dullindal
+"Let me introduce you formally. This is my 'Lacus Clyne'... Meer Campbell."
+
+[stg_027.81344]
+Meer
+"But when there's anyone else around, call me Lacus, okay?"
+
+[stg_027.81408]
+Athrun
+"Yes, miss..."
+
+[stg_027.81440]
+Meer
+"You know... really, I've been a fan of Miss Lacus for the longest time."
+
+[stg_027.81520]
+Meer
+"I liked her songs too, and I used to sing them a lot... Even back then, people used to say that our voices were alike."
+
+[stg_027.81616]
+Meer
+"And then, one day, the Chairman sent for me."
+
+[stg_027.81664]
+Athrun
+"And so you're doing this..."
+
+[stg_027.81712]
+Meer
+"Yes! He said that he needed my power now. For PLANT. So..."
+
+[stg_027.81792]
+Athrun
+"...It's not you he needs. It's Lacus."
+
+[stg_027.81856]
+Meer
+"...That's true, but now..."
+
+[stg_027.81904]
+Meer
+"No, it isn't just now, is it? Everyone always needs Miss Lacus..."
+
+[stg_027.82016]
+Meer
+"She's strong and beautiful and kind... Nobody really needs Meer, but..."
+
+[stg_027.82096]
+Meer
+"So for me, just for now is enough!"
+
+[stg_027.82144]
+Meer
+"If I can help the Chairman and everyone in place of Miss Lacus, who isn't here now, that alone makes me happy!"
+
+[stg_027.82272]
+Dullindal
+"Athrun, you should be able to understand how she feels."
+
+[stg_027.82336]
+Dullindal
+"You, who threw away your name and your past, and lived for Representative Athha of Orb."
+
+[stg_027.82432]
+Athrun
+"Ah..."
+
+[stg_027.82464]
+Meer
+"So, Athrun... Lend the Chairman your strength too. For this world and for PLANT..."
+
+[stg_027.82560]
+Athrun
+"For this world and for PLANT..."
+
+[stg_027.82640]
+ 
+                                  - Argama, bridge -
+
+[stg_027.82688]
+Bright
+"I see... So it was Hayato who sent Amuro over to us."
+
+[stg_027.82752]
+Katz
+"Yes, sir. My old man said that the Argama suits Amuro better than Karaba's guerrilla activities."
+
+[stg_027.82864]
+Bright
+"So Hayato's gotten to where he can say things like that..."
+
+[stg_027.82928]
+Bright
+"But it's a help. The Minerva and the Argama stand out... We can use as many skilled pilots as we can get."
+
+[stg_027.83040]
+Katz
+"I've been through all the basic training too, though it was in a simulator. Please use me as a pilot."
+
+[stg_027.83152]
+Bright
+"The crybaby of White Base has gotten pretty brave."
+
+[stg_027.83216]
+Katz
+"Please, stop it. I consider myself a grown man already."
+
+[stg_027.83280]
+Bright
+"All right. But don't do anything that would make Hayato and the others sad."
+
+[stg_027.83360]
+Bright
+"Lieutenant Emma. I'm sorry, but please look after Katz for me."
+
+[stg_027.83424]
+Emma
+"Understood."
+
+[stg_027.83456]
+Bright
+"By the way, where did Amuro go?"
+
+[stg_027.83504]
+Reccoa
+"I saw him walking with Captain Quattro a little while ago..."
+
+[stg_027.83584]
+Bright
+"With Captain Quattro..."
+
+[stg_027.83616]
+Kamille
+"I'll go and call him. I'm interested in the man called Amuro Ray too."
+
+[stg_027.83696]
+Bright
+"Yes, please do. But there's no hurry."
+
+[stg_027.83760]
+Kamille
+"? Yes, sir..."
+
+[stg_027.83792]
+Bright
+(Kai's message also touched on Captain Quattro's past career...)
+
+[stg_027.83888]
+Bright
+(If that's true, then Amuro's behavior makes sense.)
+
+[stg_027.83952]
+Katz
+"...And, Bright... I have a letter for you from my old man."
+
+[stg_027.84016]
+Bright
+"Paper mail...? That's pretty old-fashioned."
+
+[stg_027.84080]
+Katz
+"It's a message from Mirai and the children, whom we're protecting at Karaba."
+
+[stg_027.84160]
+Bright
+"I'm in your debt... for bringing it all the way here. Thank you."
+
+[stg_027.84272]
+Amuro
+"......"
+
+[stg_027.84304]
+Quattro
+"......"
+
+[stg_027.84336]
+Amuro
+"...Why don't you say something?"
+
+[stg_027.84384]
+Quattro
+"...It's a strange thing. Since that time seven years ago, there should have been so much that I wanted to say to you..."
+
+[stg_027.84496]
+Amuro
+"If you want to look down on me for having done nothing since the One Year War, then do it."
+
+[stg_027.84576]
+Quattro
+"I don't mean to. After seeing the way you fought today, nobody would laugh at you."
+
+[stg_027.84672]
+Quattro
+"But I want to hear it from you. I was told that after Break the World, you were all but locked up."
+
+[stg_027.84784]
+Quattro
+"How did you get here from there?"
+
+[stg_027.84832]
+Amuro
+"...The way the New Federation treats Newtypes is cruel beyond comparison with the old world."
+
+[stg_027.84944]
+Amuro
+"Until then, they'd only handled me with kid gloves and watched me from afar, but I was about to become a guinea pig for living weapons."
+
+[stg_027.85056]
+Quattro
+"The experiments to create Newtypes artificially..."
+
+[stg_027.85120]
+Amuro
+"And on top of that, it seems I was going to be taken to the Moon..."
+
+[stg_027.85168]
+Quattro
+"The Moon...?"
+
+[stg_027.85200]
+Amuro
+"Yes... I suppose they meant to do experiments in low gravity."
+
+[stg_027.85264]
+Amuro
+"But that night... I felt as if somebody's voice was calling me, and I woke up."
+
+[stg_027.85344]
+Amuro
+"As it turned out, that was my good fortune. That night, the laboratory where I was held was attacked and destroyed."
+
+[stg_027.85456]
+Quattro
+"A rescue team from 《Karaba》?"
+
+[stg_027.85504]
+Amuro
+"I was taken in by Karaba, who were keeping watch on the laboratory, but..."
+
+[stg_027.85568]
+Amuro
+"It seems to have been someone else who wiped out the laboratory's defense force."
+
+[stg_027.85632]
+Quattro
+"So there's no clue..."
+
+[stg_027.85664]
+Amuro
+"By now, it doesn't matter. The result is that I could meet you like this."
+
+[stg_027.85760]
+Amuro
+"I don't know whose doing it was, but I'm grateful for that."
+
+[stg_027.85824]
+Quattro
+"May I expect great things of you, Amuro Ray?"
+
+[stg_027.85872]
+Amuro
+"That's what I came for. ...But that boy may be of more use than I am, after I've gone soft under house arrest."
+
+[stg_027.85984]
+Quattro
+"You mean Shinn...? It's true that the way he moved today was out of the ordinary."
+
+[stg_027.86064]
+Amuro
+"I felt fear. He was indiscriminate, or rather... it was as if everything looked like an enemy to his eyes."
+
+[stg_027.86160]
+Amuro
+"If he keeps on fighting like that, in the end he'll destroy himself."
+
+[stg_027.86240]
+Quattro
+"But it's not as if being sensitive were always a good thing either. ...As with you and me."
+
+[stg_027.86336]
+Amuro
+"...There was another pilot with good potential besides him. Though he was what you call sensitive."
+
+[stg_027.86448]
+Kamille
+"Excuse me, Captain Amuro. Captain Bright is asking for you."
+
+[stg_027.86528]
+Amuro
+"I see... So it's you who came to get me."
+
+[stg_027.86592]
+Kamille
+"Oh..."
+
+[stg_027.86624]
+Amuro
+"I'm Amuro Ray. Tell me your name."
+
+[stg_027.86688]
+Kamille
+"I'm Kamille Bidan."
+
+[stg_027.86736]
+Amuro
+"Nice to meet you, Kamille."
+
+[stg_027.86768]
+Quattro
+"Kamille, go to the Minerva. I'll show Captain Amuro to the bridge."
+
+[stg_027.86864]
+Kamille
+"To the Minerva... sir?"
+
+[stg_027.86912]
+Quattro
+"Yes... Rey and Lunamaria were looking for you."
+
+[stg_027.86976]
+Kamille
+"Yes, sir. Then please excuse me."
+
+[stg_027.87024]
+Quattro
+"So Kamille has caught your eye after all. It's true that he has a promising future."
+
+[stg_027.87104]
+Amuro
+"Yes... I hope that he'll find the path that you and I couldn't take."
+
+[stg_027.87216]
+ 
+                            - Minerva, private room -
+
+[stg_027.87264]
+Kamille
+"...I'm coming in, Shinn. How are you feeling?"
+
+[stg_027.87312]
+Kamille
+"Rey and Lunamaria are worried about you too. They say that you've shut yourself up in your room alone since you got back..."
+
+[stg_027.87424]
+Kamille
+"Come on out. Everybody's waiting for you."
+
+[stg_027.87488]
+Kamille
+"There's no doubt that today's victory was thanks to what you did, after all."
+
+[stg_027.87568]
+Shinn
+"...Thanks to me...?"
+
+[stg_027.87600]
+Kamille
+"Yeah, that's right. Captain Gladys even said that she'd apply to PLANT for a medal for you."
+
+[stg_027.87696]
+Shinn
+"Did I... get stronger...?"
+
+[stg_027.87728]
+Kamille
+"Yeah. Captain Quattro was amazed too."
+
+[stg_027.87776]
+Shinn
+"...Thank you, Kamille. Sorry I made you worry..."
+
+[stg_027.87840]
+Shinn
+"I'm glad... that you said that. I... always wanted to get stronger... I wanted power..."
+
+[stg_027.87936]
+Kamille
+"I see... But that wasn't just from me. It was from everybody."
+
+[stg_027.88016]
+Shinn
+"Go on ahead to the dining hall. I'll come soon too..."
+
+[stg_027.88080]
+Shinn
+"I want to thank Rey and Luna, too..."
+
+[stg_027.88128]
+Kamille
+"All right. We'll all be waiting for you."
+
+[stg_027.88192]
+Shinn
+"...Mayu... I managed to get stronger... Ever since the day I lost you and Dad and Mom, I've always wished..."
+
+[stg_027.88304]
+Shinn
+"To get stronger, and get rid of war in this world..."
+
+[stg_027.88368]
+Shinn
+"Mayu... Watch me. I'm sure that I'll... stop war with these hands..."
+
+[stg_027.88464]
+ 
+                               - Minerva, dining hall -
+
+[stg_027.88512]
+Lunamaria
+"...Then there's no need to worry about Shinn?"
+
+[stg_027.88560]
+Kamille
+"Yeah... He said that he'd come here soon."
+
+[stg_027.88624]
+Lunamaria
+"Thank goodness! After the battle ended, he wasn't quite himself, so..."
+
+[stg_027.88704]
+Kamille
+"I guess his concentration had been sharpened by an extreme situation, and it snapped when the battle was over."
+
+[stg_027.88800]
+Rey
+"Sorry, Kamille, for having you go and see how Shinn was doing."
+
+[stg_027.88864]
+Kamille
+"I don't mind that, but why didn't you go yourself?"
+
+[stg_027.88944]
+Rey
+"We know about Shinn and Orb. So we'd only make him feel he had to be considerate of us."
+
+[stg_027.89040]
+Kamille
+"I see... ...Shinn's lucky. To have good friends."
+
+[stg_027.89104]
+Lunamaria
+"What are you saying?! You're one of us just as much, Kamille!"
+
+[stg_027.89184]
+Meyrin
+"Captain Gladys was praising you. She said that if you'd graduated from the academy, you might have been able to wear the red..."
+
+[stg_027.89312]
+Kamille
+"Thank you, Meyrin. But in our world, when you say red, there's another famous person."
+
+[stg_027.89424]
+Kamille
+"His name is Char Aznable, the Red Comet. He's a legendary ace pilot in our world."
+
+[stg_027.89536]
+Lunamaria
+"I know about him, he's famous on the UN too. And that Amuro Ray who came today was the Red Comet's rival, right?"
+
+[stg_027.89664]
+Kamille
+"Yeah, that's right. Thanks to him coming to us, the Argama will be a whole lot stronger too."
+
+[stg_027.89776]
+Luna
+"But Shinn really was amazing today!"
+
+[stg_027.89840]
+Eina
+"Yes! He raged like a lion!"
+
+[stg_027.89888]
+Eiji
+"But that guy's got a cute side to him, huh? Being happy because he got praised."
+
+[stg_027.89984]
+Eiji
+"Maybe he's really had a horrible time of it up to now."
+
+[stg_027.90048]
+Lunamaria
+"Well, never mind that! Today we really turned things right around, from the worst pinch of all!"
+
+[stg_027.90144]
+Mizuki
+"Hmmm... Then maybe big sister here should give him a reward and pat him on the head."
+
+[stg_027.90224]
+Rey
+"Even Shinn isn't that much of a child."
+
+[stg_027.90272]
+Mizuki
+"Then how about Leele and Luna give him a kiss, one from each side?"
+
+[stg_027.90352]
+Leele
+"Uh... Um... That's..."
+
+[stg_027.90384]
+Luna
+"You can't, Mizuki! If you make Leele do that, Sandman won't stand for it!"
+
+[stg_027.90480]
+Eiji
+"Oh yeah? So it's okay with you, Luna?"
+
+[stg_027.90528]
+Luna
+"What should I do, I wonder...? Unlike you, Eiji, Shinn's got a bit of a shadow about him, and that's cute..."
+
+[stg_027.90624]
+Eiji
+"You make me sound like an idiot who doesn't think about anything!"
+
+[stg_027.90704]
+Luna
+"That idiot voice of yours is what makes you sound like such an idiot!"
+
+[stg_027.90768]
+Leele
+"Um, you two... This is a happy occasion, so please don't fight..."
+
+[stg_027.90832]
+Mizuki
+(Oh dear... I meant ZAFT's Luna when I said it, but look what it's turned into.)
+
+[stg_027.90928]
+Toshiya
+"The Gran Knights sure have it good. It's so colorful."
+
+[stg_027.90992]
+Minako
+"What's thaaat, Toshiya?! Are you saying I'm not enough?!"
+
+[stg_027.91056]
+Julie
+"In your case, Miss Minako, the color's all very well, but both the color and the perfume are too strong."
+
+[stg_027.91152]
+Julie
+"You should learn a little from Rie's modesty."
+
+[stg_027.91216]
+Minako
+"Honestly! You nag about every little thing, Julie!"
+
+[stg_027.91280]
+Kiraken
+"Then we'll toss Shinn in the air! Heave-ho! Heave-ho! Like that!"
+
+[stg_027.91376]
+Rie
+"Heh heh... But with your strength, Kiraken, Shinn would crash into the ceiling."
+
+[stg_027.91456]
+Toshiya
+"The Freeden bunch and {HERO}'s bunch are off to keep watch on Orb. Let's liven it up here by ourselves."
+
+[stg_027.91568]
+Toga
+"It looks like he's here, everybody!"
+
+[stg_027.91616]
+Toshiya
+"The Freeden bunch and {HERO} are off to keep watch on Orb. Let's liven it up here by ourselves."
+
+[stg_027.91728]
+Lunamaria
+"You did it, Shinn! You were great today!"
+
+[stg_027.91792]
+Shinn
+"Huh...?"
+
+[stg_027.91808]
+Eiji
+"Shoot... You stole the whole show today!"
+
+[stg_027.91888]
+Toga
+"But it was amazing. The way you were today, Shinn."
+
+[stg_027.91936]
+Eiji
+"You're pretty good! That's a ZAFT Red for you!"
+
+[stg_027.92016]
+Lunamaria
+"But really, what happened to you? All of a sudden you were like a super ace. Was it that superhuman strength in an emergency thing?"
+
+[stg_027.92128]
+Shinn
+"I don't know... I don't really get it myself."
+
+[stg_027.92176]
+Shinn
+"It's just that Orb attacked us too, and that Mobile Armor was coming at me, and that Amuro guy saved me..."
+
+[stg_027.92288]
+Shinn
+"And I couldn't forgive myself for being weak... And then all of a sudden my head got clear..."
+
+[stg_027.92384]
+Toshiya
+"Is that what they call snapping?"
+
+[stg_027.92416]
+Shinn
+"No... I don't think it's that..."
+
+[stg_027.92464]
+Rey
+"In any case, you protected the ship."
+
+[stg_027.92512]
+Rey
+"To be alive has value just by itself. Because it means that you have a tomorrow."
+
+[stg_027.92608]
+Shinn
+"A tomorrow..."
+
+[stg_027.92640]
+Eina
+"It's just as you say, Lord Rey!"
+
+[stg_027.92688]
+Luna
+"Yeah! Let's be happy that we survived today!"
+
+[stg_027.92736]
+Kamille
+"That's right. Thanks, Shinn."
+
+[stg_027.92784]
+Shinn
+(Even in a world as messed up as this, tomorrow comes...)
+
+[stg_027.92848]
+Shinn
+(I wonder if I... can protect that... Together with everybody here...)
+
+[stg_027.92944]
+ 
+                                 - Gekko-Go, bridge -
+
+[stg_027.92992]
+Gidget
+"...Holland, we got a strange transmission."
+
+[stg_027.93056]
+Holland
+"A strange transmission? If it's a fake bill or a prank call, ignore it."
+
+[stg_027.93136]
+Gidget
+"But this transmission... came in a special code that only lifting buddies use."
+
+[stg_027.93216]
+Hap
+"That means it's from somebody who knows we're Gekkostate."
+
+[stg_027.93280]
+Talho
+"Maybe it's a job?!"
+
+[stg_027.93328]
+Holland
+"Gidget, who's the sender?"
+
+[stg_027.93376]
+Gidget
+"He calls himself the Desert Tiger..."
+
+[stg_027.93424]
+Holland
+"The Desert Tiger, huh...? That's some fancy handle, but I guess I'll at least hear what he's got to say..."
+

@@ -1,0 +1,1360 @@
+[stg_011.24704]
+{HERO}
+"They're on the move, Garrod. That's one of the dome's City Units."
+
+[stg_011.24768]
+Garrod
+"Awesome...! There's hundreds of people living in that, right?!"
+
+[stg_011.24848]
+{HERO}
+"An Exodus with the whole City Unit... I've never heard of one this big either."
+
+[stg_011.24944]
+{HERO}
+"You sure can pull it off, Gain Bijou!"
+
+[stg_011.24992]
+Mel
+"Darling, Garrod, don't just stand there gaping! Work, work!"
+
+[stg_011.25072]
+{HERO}
+"Right! You keep a lookout around here, Mel!"
+
+[stg_011.25136]
+Mel
+"You got it!"
+
+[stg_011.25168]
+Garrod
+"All right! Let's blast away and make a show of it!"
+
+[stg_011.25216]
+{HERO}
+"Sorry for the People who'll stay behind in Wulgusk, but the bigger the fuss, the easier our job gets."
+
+[stg_011.25328]
+Garrod
+"{HERO}! Don't get so worked up that you hit the Domepolis!"
+
+[stg_011.25408]
+{HERO}
+"Don't worry, Garrod! I'm a Repairman! Wrecking things goes against my principles!"
+
+[stg_011.25504]
+Garrod
+(Then how come you got a nickname like that...?!)
+
+[stg_011.25584]
+{HERO}
+"Never mind that, watch out. It's about time for the yapping dogs to come out!"
+
+[stg_011.25664]
+Yassaba
+"Tch! A City Unit on the move, and an attack from outside the town too?! How big a show are they gonna put on?!"
+
+[stg_011.25776]
+Yassaba
+"Jaboli, report the situation!"
+
+[stg_011.25824]
+Jaboli
+"Y-yes, sir! Kejinan and Enge are on their way to put down the attack from outside and the Exodus!"
+
+[stg_011.25936]
+Yassaba
+"What can those two do?! They're not worth shit! What's Adette doing?!"
+
+[stg_011.26032]
+Jaboli
+"It seems she is after the Black Southern Cross, who has escaped."
+
+[stg_011.26096]
+Yassaba
+"Damn it! What the hell is everybody playing at?!"
+
+[stg_011.26160]
+Enge
+"Kejinan... I bet Captain Yassaba's yelling his head off right now, with a face like a demon."
+
+[stg_011.26240]
+Kejinan
+"Yeah... I feel sorry for Jaboli, she's gotta deal with him."
+
+[stg_011.26304]
+Kejinan
+"Well... if we let those guys get away, we've got a worse punishment coming than that."
+
+[stg_011.26400]
+Enge
+"L-let me off that one!"
+
+[stg_011.26432]
+Kejinan
+"Then put some spirit into it!"
+
+[stg_011.26480]
+Kejinan
+"If we beat 'em, there'll be no lecture, no pay cut and no demotion, we might even get a bonus!"
+
+[stg_011.26576]
+Enge
+"R-right!"
+
+[stg_011.26608]
+Kejinan
+"Here we come, bandits! You're gonna help me get promoted!"
+
+[stg_011.26672]
+Garrod
+"They say whatever they like, huh?"
+
+[stg_011.26720]
+{HERO}
+"Then I guess we'd better teach 'em how hard real life is!"
+
+[stg_011.26800]
+{HERO}
+"Here we go, Siberian Railway! We're on the Exodus too!!"
+
+[stg_011.26864]
+Mel
+"Darling! Something's coming out of the Domepolis!"
+
+[stg_011.26928]
+{HERO}
+"Is it Gain's Gachiko?!"
+
+[stg_011.26960]
+Garrod
+"Wh-what's that?!"
+
+[stg_011.26992]
+{HERO}
+"An Overman with hair! Is that the treasure Gain was talking about?!"
+
+[stg_011.27072]
+Ana
+"Amazing! It's amazing, Gainer! What is this Overman called?"
+
+[stg_011.27168]
+Gainer
+"...King Gainer."
+
+[stg_011.27216]
+Ana
+"Is that the name you gave it?"
+
+[stg_011.27264]
+Gainer
+"Well... just today... I won the title of 'King' in a game called Overman Battle."
+
+[stg_011.27376]
+Ana
+"It's a good name. I like it."
+
+[stg_011.27424]
+Gainer
+"Thank you, Princess Ana."
+
+[stg_011.27472]
+Gainer
+"They're after us!"
+
+[stg_011.27504]
+Adette
+"You with the hair! If you're going on the Exodus, I won't let you get away!"
+
+[stg_011.27584]
+Gainer
+"I'm not! I never meant to do that!"
+
+[stg_011.27632]
+Ana
+"Gainer! A Silhouette Machine is coming!"
+
+[stg_011.27696]
+Adette
+"Tch! Somebody's in the way?!"
+
+[stg_011.27728]
+Gainer
+"Gain!"
+
+[stg_011.27760]
+Gain
+"Boy! If you can't fight, get back! You're in the way!"
+
+[stg_011.27824]
+Gainer
+"I can do it too! I'm riding King Gainer, after all!"
+
+[stg_011.27904]
+Gain
+"Then show me that you can. Now that you've said it, it's too late to tell me that you can't."
+
+[stg_011.28000]
+Gainer
+"I don't need you to tell me that!"
+
+[stg_011.28048]
+Sarah
+"Captain Gauli! Is that one with the hair on our side?"
+
+[stg_011.28112]
+Gauli
+"It seems the Contractor knows him, so I suppose it is."
+
+[stg_011.28176]
+Bello
+"That Mobile Suit over there's with the Contractor too, right? That's really something!"
+
+[stg_011.28256]
+Sarah
+"We of the Gauli Team can't let them beat us!"
+
+[stg_011.28320]
+Gauli
+"Do you read me, Exodus Contractor? I'm Hughes Gauli, captain of the Wulgusk vigilantes."
+
+[stg_011.28416]
+Gain
+"I'm Gain Bijou. First we take on the Railway's Dogozzos!"
+
+[stg_011.28496]
+Sara
+"Roger!"
+
+[stg_011.28528]
+Gainer
+"That Panther, is Sara Kodama in it...?"
+
+[stg_011.28592]
+Ana
+"Gainer! You said that you would show them, so don't dawdle!"
+
+[stg_011.28672]
+Gainer
+"Y-yes, ma'am!"
+
+[stg_011.28704]
+Gain
+"Let's go, boy! We're after their captain's machine!"
+
+[stg_011.28768]
+Gainer
+"Understood!"
+
+[stg_011.28800]
+Gain
+"All right... That's stage one cleared, for now."
+
+[stg_011.28864]
+Garrod
+"But how are you gonna move something that huge from here on?"
+
+[stg_011.28944]
+Gauli
+"No need to worry. We're all set to pull the City Units too."
+
+[stg_011.29024]
+Gainer
+"Silhouette Mammoths... So they had even those ready."
+
+[stg_011.29104]
+Garrod
+"Wow... So that huge ship's gonna pull the units."
+
+[stg_011.29184]
+Gain
+"The City Units themselves can move under their own power, just barely. After that, we only have to pull them with those."
+
+[stg_011.29296]
+Gauli
+"We need to talk about what comes next. Contractor, you and your friends come to the Bachclon."
+
+[stg_011.29376]
+{HERO}
+"Roger that."
+
+[stg_011.29392]
+Gain
+"Boy, you bring Princess Ana here safely too."
+
+[stg_011.29456]
+Gainer
+"...King Gainer and Gain, the Exodus and Sara... huh...?"
+
+[stg_011.29536]
+Kejinan
+"Damn it! Any more of this, and my own life'll be in danger!"
+
+[stg_011.29600]
+Kejinan
+"If I'm dead, there goes my promotion and everything! I'm falling back!"
+
+[stg_011.29680]
+Enge
+"I-if I have to go on fighting, I'd rather have Captain Yassaba's lecture! I'm falling back!"
+
+[stg_011.29776]
+Adette
+"Tch! With an Overman and even a Gundam out here, there's nothing for it but to get Captain Yassaba!"
+
+[stg_011.29888]
+Adette
+"But you with the hair! I've got your face memorized! Next time I'll smash you for sure!"
+
+[stg_011.29984]
+Kejinan
+"Damn it! I didn't know the Black Southern Cross had friends!"
+
+[stg_011.30064]
+{HERO}
+"Sorry about that! Folks call me The Heat!"
+
+[stg_011.30112]
+Garrod
+"I'm the blazing Mobile Suit pilot!"
+
+[stg_011.30160]
+Kejinan
+"You bastards! Cut it out with the goofy names, and quit making fun of people!!"
+
+[stg_011.30256]
+Enge
+"If we shoot these guys down, we'd at least get a special bonus, but can a Dogozzo beat 'em...?"
+
+[stg_011.30352]
+Garrod
+"If you're not sure of yourself, then don't try it, old man!"
+
+[stg_011.30416]
+{HERO}
+"That's right! Me and Gunleon don't wanna do any teardowns we don't have to!"
+
+[stg_011.30496]
+Enge
+"D-damn iiit! Like the Railway Guard's gonna keep quiet when you look down on us like that!!"
+
+[stg_011.30592]
+Gauli
+"We have staked everything for this day!"
+
+[stg_011.30656]
+Gauli
+"I'll make the Exodus succeed! Even if it costs me my life!"
+
+[stg_011.30736]
+Sara
+"We're going on the Exodus, to Yapan!"
+
+[stg_011.30800]
+Sara
+"So you Railway guys who get in the way, get out of heeeere!!"
+
+[stg_011.30864]
+Bello
+"I'm one of the Gauli Team too! Covering fire, keeping 'em busy, I can do that much just fine!"
+
+[stg_011.30960]
+Bello
+"Sara! Watch me!"
+
+[stg_011.31008]
+Gain
+"Only Silhouette Machines...? If Yassaba Jin's Overman isn't coming out, so much the better!"
+
+[stg_011.31120]
+Gain
+"I'll clear these up quickly, before that demon of a captain comes out...!"
+
+[stg_011.31184]
+Adette
+"You there, the Overman! Behave yourself, or I'll pull out every last hair of yours!"
+
+[stg_011.31280]
+Gainer
+"A woman...?! Is that the one who arrested me at school?!"
+
+[stg_011.31344]
+Adette
+"I'm Adette Kistler of the Siberian Railway! What I like is a strong man! Remember that!"
+
+[stg_011.31440]
+Adette
+"But if you resist, your life might just end right here!"
+
+[stg_011.31536]
+Gainer
+"Threats like that...! They went out of fashion ages ago!!"
+
+[stg_011.33296]
+ 
+                              - Wulgusk, high school -
+
+[stg_011.33344]
+Mamado
+"...After the Great Cataclysm, people gave up the good land to the animals and plants to preserve the Earth, and built their homes in harsh places."
+
+[stg_011.33472]
+Mamado
+"This, as you know, is why the Domepolises were built in the land of Siberia."
+
+[stg_011.33568]
+Sara
+"But Mr. Mamado... The Innocent, who were one group of the people who survived the Great Cataclysm..."
+
+[stg_011.33664]
+Sara
+"I hear that they didn't follow that idea, and settled in the dry land in the middle of this continent."
+
+[stg_011.33760]
+Mamado
+"That's right. You've studied well, Sara Kodama."
+
+[stg_011.33824]
+Sara
+"Why did those Innocent make themselves into a privileged class?"
+
+[stg_011.33904]
+Mamado
+"A good question. The main reason is that they claimed to be the heirs of the Earth's culture from before the Great Cataclysm."
+
+[stg_011.34016]
+Mamado
+"They named the vast dry region Zora, tried to build their own ideal society there, and ruled people in the name of guidance."
+
+[stg_011.34144]
+Bello
+"But hey... in the end the guys they ruled beat the Innocent, didn't they?"
+
+[stg_011.34240]
+Mamado
+"You could call that a historical necessity. It's impossible for anyone to bind human freedom."
+
+[stg_011.34336]
+Sara
+"The thirst for freedom from oppression... So that's what overturned the rule of the Innocent?"
+
+[stg_011.34432]
+Mamado
+"Mm... Certainly, you could say that it was the driving force that brought down the Innocent."
+
+[stg_011.34528]
+Mamado
+"The Innocent bound their society with absolute rules in the name of 'law,' and made people obey them blindly."
+
+[stg_011.34640]
+Bello
+"In other words, they held the citizens down, so the citizens fought back."
+
+[stg_011.34720]
+Mamado
+"That the people ruled by the Innocent hardly ever made contact with the Domepolises of Siberia is an example of those laws too."
+
+[stg_011.34832]
+Mamado
+"Then again, on today's Earth every region builds its own society and culture, and keeps to a stance of not interfering with the others."
+
+[stg_011.34960]
+Bello
+"About that great disaster on the southern continent when we were little kids too, in the end hardly any news ever got here."
+
+[stg_011.35072]
+Mamado
+"They also laid down a rule called the 'Three-Day Law,' by which any crime at all was forgiven if one got away for three days."
+
+[stg_011.35184]
+Bello
+"In other words, do what you like, and whoever gets away wins."
+
+[stg_011.35248]
+Sara
+"But now that the Innocent have fallen, things are changing a lot, aren't they?"
+
+[stg_011.35328]
+Mamado
+"That's right. People from Zora are flowing into Siberia as well, and take on all kinds of work."
+
+[stg_011.35424]
+Bello
+"So those guys pulled off their Exodus."
+
+[stg_011.35472]
+Sara
+"Stop that, Bello."
+
+[stg_011.35504]
+Gainer
+(Sara... Sara Kodama...)
+
+[stg_011.35552]
+Gainer
+(She really is nice...)
+
+[stg_011.35600]
+Adette
+"......"
+
+[stg_011.35632]
+Bello
+"Wh-what's this?!"
+
+[stg_011.35664]
+Adette
+"Gainer Sanga's here, isn't he?"
+
+[stg_011.35712]
+Mamado
+"And you are?"
+
+[stg_011.35744]
+Adette
+"I'm from the Guard of the 《Siberian Railway》. Where's Gainer?"
+
+[stg_011.35808]
+Gainer
+"I'm... Gainer?"
+
+[stg_011.35840]
+Adette
+"You're suspected of the Exodus. I'm taking you into custody."
+
+[stg_011.35904]
+Gainer
+"Me?! No way!"
+
+[stg_011.35936]
+Adette
+"You can tell us all about it at the station, so come along!"
+
+[stg_011.35984]
+Gainer
+"W-whoa!"
+
+[stg_011.36016]
+Adette
+"...Sorry for the disturbance. Go on with your class."
+
+[stg_011.36064]
+Bello
+"H-hey... Sara. He's got nothing to do with it..."
+
+[stg_011.36128]
+Sara
+"He was just unlucky... But the plan can't be stopped anymore."
+
+[stg_011.36208]
+Mamado
+(Isn't the Contractor here yet...? The plan is to be carried out tonight...)
+
+[stg_011.36304]
+ 
+                               - Domepolis Wulgusk -
+
+[stg_011.36352]
+Mel
+"Look, Darling! They're getting such a big float ready! Oh! That one over there's even bigger!"
+
+[stg_011.36448]
+Garrod
+"Wow... It looks like there's a festival today!"
+
+[stg_011.36496]
+{HERO}
+"Don't get carried away. We didn't come here to have fun."
+
+[stg_011.36560]
+Garrod
+"What are you talking about? You bought a photo of a pop idol at that stall just now, {HERO}!"
+
+[stg_011.36656]
+{HERO}
+"I couldn't help it! I'm a fan of Meeya Laujin!"
+
+[stg_011.36736]
+Mel
+"Honestly...! That's men for you, even when they've got a wife."
+
+[stg_011.36816]
+Garrod
+"So who's this Meeya Laujin?"
+
+[stg_011.36864]
+{HERO}
+"No wonder you don't know her, coming from the Amerian Continent."
+
+[stg_011.36928]
+Mel
+"Meeya's from a family that's had a songstress in every generation."
+
+[stg_011.36992]
+Garrod
+"In every generation? Then has there been a Meeya since a long time ago?"
+
+[stg_011.37072]
+{HERO}
+"Yeah, that's right. And they say the first Meeya was the one who first pulled off an 《Exodus》."
+
+[stg_011.37168]
+{HERO}
+"That's why some folks worship Meeya like a guardian spirit of the Exodus."
+
+[stg_011.37248]
+{HERO}
+"But we're in luck. Word is Meeya herself's coming to the main festival tonight."
+
+[stg_011.37344]
+Garrod
+"So which one of us is forgetting the job...?"
+
+[stg_011.37392]
+Mel
+"But I wonder if it'll be okay... Gain got himself arrested as soon as we got here to Wulgusk..."
+
+[stg_011.37488]
+{HERO}
+"That's one of his traps. His face is well known, so he got caught on purpose to make them drop their guard."
+
+[stg_011.37600]
+{HERO}
+"And besides, he said he was gonna get his hands on a treasure for the job."
+
+[stg_011.37680]
+Garrod
+"Then what do we...?"
+
+[stg_011.37712]
+{HERO}
+"We go ahead with the original plan. Gain'll manage somehow on his end."
+
+[stg_011.37824]
+ 
+                  - Duke Medaiyu's mansion, dungeon -
+
+[stg_011.37872]
+Gainer
+(It's a festival day, for once. Why did this have to happen to me...?)
+
+[stg_011.37952]
+Gainer
+(Just this morning I beat Cynthia at 《Overman Battle》 and won the title of King...)
+
+[stg_011.38064]
+Siberian Railway Guard
+"There, get in..."
+
+[stg_011.38096]
+Gain
+"...Don't be so rough. I've taken quite a beating, and I'm in tatters here."
+
+[stg_011.38192]
+Siberian Railway Guard
+"Hmph... Like this, even the Black Southern Cross is a sweet little thing."
+
+[stg_011.38272]
+Gain
+"And the boy over there?"
+
+[stg_011.38304]
+Gainer
+"......"
+
+[stg_011.38336]
+Siberian Railway Guard
+"Suspected of the Exodus. Since yesterday we've been arresting every suspicious character we see."
+
+[stg_011.38432]
+Siberian Railway Guard
+"So the town police's cells are full, and we can't manage without borrowing the dungeon in Duke Medaiyu's mansion."
+
+[stg_011.38544]
+Gain
+"...I see. Just as I found out beforehand."
+
+[stg_011.38592]
+Siberian Railway Guard
+"You...?!"
+
+[stg_011.38624]
+Gain
+"Too careless, Railway man!!"
+
+[stg_011.38672]
+Gain
+"This is what you get for always looking down on people. Learn from it."
+
+[stg_011.38752]
+Gain
+"Now then... Are you coming, boy?"
+
+[stg_011.38800]
+Gainer
+"N-no... I'm..."
+
+[stg_011.38832]
+Gain
+"Plenty of complaints, but you do nothing about it yourselves... That's the nature of the People of the Domepolises, isn't it?"
+
+[stg_011.38944]
+Gainer
+"...I'm coming."
+
+[stg_011.38976]
+Gain
+"Are you sure?"
+
+[stg_011.39008]
+Gainer
+"I'm not someone who belongs here."
+
+[stg_011.39072]
+Gain
+"I'm Gain."
+
+[stg_011.39104]
+Gainer
+"I'm Gainer."
+
+[stg_011.39136]
+Gain
+"Will you go on the Exodus?"
+
+[stg_011.39184]
+Gainer
+"Yes, Gain!"
+
+[stg_011.39248]
+ 
+                                 - Wulgusk, square -
+
+[stg_011.39296]
+{HERO}
+"Woohoo! Look, Garrod! It's Meeya! The songstress Meeya!"
+
+[stg_011.39376]
+Garrod
+"Calm down, {HERO}! That's just a hologram!"
+
+[stg_011.39440]
+{HERO}
+"Who cares, who cares! It's Meeya underneath. Look at the line of that waist... I can't stand it!"
+
+[stg_011.39536]
+Mel
+"Come on, Darling! What about our job?"
+
+[stg_011.39600]
+{HERO}
+"Fret like that, and they'll get suspicious. ...Take a look around town. See... that alley over there..."
+
+[stg_011.39712]
+Mel
+"A fried noodle stand...! Darling, are you gonna eat some more?!"
+
+[stg_011.39792]
+{HERO}
+"Not that one, I mean the next alley behind it..."
+
+[stg_011.39856]
+Garrod
+"Is that... a Silhouette Machine like the Railway Guard uses?"
+
+[stg_011.39936]
+{HERO}
+"Yeah... Looks like the Railway's got wind that this Wulgusk's going on an Exodus too."
+
+[stg_011.40032]
+{HERO}
+"That's why they're going crazy, arresting everybody who looks like joining the Exodus."
+
+[stg_011.40128]
+Kejinan
+"Hey, you there..."
+
+[stg_011.40160]
+{HERO}
+"What is it, sir?"
+
+[stg_011.40192]
+Kejinan
+"You... Weren't you just talking about the Exodus or something?"
+
+[stg_011.40272]
+{HERO}
+"Heavens, no! My stomach hurts, and I was looking for a toilet."
+
+[stg_011.40352]
+{HERO}
+"Excuse me... Oh, shit..."
+
+[stg_011.40384]
+Enge
+"Whoa! That's disgusting, hey! Get to a toilet already!"
+
+[stg_011.40464]
+Kejinan
+"Well... We of the Siberian Railway Guard've got our eyes open. So don't try anything funny."
+
+[stg_011.40560]
+Garrod
+"What's with those guys...? They're just small fry, and they act so big."
+
+[stg_011.40640]
+{HERO}
+"The 《Siberian Railway》 controls the trade and traffic of this whole Gallia Continent."
+
+[stg_011.40720]
+{HERO}
+"To put it another way, it's got folks' lives completely in its grip."
+
+[stg_011.40800]
+Garrod
+"Then the reason they hate the Exodus so much is..."
+
+[stg_011.40880]
+{HERO}
+"If the People move around as they please, the profits and rights that the Railway's got a monopoly on go down the drain."
+
+[stg_011.40976]
+{HERO}
+"So in the name of control, they won't allow any Exodus."
+
+[stg_011.41040]
+Mel
+"Never mind that, Darling! We've gotta hurry!"
+
+[stg_011.41104]
+{HERO}
+"Hm? There's still a little time before we said we'd meet Gain."
+
+[stg_011.41168]
+Mel
+"Not that! ...Darling... You need the toilet, don't you? If you don't hurry, you'll have an accident..."
+
+[stg_011.41280]
+{HERO}
+"Listen... You..."
+
+[stg_011.41312]
+Gainer
+"Gain, where are we?"
+
+[stg_011.41360]
+Gain
+"This is Duke Medaiyu's collection room."
+
+[stg_011.41408]
+Gainer
+"It's pitch dark and I can't see much, but it looks like there are old Overmen, and machines I've never seen..."
+
+[stg_011.41520]
+Gain
+"Duke Medaiyu, the lord of the Domepolis Wulgusk, makes a work of art out of anything and everything."
+
+[stg_011.41632]
+Gain
+"Machines, artworks, books, technology... They say his collection of things from before the Great Cataclysm is really something."
+
+[stg_011.41744]
+Gain
+"And thanks to that, we get our treasure too. ...There, we've come to what we're after."
+
+[stg_011.41856]
+Gainer
+"Huh...?"
+
+[stg_011.41888]
+Gain
+"I'll turn on the light."
+
+[stg_011.41952]
+Gainer
+"What's this?!"
+
+[stg_011.41984]
+Gain
+"An Overman that Duke Medaiyu acquired without telling the central government. He must have had something in mind."
+
+[stg_011.42080]
+Gainer
+"It doesn't look like an antique..."
+
+[stg_011.42128]
+Gainer
+"Those footsteps... Something's coming?!"
+
+[stg_011.42176]
+Gain
+"A Railway Dogozzo. So they've chased us all the way here!"
+
+[stg_011.42256]
+Gain
+"Boy! Start up this Overman!"
+
+[stg_011.42320]
+Gainer
+"Huh...? But...?!"
+
+[stg_011.42352]
+Gain
+"Can't you do it?"
+
+[stg_011.42384]
+Gainer
+"...I'll do it...!"
+
+[stg_011.42448]
+ 
+                     - Inside Duke Medaiyu's mansion -
+
+[stg_011.42496]
+Ana
+"Lioubov, let's hurry and go see the festival!"
+
+[stg_011.42560]
+Lioubov
+"Please wait, Princess. There seems to be some noise downstairs..."
+
+[stg_011.42640]
+Ana
+"I'm sure it's part of the festival. Isn't it, Linck, Linna, Lins?"
+
+[stg_011.42720]
+Linxes
+"Squeak!"
+
+[stg_011.42752]
+Ana
+"What's the matter, you three?"
+
+[stg_011.42784]
+Lioubov
+"P-Princess... What is that?!"
+
+[stg_011.42832]
+Ana
+"The light of a Photon Mat...?! There's something under the floor!"
+
+[stg_011.42896]
+Linxes
+"!"
+
+[stg_011.42912]
+Ana
+"An Overman?!"
+
+[stg_011.42944]
+Lioubov
+"Princess, please get back! There's a man on the Overman's hand..."
+
+[stg_011.43024]
+Gain
+"You've got quite a talent for this, boy. You'd do for a driver, at least."
+
+[stg_011.43104]
+Ana
+"Who are you?"
+
+[stg_011.43136]
+Gain
+"Princess Ana Medaiyu, I presume? Won't you come and see the festival?"
+
+[stg_011.43216]
+Ana
+"I was just on my way!"
+
+[stg_011.43264]
+Gain
+"That's convenient. Please leave it to me to escort you."
+
+[stg_011.43328]
+Lioubov
+"Y-you mustn't!"
+
+[stg_011.43360]
+Gain
+"As the Princess wishes to go outside, I have shaken off the hands of the devil to come here."
+
+[stg_011.43456]
+Ana
+"Then chase away this Lioubov too!"
+
+[stg_011.43504]
+Lioubov
+"My goodness...!"
+
+[stg_011.43536]
+Gain
+"You heard her, Gainer. Give Princess Ana a courteous welcome."
+
+[stg_011.43616]
+Ana
+"Linck, Linna, Lins! Let's go!"
+
+[stg_011.43664]
+Gain
+"And that's how it is, miss. We'll be borrowing her."
+
+[stg_011.43728]
+Lioubov
+"Oh, sir! I am... the Princess's tutor, my name is Lioubov Smettana."
+
+[stg_011.43808]
+Gain
+"A name to make the heart beat faster."
+
+[stg_011.43840]
+Lioubov
+"Eek!"
+
+[stg_011.43872]
+Gain
+"So {HERO} and the others have started too...!"
+
+[stg_011.43904]
+Gain
+"Gainer! Take me to the station! After that, deliver the Princess to the Five Sages who are leading the festival!"
+
+[stg_011.44016]
+Lioubov
+"S-sir! What is happening?!"
+
+[stg_011.44080]
+Gain
+"The festival's beginning. An extra big and flashy one... a festival called the Exodus...!"
+
+[stg_011.44176]
+Lioubov
+"A-an Exodus?!"
+
+[stg_011.44240]
+Yassaba
+"For crying out loud! Aren't you ashamed of yourselves, the whole damn lot of you?!"
+
+[stg_011.44320]
+Enge
+"Eek...!"
+
+[stg_011.44352]
+Yassaba
+"The Guard gets wiped out, the whole city goes on an Exodus... and on top of that, the lord's daughter gets kidnapped!"
+
+[stg_011.44464]
+Kejinan
+"B-but, Captain Yassaba!"
+
+[stg_011.44512]
+Kejinan
+"On top of the Black Southern Cross, they had a blazing Mobile Suit pilot, and even some crazy guy who's called The Heat!"
+
+[stg_011.44656]
+Enge
+"And then an Overman nobody knows came out too..."
+
+[stg_011.44720]
+Yassaba
+"That's most likely one of the treasures Duke Medaiyu's been collecting."
+
+[stg_011.44800]
+Adette
+"Captain, what does this Duke Medaiyu say about the Exodus?"
+
+[stg_011.44896]
+Yassaba
+"Hmph... That spineless coward... He just keeps saying that he's a victim too, his daughter was taken, and he knows nothing about any plan."
+
+[stg_011.45008]
+Adette
+"So the People moved the City Units and went on the Exodus all by themselves?"
+
+[stg_011.45120]
+Yassaba
+"I bet they hired an Exodus Contractor to carry out this big, stupid plan."
+
+[stg_011.45216]
+Enge
+"So what'll we do, Captain?"
+
+[stg_011.45264]
+Yassaba
+"What do you think?! We run 'em down, and make 'em sorry to death that they ever went on an Exodus!"
+
+[stg_011.45376]
+Yassaba
+"People who go on an Exodus don't need any mercy or pity!"
+
+[stg_011.45456]
+Enge
+"B-but, Captain... Those Contractors are pretty good."
+
+[stg_011.45536]
+Kejinan
+"That's right! They've even gone and brought a Gundam!"
+
+[stg_011.45616]
+Yassaba
+"Don't worry. We've got my Rushrod. And besides..."
+
+[stg_011.45696]
+Jaboli
+"Captain Yassaba, I've finished making arrangements with those people. They're due to join us the day after tomorrow."
+
+[stg_011.45792]
+Yassaba
+"If they hire a Contractor, then we just hire ourselves some helpers too. Get ready to move out! We're going after 'em!"
+
+[stg_011.45904]
+Kejinan
+"R-roger!"
+
+[stg_011.45936]
+Adette
+"You're raring to go, Captain... That's the man I set my sights on."
+
+[stg_011.46016]
+Yassaba
+"Kill everyone who had a hand in the Exodus, every last one of them!"
+
+[stg_011.46080]
+Yassaba
+"But that Overman with the hair, I'll crush with my own hands...! With my Rushrod!"
+
+[stg_011.46208]
+ 
+                                  - Bachclon, bridge -
+
+[stg_011.46256]
+Gach
+"Just what one expects of the Black Southern Cross and his friends. Splendid work."
+
+[stg_011.46336]
+Gain
+"So far it's gone better than even I imagined. Luck must be with you."
+
+[stg_011.46432]
+Garrod
+"Gain, who are these old guys?"
+
+[stg_011.46480]
+Gain
+"They're the Five Sages of Wulgusk, who asked me to design the Exodus."
+
+[stg_011.46560]
+Gach
+"I am Gach Wigel."
+
+[stg_011.46608]
+Pelhar
+"I'm Pelhar Pey. I'm a doctor."
+
+[stg_011.46672]
+Citran
+"I am Citran Vie."
+
+[stg_011.46704]
+Manman
+"I'm Manman Douton."
+
+[stg_011.46752]
+{HERO}
+(This is bad... There's no way I can remember all those names...)
+
+[stg_011.46816]
+Mel
+(It's okay, Darling. I've written 'em all down.)
+
+[stg_011.46896]
+Garrod
+"Huh? You say Five Sages, but there's only four of you."
+
+[stg_011.46960]
+Pelhar
+"We took the name after the legendary Five Sages, the first who made an Exodus succeed."
+
+[stg_011.47056]
+{HERO}
+"The legendary Five Sages... The first Meeya was one of them, right?"
+
+[stg_011.47120]
+Gain
+"Be a fan later. We need to gain as much distance as we can before the Railway comes after us."
+
+[stg_011.47232]
+Manman
+"What?! The Railway's coming after us?!"
+
+[stg_011.47296]
+Gain
+"Of course. If they let one Exodus go, the whole Railway loses its hold over people."
+
+[stg_011.47392]
+Gain
+"They'll stake their pride on stopping this Exodus."
+
+[stg_011.47472]
+Citran
+"Do you think that Duke Medaiyu, the lord of Wulgusk, will help the Railway too?"
+
+[stg_011.47552]
+Gach
+"That is quite possible. And that is exactly why I had the Contractor do a job for us."
+
+[stg_011.47648]
+Ana
+"Do you mean me, perhaps?"
+
+[stg_011.47696]
+Gach
+"Quite so. Princess Ana... as the youngest daughter of Duke Medaiyu, you will be our hostage."
+
+[stg_011.47792]
+Ana
+"Yes, I understand! Then I'll go on the Exodus with you too, as a hostage!"
+
+[stg_011.47888]
+Garrod
+"That girl... Does she really understand the spot she's in...?"
+
+[stg_011.47952]
+{HERO}
+"Well, why not? It's a lot better than having her cry that she wants to go home."
+
+[stg_011.48032]
+Ana
+"From what I can see, you don't seem to be bad people."
+
+[stg_011.48096]
+{HERO}
+"Well... If anything about us is bad, it's just our heads."
+
+[stg_011.48144]
+Mel
+"That's a bit too honest, Darling!"
+
+[stg_011.48192]
+Ana
+"By the way, where is Gainer, who carried me here?"
+
+[stg_011.48256]
+Gain
+"That boy should be with the Overman, in the hangar."
+
+[stg_011.48336]
+Mel
+"Then allow me to show you the way, Princess..."
+
+[stg_011.48384]
+Ana
+"Please do. Come on, everyone!"
+
+[stg_011.48432]
+{HERO}
+"You don't mind? Letting her do whatever she likes like that?"
+
+[stg_011.48480]
+Gain
+"...I said that I don't pick my methods, but I do feel a pang of conscience over this. It's the least I can do, as they say."
+
+[stg_011.48592]
+{HERO}
+"Okay, Gain. I think you and me are gonna get along just fine."
+
+[stg_011.48656]
+Gach
+"...By the way, Contractor. As to what comes next, there's a slightly awkward problem..."
+
+[stg_011.48752]
+Garrod
+"Don't worry! If the Railway shows up, we'll beat 'em back!"
+
+[stg_011.48832]
+Gach
+"No... It's not our pursuers, it's this Bachclon."
+
+[stg_011.48896]
+Gain
+"I left it to you to arrange for that."
+
+[stg_011.48944]
+Gach
+"Well... The engine just won't be tuned right, and at this rate it looks like it will stop moving sooner or later."
+
+[stg_011.49056]
+Gain
+"Hold on a second...! You mean we'll be stranded?"
+
+[stg_011.49120]
+Gach
+"That is what it comes to..."
+
+[stg_011.49152]
+Gain
+"Now that's a problem... Even I didn't expect that one."
+
+[stg_011.49216]
+Garrod
+"{HERO}! You're a wandering Repairman, aren't you?! Can't you do something about it?!"
+
+[stg_011.49312]
+{HERO}
+"That's easy for you to say! ...Sure, me and Gunleon can pull off any kind of repair."
+
+[stg_011.49408]
+{HERO}
+"But if we get stranded, we'll take the full brunt of the attacks of the Railway and the bandits."
+
+[stg_011.49504]
+Gain
+"In any case, it's dangerous to stand still. We'll have to coax it along, and do the repairs on the move..."
+
+[stg_011.49600]
+Gain
+"Can I leave it to you, {HERO}?"
+
+[stg_011.49632]
+{HERO}
+"Yeah, leave the repairs to me. ...And while I'm at it, I'll do something about that coaxing it along too."
+
+[stg_011.49728]
+Garrod
+"Do something... You mean you've got a way to pull those huge City Units?"
+
+[stg_011.49824]
+{HERO}
+"Well, don't you worry. I'll try and get in touch with some old pals."
+
+[stg_011.49888]
+{HERO}
+"They're a bit rough, but they sure know their stuff..."
+
+[stg_011.49968]
+Garrod
+"Let's see... Before the long trip, I'd better buy some parts I can use on the GX..."
+
+[stg_011.50064]
+Mel
+"Oh! Garrod! They were selling Mobile Suit parts at the bazaar over there."
+
+[stg_011.50160]
+Mel
+"And they said it was a real find!"
+
+[stg_011.50208]
+Garrod
+"Really?! I've gotta buy that!"
+
+[stg_011.50256]
+Garrod
+"But it was so cheap that I bought it without thinking. What's this good for, anyway...?"
+
+[stg_011.50352]
+Mel
+"So what? Even if it's junk, if you hang on to it, the day might come when you can use it for something."
+
+[stg_011.50448]
+Garrod
+"...You're right. Well... If it really gets in the way, I can just throw it out..."
+

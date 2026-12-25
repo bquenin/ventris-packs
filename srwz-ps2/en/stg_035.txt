@@ -1,0 +1,1624 @@
+[stg_035.31104]
+{HERO}
+"Is it around here that Asakim's coming, Mel?!"
+
+[stg_035.31168]
+Mel
+"Y-yeah! We should be able to meet up with him at this point, but..."
+
+[stg_035.31232]
+{HERO}
+"He saved your life, after all. This is where I pay him back for it."
+
+[stg_035.31312]
+Mel
+"Darling! Something's here!"
+
+[stg_035.31360]
+Chiram Soldier
+"There was a weak reaction, so I moved the unit out, but it seems that it's not the Singularity in question."
+
+[stg_035.31456]
+Chiram Soldier
+"What shall we do, Captain? Contact the main force and wait for instructions?"
+
+[stg_035.31536]
+Chiram Soldier
+"There's no need for that. As there was a reaction, we destroy the machines and capture those people."
+
+[stg_035.31632]
+Mel
+"Darling, it's the Chiram!!"
+
+[stg_035.31680]
+{HERO}
+"Was Asakim being chased by the Chiram?!"
+
+[stg_035.31744]
+{HERO}
+"We're doing this, Mel! If they're coming at us, there's no need to hold back!"
+
+[stg_035.31824]
+Mel
+"Okay! Let's beat those guys before Asakim gets here!"
+
+[stg_035.31904]
+{HERO}
+"Here I come, Chiram! I've got nothing against you, but I owe a guy, and that's how the world works!"
+
+[stg_035.32000]
+{HERO}
+"You look like you're up for it too, so I'm gonna tear you down with a bang!!"
+
+[stg_035.32080]
+{HERO}
+"Nothing to it!"
+
+[stg_035.32112]
+Mel
+"That's my Darling! ...When you go wild like that, does it bring back the old days a little?"
+
+[stg_035.32208]
+{HERO}
+"...I've forgotten all about the time before the Chief picked me up."
+
+[stg_035.32256]
+{HERO}
+"'Cause I ain't The Crusher now, I'm The Heat!"
+
+[stg_035.32336]
+Mel
+"Okay...!"
+
+[stg_035.32368]
+{HERO}
+"But... where'd that Asakim go...?"
+
+[stg_035.32432]
+Mel
+"Wait, Darling! Something else is coming!"
+
+[stg_035.32496]
+Mel
+"The Chiram... ran away!"
+
+[stg_035.32544]
+{HERO}
+"Well... I guess they were trembling with fear at how hot I am."
+
+[stg_035.32608]
+Mel
+"Of course they were, with you going wild like that... Did it bring back the old days a little?"
+
+[stg_035.32704]
+Mel
+"Now it's the Federation Forces!"
+
+[stg_035.32736]
+{HERO}
+"Just how much trouble has that Asakim got himself into?!"
+
+[stg_035.32800]
+{HERO}
+"Tch! When they all shoot at once like that, I can't dodge 'em all!!"
+
+[stg_035.32880]
+Mel
+"Eeeek!"
+
+[stg_035.32912]
+{HERO}
+"Are you all right, Mel?!"
+
+[stg_035.32944]
+Mel
+"I-I'm all right, but Darling, you're hurt!!"
+
+[stg_035.33024]
+{HERO}
+"Don't you get scared, Mel! This is nothing, compared to the Chief's fist when he's serious...!"
+
+[stg_035.33120]
+{HERO}
+"Let's go, Gunleon! Here's a shot of fighting spirit!!"
+
+[stg_035.33168]
+Mel
+"Wow! Gunleon's power went up with Darling's spirit!"
+
+[stg_035.33248]
+{HERO}
+"My heat's lit a fire in Gunleon! This guy's my other half, after all!"
+
+[stg_035.33328]
+Asakim
+"Impressive as ever, The Heat."
+
+[stg_035.33376]
+Mel
+"Asakim! You're safe!"
+
+[stg_035.33424]
+Asakim
+"I am sorry, Mel, {HERO}. I have dragged you into my affairs."
+
+[stg_035.33504]
+{HERO}
+"Don't let it bother you, brother! We're wanted by the Federation Forces anyway!"
+
+[stg_035.33584]
+{HERO}
+"For a pal, I'll eat the poison, and the plate it came on!"
+
+[stg_035.33648]
+Asakim
+"Thank you, The Heat. You are a good man."
+
+[stg_035.33712]
+{HERO}
+"I'm glad of the compliment, but first we've gotta clean up the enemy! Let's go, brother!"
+
+[stg_035.33792]
+Asakim
+"Yeah..."
+
+[stg_035.33824]
+Jiron
+"Hold on a minute!"
+
+[stg_035.33856]
+Garrod
+"We've finally found you, {HERO}!"
+
+[stg_035.33904]
+Rag
+"Thanks for showing us the way, Captain Lowen."
+
+[stg_035.33952]
+Lowen
+"Not at all...! This much is no trouble."
+
+[stg_035.34016]
+{HERO}
+"What's this, you guys...? What'd you come here for?"
+
+[stg_035.34064]
+Sara
+"What a way to talk! When we came all this way to save you!"
+
+[stg_035.34128]
+Gainer
+"That's right! What do you think would've happened if that gentleman hadn't found you?!"
+
+[stg_035.34240]
+{HERO}
+"I'm glad of the thought, but... this is just something that Asakim asked me to do, personal-like..."
+
+[stg_035.34336]
+Jiron
+"Don't treat us like strangers! At times like this, we help each other out!"
+
+[stg_035.34416]
+Loran
+"You've helped us plenty of times too, {HERO}. We'll lend you a hand."
+
+[stg_035.34496]
+{HERO}
+"You guys..."
+
+[stg_035.34512]
+Holland
+"What's this, repairman...? If you're saying that we're in the way, we'll go home."
+
+[stg_035.34592]
+Gain
+"You manage the rest by yourself, {HERO}."
+
+[stg_035.34640]
+{HERO}
+"Don't be so cold! I'm grateful to you, with all my might!"
+
+[stg_035.34704]
+Adette
+"You're too damn hot!"
+
+[stg_035.34736]
+Renton
+"Eureka..."
+
+[stg_035.34768]
+Eureka
+"I'll move Nirvash... Renton, please navigate."
+
+[stg_035.34848]
+Renton
+"But... Eureka... It looks like you're not feeling well..."
+
+[stg_035.34912]
+Eureka
+"I'm all right... I'm all right, so don't worry about me when you don't need to..."
+
+[stg_035.34992]
+Renton
+"O... okay..."
+
+[stg_035.35024]
+Lowen
+"It appears that the enemy is an unmanned unit! I too will take part in the battle!"
+
+[stg_035.35104]
+Quattro
+"Can you do it, Captain Lowen?"
+
+[stg_035.35152]
+Lowen
+"I came to this land to test my machine as well...! I will show you that I can!"
+
+[stg_035.35232]
+{HERO}
+"OK, Captain, sir! I'm gonna count on you too!"
+
+[stg_035.35296]
+Asakim
+"{HERO}... You seem to be blessed with good friends."
+
+[stg_035.35360]
+{HERO}
+"You're one of them too, Asakim!"
+
+[stg_035.35408]
+Asakim
+"Thank you."
+
+[stg_035.35440]
+Asakim
+(Friends... It has a sweet ring. It reminds me of the old days.)
+
+[stg_035.35504]
+Mel
+"Then today we're having a big teardown party! Everybody, follow Darling!!"
+
+[stg_035.35584]
+Gainer
+(What a terrible joke...!)
+
+[stg_035.35632]
+Setsuko
+"I have found you...! Asakim Dowen!"
+
+[stg_035.35696]
+Asakim
+"......"
+
+[stg_035.35728]
+Setsuko
+"Know my anger and my sorrow in your own flesh!"
+
+[stg_035.35792]
+{HERO}
+"Is she after Asakim?!"
+
+[stg_035.35840]
+Mel
+"Darling! Protect Asakim!!"
+
+[stg_035.35888]
+{HERO}
+"You don't have to tell me that!!"
+
+[stg_035.35920]
+Setsuko
+"Asakim, prepare yourself!!"
+
+[stg_035.35952]
+{HERO}
+"Oh no, you don't!!"
+
+[stg_035.35984]
+Mel
+"Eeeeeeek!!"
+
+[stg_035.36016]
+{HERO}
+"Damn iiiit! How dare you do that to Mel!!"
+
+[stg_035.36080]
+Setsuko
+"Why...?! Why do you get in my way?!"
+
+[stg_035.36144]
+Garrod
+"Th-this ringing in my ears?!"
+
+[stg_035.36192]
+Matthieu
+"Is there going to be another shift?!"
+
+[stg_035.36240]
+Mel
+"I-it's the same...! It's the same as when Papa disappeared!!"
+
+[stg_035.36304]
+{HERO}
+"Mel!"
+
+[stg_035.36320]
+Mel
+"I'm starting to remember... That day, Papa and Darling were riding in Gunleon..."
+
+[stg_035.36416]
+Mel
+"and they were fighting a drifting Breaker, and they took damage like today, and Darling got hurt..."
+
+[stg_035.36528]
+{HERO}
+"Pull yourself together, Mel! This ain't the time to be thinking about that!"
+
+[stg_035.36608]
+Mel
+"Darling...!"
+
+[stg_035.36640]
+Toshiya
+"The ringing's stopped?!"
+
+[stg_035.36672]
+Julie
+"There won't be a Space-Time Shift...?!"
+
+[stg_035.36720]
+Setsuko
+"I do not know who you are...! But if you get in my way, I will not forgive you!"
+
+[stg_035.36816]
+{HERO}
+"That's just what I want, sis! I'm gonna make you regret going after my pal, and hurting Mel!"
+
+[stg_035.36912]
+Asakim
+"Be careful, {HERO}...! She is formidable."
+
+[stg_035.36976]
+Asakim
+"But you must not take her life. I want to know the reason why she attacks me."
+
+[stg_035.37072]
+{HERO}
+"Roger, Asakim!"
+
+[stg_035.37104]
+{HERO}
+"You'd better be grateful, sis! For my pal's sake, I'll stop at tearing you half down today!"
+
+[stg_035.37200]
+Loran
+"In the end, the Federation's machines this time... were all unmanned."
+
+[stg_035.37264]
+Sochie
+"It's a relief not to be fighting people, but it's kind of really creepy..."
+
+[stg_035.37328]
+Quattro
+"Captain Lowen, do you have any information on this unit?"
+
+[stg_035.37392]
+Lowen
+"I believe that it is probably the Frontier Guard. A lack of manpower must be the reason for the unmanned machines."
+
+[stg_035.37488]
+Asakim
+"You saved me, {HERO}. I thank you and your friends."
+
+[stg_035.37552]
+{HERO}
+"I don't need any thanks. ...So, you... Are the Chiram and the Federation after you?"
+
+[stg_035.37632]
+Asakim
+"It is as you see. ...Though I cannot tell you the reason here."
+
+[stg_035.37728]
+{HERO}
+"Who was that lady just now, the one who was so worked up?"
+
+[stg_035.37792]
+Asakim
+"I have no idea at all about her. Only that she has been chasing after me all this time."
+
+[stg_035.37888]
+Asakim
+"It may be that she has mistaken me for someone else."
+
+[stg_035.37968]
+{HERO}
+"Are you going, Asakim?"
+
+[stg_035.38000]
+Asakim
+"I am sorry... To ask a favor of you and then just leave, it is as if I had made use of you..."
+
+[stg_035.38096]
+Asakim
+"And when you were even injured."
+
+[stg_035.38144]
+{HERO}
+"Don't let it bother you. This ain't even a scratch."
+
+[stg_035.38208]
+Asakim
+"It comes from your strong spirit."
+
+[stg_035.38256]
+{HERO}
+"I guess so. That's something the Chief drilled into me."
+
+[stg_035.38304]
+Asakim
+"If the heart does not break, you do not scream with pain either... I hope that we meet again, {HERO}."
+
+[stg_035.38400]
+{HERO}
+"When you've cleaned up that trouble of yours, come and see me. Let's take our time over a drink."
+
+[stg_035.38480]
+Asakim
+"I will. Let us meet again, The Heat..."
+
+[stg_035.38544]
+Gainer
+"What a mysterious person he is..."
+
+[stg_035.38592]
+Sara
+"He shows up just like that, and leaves just like that... Like the wind..."
+
+[stg_035.38656]
+Mel
+"......"
+
+[stg_035.38688]
+{HERO}
+"What's wrong, Mel? You didn't even say goodbye to that Asakim you like so much."
+
+[stg_035.38768]
+Mel
+"Darling..."
+
+[stg_035.38800]
+Mel
+"Darling, could it be that you know something about when Papa disappeared...?"
+
+[stg_035.38880]
+{HERO}
+"That's..."
+
+[stg_035.38896]
+Mel
+"So you do know something! Why?! Why are you hiding it, Darling?!"
+
+[stg_035.39008]
+{HERO}
+"...It's not the time to talk about it yet."
+
+[stg_035.39056]
+Setsuko
+"I-I cannot afford to lose the Virgola here...!"
+
+[stg_035.39120]
+{HERO}
+"Get ready, sis! I'm gonna put that patchwork out of its misery for good!"
+
+[stg_035.39200]
+Setsuko
+"I will not let you! This Virgola is my life!"
+
+[stg_035.39264]
+{HERO}
+"Tch... She got away...!"
+
+[stg_035.39296]
+Asakim
+"Does she still mean to chase me...?"
+
+[stg_035.39360]
+Chiram Soldier
+"They may not have the power of those two, but it seems that there are a certain number of small Singularities in this world."
+
+[stg_035.39472]
+Chiram Soldier
+"If we capture those too, they'll be a strength for the Chiram...! We'll have you!"
+
+[stg_035.39552]
+Asakim
+"Setsuko Ohara... Are you still chasing me?"
+
+[stg_035.39616]
+Setsuko
+"Are you not the one who has business with me?! Asakim Dowen!"
+
+[stg_035.39696]
+Asakim
+"You seem to be under some misapprehension..."
+
+[stg_035.39744]
+{HERO}
+"That's a pretty stylish machine you're riding, sis!"
+
+[stg_035.39808]
+Setsuko
+"Are you making fun of my Virgola?!"
+
+[stg_035.39856]
+{HERO}
+"The other way around. I'm a repairman, so I don't dislike somebody who takes good care of their machine."
+
+[stg_035.39936]
+Setsuko
+"Even so, if you are one of Asakim's friends, I will not hesitate to fight you!"
+
+[stg_035.40032]
+{HERO}
+"That suits me fine! If you're gonna lay a hand on my pal, I'll take you on!!"
+
+[stg_035.40112]
+Lowen
+"This Chaos Leo is a machine made to protect order in a world in confusion!"
+
+[stg_035.40208]
+Lowen
+"I will show you that power now!"
+
+[stg_035.40288]
+ 
+                         - Freeden, recreation room -
+
+[stg_035.40336]
+Renton
+(...Sis... I looked up Del Cielo on the UN, and I found out something shocking.)
+
+[stg_035.40432]
+Renton
+(Ciudades del Cielo... The capital in the sky... The holy place of Vodarac...)
+
+[stg_035.40512]
+Renton
+(They say that it was destroyed by a special unit of the Forces of the United Federation of Predgio Towers...)
+
+[stg_035.40592]
+Eureka
+"So you know about Del Cielo now..."
+
+[stg_035.40640]
+Eureka
+"......"
+
+[stg_035.40672]
+Renton
+"Eureka... Do you and Holland know that lady, Tiptory?"
+
+[stg_035.40768]
+Renton
+"It looked like Holland was worried that she might do you some harm..."
+
+[stg_035.40880]
+Eureka
+"It can't be helped... I'd deserve it if she did..."
+
+[stg_035.40944]
+Renton
+"What do you mean, deserve it...?"
+
+[stg_035.40976]
+Eureka
+"It can't be helped!"
+
+[stg_035.41008]
+Eureka
+"...Because I killed a whole lot of people in Del Cielo..."
+
+[stg_035.41088]
+Eureka
+"To exterminate the people who lived in that city... That was the mission that we, the SOF, had been given..."
+
+[stg_035.41184]
+Renton
+"SOF?! What's that...?"
+
+[stg_035.41232]
+Eureka
+"The unit that Holland and I were in... It's a special unit of the military..."
+
+[stg_035.41296]
+Renton
+"Then... you can't mean...! What Gekkostate used to be...?!"
+
+[stg_035.41376]
+Eureka
+"That's right... Just a unit of killers, who'd do anything if they were ordered to..."
+
+[stg_035.41456]
+Renton
+"...So the rumor that Holland and the others had deserted from the military was true..."
+
+[stg_035.41536]
+Renton
+"But why?! Why did you do something like that...?!"
+
+[stg_035.41600]
+Eureka
+"...There was no reason. I just carried it out... That was my proof that I could be me."
+
+[stg_035.41696]
+Eureka
+"And... back then, there was nothing I could believe in but Nirvash and Holland."
+
+[stg_035.41792]
+Eureka
+"So if Holland told me to fight, I fought..."
+
+[stg_035.41856]
+Renton
+"No way... Then the one who commanded that operation was..."
+
+[stg_035.41936]
+Eureka
+"The leader of our team, the SOF First Mobile Unit, was... Holland."
+
+[stg_035.42016]
+Renton
+"......"
+
+[stg_035.42048]
+Eureka
+"And it was during that operation that I found Maurice and the others."
+
+[stg_035.42128]
+Renton
+"But... But you couldn't help it, right? Burning a town is part of war too, and you were a soldier..."
+
+[stg_035.42240]
+Eureka
+"You don't understand!"
+
+[stg_035.42272]
+Renton
+"Oh..."
+
+[stg_035.42304]
+Eureka
+"I don't know about the others, but I'm still fighting a war, even now."
+
+[stg_035.42384]
+Eureka
+"What we do isn't a game or a sport. When we fight, human beings are hurt, and they die..."
+
+[stg_035.42496]
+Eureka
+"Maybe you haven't noticed, Renton... but you're taking part in it too, in this war."
+
+[stg_035.42608]
+Eureka
+"I mean to atone for the crimes we committed, in whatever way I can... But more than that, we have to survive..."
+
+[stg_035.42720]
+Eureka
+"We have to survive and fulfill our mission. For that, I'll do anything."
+
+[stg_035.42816]
+Renton
+"Then did you bring me along from Bellforest just to make me fight, Eureka...?!"
+
+[stg_035.42928]
+Eureka
+"That's right. Because without you, Nirvash doesn't move the way it should."
+
+[stg_035.43008]
+Renton
+"...!"
+
+[stg_035.43040]
+Eureka
+"Because without Nirvash, we can't fulfill our mission..."
+
+[stg_035.43120]
+Renton
+"What the heck is that?!"
+
+[stg_035.43152]
+Renton
+"If you're tied down by that mission, you're no different from a soldier who follows orders!"
+
+[stg_035.43232]
+Renton
+"...That's not how it is, Eureka. You saved Maurice and the others at Del Cielo..."
+
+[stg_035.43328]
+Renton
+"From that time on, you must have stopped being someone who just obeys the military's orders."
+
+[stg_035.43408]
+Eureka
+"Have I... changed...?"
+
+[stg_035.43456]
+Renton
+"Mrs. Tiptory said so too, remember?"
+
+[stg_035.43520]
+Eureka
+"...Maybe I have changed... Maybe I've changed, ever since you came..."
+
+[stg_035.43632]
+Renton
+"Wait, Eureka! Eurekaaa!"
+
+[stg_035.43696]
+{HERO}
+"What's wrong, Renton? Eureka went flying out of here with one hell of a look on her face."
+
+[stg_035.43776]
+Roybea
+"I get that Gainer's confession hit you hard, but if you rush things too much, it'll backfire, boy."
+
+[stg_035.43872]
+Renton
+"...It's nothing like that... I don't know what's going on either..."
+
+[stg_035.43952]
+Renton
+(I don't know... I don't know why, but I... I want to be of help to Eureka...)
+
+[stg_035.44048]
+Renton
+(Because that's what I chose...!)
+
+[stg_035.44096]
+Renton
+"Sorry! I'm going after Eureka!"
+
+[stg_035.44160]
+Mel
+"Renton...!"
+
+[stg_035.44192]
+{HERO}
+"Man, hot blood, youth, passion! It reminds me of when I was young."
+
+[stg_035.44272]
+Sara
+"So there was a time when you were young too, {HERO}..."
+
+[stg_035.44336]
+Bello
+"Of course there was, but somehow it doesn't sound right..."
+
+[stg_035.44400]
+{HERO}
+"Heh... There was a time when even I was burning with dreams, like Renton."
+
+[stg_035.44480]
+Mel
+"That sounds like you're full of complaints now... You've got yourself a lovely wife, so aren't you happy?"
+
+[stg_035.44576]
+{HERO}
+"Yeah, yeah... If I pick that apart, I'll waste our precious time, and I can't have that."
+
+[stg_035.44672]
+Mel
+"Yeah... Captain Jamil went and lent us the Freeden's UN, after all."
+
+[stg_035.44768]
+Gainer
+"Then let's get started, {HERO}."
+
+[stg_035.44816]
+{HERO}
+"Right... First, the search conditions are... let's see..."
+
+[stg_035.44864]
+Garrod
+"But is it going to work? Looking for somebody on the UN..."
+
+[stg_035.44928]
+Techs
+"There are many ways to use the UN, apart from watching the news that runs on it or using it as a database."
+
+[stg_035.45040]
+Techs
+"One can play a game against someone far away, as Gainer does, or write freely in the free spaces, for instance."
+
+[stg_035.45168]
+Garrod
+"It looks like Renton and Eureka were looking something up on the UN here, too."
+
+[stg_035.45248]
+Toniya
+"Maybe that's the reason Eureka went rushing out..."
+
+[stg_035.45328]
+Witz
+"But why'd they come all this way to use the Freeden's UN?"
+
+[stg_035.45424]
+Witz
+"Don't tell me the Gekko-Go hasn't got a terminal."
+
+[stg_035.45472]
+Roybea
+"Maybe they're saving electricity?"
+
+[stg_035.45520]
+Bello
+"I could believe it. Rumor has it that Hap guy from Gekkostate is pretty stingy."
+
+[stg_035.45616]
+Techs
+"The truth is a little different. From what I have heard, Gekkostate dislike the UN."
+
+[stg_035.45712]
+Sara
+"When it's so useful once you've mastered it... They really are weird people..."
+
+[stg_035.45776]
+Toniya
+"That 'ray=out' would get more readers too, if they published it on the UN instead of printing it."
+
+[stg_035.45888]
+Bello
+"Never mind their side of it. We're going to make the most of the UN, Mel."
+
+[stg_035.45984]
+Mel
+"Yeah... Maybe somebody's written on the UN that they've seen Papa."
+
+[stg_035.46096]
+Techs
+"I am sorry to be harsh, but there is far too much information flying around on the UN, unreliable things included."
+
+[stg_035.46208]
+Techs
+"I do not think that the chances of getting the result you hope for are high."
+
+[stg_035.46272]
+Mel
+"Even so... there's no other way..."
+
+[stg_035.46320]
+Sara
+"Mel... You've been going around asking about your father in all sorts of places, haven't you?"
+
+[stg_035.46400]
+Tiffa
+"...I'm sorry... Even with my power, I couldn't find out about your father..."
+
+[stg_035.46496]
+Mel
+"Don't worry about it, Tiffa."
+
+[stg_035.46544]
+Tiffa
+"But..."
+
+[stg_035.46576]
+Mel
+"I'm happy just that you tried to use your power for me, Tiffa."
+
+[stg_035.46656]
+Mel
+"Thanks, Tiffa."
+
+[stg_035.46688]
+Tiffa
+"Yeah..."
+
+[stg_035.46720]
+Garrod
+"Mel, are the results of your search for your dad written in that memory notebook of yours?"
+
+[stg_035.46816]
+Mel
+"Yeah... It's also my diary, and Beater Service's work log and account book, though."
+
+[stg_035.46912]
+Mel
+"Look, it's like this."
+
+[stg_035.46944]
+Sara
+"It's true... You've even written down everything since you met us, in so much detail."
+
+[stg_035.47024]
+Toniya
+"And the photos are nicely taken too... Wouldn't this sell if you published it?"
+
+[stg_035.47104]
+Mel
+"Thanks, Toniya. This is about the only way I'm any use to Beater Service..."
+
+[stg_035.47216]
+Bello
+"This one... is Vol. 7, so does that mean there are six more memory notebooks before it?"
+
+[stg_035.47312]
+Mel
+"Yeah... Because keeping a diary is my hobby."
+
+[stg_035.47376]
+Mel
+"And in Vol. 1, I wrote about when Papa and I met Darling for the first time."
+
+[stg_035.47488]
+Garrod
+"Wow... I'd like to see that!"
+
+[stg_035.47536]
+Mel
+"Y-you can't!"
+
+[stg_035.47568]
+Mel
+"...It's embarrassing..."
+
+[stg_035.47600]
+Witz
+"So what was he like, that sweltering old man, when he was burning with dreams?"
+
+[stg_035.47696]
+Mel
+"When we first met him, he always had a sullen look on his face, and Papa used to scold him for it."
+
+[stg_035.47792]
+Toniya
+"Wow... You'd never imagine it from that grin he's got now...!"
+
+[stg_035.47872]
+Mel
+"When he'd just come to Beater Service, Darling was always on edge, and he did nothing but fight with Papa..."
+
+[stg_035.47984]
+Mel
+"Papa often used to say it later on... 'It was tougher to teach that bastard to smile than to teach him repairs.'"
+
+[stg_035.48096]
+Sara
+"Then that sweltering smile's something the Chief taught him too?"
+
+[stg_035.48176]
+Mel
+"No. That smile... the Heat Smile, is just for me."
+
+[stg_035.48256]
+Mel
+"Darling was always fighting with Papa, and I got scared and cried, and then he smiled at me with that face."
+
+[stg_035.48352]
+Roybea
+"That must've made you want to back away..."
+
+[stg_035.48400]
+Mel
+"Nooo! From that moment on, I... I've been head over heels for Darling!"
+
+[stg_035.48480]
+{HERO}
+"Heeeey, you! Don't you go telling stories about the old days while a guy's not around!"
+
+[stg_035.48560]
+Garrod
+"What the heck! We were just getting to the good part, so don't interrupt!"
+
+[stg_035.48640]
+Toniya
+"Could it be, {HERO}... that you're covering up because you're shy?"
+
+[stg_035.48704]
+{HERO}
+"You guys too... You don't have to humor a brat and listen to her old stories, you know."
+
+[stg_035.48784]
+Mel
+"What was that, Darling, you dummy?! If you're talking that big, you must've found a clue about Papa, right?!"
+
+[stg_035.48896]
+Gainer
+"No, Mel! Don't look at the screeeen!!"
+
+[stg_035.48960]
+Mel
+"Wh-what's this?! It's full of girls in swimsuits!"
+
+[stg_035.49040]
+Gainer
+"Um... We were looking it up seriously at first, but then {HERO} started to search for information about that kind of place..."
+
+[stg_035.49152]
+{HERO}
+"G-Gainer, my boy, what are you saying?! Was it not b-because you got the search conditions wrong that it turned out like this?!"
+
+[stg_035.49264]
+Toniya
+"In short, you two are accomplices, huh? You're the worst..."
+
+[stg_035.49328]
+Sara
+"Gainer! That's shameful! Pathetic! Disgraceful!!"
+
+[stg_035.49408]
+Mel
+"Darling, you pervert! If you like big boobs that much, go marry a cooow!!"
+
+[stg_035.49504]
+Tiffa
+"......"
+
+[stg_035.49536]
+{HERO}
+"T-Tiffa, my dear... You don't have to make such a sad face...! This is only a man's natural instinct..."
+
+[stg_035.49632]
+Mel
+"Darling, you dummy! You should learn a thing or two from Gain and Holland!"
+
+[stg_035.49712]
+Garrod
+(I don't think those two are much different from {HERO}, though...)
+
+[stg_035.49776]
+Techs
+(You have my sympathy, {HERO}... An adolescent girl cannot understand what a man is burdened with...)
+
+[stg_035.49856]
+Gainer
+"There's a transmission coming in over the UN line..."
+
+[stg_035.49904]
+Sara
+"It's a come-on from some indecent shop, isn't it?! Cut the connection!"
+
+[stg_035.49984]
+{HERO}
+"No, it ain't...! This is...?!"
+
+[stg_035.50016]
+Mel
+"An SOS from Asakim?!"
+
+[stg_035.50096]
+Bright
+"...The New Federation Forces have formed a special unit to target us?"
+
+[stg_035.50176]
+Lowen
+"ZAFT's Minerva and the AEUG's Argama can be called the symbols of the two forces..."
+
+[stg_035.50272]
+Lowen
+"As the King Beal's special machines, which do not obey the Federation, are cooperating with them, you are naturally the top-priority target."
+
+[stg_035.50400]
+Heizaemon
+"That is true. On the tactical level, a concentration of force as great as this one is hardly conceivable."
+
+[stg_035.50496]
+Talia
+"Is that unit organized around the Titans?"
+
+[stg_035.50576]
+Lowen
+"There are members of the Titans, but they say that special units of the old Federation Forces and the old Alliance have been gathered as well."
+
+[stg_035.50704]
+Jamil
+(It's very likely that the Frost brothers, who are after Tiffa, have been assigned to it too...)
+
+[stg_035.50800]
+Talia
+"I see... So the Federation has done the same thing that we did when we formed {SQUAD}."
+
+[stg_035.50880]
+Lowen
+"Further, in order to keep the anti-Titans faction down, they are to use a unit name from the old Alliance, 'Phantom Pain.'"
+
+[stg_035.51008]
+Quattro
+"If they think of even such things, I sense that they won't be easy to deal with. They look to be a tough enemy."
+
+[stg_035.51120]
+Bright
+"So apart from their overall strategy, they mean to crush us, who are in their way, with a force concentrated on a single point..."
+
+[stg_035.51216]
+Guin
+"But if we defeat those elite troops, it will break the New Federation's morale, and give courage to those who oppose it."
+
+[stg_035.51328]
+Shaya
+"Hmmm... We hadn't really thought that far..."
+
+[stg_035.51392]
+Elchi
+"For us and the people of Emaan, it's enough if the Exodus we were hired for succeeds."
+
+[stg_035.51504]
+Bright
+"But the person who commands such a unit must be quite a big shot."
+
+[stg_035.51584]
+Lowen
+"The commander is Colonel Paptimus Scirocco..."
+
+[stg_035.51632]
+Lowen
+"His detailed background is unknown, but as Jamitov Hymem recommended him, he is thought to be from the same world as he is."
+
+[stg_035.51744]
+Bright
+"Captain Quattro... Does the name mean anything to you?"
+
+[stg_035.51792]
+Quattro
+"No... I haven't heard of him either."
+
+[stg_035.51840]
+Lowen
+"But I am told that in some quarters he is called 'the man back from Jupiter.'"
+
+[stg_035.51920]
+Quattro
+"Back from Jupiter... There's something unfathomable about the mentality of people who have lived in that world of high gravity."
+
+[stg_035.52032]
+Jamil
+"It seems certain that he's a tough man."
+
+[stg_035.52080]
+Lowen
+"We too are looking for more detailed information on him and on Phantom Pain. I intend to report to you as soon as we learn anything."
+
+[stg_035.52208]
+Holland
+"You... If you're one of the Federation's people, do you know anything about a man called Dewey?"
+
+[stg_035.52304]
+Lowen
+"Would that be Colonel Dewey Novac, the commander of the Ageha Squad?"
+
+[stg_035.52384]
+Holland
+"That's probably him. Has he been assigned to Phantom Pain too?"
+
+[stg_035.52464]
+Lowen
+"No... It appears that the Ageha Squad will continue to act independently."
+
+[stg_035.52528]
+Bright
+"But as the Ageha Squad's target is Gekkostate, it's possible that the two units will fight side by side."
+
+[stg_035.52640]
+Holland
+"It could happen. That man'll use any means there is to achieve his own ends."
+
+[stg_035.52752]
+Talia
+"You seem to know a lot about him. An old acquaintance?"
+
+[stg_035.52816]
+Holland
+"...Though all I've got are memories that are no fun."
+
+[stg_035.52864]
+Elchi
+"So that means there are two super-strong Federation units out to get us?!"
+
+[stg_035.52960]
+Gengoro
+"In that case, asking Japan to cooperate becomes more and more important."
+
+[stg_035.53040]
+Elchi
+"B-but... what if that bunch attacks us before that...?!"
+
+[stg_035.53104]
+Shaya
+"Can't you do something about it, Captain Lowen?"
+
+[stg_035.53168]
+Lowen
+"Ph-Phantom Pain and the Ageha Squad have both only just been formed, so I believe that it will be some time before they act...!"
+
+[stg_035.53280]
+Elchi
+"Ah, thank goodness! Then we can relax for now!"
+
+[stg_035.53344]
+Lowen
+"I-if you are relieved, then would the two of you please move a little further away from me?"
+
+[stg_035.53440]
+Elchi
+"You really are bad with women, aren't you, Captain Lowen?"
+
+[stg_035.53504]
+Shaya
+"What a strange man... To treat the likes of me as a woman."
+
+[stg_035.53568]
+Lowen
+"I-I am aware that the women of Emaan lose their ability as women at eighteen, but..."
+
+[stg_035.53664]
+Lowen
+"As I see it, you are more than enough of a woman...!"
+
+[stg_035.53728]
+Shaya
+"Heh heh... Thank you, Captain. When I hear that, the Multiverse isn't so bad after all."
+
+[stg_035.53824]
+Lowen
+"Our activities as Chimera are to support you from the shadows, but we are thinking of rising up one day."
+
+[stg_035.53920]
+Lowen
+"The Chaos Leo that I pilot was also developed as part of Chimera's own fighting force."
+
+[stg_035.54016]
+Kazami
+"So you have a development route separate from what the military officially adopts."
+
+[stg_035.54080]
+Lowen
+"At present we can only help with funds and the like, but once our forces are ready, we will be able to support you directly as well."
+
+[stg_035.54208]
+Heizaemon
+"But, Captain... Is it not about time that you confided in us?"
+
+[stg_035.54304]
+Lowen
+"Confided what, sir?"
+
+[stg_035.54336]
+Heizaemon
+"The leader of Chimera, your organization."
+
+[stg_035.54400]
+Lowen
+"......"
+
+[stg_035.54432]
+Kazami
+"I suspect that it's the person who made the Blue Fixer independent of the Federation Forces."
+
+[stg_035.54512]
+Jamil
+"Our relationship is built on trust, so there are things that we want to know. Won't you tell us?"
+
+[stg_035.54624]
+Lowen
+"...I understand. It is as Captain Jamil says, and I too trust you all."
+
+[stg_035.54736]
+Lowen
+"Our leader is Brigadier General Edel Bernal."
+
+[stg_035.54800]
+Talia
+"Edel Bernal...?! I never thought it would be someone of that stature..."
+
+[stg_035.54864]
+Holland
+"Who the hell's that? Sounds like a woman from the name..."
+
+[stg_035.54928]
+Bright
+"She's one of the influential people in the New Federation Forces. She's in charge of supply lines and infrastructure rather than frontline strategy."
+
+[stg_035.55040]
+Talia
+"I believe I heard that her work in setting up the UN was recognized, and that she was promoted to Brigadier General."
+
+[stg_035.55120]
+Guin
+"It is reassuring that a person with such power is cooperating with us."
+
+[stg_035.55184]
+Lowen
+"General Edel is prepared to stake everything for the sake of order in the Multiverse."
+
+[stg_035.55280]
+Talia
+"That's certainly true... She pulls off a feat like this one by taking the risk on herself."
+
+[stg_035.55376]
+Lowen
+"General Edel too wishes to meet all of you someday. And I believe that the time is not far off."
+
+[stg_035.55504]
+Heizaemon
+"Understood. Please convey our gratitude to the General."
+
+[stg_035.55568]
+Lowen
+"I will. Let us fight on together, as comrades who are concerned for the future of this world."
+
+[stg_035.55664]
+Chill
+"Hey, Mel... It'll be dark soon, so let's go home."
+
+[stg_035.55744]
+Jiron
+"Chill's right, Mel. We'll freeze if we stay like this."
+
+[stg_035.55824]
+Mel
+"Yeah..."
+
+[stg_035.55856]
+Ana
+"It was a shock that {HERO} had been hiding something, wasn't it?"
+
+[stg_035.55920]
+Gainer
+"But I think... he must have some reason for it."
+
+[stg_035.56000]
+Mel
+"I know, Gainer... I can't imagine Darling having a secret without a reason."
+
+[stg_035.56112]
+Mel
+"...There must be something about how Papa went missing that he doesn't want me to know..."
+
+[stg_035.56224]
+Renton
+"Hey, Mel... Are you going to press {HERO} about it?"
+
+[stg_035.56288]
+Mel
+"No... I'm sure that Darling... won't answer me. Because he treats me like a child..."
+
+[stg_035.56384]
+Garrod
+"W-well, that's..."
+
+[stg_035.56416]
+Mel
+"I know it too... That I'm no match for Darling at all..."
+
+[stg_035.56512]
+Mel
+"I thought that when I grew up one day, I'd get taller, and my chest would get bigger..."
+
+[stg_035.56592]
+Sara
+"Mel..."
+
+[stg_035.56624]
+Mel
+"But I'm sure it's no good... No matter how much time goes by, in Darling's eyes I'm just a little runt..."
+
+[stg_035.56736]
+Mel
+"It's four years since Papa's been gone... I haven't grown any taller since then, and I'm still a child..."
+
+[stg_035.56832]
+Gain
+"Then hold out for another few years."
+
+[stg_035.56896]
+Mel
+"Gain..."
+
+[stg_035.56928]
+Gain
+"A man that open has kept a secret all this time. It can't have been easy on him."
+
+[stg_035.57040]
+Mel
+"You mean Darling was suffering too?"
+
+[stg_035.57088]
+Gain
+"Grown-ups don't let their sorrow or pain show. Do you know why?"
+
+[stg_035.57168]
+Mel
+"No..."
+
+[stg_035.57200]
+Gain
+"Because they know that the moment you let those feelings out, they'll eat you alive."
+
+[stg_035.57296]
+Sara
+"But! There are times when it's easier if you just let it all out!"
+
+[stg_035.57360]
+Gain
+"By throwing it at somebody around you? ...That's how a child does it."
+
+[stg_035.57424]
+Mel
+"Ah..."
+
+[stg_035.57440]
+Gain
+"He's enduring it too. All sorts of things, under that sweltering smile."
+
+[stg_035.57520]
+Mel
+"About Papa, too?"
+
+[stg_035.57552]
+Gain
+"That I don't know. The only one who would is you, Mel, who's been with him all this time."
+
+[stg_035.57664]
+Gainer
+"Are you enduring something too, Gain?"
+
+[stg_035.57728]
+Gain
+"I wonder..."
+
+[stg_035.57760]
+Gain
+"But when you get to be this age, everybody has one. A past that sticks to the bottom of your heart like mud."
+
+[stg_035.57872]
+Gain
+"You don't want to remember it, but now and then it floats up all by itself..."
+
+[stg_035.57952]
+Garrod
+(So for Jamil... that'd be the war fifteen years ago...)
+
+[stg_035.58032]
+Renton
+(It must be the same with Holland never saying a word about when he was in the military...)
+
+[stg_035.58112]
+Gainer
+(I wonder if Captain Gauli and Captain Quattro and the others have a past like that too...)
+
+[stg_035.58192]
+Mel
+"I... I've been sulking all this time, without thinking about how Darling feels..."
+
+[stg_035.58272]
+Mel
+"I guess I really am... a child, huh...?"
+
+[stg_035.58320]
+Gain
+"Don't let it bother you. A child's fine being a child... as long as it's allowed to be."
+
+[stg_035.58400]
+Gain
+"But, Mel... One day, carry half of {HERO}'s load for him."
+
+[stg_035.58480]
+{HERO}
+"Heeey, Mel! So this is where you were!"
+
+[stg_035.58528]
+{HERO}
+"...I'm sorry. I apologize for going behind your back! Forgive me...!"
+
+[stg_035.58608]
+Mel
+"It's okay... You're a grown-up man, Darling. I can understand that sort of thing..."
+
+[stg_035.58704]
+{HERO}
+"I see... Gain put in a good word for me, huh...?"
+
+[stg_035.58768]
+{HERO}
+"Right then, Gainer! Now that we've been forgiven, let's look up some more girly bars on the UN!"
+
+[stg_035.58864]
+Gainer
+"Whaaat?!"
+
+[stg_035.58896]
+Mel
+"You weren't apologizing about Papa?!"
+
+[stg_035.58960]
+{HERO}
+"Ah... I'll tell you that other secret one of these days."
+
+[stg_035.59024]
+Mel
+"When I'm grown up?"
+
+[stg_035.59072]
+{HERO}
+"That's right... When you're taller than me."
+
+[stg_035.59136]
+Mel
+"Darling, you dummy! There's no way that a girl's going to grow as ridiculously huge as you!"
+
+[stg_035.59232]
+{HERO}
+"Ha ha ha! Grow up big, Mel!"
+
+[stg_035.59280]
+Sara
+"Th-this man...! I'm ashamed that I felt sorry for him, even for a moment...!"
+
+[stg_035.59360]
+Chill
+"Hey, Princess Ana... Is {HERO} really one of those grown-up men that Gain was talking about...?"
+
+[stg_035.59440]
+Ana
+"I don't know either..."
+
+[stg_035.59472]
+Lowen
+"Ahh, ahem. May I have a moment, Mr. {HERO}?"
+
+[stg_035.59536]
+Gain
+"Hm? And this gentleman is..."
+
+[stg_035.59568]
+Lowen
+"Allow me to introduce myself once more. I am Captain Lowen General, of Chimera."
+
+[stg_035.59664]
+Jiron
+"Could you be the one with the gold-plated thing with a mane?"
+
+[stg_035.59728]
+Lowen
+"That machine is the Chaos Leo. It was developed by Chimera independently."
+
+[stg_035.59808]
+{HERO}
+"So listen, Mel... Captain Lowen here says he'll help us search for the Chief."
+
+[stg_035.59904]
+Mel
+"Is that true?!"
+
+[stg_035.59936]
+Lowen
+"The New Federation too has confirmed that shift phenomena occurred even before Break the World."
+
+[stg_035.60048]
+Lowen
+"If we look into those... we may perhaps find out something about your father as well."
+
+[stg_035.60160]
+Mel
+"Thank you so much, Captain Lowen!"
+
+[stg_035.60224]
+Lowen
+"Please think nothing of it. To me, you are all comrades."
+
+[stg_035.60320]
+Jiron
+"You... You're a Federation soldier, but you're a good person."
+
+[stg_035.60384]
+{HERO}
+(Chief... I wonder which'll come first, us finding you, or Mel growing up...)
+
+[stg_035.60480]
+{HERO}
+(It looks like when Mel's grown up, I'm gonna have to tell her about that...)
+
+[stg_035.60592]
+{HERO}
+(When that time comes... will we be able to laugh together like we used to, Chief...?)
+

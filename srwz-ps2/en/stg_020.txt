@@ -1,0 +1,2460 @@
+[stg_020.48384]
+{HERO}
+"So this is Paradigm City..."
+
+[stg_020.48416]
+Dorothy
+"You... Why did you come along?"
+
+[stg_020.48464]
+{HERO}
+"Why...? Because I was worried about you."
+
+[stg_020.48528]
+Dorothy
+"There is no problem with me. Or have you... done this kind of work before?"
+
+[stg_020.48624]
+{HERO}
+"I don't know... But after hearing what Mr. Norman said, I couldn't just lie in bed..."
+
+[stg_020.48720]
+Dorothy
+"All right. Then you are my assistant."
+
+[stg_020.48784]
+{HERO}
+"Yes, Chief."
+
+[stg_020.48816]
+Dorothy
+"Chief? If that is what you want to call me, it's fine."
+
+[stg_020.48880]
+{HERO}
+"Chief... What is that enormous dome?"
+
+[stg_020.48928]
+Dorothy
+"That is the dome of the Paradigm Corporation."
+
+[stg_020.48976]
+{HERO}
+"The Paradigm Corporation...?"
+
+[stg_020.49008]
+Dorothy
+"It is what rules everything in this city. ...Let's go. Today we do the west block."
+
+[stg_020.49104]
+{HERO}
+"So this is Paradigm City..."
+
+[stg_020.49152]
+{HERO}
+"What a gloomy kinda town..."
+
+[stg_020.49184]
+{HERO}
+"Don't be so cold. I owe you for the bed and the meals, that's all."
+
+[stg_020.49248]
+{HERO}
+"Besides, while you're looking for this Roger fella, you might get caught up in some case too, right?"
+
+[stg_020.49360]
+{HERO}
+"So what I'm saying is, I'll be your bodyguard."
+
+[stg_020.49424]
+Dorothy
+"You're sweltering..."
+
+[stg_020.49456]
+Dorothy
+"There is no need to worry about me. Or have you... done this kind of work before?"
+
+[stg_020.49552]
+{HERO}
+"Hmmm... I don't remember it too well, but I've got a feeling that smashing things was right up my alley."
+
+[stg_020.49632]
+Dorothy
+"Well, all right... Then you are my assistant."
+
+[stg_020.49696]
+{HERO}
+"You got it, Chief!"
+
+[stg_020.49728]
+Dorothy
+"Chief? If that is what you want to call me, it's fine."
+
+[stg_020.49792]
+{HERO}
+"Then you can call me Darling."
+
+[stg_020.49840]
+Dorothy
+"You seem to have the worst sense of humor."
+
+[stg_020.49888]
+{HERO}
+"Tough right from the start, huh...? So, what's that giant dome?"
+
+[stg_020.49952]
+{HERO}
+"Roger that. Any bastard who's hidin' something, I'll wring it out of 'em, one after another!"
+
+[stg_020.50032]
+Dorothy
+"You're a louse. In a different way from Roger..."
+
+[stg_020.50096]
+Beck
+"Looong time no see, Roger Smith! Getting chased around by the ladies, aren't you the lucky one!"
+
+[stg_020.50192]
+Roger
+"That voice... Beck?!"
+
+[stg_020.50240]
+{HERO}
+"Do you know him?!"
+
+[stg_020.50272]
+Roger
+"Jason Beck... I know nothing of him beyond his face, his name, and that crooked nature of his."
+
+[stg_020.50368]
+Roger
+"A criminal unfit to call himself a professional... No better than a hoodlum or a thug."
+
+[stg_020.50448]
+Beck
+"You've got some mouth on you!"
+
+[stg_020.50496]
+R.D.
+"Rooogerrrrr!!"
+
+[stg_020.50544]
+Beck
+"You stay out of this!"
+
+[stg_020.50576]
+R.D.
+"!"
+
+[stg_020.50592]
+{HERO}
+"Did he... get it?"
+
+[stg_020.50624]
+Beck
+"Heh... This is what happens to anybody who gets in the way of my revenge!"
+
+[stg_020.50688]
+Beck
+"While I'm at it! I'll celebrate getting out of the joint with a bang!"
+
+[stg_020.50752]
+Dastun
+"Damn that jailbreaker! He sure didn't waste any time!!"
+
+[stg_020.50816]
+Dove
+"You're fabulous, big brother!"
+
+[stg_020.50848]
+T-Bone
+"We've been waiting for this day, Boss!"
+
+[stg_020.50896]
+Beck
+"Thanks, you guys!"
+
+[stg_020.50944]
+Beck
+"The time I spent in the joint, all because of that crow bastard... It sure was long..."
+
+[stg_020.51024]
+Beck
+"But thanks to my cute little underlings, I've got my freedom back!"
+
+[stg_020.51088]
+Beck
+"Now all that's left is to pay that bastard back!"
+
+[stg_020.51136]
+Dorothy
+"If you mean Roger, he's gone."
+
+[stg_020.51184]
+Beck
+"What?! Where'd he disappear to?!"
+
+[stg_020.51232]
+Dorothy
+"Over there."
+
+[stg_020.51264]
+Beck
+"Looong time no see, Roger Smith! Getting chased around by the ladies, aren't you the lucky one!"
+
+[stg_020.51376]
+{HERO}
+"You know him, boss man?!"
+
+[stg_020.51408]
+{HERO}
+"Did he... get it?!"
+
+[stg_020.51440]
+Roger
+"......"
+
+[stg_020.51472]
+Beck
+"That bastard, don't tell me he's...!"
+
+[stg_020.51504]
+Roger
+"Big O, it's showtime!"
+
+[stg_020.51552]
+Dastun
+"The Megadeus... So it's here..."
+
+[stg_020.51600]
+Beck
+"There you are, crow bastard! But over here, we've got the Beck Victory Deluxe!"
+
+[stg_020.51712]
+Roger
+"So you will keep up your futile resistance. As always, I sense not one shred of aesthetics in it."
+
+[stg_020.51792]
+Beck
+"Nwaaah! It's that smug way of talking of yours that I can't stand!!"
+
+[stg_020.51872]
+Roger
+"Very well. I happen to owe you, however little you intended it, for saving my life."
+
+[stg_020.51952]
+Roger
+"I shall repay it by joining you in your little game!"
+
+[stg_020.52016]
+Beck
+"Say what you like! Today's the day that you and that Megadeus die!"
+
+[stg_020.52080]
+Roger
+"I will not let you...!"
+
+[stg_020.52112]
+Roger
+"Big O! Action!!"
+
+[stg_020.52160]
+T-Bone
+"Boss, it's no use! The machine won't hold!!"
+
+[stg_020.52224]
+Dove
+"H-hurry, let's get out of here!"
+
+[stg_020.52272]
+Beck
+"Damn iiiit!! I finally get out of the joint, and I lose again?!"
+
+[stg_020.52368]
+Beck
+"I won't forget this, crow bastard! Next time I'm gonna crush you!!"
+
+[stg_020.52448]
+Dastun
+"Secure him, quickly!! Don't you dare let him get away!!"
+
+[stg_020.52512]
+Roger
+"I suppose I can leave the rest to Dastun..."
+
+[stg_020.52576]
+Roger
+"But this won't do... However petty the villain, for a Negotiator to resort to violence..."
+
+[stg_020.52688]
+???
+"That's right...! You are not qualified! Not qualified to exist in this world!"
+
+[stg_020.52768]
+Roger
+"What is that?!"
+
+[stg_020.52800]
+Roger
+"Michael Seebach! No, should I say Schwarzwald?!"
+
+[stg_020.52880]
+Schwarzwald
+"Exactly, Roger Smith. It has been a long time."
+
+[stg_020.52944]
+Roger
+"So you, who vanished into the flames before my eyes, are alive."
+
+[stg_020.53008]
+Schwarzwald
+"Naturally. I am one who is not permitted to die until I have reached the truth."
+
+[stg_020.53088]
+Schwarzwald
+"...To dig up the truth and write of it. But I have learned all too well that in this city, the truth is not a thing that a mere newspaperman can touch."
+
+[stg_020.53232]
+Schwarzwald
+"And what is more, no one in this city even tries to know the truth that must be known."
+
+[stg_020.53328]
+Schwarzwald
+"I want to know. What I must know..."
+
+[stg_020.53392]
+Roger
+"The words of your last manuscript... And did you find it? This truth of yours?"
+
+[stg_020.53488]
+Schwarzwald
+"But of course. That is why I have come back to this city once more."
+
+[stg_020.53568]
+Schwarzwald
+"And I wanted to show the truth that I dug up to you before anyone else. You lapdog of a rotten city!"
+
+[stg_020.53664]
+Roger
+"For a joke, it isn't very funny. It seems that newspapermen don't develop a sense of humor."
+
+[stg_020.53760]
+Schwarzwald
+"I speak nothing but the truth. And here is a part of it!"
+
+[stg_020.53824]
+Roger
+"The Megadeus Archetypes that I saw in the labyrinth under the city?!"
+
+[stg_020.53904]
+Schwarzwald
+"Exactly. This too is a part of the truth that I found."
+
+[stg_020.53968]
+Roger
+"Ghosts and a mummy, their sleep disturbed by a gravedigger with odd tastes...!"
+
+[stg_020.54048]
+{HERO}
+"Against that many, even that black robot can't..."
+
+[stg_020.54112]
+Dorothy
+"Then why not fight? Your Megadeus has been brought here too."
+
+[stg_020.54192]
+{HERO}
+"Is that...?!"
+
+[stg_020.54224]
+Dorothy
+"It's your Megadeus, isn't it? Roger found it together with you."
+
+[stg_020.54320]
+Dorothy
+"We had it carried here along with Big O."
+
+[stg_020.54384]
+{HERO}
+"But I... I don't know... anything like that...!"
+
+[stg_020.54448]
+Schwarzwald
+"So there is another fool there who averts their eyes from the truth!"
+
+[stg_020.54512]
+Roger
+"You there! Do not forget that you are you! Win back, by your own power, the Memories that make you who you are!"
+
+[stg_020.54608]
+{HERO}
+"But...!"
+
+[stg_020.54624]
+Schwarzwald
+"It's useless! It is human nature to try to forget one's pain!"
+
+[stg_020.54688]
+Schwarzwald
+"But I am different! I will go beyond it and seize the truth! Even if it brings pain to the world!"
+
+[stg_020.54784]
+{HERO}
+"Beyond... the pain..."
+
+[stg_020.54816]
+{HERO}
+"However sad it is, however much it hurts, I mustn't forget..."
+
+[stg_020.54880]
+{HERO}
+"Because that would mean losing the Chief and the Lieutenant... losing our Glory Star...!"
+
+[stg_020.54960]
+{HERO}
+"System check... All green! Gunnery Carver, activate!"
+
+[stg_020.55040]
+{HERO}
+"Virgola, battle function, stand by!"
+
+[stg_020.55104]
+Schwarzwald
+"Ooh... So you have won back your lost Memories by your own power!"
+
+[stg_020.55168]
+Schwarzwald
+"Does this mean that this one too will go beyond the rules of the world and reach the truth?!"
+
+[stg_020.55248]
+Roger
+"You are..."
+
+[stg_020.55280]
+{HERO}
+"I am 2nd Lieutenant {HERO_FULL}."
+
+[stg_020.55312]
+{HERO}
+"Assigned to the Tactics Research Team of the Moon Garrison, Glory Star!"
+
+[stg_020.55376]
+Schwarzwald
+"Very well! But just as this world has no need of two called The Big..."
+
+[stg_020.55472]
+Schwarzwald
+"One seeker of the truth is enough, and that is I!"
+
+[stg_020.55536]
+Roger
+"What has become of the newspaperman, it seems. Always wanting to be the first to find the scoop."
+
+[stg_020.55632]
+Roger
+"But I don't like it. The way you behave, placing yourself one step above everyone else...!"
+
+[stg_020.55728]
+Schwarzwald
+"Roger Smith! And you, seeker of the truth! You shall both die here!"
+
+[stg_020.55824]
+Schwarzwald
+"Without ever knowing the truth!"
+
+[stg_020.55872]
+Roger
+"You can do it, can't you, {HERO}?"
+
+[stg_020.55904]
+{HERO}
+"Of course...! There is something that I have to do!"
+
+[stg_020.55984]
+Roger
+"Then let us go. To put a mummy that has come back to life back in its grave!"
+
+[stg_020.56064]
+{HERO}
+"This is bad! Even for the boss man in black, he's way too outnumbered!"
+
+[stg_020.56128]
+{HERO}
+"Ngh... uugh...! My head... hurts..."
+
+[stg_020.56176]
+{HERO}
+"And it ain't just my head... Looking at that thing makes my whole body creak...!"
+
+[stg_020.56256]
+Schwarzwald
+"So there is another fool here who averts his eyes from the truth!"
+
+[stg_020.56320]
+{HERO}
+"Shut up! You're not part of this, so don't go sayin' whatever you like!"
+
+[stg_020.56384]
+{HERO}
+"Go beyond... the pain...?"
+
+[stg_020.56416]
+{HERO}
+"Don't you underestimate me, old man. I've been fightin' with my life on the line since I was a kid...!"
+
+[stg_020.56512]
+{HERO}
+"Next to one of the Chief's serious punches, this kinda pain ain't worth a fart!!"
+
+[stg_020.56592]
+{HERO}
+"Sorry to keep you waiting, partner! Your master for the time being is back!!"
+
+[stg_020.56656]
+{HERO}
+"Roar, Gunleon! It's our turn!!"
+
+[stg_020.56704]
+Schwarzwald
+"So you have won back your lost Memories by your own power!"
+
+[stg_020.56768]
+{HERO}
+"Let me introduce myself all over again! I'm {HERO_FULL}!"
+
+[stg_020.56816]
+{HERO}
+"Sub-leader of Beater Service, the wandering repairmen..."
+
+[stg_020.56880]
+{HERO}
+"And folks call me The Heat!"
+
+[stg_020.56912]
+Roger
+"Sweltering...!"
+
+[stg_020.56944]
+Schwarzwald
+"One seeker of the truth is enough, and that is I!"
+
+[stg_020.56992]
+Roger
+"You can do it, can't you, The Heat?"
+
+[stg_020.57040]
+{HERO}
+"If you call me by that name, there's no way I can't burn! Right, Negotiator boss man?!"
+
+[stg_020.57136]
+Dorothy
+"Could this be... the worst pair...?"
+
+[stg_020.57184]
+Roger
+"That is as far as you go, Schwarzwald."
+
+[stg_020.57232]
+Roger
+"Your spirit of inquiry is admirable, but as long as you throw the city into confusion, I can't overlook it."
+
+[stg_020.57328]
+Schwarzwald
+"This is not the end. What I have shown you is only a part of the truth, you dog of Paradigm!"
+
+[stg_020.57424]
+Roger
+"It's high time you corrected that mistake. I am a Negotiator!"
+
+[stg_020.57504]
+Schwarzwald
+"Roger Smith! With the flames, the truth, here!!"
+
+[stg_020.57568]
+Dorothy
+"It exploded?"
+
+[stg_020.57600]
+Roger
+"No...! The bandages are burning!"
+
+[stg_020.57648]
+Schwarzwald
+"Fwahahahahaha! Hahahahahaha, behold!"
+
+[stg_020.57728]
+{HERO}
+"What's that?!"
+
+[stg_020.57760]
+Roger
+"A red Big O..."
+
+[stg_020.57792]
+Schwarzwald
+"Heh heh heh... I can see it, Roger Smith. Your astonished face."
+
+[stg_020.57872]
+Schwarzwald
+"But the real shock must wait!"
+
+[stg_020.57920]
+Roger
+"Where do you mean to go, Schwarzwald?!"
+
+[stg_020.57968]
+Schwarzwald
+"This world has no need of that false sky called a dome!"
+
+[stg_020.58048]
+Schwarzwald
+"Every human being must know the truth of what happened in this world 40 years ago. And from now on, I will see to that!"
+
+[stg_020.58176]
+Schwarzwald
+"With this Big Duo!!"
+
+[stg_020.58224]
+Roger
+"Big Duo?!"
+
+[stg_020.58256]
+Schwarzwald
+"Big Duo! Es gibt Showzeit!!"
+
+[stg_020.58336]
+Roger
+"Schwarzwald... Is what you call the truth to be found outside Paradigm City...?"
+
+[stg_020.58432]
+{HERO}
+"I don't know about that, but I have to go too..."
+
+[stg_020.58496]
+Roger
+"I see... After all, you never were a person of this city..."
+
+[stg_020.58576]
+Dorothy
+"{HERO}... A message from Norman. He is sorry that repairing the Megadeus took so long."
+
+[stg_020.58672]
+{HERO}
+"Oh no, I'm grateful to Mr. Norman."
+
+[stg_020.58720]
+{HERO}
+"After all, he repaired my... our Virgola..."
+
+[stg_020.58784]
+{HERO}
+"Thank you too, Miss Dorothy. You've done a great deal for me as well."
+
+[stg_020.58864]
+Dorothy
+"You don't call me Chief?"
+
+[stg_020.58912]
+{HERO}
+"I'm sorry... There is only one person who is my Chief..."
+
+[stg_020.58992]
+Roger
+"Let us meet again, {HERO_FULL}."
+
+[stg_020.59024]
+Roger
+"If you ever need my skills as a Negotiator then, don't hesitate to say so."
+
+[stg_020.59120]
+{HERO}
+"Thank you very much."
+
+[stg_020.59152]
+Roger
+"I wish you good luck from here on."
+
+[stg_020.59200]
+{HERO}
+(Chief... I will carry out my mission.)
+
+[stg_020.59248]
+{HERO}
+(Wherever this place may be, I'll find the Lieutenant, and I'll complete the Virgola without fail...)
+
+[stg_020.59344]
+{HERO}
+(That is what I live for now.)
+
+[stg_020.59392]
+Dorothy
+"She's gone."
+
+[stg_020.59424]
+Roger
+"Her eyes were full of determination. It isn't something for others to meddle in."
+
+[stg_020.59504]
+Roger
+"In any case, the affair is settled. Though it leaves a great many riddles..."
+
+[stg_020.59584]
+Dorothy
+"How anticlimactic. It seems that all Roger's work up to today was for nothing."
+
+[stg_020.59664]
+Roger
+"Dorothy... My work cannot succeed if I neglect the plain, steady side of it."
+
+[stg_020.59744]
+Roger
+"But for this once, I will admit it. She was the last piece in the puzzle of this affair..."
+
+[stg_020.59856]
+{HERO}
+"What the heck is that?!"
+
+[stg_020.59888]
+Roger
+"Schwarzwald... Is what you call the truth to be found outside Paradigm City...?"
+
+[stg_020.59984]
+{HERO}
+"I dunno about that, but it looks like what I'm looking for ain't here."
+
+[stg_020.60064]
+{HERO}
+"That Norman's really something. Repairing my Gunleon like that."
+
+[stg_020.60144]
+{HERO}
+"Dorothy, tell him thanks from me. Tell him his repair skills are the best."
+
+[stg_020.60240]
+Dorothy
+"All right."
+
+[stg_020.60272]
+{HERO}
+"Thanks to you too. You're a completely different type, but it was fun, it felt like being with her."
+
+[stg_020.60368]
+Dorothy
+"Her?"
+
+[stg_020.60400]
+{HERO}
+"To cut a really long story short, she's supposed to be... my fiancee. And I've gotta go look for her."
+
+[stg_020.60512]
+{HERO}
+"Thanks, boss man. If you ever need something repaired too, I'll lend you a hand."
+
+[stg_020.60592]
+{HERO}
+"Oh, I almost forgot. Dorothy! Those black clothes of yours, they look good on you!"
+
+[stg_020.60672]
+{HERO}
+"So long!"
+
+[stg_020.60688]
+Roger
+"He's coarse in some ways, but to understand my tastes... He has quite some sense."
+
+[stg_020.60784]
+Dorothy
+"You two have the worst taste in clothes..."
+
+[stg_020.60832]
+Roger
+"But for this once, I will admit it. He was the last piece in the puzzle of this affair..."
+
+[stg_020.60944]
+Roger
+"Is that you, Norman?"
+
+[stg_020.60976]
+Norman
+"It seems that your work has reached a pause, sir. What would you like for dinner?"
+
+[stg_020.61056]
+Roger
+"Let me see... Tomorrow I'll be setting out on a rather long trip. Use up all the food we have in store."
+
+[stg_020.61152]
+Norman
+"A long trip... sir?"
+
+[stg_020.61200]
+Roger
+"Yes, that's right. Norman... you and Dorothy are coming too. Please get things ready."
+
+[stg_020.61296]
+Norman
+"Very good, sir. I see that I shall be busy."
+
+[stg_020.61360]
+Dorothy
+"Roger... Are you going outside the city?"
+
+[stg_020.61408]
+Roger
+"I'd like to broaden the scope of my work a little."
+
+[stg_020.61456]
+Dorothy
+"Are you concerned about Schwarzwald?"
+
+[stg_020.61504]
+Roger
+"My will is not shaken by the mere words of that man."
+
+[stg_020.61568]
+Roger
+"Think of this too as my usual contrariness."
+
+[stg_020.61632]
+Dorothy
+"I understand. Let's go home and get ready."
+
+[stg_020.61696]
+Roger
+"But we aren't going to a resort. The clothes you bring will all be black."
+
+[stg_020.61776]
+Roger
+"Because that is the rule for those who share their life with me."
+
+[stg_020.61840]
+Dorothy
+"I'm tired of saying the word 'louse' by now."
+
+[stg_020.61888]
+Alex
+"Roger Smith... So you too mean to break the laws of Paradigm City..."
+
+[stg_020.61984]
+Alex
+"That makes it clear. As I thought, you are not qualified to be a Dominus."
+
+[stg_020.62080]
+Angel
+(Roger Smith... You leave this city, and what will you look for out there...?)
+
+[stg_020.62176]
+Roger
+"...A person may dance in the rain without an umbrella... That is what freedom means..."
+
+[stg_020.62272]
+Roger
+"If the truth lies outside this city, I shall go and make sure of it. With these eyes of my own..."
+
+[stg_020.62368]
+Beck
+"Here I come, crow bastard! Our rotten relationship ends right here too!"
+
+[stg_020.62448]
+Roger
+"Beck...! Kindly don't call it a relationship as you please. It's merely you, following me around!"
+
+[stg_020.62560]
+Beck
+"Shut up! Just hearing that quibbling of yours makes me sick!"
+
+[stg_020.62640]
+Roger
+"I'm only speaking at a level that even you, who are short on both intellect and grace, can follow. Yes... In other words, I am provoking you."
+
+[stg_020.62752]
+Roger
+"I never forgive those who violate me, or the laws I believe in! Prepare yourself, Beck!"
+
+[stg_020.62848]
+Roger
+"But couldn't you have done something about that tasteless gold color?"
+
+[stg_020.62928]
+Beck
+"What are you talking about?! It's you, all in black like a crow, who hasn't got a shred of taste!"
+
+[stg_020.63040]
+Roger
+"It seems that in matters of taste, too, you and I can never agree."
+
+[stg_020.63120]
+Roger
+"I shall fight for myself, for the laws I believe in, and for my sense of beauty!"
+
+[stg_020.63200]
+Roger
+"Schwarzwald! I'll have what is under those bandages laid bare!"
+
+[stg_020.63264]
+Schwarzwald
+"Very well, Roger Smith! For you will see the truth that is hidden there!"
+
+[stg_020.63376]
+Roger
+"I have no intention of listening to the truth as told by a man who has strayed from the path, like you...!"
+
+[stg_020.63456]
+Roger
+"If it really exists, I mean to find it for myself!"
+
+[stg_020.63536]
+Schwarzwald
+"Seeker of the truth! To lose your Memories and die in this city would have been the happier fate for you!"
+
+[stg_020.63648]
+{HERO}
+"I have something that I must do! And for that, I can't afford to stay in this city!"
+
+[stg_020.63744]
+Schwarzwald
+"If you seek the truth, all that awaits you at the end is pain! And still you say that you will go on?!"
+
+[stg_020.63840]
+{HERO}
+"...I will not waver...! Not as long as the Chief's words are within me!"
+
+[stg_020.63904]
+{HERO}
+"Here I go, you mummy bastard! I'm gonna pull on those bandages and give you a spin, like they do with sashes in old Yapan!"
+
+[stg_020.64000]
+Schwarzwald
+"Yapan? The name of a land outside the city?"
+
+[stg_020.64064]
+{HERO}
+"For a guy who used to be a reporter, you don't know much!"
+
+[stg_020.64128]
+Schwarzwald
+"Exactly. I know nothing... No, I knew nothing. And that is why I want to know. Everything!"
+
+[stg_020.64240]
+Schwarzwald
+"And the truth will be revealed to the world! It is then that the meaning of this city's existence, too, will become clear!"
+
+[stg_020.64352]
+{HERO}
+"If you wanna do it, go right ahead... is what I'd like to say. But you laid hands on me, so I'm gonna make you pay for it!"
+
+[stg_020.64464]
+{HERO}
+"Today, instead of the Big Teardown, it's the Big Bandage Cut-Up!!"
+
+[stg_020.64528]
+{HERO}
+"Chief! Where are you going, Chief?!"
+
+[stg_020.64576]
+Denzel
+"......"
+
+[stg_020.64608]
+{HERO}
+"Please don't go, Chief! Glory Star... the Virgola needs you, Chief!"
+
+[stg_020.64720]
+Denzel
+"This is goodbye..."
+
+[stg_020.64752]
+Toby
+"So long, {HERO}..."
+
+[stg_020.64784]
+{HERO}
+"Chief! Lieutenaaant!!"
+
+[stg_020.64816]
+{HERO}
+"Please... please don't leave me behind..."
+
+[stg_020.64864]
+{HERO}
+"I'm begging you... Don't leave me behind..."
+
+[stg_020.64944]
+{HERO}
+"...Don't leave... me behind..."
+
+[stg_020.64976]
+Dorothy
+"Norman, I think she's come to."
+
+[stg_020.65024]
+Norman
+"Ooh... You have awakened."
+
+[stg_020.65072]
+{HERO}
+"Wh-where is this...?!"
+
+[stg_020.65104]
+Norman
+"This is Paradigm City."
+
+[stg_020.65152]
+{HERO}
+"Paradigm... City...?"
+
+[stg_020.65184]
+Norman
+"I am Norman Burg, and I serve as the butler of this mansion."
+
+[stg_020.65264]
+Norman
+"A few days ago my master found you in the rain, and we took the liberty of bringing you here."
+
+[stg_020.65360]
+{HERO}
+"Th-thank you very much..."
+
+[stg_020.65408]
+{HERO}
+"I'm {HERO_FULL}..."
+
+[stg_020.65424]
+{HERO}
+"......"
+
+[stg_020.65440]
+Dorothy
+"What's wrong?"
+
+[stg_020.65472]
+{HERO}
+"I-I can't remember...! Who I am, where I came from... I can't remember anything but my name!"
+
+[stg_020.65568]
+Dorothy
+"You have no Memories. In this city, that is nothing unusual."
+
+[stg_020.65640]
+{HERO}
+"Huh...?"
+
+[stg_020.65664]
+Norman
+"This is Paradigm City... The city whose people have lost their remembrance... their Memories."
+
+[stg_020.65744]
+{HERO}
+"...A city that has lost its memories..."
+
+[stg_020.65776]
+ 
+                            - Inside Roger's mansion -
+
+[stg_020.65824]
+Norman
+"How are you feeling, Miss {HERO}...?"
+
+[stg_020.65872]
+{HERO}
+"Thank you, Mr. Norman. My body has recovered, but..."
+
+[stg_020.65952]
+Norman
+"Forgive me if I speak out of turn, but I believe it would be best not to let the matter of your Memories trouble you..."
+
+[stg_020.66048]
+Norman
+"The people who live in this city have all forgotten their past, and get on with their lives..."
+
+[stg_020.66128]
+{HERO}
+"Is that so for you too, Mr. Norman?"
+
+[stg_020.66176]
+Norman
+"Yes. What remained to me were my Memories as a butler... I am satisfied with my present work."
+
+[stg_020.66288]
+Norman
+"To go on living like that is something like the rule of this city."
+
+[stg_020.66368]
+{HERO}
+"Mr. Norman... If you don't mind, would you tell me about this city... about Paradigm City?"
+
+[stg_020.66480]
+Norman
+"Certainly. Although there is only so much that I am able to tell..."
+
+[stg_020.66576]
+Norman
+"As to when Paradigm City was born, and since when people have been living here, nothing is known for certain."
+
+[stg_020.66704]
+Norman
+"Only that something is said to have happened 40 years ago, by which the world was destroyed..."
+
+[stg_020.66784]
+Norman
+"And that this city was made after that."
+
+[stg_020.66848]
+{HERO}
+"What was this something 40 years ago?"
+
+[stg_020.66880]
+Norman
+"Well... In this city, there is no recollection of anything further back than 40 years..."
+
+[stg_020.66960]
+Norman
+"Today, the people who live in this city rely on the partial Memories that were left to each of them, and lead their various lives."
+
+[stg_020.67088]
+{HERO}
+"Doesn't anyone try to leave the city?"
+
+[stg_020.67136]
+Norman
+"Even if one leaves, there is nowhere to go. Those born in the city live in the city... It is only natural, I should say."
+
+[stg_020.67264]
+{HERO}
+"I see..."
+
+[stg_020.67296]
+Dorothy
+"Norman... I'm going out."
+
+[stg_020.67344]
+Norman
+"If you should meet Master Roger, please ask him about tonight's dinner."
+
+[stg_020.67424]
+Dorothy
+"All right..."
+
+[stg_020.67456]
+Norman
+"Do be careful, Dorothy..."
+
+[stg_020.67504]
+{HERO}
+"These last few days, she seems to have been going out somewhere..."
+
+[stg_020.67568]
+Norman
+"Yes... She is searching for Master Roger."
+
+[stg_020.67632]
+{HERO}
+"That's the master of this mansion... I would like to pay him my respects once..."
+
+[stg_020.67712]
+Norman
+"I am terribly sorry. Master Roger is away from the mansion on business..."
+
+[stg_020.67808]
+{HERO}
+"You said just now that she is searching for Roger. What did you mean?"
+
+[stg_020.67888]
+Norman
+"...Given the nature of his work, it is not unusual for Master Roger not to return to the mansion..."
+
+[stg_020.68000]
+Norman
+"But this time, it seems to be taking rather long."
+
+[stg_020.68064]
+{HERO}
+"His work...? And what is that?"
+
+[stg_020.68096]
+Norman
+"Master Roger is a Negotiator."
+
+[stg_020.68160]
+{HERO}
+"A Negotiator? Someone who negotiates for others..."
+
+[stg_020.68208]
+Norman
+"It is work in which he stands between the parties to all kinds of trouble, and seeks to settle it amicably by negotiation."
+
+[stg_020.68304]
+Norman
+"Master Roger is an excellent Negotiator, but it appears that this request has turned into something troublesome."
+
+[stg_020.68416]
+{HERO}
+"If it is no trouble, would you tell me what this request was?"
+
+[stg_020.68496]
+Norman
+"The mysterious serial murders... The client of this request is their first victim."
+
+[stg_020.68576]
+{HERO}
+"Gwaaaaaaaah!!"
+
+[stg_020.68608]
+Cielo
+"{HERO}! Get out of the Gunleon!!"
+
+[stg_020.68656]
+{HERO}
+"B-but...!!"
+
+[stg_020.68688]
+Cielo
+"I'll clean this up myself! Greenhorns stay out of it!!"
+
+[stg_020.68752]
+{HERO}
+"I... I...!!"
+
+[stg_020.68784]
+Cielo
+"Leave the rest to me! But you'd better be ready! When I get back, you're startin' your training over from scratch!"
+
+[stg_020.68880]
+{HERO}
+"Ch-Chieeef!"
+
+[stg_020.68912]
+Cielo
+"Don't whine like a baby! The name of The Heat's gonna weep, you blockhead!"
+
+[stg_020.69008]
+Cielo
+"I'm trusting you with the Gunleon! But don't you lay a hand on Mel till I get back!!"
+
+[stg_020.69104]
+Cielo
+"That girl's gonna grow up to be a fine woman."
+
+[stg_020.69152]
+{HERO}
+"Chieeeef!!"
+
+[stg_020.69184]
+{HERO}
+"Ugaaaaaaaagh!!"
+
+[stg_020.69232]
+Norman
+"What a noisy way to wake up, sir."
+
+[stg_020.69280]
+{HERO}
+"Paradise?! You mean heaven?!"
+
+[stg_020.69312]
+Norman
+"Paradigm City, sir. It is not heaven, and yet it is not hell either."
+
+[stg_020.69408]
+{HERO}
+"Paradigm... City...? Never even heard of it..."
+
+[stg_020.69472]
+{HERO}
+"Well, thanks, that's mighty polite of you. First, let me say thanks and introduce myself..."
+
+[stg_020.69536]
+{HERO}
+"I'm {HERO_FULL}... Folks call me..."
+
+[stg_020.69568]
+{HERO}
+"I-I can't remember...! Who I am, where I come from... I've forgotten everything but my name!"
+
+[stg_020.69664]
+Dorothy
+"What are you banging your head on the table for?"
+
+[stg_020.69728]
+{HERO}
+"What for...? I figured this might fix my addled head..."
+
+[stg_020.69792]
+Norman
+"I would call that an act of 'breaking' rather than of 'fixing,' sir."
+
+[stg_020.69856]
+{HERO}
+"Ah... Just now, something went twinge...!"
+
+[stg_020.69904]
+Dorothy
+"To have no Memories is nothing unusual in this city."
+
+[stg_020.69968]
+{HERO}
+"Huh...?"
+
+[stg_020.69984]
+{HERO}
+"...A city that's lost... its memories...?"
+
+[stg_020.70032]
+{HERO}
+"Hngh! Hngh!"
+
+[stg_020.70064]
+{HERO}
+"All right! 300 push-ups, done!"
+
+[stg_020.70112]
+Norman
+"From the look of it, sir, you have completely recovered your health."
+
+[stg_020.70192]
+{HERO}
+"Thanks, Mr. Norman. You've done an awful lot for me."
+
+[stg_020.70272]
+{HERO}
+"I'm... gonna leave the mansion tomorrow."
+
+[stg_020.70304]
+Norman
+"Without your Memories, sir?"
+
+[stg_020.70368]
+{HERO}
+"That ain't anything unusual in this town, right?"
+
+[stg_020.70432]
+{HERO}
+"Then I can manage it too."
+
+[stg_020.70480]
+Norman
+"That is a fine smile, sir. If a little sweltering."
+
+[stg_020.70544]
+{HERO}
+"Thanks, Mr. Norman."
+
+[stg_020.70576]
+Norman
+"My Memories as a butler were left to me too, and so I was able to take up the work I have now."
+
+[stg_020.70672]
+{HERO}
+"Now then... Since I'm making a fresh start, could you tell me a little more about this town... about Paradigm City?"
+
+[stg_020.70784]
+{HERO}
+"40 years ago, huh...? Never mind me, but you must've been born by then, right?"
+
+[stg_020.70864]
+Norman
+"Well... In this city, there is no recollection of anything further back than 40 years..."
+
+[stg_020.70944]
+Norman
+"Today, the people who live in this city rely on the partial Memories that were left to each of them, and lead their various lives."
+
+[stg_020.71072]
+{HERO}
+"But hey... Didn't anybody ever try to leave town and go live someplace else?"
+
+[stg_020.71168]
+{HERO}
+"Is that how it is...? Somehow I just can't understand that part..."
+
+[stg_020.71232]
+{HERO}
+"These last few days, looks like Dorothy's been going out somewhere..."
+
+[stg_020.71296]
+{HERO}
+"The master of this mansion, huh...? I've gotta go and pay him my respects once."
+
+[stg_020.71360]
+{HERO}
+"From what you said just now, it doesn't sound like he's just out."
+
+[stg_020.71424]
+{HERO}
+"Come to think of it, what does this Master Roger do for a living?"
+
+[stg_020.71488]
+Norman
+"He is a Negotiator, sir."
+
+[stg_020.71536]
+{HERO}
+"A Negotiator? You mean one of those guys who cut deals for people...?"
+
+[stg_020.71584]
+{HERO}
+"If you don't mind, tell me what that job was. Depending on how things stand, I might be able to help."
+
+[stg_020.71728]
+ 
+                                    - Paradigm City -
+
+[stg_020.71776]
+{HERO}
+"Chief, before we start asking around, would you tell me the gist of the case?"
+
+[stg_020.71872]
+Dorothy
+"Only Roger knows the details."
+
+[stg_020.71920]
+Dorothy
+"What is known is... that there is someone in this city now who has killed many people."
+
+[stg_020.72000]
+Dorothy
+"Their first victim was Roger's client."
+
+[stg_020.72064]
+Dorothy
+"Though the client only made a phone call to hire him, and was killed before meeting him."
+
+[stg_020.72160]
+{HERO}
+"And to avenge that, Roger is chasing the culprit."
+
+[stg_020.72240]
+Dorothy
+"I don't know about that. He is contrary by nature."
+
+[stg_020.72304]
+{HERO}
+"Are you a maid at Roger's mansion, Chief?"
+
+[stg_020.72368]
+Dorothy
+"Roger once did a negotiation for me. I do the housework in place of the fee."
+
+[stg_020.72480]
+{HERO}
+"So that's how it was... But to be so flexible about the payment... Roger is a kind person, isn't he...?"
+
+[stg_020.72592]
+Dorothy
+"He's a louse. Especially his taste in clothes."
+
+[stg_020.72640]
+{HERO}
+"Oh..."
+
+[stg_020.72656]
+Dorothy
+"Stand back."
+
+[stg_020.72688]
+{HERO}
+"Huh...?!"
+
+[stg_020.72704]
+Dove
+"Well, look at you, noticing that we were tailing you."
+
+[stg_020.72768]
+T-Bone
+"Looks like you're not that bastard's assistant for nothing."
+
+[stg_020.72848]
+{HERO}
+"Who are these people?!"
+
+[stg_020.72880]
+Dorothy
+"I don't know them."
+
+[stg_020.72912]
+T-Bone
+"Sorry about this, little lady. If you've gotta blame somebody, blame your boss."
+
+[stg_020.72992]
+Dove
+"That's right! You're going to be our hostage to lure him out!"
+
+[stg_020.73072]
+Dorothy
+"I refuse. We are the ones who are searching for Roger."
+
+[stg_020.73152]
+T-Bone
+"Sh-she snapped a street lamp with her bare hands?!"
+
+[stg_020.73200]
+Dove
+"Th-this little girl! She's not human?!"
+
+[stg_020.73248]
+{HERO}
+"Chief...?!"
+
+[stg_020.73280]
+Dorothy
+"......"
+
+[stg_020.73312]
+T-Bone
+"D-damn it! So this is what the boss meant when he told us to watch out!"
+
+[stg_020.73392]
+Dove
+"You just remember this! Next time we'll snatch you for sure!!"
+
+[stg_020.73456]
+{HERO}
+"Chief... You're..."
+
+[stg_020.73488]
+Dorothy
+"Didn't Norman tell you? I am an android."
+
+[stg_020.73552]
+Angel
+"I'm impressed. It seems there was no need for me to step in."
+
+[stg_020.73616]
+{HERO}
+"Who are you?"
+
+[stg_020.73648]
+Angel
+"Let me see... Why don't you call me Angel? ...You're the one that Roger picked up, aren't you?"
+
+[stg_020.73760]
+Dorothy
+"You... Have you met Roger?"
+
+[stg_020.73808]
+Angel
+"Three days ago. The two of you are looking for him, right? Then I want you to tell him this..."
+
+[stg_020.73904]
+Angel
+"Don't do anything uncalled for..."
+
+[stg_020.73952]
+Dorothy
+"All right. If you meet Roger too, tell him this."
+
+[stg_020.74016]
+Dorothy
+"A message from Norman... What would he like for dinner today?"
+
+[stg_020.74096]
+Angel
+"I'll be sure to tell him. Not that there's any guarantee I'll be able to meet him again."
+
+[stg_020.74192]
+{HERO}
+"Chief... Who is that Angel...?"
+
+[stg_020.74240]
+Dorothy
+"In the bar over there is someone who was close to Roger. Let's go."
+
+[stg_020.74320]
+{HERO}
+"Y-yes, sir..."
+
+[stg_020.74384]
+Big Ear
+"...I haven't seen Roger all this week."
+
+[stg_020.74448]
+Dorothy
+"I see... Sorry to have bothered you."
+
+[stg_020.74496]
+Big Ear
+"Not at all... If there's anything you need, come and see me again. I'm always in this bar."
+
+[stg_020.74608]
+Big Ear
+"If I have any useful information, I'll let you have it."
+
+[stg_020.74656]
+{HERO}
+"Please wait. Roger may have gotten caught up in something dangerous."
+
+[stg_020.74752]
+{HERO}
+"If anything comes to mind, please try to remember, no matter what it is."
+
+[stg_020.74816]
+Big Ear
+"...Michael Seebach."
+
+[stg_020.74864]
+Dorothy
+"The request from the Paradigm Corporation a month ago... Schwarzwald..."
+
+[stg_020.74944]
+Big Ear
+"Yes... Roger was after the unpublished manuscript of that man, who had been a newspaper reporter..."
+
+[stg_020.75040]
+Big Ear
+"But Michael Seebach had come to call himself Schwarzwald, a bizarre man covered in bandages..."
+
+[stg_020.75152]
+Big Ear
+"And I hear that he vanished into the flames together with his own manuscript, before Roger's eyes..."
+
+[stg_020.75248]
+{HERO}
+"You mean that has something to do with these serial murders?"
+
+[stg_020.75312]
+Big Ear
+"I wonder. But that affair may have opened a dangerous door inside Roger."
+
+[stg_020.75424]
+{HERO}
+"A dangerous door..."
+
+[stg_020.75456]
+{HERO}
+"...I don't understand anything anymore... Serial murders, kidnappers, a mysterious woman, and a man in bandages who killed himself..."
+
+[stg_020.75552]
+{HERO}
+"Chief... Was there anything that might be a clue?"
+
+[stg_020.75616]
+Dastun
+"...Have you found Roger, young lady?"
+
+[stg_020.75680]
+Dorothy
+"Not yet..."
+
+[stg_020.75712]
+Dastun
+"And who's this unfamiliar face?"
+
+[stg_020.75760]
+{HERO}
+"I'm {HERO_FULL}. I'm being looked after at Roger's mansion."
+
+[stg_020.75824]
+Dastun
+"I'm Colonel Dan Dastun of the Military Police. Roger and I go back a long way."
+
+[stg_020.75920]
+{HERO}
+"You're a colonel, sir?! Please excuse me!"
+
+[stg_020.75968]
+Dastun
+"No, don't mind it."
+
+[stg_020.76016]
+Dastun
+(What a very stiff young lady... It seems that odd people keep gathering around him.)
+
+[stg_020.76128]
+{HERO}
+"Are you searching for Roger Smith too, Colonel?"
+
+[stg_020.76176]
+Dastun
+"As long as nobody's even reported him missing, the Military Police can't move. Right now we've got our hands full tracking some jailbreakers."
+
+[stg_020.76288]
+{HERO}
+"Jailbreakers...?"
+
+[stg_020.76320]
+Dastun
+"But while we were following their trail, we also picked up a story that someone like Roger had been seen."
+
+[stg_020.76432]
+Dastun
+"It seems he headed for Aylesbury."
+
+[stg_020.76480]
+Dorothy
+"The farm zone."
+
+[stg_020.76512]
+Dastun
+"We have to go after the culprit of the serial murders too. I'll leave Roger to you."
+
+[stg_020.76608]
+{HERO}
+"Please wait, Colonel. If you don't mind, would you share what you know about the murders too?"
+
+[stg_020.76720]
+Dastun
+"...This is all that I can tell you. Putting the sightings together, it seems the culprit is a girl..."
+
+[stg_020.76824]
+{HERO}
+"A girl..."
+
+[stg_020.76880]
+ 
+                                       - Aylesbury -
+
+[stg_020.76928]
+Gordon
+"...So you have come..."
+
+[stg_020.76960]
+Dorothy
+"You are Gordon Rosewater?"
+
+[stg_020.77008]
+Gordon
+"I have been waiting for you. You are following Roger Smith's trail, aren't you?"
+
+[stg_020.77104]
+Gordon
+"But what a pity... He has already gone back to the city."
+
+[stg_020.77168]
+{HERO}
+"Oh, no... And we'd finally picked up his trail..."
+
+[stg_020.77232]
+Gordon
+"There is no need to be in such a hurry, young lady. All things are decided by destiny."
+
+[stg_020.77312]
+Gordon
+"That you came here, and that Roger came here, too..."
+
+[stg_020.77392]
+Dorothy
+"What did Roger come here to do?"
+
+[stg_020.77456]
+Gordon
+"He came to hear how the novel I wrote goes on."
+
+[stg_020.77520]
+{HERO}
+"A novel...?"
+
+[stg_020.77552]
+Gordon
+"Yes... It may be that he too came to want to know that phantom by the name of truth..."
+
+[stg_020.77632]
+Gordon
+"The truth of Paradigm City... and of the world."
+
+[stg_020.77696]
+{HERO}
+"I'm afraid that I don't follow your meaning..."
+
+[stg_020.77744]
+Gordon
+"That is only natural. For you are a tomato that grew in the wild."
+
+[stg_020.77808]
+Gordon
+"Tomatoes that are picked are gathered in one place, and the only fact... in other words, the truth... is that 'they are there.'"
+
+[stg_020.77920]
+Gordon
+"Roger, I suppose, though he is a tomato, thought about the one who does the harvesting. Just like the people who were killed..."
+
+[stg_020.78048]
+{HERO}
+"You know something about the serial murders too, don't you?"
+
+[stg_020.78128]
+Gordon
+"...The words that I gave to Roger, I will give to you as well."
+
+[stg_020.78192]
+Gordon
+"One must not mistake the time of the harvest. But you will be able to gain the answer by yourself..."
+
+[stg_020.78288]
+Gordon
+"No... You ought to be able to."
+
+[stg_020.78336]
+{HERO}
+"Mr. Gordon... You are..."
+
+[stg_020.78368]
+Gordon
+"...It seems that someone has come for you. If you should meet Roger, give him my regards."
+
+[stg_020.78448]
+Angel
+"So we meet again."
+
+[stg_020.78480]
+{HERO}
+"Angel..."
+
+[stg_020.78512]
+Dorothy
+"What do you want with us?"
+
+[stg_020.78544]
+Angel
+"I've come as a messenger of the president. I will take you both to the Paradigm Corporation."
+
+[stg_020.78672]
+ 
+            - Paradigm Corporation, president's office -
+
+[stg_020.78720]
+{HERO}
+"To think that you were the secretary to the president of the Paradigm Corporation, Angel..."
+
+[stg_020.78784]
+Angel
+"Oh? Didn't you hear it from the young lady there?"
+
+[stg_020.78864]
+Dorothy
+"That's because I don't really know what you do."
+
+[stg_020.78928]
+Alex
+"I seem to have kept you waiting. I'm Alex Rosewater, president of the Paradigm Corporation."
+
+[stg_020.79040]
+{HERO}
+"Rosewater?"
+
+[stg_020.79072]
+Alex
+"Yes... Gordon Rosewater is my father."
+
+[stg_020.79136]
+Alex
+"And he is also the former president of this Paradigm Corporation."
+
+[stg_020.79200]
+Dorothy
+"Do you know where Roger is?"
+
+[stg_020.79264]
+Alex
+"The answer to that is no. I'm in charge of everything in this city, but I can't go so far as to look after who lives and who dies."
+
+[stg_020.79376]
+Alex
+"But even if he has disappeared, I'm not surprised. He knew too much, after all."
+
+[stg_020.79488]
+{HERO}
+"Were we called here because of Roger?"
+
+[stg_020.79552]
+Alex
+"Not at all. It's you two that I'm interested in."
+
+[stg_020.79632]
+Alex
+"No... Let me correct that. I want the Memories that you have."
+
+[stg_020.79696]
+{HERO}
+"...I don't have any memories that I could give you..."
+
+[stg_020.79760]
+Alex
+"I've heard that from her as well. So please consider today as something like a deposit."
+
+[stg_020.79872]
+Alex
+"When you feel like it, I want you to promise that you'll hand over your Memories to me."
+
+[stg_020.79952]
+Dorothy
+"And if we refuse?"
+
+[stg_020.79984]
+Alex
+"I wonder what would happen..."
+
+[stg_020.80032]
+{HERO}
+"I can't promise to hand over something that I don't have."
+
+[stg_020.80096]
+Alex
+"A sound argument. Well, for today it's quite enough that we've met."
+
+[stg_020.80176]
+Alex
+"You... See these ladies home in the car."
+
+[stg_020.80224]
+Angel
+"Certainly."
+
+[stg_020.80256]
+{HERO}
+"No, thank you. We can go home on our own two feet."
+
+[stg_020.80304]
+Alex
+"I see... But do be careful. The victims of that serial killer the whole city is talking about..."
+
+[stg_020.80400]
+Alex
+"It seems they were killed because they had won back their lost Memories of 40 years ago."
+
+[stg_020.80496]
+{HERO}
+(My memories... Why does he want something like that?)
+
+[stg_020.80560]
+Dorothy
+"What's the matter, {HERO}?"
+
+[stg_020.80592]
+{HERO}
+"I-it's nothing. It's just that so many things happened in this one day..."
+
+[stg_020.80688]
+{HERO}
+"All kinds of people appeared one after another, in good order, as if the characters of a story were being introduced..."
+
+[stg_020.80784]
+Dorothy
+"The investigation was at a standstill until yesterday, and today it has begun to move. Like this, we will find Roger soon too."
+
+[stg_020.80896]
+Dorothy
+"Let's go home for today. I'll go and get a taxi."
+
+[stg_020.80960]
+{HERO}
+"Thank you, Chief."
+
+[stg_020.80992]
+{HERO}
+(It's strange... I have a feeling that someone was with me like this before, too, and protected me...)
+
+[stg_020.81088]
+{HERO}
+(Maybe I called that person Chief as well...)
+
+[stg_020.81152]
+{HERO}
+(But when I think about it, my chest tightens...)
+
+[stg_020.81216]
+{HERO}
+"Chief... Did you find a taxi?"
+
+[stg_020.81264]
+???
+"......"
+
+[stg_020.81296]
+{HERO}
+"Chief... Where did you get that coat?"
+
+[stg_020.81360]
+???
+"Die..."
+
+[stg_020.81392]
+{HERO}
+"Wh-what are you doing, Chief?!"
+
+[stg_020.81440]
+???
+"You dodged."
+
+[stg_020.81472]
+{HERO}
+"You're not the Chief?!"
+
+[stg_020.81504]
+R.D.
+"I am R.D.... You are... destined to die."
+
+[stg_020.81568]
+{HERO}
+"The culprit of the serial murders...?! But why me...?"
+
+[stg_020.81632]
+R.D.
+"You alone I kill before you win back your Memories completely..."
+
+[stg_020.81696]
+{HERO}
+"Memories... Remembrance... I... I..."
+
+[stg_020.81744]
+R.D.
+"Those Memories are not permitted!"
+
+[stg_020.81792]
+???
+"That's far enough, R.D.!"
+
+[stg_020.81824]
+R.D.
+"Roger Smith..."
+
+[stg_020.81856]
+{HERO}
+"This man is...?!"
+
+[stg_020.81888]
+Roger
+"Exactly, young lady. I'm glad to see that you are well again."
+
+[stg_020.81968]
+Roger
+"Let me introduce myself properly. My name is Roger Smith. I work as a Negotiator in this city."
+
+[stg_020.82080]
+R.D.
+"......"
+
+[stg_020.82112]
+Roger
+"I was after the one who killed my client. And I found out that you are erasing those who have awakened to their Memories of 40 years ago."
+
+[stg_020.82240]
+Roger
+"To go around taking people's lives without even disclosing the reason is not fair."
+
+[stg_020.82336]
+Roger
+"An android should not be able to kill a human being, but are you something special?"
+
+[stg_020.82416]
+R.D.
+"I was commanded."
+
+[stg_020.82448]
+Roger
+"By whom? By someone who wants to hide from people what happened 40 years ago?"
+
+[stg_020.82528]
+Roger
+"And why does your face resemble Dorothy's?!"
+
+[stg_020.82592]
+R.D.
+"From the instant I existed, I could hear that command. And so I killed."
+
+[stg_020.82672]
+R.D.
+"It is as natural an act as putting up an umbrella in the rain."
+
+[stg_020.82736]
+Roger
+"R for red... And D for death, devil, dark..."
+
+[stg_020.82800]
+R.D.
+"Destiny."
+
+[stg_020.82832]
+Roger
+"Destiny?!"
+
+[stg_020.82864]
+R.D.
+"Roger Smith! By whom are you commanded?"
+
+[stg_020.82928]
+Roger
+"I am commanded by no one!"
+
+[stg_020.82976]
+R.D.
+"Then why do you ride that thing?!"
+
+[stg_020.83024]
+Roger
+"Do you mean the Megadeus?!"
+
+[stg_020.83072]
+R.D.
+"That is the vehicle of a god. One who rides it must be commanded. If you say that you are not..."
+
+[stg_020.83184]
+R.D.
+"You must die!"
+
+[stg_020.83216]
+{HERO}
+"Eek!"
+
+[stg_020.83232]
+Roger
+"We are running, you!"
+
+[stg_020.83264]
+R.D.
+"Rooooogerrrr!!"
+
+[stg_020.83312]
+{HERO}
+"Run? But where to?!"
+
+[stg_020.83360]
+Roger
+"It's all right! I met Dorothy over there, and asked her to have it brought here!"
+
+[stg_020.83456]
+{HERO}
+"A robot, out of a building?!"
+
+[stg_020.83488]
+Roger
+"That tasteless coloring...!"
+
+[stg_020.83536]
+{HERO}
+"So, Chief... Before we go asking around, could you tell me the gist of the case?"
+
+[stg_020.83632]
+{HERO}
+"And your master's out to get revenge for that?"
+
+[stg_020.83696]
+{HERO}
+"Hey, hey... You're his maid, so you oughta keep better track of what your master's up to."
+
+[stg_020.83792]
+{HERO}
+"Huh... He's flexible about the pay, and on top of that he goes and avenges his client... He's a nice guy, your master."
+
+[stg_020.83904]
+{HERO}
+"Not that it matters, but are you getting enough sleep? You've got rings under your eyes."
+
+[stg_020.84000]
+{HERO}
+"Wh-what the...?!"
+
+[stg_020.84032]
+Dove
+"Well, look at you, noticing that we were tailing you."
+
+[stg_020.84096]
+{HERO}
+"Who are these two? They've got small-time crook written all over 'em."
+
+[stg_020.84160]
+{HERO}
+"Ch-Chief?!"
+
+[stg_020.84192]
+T-Bone
+"D-damn it! So this is what the boss meant when he told us to watch out!"
+
+[stg_020.84272]
+{HERO}
+"Hold on a sec, Chief! How much power do you get out of those skinny arms?!"
+
+[stg_020.84352]
+{HERO}
+"Hmm... Enter a beautiful woman of mystery, huh?"
+
+[stg_020.84400]
+Angel
+"You're quite the flatterer."
+
+[stg_020.84432]
+{HERO}
+"So who're you?"
+
+[stg_020.84464]
+Angel
+"Let me see... Why don't you call me Angel? ...You're the one that Roger picked up, aren't you?"
+
+[stg_020.84576]
+Angel
+"Three days ago. You're looking for him, right? Then I want you to tell him this..."
+
+[stg_020.84672]
+{HERO}
+"You sure about this, Chief? That lady had 'I'm sitting on a secret' written all over her face..."
+
+[stg_020.84768]
+Dorothy
+"I don't mind. Even if she knows something, she won't talk."
+
+[stg_020.84848]
+{HERO}
+"Is that how it is...?"
+
+[stg_020.84880]
+{HERO}
+"Yeah, got it."
+
+[stg_020.84912]
+{HERO}
+"Hold on a sec! That Roger guy might've gotten caught up in something dangerous."
+
+[stg_020.85008]
+{HERO}
+"If anything rings a bell, try and remember it, whatever it is."
+
+[stg_020.85072]
+{HERO}
+"Who's that?"
+
+[stg_020.85104]
+{HERO}
+"You mean he's got something to do with these serial murders?"
+
+[stg_020.85168]
+{HERO}
+"A dangerous door, huh...? That's the kind you just can't help wanting to open."
+
+[stg_020.85232]
+{HERO}
+"Man, what a mess... Serial murders, kidnappers, a beautiful woman of mystery, and a bandaged guy who killed himself..."
+
+[stg_020.85328]
+{HERO}
+"Chief... Was there anything that might be a clue?"
+
+[stg_020.85392]
+{HERO}
+"I'm {HERO_FULL}. I'm being looked after at old Roger's mansion."
+
+[stg_020.85456]
+{HERO}
+"Folks call me... uhh..."
+
+[stg_020.85488]
+Dorothy
+"You have no Memories, and yet..."
+
+[stg_020.85536]
+Dastun
+"I'm Colonel Dan Dastun of the Military Police. Roger and I go back a long way."
+
+[stg_020.85632]
+{HERO}
+"That so...? Well, nice to meet you. Not that I figure I'll ever need the police's hospitality."
+
+[stg_020.85728]
+Dastun
+(What a sweltering man, though... Odd people sure keep gathering around him.)
+
+[stg_020.85824]
+{HERO}
+"So you're searching for Roger Smith too, Colonel?"
+
+[stg_020.85872]
+{HERO}
+"Jailbreakers now, huh...? Is this town some kinda trade fair for criminals...?"
+
+[stg_020.85936]
+{HERO}
+"Wait up, Colonel. If you've got any information on the murders, could you let us have it?"
+
+[stg_020.86016]
+{HERO}
+"A girl...? You're telling me a girl's the killer...?"
+
+[stg_020.86064]
+{HERO}
+"You sure hear things fast, gramps. That's right."
+
+[stg_020.86128]
+{HERO}
+"Tch... Just our luck. And we'd finally picked up his trail..."
+
+[stg_020.86208]
+Gordon
+"There is no need to be in such a hurry. All things are decided by destiny."
+
+[stg_020.86288]
+{HERO}
+"What're you talkin' about...?"
+
+[stg_020.86320]
+{HERO}
+"You sure are taking it easy at a time like this...!"
+
+[stg_020.86384]
+Gordon
+"...It may be that he too came to want to know that phantom by the name of truth..."
+
+[stg_020.86464]
+{HERO}
+"H-hey, gramps... If you're tired, you oughta get some sleep."
+
+[stg_020.86544]
+Gordon
+"So you have not noticed yet... It is no wonder... For you are a wild tomato."
+
+[stg_020.86640]
+{HERO}
+"Give me a break. I'm {HERO_FULL}. I ain't a tomato, and I ain't a pumpkin either."
+
+[stg_020.86720]
+Gordon
+"Roger, I suppose, though he is a tomato, thought about the one who does the harvesting. Just like the people who were killed..."
+
+[stg_020.86848]
+{HERO}
+"Gramps... If you're not senile, then don't you know something about the serial murders too?"
+
+[stg_020.86960]
+{HERO}
+"Gramps..."
+
+[stg_020.86992]
+{HERO}
+"Enter the beautiful woman of mystery... Your timing's a little too good."
+
+[stg_020.87056]
+{HERO}
+"So you're the secretary to the president of the Paradigm Corporation, huh?"
+
+[stg_020.87120]
+{HERO}
+"Did you say Rosewater?"
+
+[stg_020.87152]
+{HERO}
+"So what does the big important president want with us? Is it about Roger after all?"
+
+[stg_020.87248]
+{HERO}
+"N-no thanks. I've got no intention at all of going along with your personal tastes!"
+
+[stg_020.87328]
+{HERO}
+"Same goes for that. Sorry, but I don't have any memories I could hand over."
+
+[stg_020.87424]
+{HERO}
+"Well... You can't give what you haven't got. So with that, we're going home."
+
+[stg_020.87504]
+Alex
+"A sound argument, Mr. {HERO_FAMILY}. Well, for today it's quite enough that we've met."
+
+[stg_020.87600]
+{HERO}
+"No thanks. If I end up owing you one, it looks like things'd get complicated."
+
+[stg_020.87696]
+Alex
+"I see... But do be careful. The victims of the serial murders the whole city is talking about..."
+
+[stg_020.87792]
+{HERO}
+"Man, I'll never get what rich folks are thinking. Wanting something like my memories."
+
+[stg_020.87872]
+Dorothy
+"Are you tired, {HERO}?"
+
+[stg_020.87904]
+{HERO}
+"No way... I'm toughness itself, walking around with clothes on."
+
+[stg_020.87968]
+Dorothy
+"If you don't intend to wear clothes, I'll hand you over to the police."
+
+[stg_020.88032]
+{HERO}
+"That ain't what I meant...!"
+
+[stg_020.88080]
+{HERO}
+"Well... It's true that way too much happened today."
+
+[stg_020.88128]
+{HERO}
+"It was like watching a play, all kinds of folks coming out one after another, in good order..."
+
+[stg_020.88224]
+Dorothy
+"The investigation was at a standstill until yesterday, and today it has begun to move. Like this, we will find Roger soon too."
+
+[stg_020.88336]
+{HERO}
+"Thanks, Chief."
+
+[stg_020.88368]
+{HERO}
+(It's funny... I've got a feeling I used to go around with somebody like this before, too...)
+
+[stg_020.88464]
+{HERO}
+(Who was it, I wonder...? I feel like it was somebody precious that I absolutely had to protect...)
+
+[stg_020.88576]
+{HERO}
+"Yo, Chief. Did you find a taxi?"
+
+[stg_020.88640]
+{HERO}
+"What's with that coat? Red doesn't suit you, Chief."
+
+[stg_020.88704]
+{HERO}
+"What the hell're you doing all of a sudden?!"
+
+[stg_020.88736]
+{HERO}
+"You bastard, you're not the Chief, are you?!"
+
+[stg_020.88784]
+{HERO}
+"So she's the culprit of the serial murders...! But why's she after me?!"
+
+[stg_020.88864]
+{HERO}
+"Memories... Remembrance... I... I...!"
+
+[stg_020.88912]
+{HERO}
+"Then this guy's...?!"
+
+[stg_020.88944]
+Roger
+"Exactly. I'm glad to see that you are well again."
+
+[stg_020.89008]
+Roger
+"I was after the one who killed my client. And I found out that you are erasing those who have awakened to their Memories of 40 years ago..."
+
+[stg_020.89136]
+Roger
+"By whom? By something that wants to hide from people what happened 40 years ago?"
+
+[stg_020.89216]
+{HERO}
+"Wh-what the hell is she?!"
+
+[stg_020.89248]
+{HERO}
+"Boss man! Don't you have a gun?!"
+
+[stg_020.89312]
+Roger
+"I am a Negotiator! I do not use weapons!"
+
+[stg_020.89376]
+{HERO}
+"Then hurry up and stop her with that mouth of yours!"
+
+[stg_020.89440]
+{HERO}
+"A robot, out of a building?!"
+

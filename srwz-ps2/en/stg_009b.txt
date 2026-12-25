@@ -1,0 +1,856 @@
+[stg_009b.19328]
+Kei
+"And that's the last of them!"
+
+[stg_009b.19360]
+Kei
+"Cleanup complete! Nothing to it!"
+
+[stg_009b.19408]
+Olson
+"This is no time to be happy, Kei. The Orbital Elevator garrison has been wiped out, except for us."
+
+[stg_009b.19520]
+Kei
+"Yeah... I never thought they'd get even the captain."
+
+[stg_009b.19584]
+Kei
+"But who are they? A giant rock's falling from space, and they come after the Orbital Elevator?"
+
+[stg_009b.19696]
+Olson
+"Probably a faction of the Atlantic Federation. They're using Daggers, so it's hard to believe they're not connected."
+
+[stg_009b.19808]
+Kei
+"So they want the Orbital Elevator at any cost, seeing that countries opposed to the Atlantic Federation run it."
+
+[stg_009b.19920]
+Kei
+"It isn't even finished. They sure set a high price on it."
+
+[stg_009b.19984]
+Olson
+"Still, looting a house on fire, in the confusion of Junius Seven falling..."
+
+[stg_009b.20064]
+Kei
+"Well... they're as outrageous as ever, that's all."
+
+[stg_009b.20128]
+Kei
+"Even so, coming at us in Daggers? They sure don't think much of us."
+
+[stg_009b.20208]
+Kei
+"Inside the atmosphere, not even a Mobile Suit's a match for me and my Bronco II."
+
+[stg_009b.20304]
+Olson
+"At least we got by without using that thing."
+
+[stg_009b.20368]
+Kei
+"That thing, huh... I hear it's a weapon with a brand-new system that was built somewhere, but..."
+
+[stg_009b.20464]
+Kei
+"I don't think much of leaving it set up in a place like that."
+
+[stg_009b.20528]
+Olson
+"Quite. I know what it's for, but it still doesn't make me feel any better."
+
+[stg_009b.20608]
+Olson
+"Its power is guaranteed, though, they say. A secret, final weapon, or so goes the pitch."
+
+[stg_009b.20704]
+Kei
+"And they set a thing like that up for us to blow ourselves up with..."
+
+[stg_009b.20752]
+Kei
+"Oh well. First, let's thank heaven that we survived."
+
+[stg_009b.20816]
+Kei
+"If we just get through this Junius Seven business, I can see Tina again."
+
+[stg_009b.20896]
+Olson
+"You never learn. Sneak into that girl's house, and her father'll fire his hunting rifle at you again."
+
+[stg_009b.20992]
+Olson
+"Besides, what happened to Francesca, the one you were seeing until the other day?"
+
+[stg_009b.21072]
+Kei
+"Hey, hey... Don't go putting her in the past. I'm still seeing her too. And Madame Lin and Francoise."
+
+[stg_009b.21184]
+Olson
+"There's a limit to playing the field, you know. The day isn't far off when I'll be risking my life just to pick you up."
+
+[stg_009b.21312]
+Kei
+"Yes, yes. I'm grateful to you, Olson. You're the best partner I could ask for."
+
+[stg_009b.21408]
+Olson
+"Enough of this nonsense. Here come the next ones!"
+
+[stg_009b.21472]
+Kei
+"What the...? There's even a type I've never seen before!"
+
+[stg_009b.21520]
+Olson
+"The Alliance's new model...! It seems they're serious! Brace yourself, Kei!"
+
+[stg_009b.21616]
+Kei
+"Roger! If it comes to that, we'll just use that final weapon!"
+
+[stg_009b.21680]
+Kei
+"What's that? A new model of Mobile Suit?"
+
+[stg_009b.21728]
+Olson
+"I don't know. At least, there's no data on it registered in our machines."
+
+[stg_009b.21824]
+Toby
+"There's some idiots having a fight, in an emergency like this."
+
+[stg_009b.21888]
+{HERO}
+"It appears to be a fight between a group trying to take the Orbital Elevator and the side that is defending it."
+
+[stg_009b.22000]
+Denzel
+"So those two fighters with legs over there are the defenders?"
+
+[stg_009b.22064]
+{HERO}
+"What do we do, Chief?"
+
+[stg_009b.22096]
+Denzel
+"If we're going to borrow the roof, we've got to do something for the landlord."
+
+[stg_009b.22160]
+Toby
+"Roger. I don't feel like joining in with looters."
+
+[stg_009b.22224]
+Denzel
+"Do you read me, elevator defense force?! This is Captain Denzel Hammer of Glory Star."
+
+[stg_009b.22336]
+Denzel
+"We'll now give you cover!"
+
+[stg_009b.22384]
+Kei
+"That's what he says. What'll we do, Olson? Is it a trick to put us off our guard?"
+
+[stg_009b.22464]
+Olson
+"If those newcomers joined in, the attackers could swamp us with numbers. I don't see why they'd bother with a trick."
+
+[stg_009b.22576]
+Kei
+"In other words, we can trust them. ...Roger, Glory Star! Glad to have you!"
+
+[stg_009b.22672]
+Toby
+"I'm Lieutenant Toby Watson. Call sign, Star 2."
+
+[stg_009b.22752]
+{HERO}
+"I am Lieutenant {HERO_FULL}. My call sign is Star 3."
+
+[stg_009b.22816]
+Kei
+"Okay! I'm Kei Katsuragi! {HERO_SHORT}, sweetie, once we've taken care of the enemy, let's go on a date!"
+
+[stg_009b.22896]
+{HERO}
+"Huh...? Um, well..."
+
+[stg_009b.22928]
+Toby
+"You bastard! You've got some nerve, hitting on our idol!"
+
+[stg_009b.23008]
+Denzel
+"Stop it, Toby! ...Beating up any bastard who lays a hand on the lieutenant is my job."
+
+[stg_009b.23088]
+Olson
+"Please forget his silly jokes. We're grateful for your help."
+
+[stg_009b.23152]
+Kei
+"I... wasn't joking, though..."
+
+[stg_009b.23200]
+{HERO}
+"Never mind that now, please intercept the enemy! You too, Chief, Lieutenant!"
+
+[stg_009b.23264]
+Denzel
+"Roger that, Lieutenant."
+
+[stg_009b.23296]
+Toby
+"Okay, {HERO}. But isn't it about time you called me by my name, and not by my rank?"
+
+[stg_009b.23384]
+{HERO}
+"Yes, sir!"
+
+[stg_009b.23408]
+Denzel
+"All right! Star 1 to all units! We're attacking!!"
+
+[stg_009b.23472]
+Olson
+"We managed to clear them up."
+
+[stg_009b.23504]
+Kei
+"Thank you, {HERO}, sweetie! When would you like your thank-you date?"
+
+[stg_009b.23568]
+Denzel
+"That skirt chaser, he's still at it!"
+
+[stg_009b.23616]
+Olson
+"Stop it, Kei. ...Junius Seven will fall soon. We're taking shelter too."
+
+[stg_009b.23712]
+{HERO}
+"Please wait! More enemies are coming!"
+
+[stg_009b.23760]
+Toby
+"Look at the number of them! At a time like this!"
+
+[stg_009b.23808]
+Olson
+"It seems they want the Orbital Elevator at any cost!"
+
+[stg_009b.23888]
+Kei
+"......"
+
+[stg_009b.23904]
+Olson
+"Hey, Kei! You don't mean to...!"
+
+[stg_009b.23952]
+Kei
+"That's just what I mean to do!"
+
+[stg_009b.23984]
+Olson
+"Kei!!"
+
+[stg_009b.24016]
+Kei
+"Olson, I've started up the Space/Time Oscillation Bomb! Get clear, fast!"
+
+[stg_009b.24080]
+Olson
+"Space/Time Oscillation Bomb?! So that's the name of that thing!"
+
+[stg_009b.24144]
+Kei
+"We'll talk later! Glory Star! You get clear of this airspace too!"
+
+[stg_009b.24240]
+Toby
+"What's going on, Chief?!"
+
+[stg_009b.24288]
+Denzel
+"I don't know! But it looks like that device is a weapon of mass destruction!"
+
+[stg_009b.24368]
+{HERO}
+"You mean they're destroying the Orbital Elevator with their own hands, rather than let the enemy have it...?!"
+
+[stg_009b.24464]
+Denzel
+"Can't be helped! Toby, {HERO}, follow me!"
+
+[stg_009b.24528]
+Denzel
+"What?!"
+
+[stg_009b.24560]
+???
+"......"
+
+[stg_009b.24592]
+???
+"...I add to my sins once again. So that I may live."
+
+[stg_009b.24656]
+???
+"Now... hunt them, Shurouga."
+
+[stg_009b.24704]
+{HERO}
+"Chief!!"
+
+[stg_009b.24736]
+Denzel
+"Toby... {HERO}... I'm... sorry..."
+
+[stg_009b.24784]
+{HERO}
+"Nooooooooooo!!"
+
+[stg_009b.24816]
+???
+"Aah... What a fine sound. It sinks into my heart."
+
+[stg_009b.24880]
+???
+"This is the outset... the beginning of the tragedy. And you will fall into a dark hell without end."
+
+[stg_009b.24960]
+???
+"It's the road I have walked too. Heh heh heh... heh heh heh heh..."
+
+[stg_009b.25024]
+Toby
+"That bastard! What have you done to the Chief?!!"
+
+[stg_009b.25072]
+{HERO}
+"Chief! Chief!!"
+
+[stg_009b.25104]
+Kei
+"Wh-what the hell is he?!"
+
+[stg_009b.25152]
+Olson
+"Hurry, Kei! We'll be caught in the explosion too!!"
+
+[stg_009b.25216]
+Unknown Soldier
+"C-Captain! The enemy defense force is trying to get away from this airspace!"
+
+[stg_009b.25312]
+Unknown Soldier
+"I'll go after those! All units, secure the Orbital Elevator!"
+
+[stg_009b.25392]
+Unknown Soldier
+"Th-this is...?!"
+
+[stg_009b.25424]
+{HERO}
+"Chiiiiiieeeef!!"
+
+[stg_009b.25456]
+Kei
+"You guys are out of luck too...! The ones left here are the two top men of the Bronco team!"
+
+[stg_009b.25552]
+Kei
+"Get ready! I'm nice to any girl, but I'm haaard on my enemies!!"
+
+[stg_009b.25632]
+Olson
+"Junius Seven is closing in right over our heads, and all they chase is their own country's profit...!"
+
+[stg_009b.25728]
+Olson
+"What on earth are they thinking?!"
+
+[stg_009b.25776]
+Denzel
+"Tch! Since we came to this world it's been one surprise and one tight spot after another!"
+
+[stg_009b.25840]
+Denzel
+"But I've got a mission, to complete the Virgola with my people! Like hell I'll die in a place like this!"
+
+[stg_009b.25952]
+Toby
+"Sheesh... Our world's pretty much the same, but wherever you go, there's always some dirty bastards!"
+
+[stg_009b.26064]
+Toby
+"The Earth's in deep trouble, and you scheme for petty profit! I'll just have to smash you!"
+
+[stg_009b.26160]
+{HERO}
+(Living... has a meaning in itself...)
+
+[stg_009b.26208]
+{HERO}
+(Chief, Lieutenant... I will go on fighting too, as one of Glory Star...!)
+
+[stg_009b.26288]
+Unknown Soldier
+"Ngh! They dodged it?!"
+
+[stg_009b.26336]
+Kei
+"What are you doing at a time like this?!"
+
+[stg_009b.26384]
+Olson
+"Hurry, Kei! You're falling behind!!"
+
+[stg_009b.26432]
+Kei
+"N-no good, Olson!! I won't make..."
+
+[stg_009b.26496]
+{HERO}
+"...Wh-where are we?"
+
+[stg_009b.26528]
+Denzel
+"You're awake, Lieutenant? It seems we've been thrown again."
+
+[stg_009b.26608]
+Denzel
+"The shock of it knocked you out, so I took you down from the Virgola."
+
+[stg_009b.26688]
+{HERO}
+"Is this our world?! ...Junius Seven...! What happened to it?!"
+
+[stg_009b.26784]
+Denzel
+"First of all, calm down, Lieutenant. ...It seems that we only jumped a physical distance."
+
+[stg_009b.26880]
+Denzel
+"For proof of that, look at the sky."
+
+[stg_009b.26928]
+{HERO}
+"...Junius Seven!"
+
+[stg_009b.26960]
+Denzel
+"That's right... It's already come down so far that you can see it from the ground with the naked eye."
+
+[stg_009b.27040]
+Denzel
+"If it goes on like this, it won't be long before it falls to the ground for good."
+
+[stg_009b.27120]
+{HERO}
+"But at that size, it's just the same as if the whole of it were falling...!"
+
+[stg_009b.27200]
+Denzel
+"Wait! Where are you going, Lieutenant?!"
+
+[stg_009b.27248]
+{HERO}
+"I'm going to intercept the fragments at high altitude! To reduce the damage, even if only a little!"
+
+[stg_009b.27328]
+Denzel
+"Calm down, Lieutenant. The Virgola can't do that."
+
+[stg_009b.27392]
+{HERO}
+"But...!"
+
+[stg_009b.27408]
+Denzel
+"I'm telling you to calm down! You greenhorn!!"
+
+[stg_009b.27472]
+{HERO}
+"Y-yes, sir..."
+
+[stg_009b.27504]
+Denzel
+"...We did our best. King Beal and the Argama and the rest of them will do what's left."
+
+[stg_009b.27600]
+Denzel
+"All we can do is wait for the outcome."
+
+[stg_009b.27648]
+{HERO}
+"......"
+
+[stg_009b.27664]
+Denzel
+"Toby's working out our present position right now. First, you get yourself steady."
+
+[stg_009b.27744]
+{HERO}
+"...Yes, sir..."
+
+[stg_009b.27760]
+Denzel
+"......"
+
+[stg_009b.27792]
+Denzel
+"...That Toby sure is slow at this kind of work... I'm getting bored..."
+
+[stg_009b.27888]
+{HERO}
+"I will take over from the lieutenant."
+
+[stg_009b.27920]
+Denzel
+"No, that's all right...! ...I know, Lieutenant... Tell me about yourself, to pass the time."
+
+[stg_009b.28000]
+{HERO}
+"About... myself, sir?"
+
+[stg_009b.28032]
+Denzel
+"That's right... Before you joined up... When you were still on the outside."
+
+[stg_009b.28096]
+{HERO}
+"...There is nothing to tell..."
+
+[stg_009b.28128]
+Denzel
+"Don't brush me off like that. ...Oh...! That doesn't mean I'm trying to pry into your private life!"
+
+[stg_009b.28240]
+{HERO}
+"N-no, Chief! ...There really isn't anything."
+
+[stg_009b.28304]
+Denzel
+"Lieutenant...?"
+
+[stg_009b.28336]
+{HERO}
+"...I am told that my parents died in the Colony Drop, during the One Year War."
+
+[stg_009b.28416]
+Denzel
+"...You're told?"
+
+[stg_009b.28448]
+{HERO}
+"It seems that I was with my parents, but because of the shock I don't remember much about it."
+
+[stg_009b.28544]
+{HERO}
+"When I came to, I had been taken into an institution with other children."
+
+[stg_009b.28624]
+Denzel
+"I see... I'm sorry to hear it."
+
+[stg_009b.28672]
+{HERO}
+"No... In those days it wasn't a particularly unusual story..."
+
+[stg_009b.28736]
+{HERO}
+"...It's just that I... Ever since then, I may have lost the strength to live, and the meaning of it..."
+
+[stg_009b.28832]
+{HERO}
+"With no parents, an unstable society, and no future to be seen, nobody would answer my questions..."
+
+[stg_009b.28928]
+{HERO}
+"How should I live...? That was what I didn't know..."
+
+[stg_009b.29008]
+{HERO}
+"I didn't join the Federation Forces with any firm purpose either, I was just told that I had the aptitude..."
+
+[stg_009b.29120]
+{HERO}
+"I thought that if I joined, I would find something..."
+
+[stg_009b.29184]
+Denzel
+"Lieutenant {HERO_FULL}, attention!!"
+
+[stg_009b.29232]
+{HERO}
+"S-sir! Yes, sir!"
+
+[stg_009b.29264]
+Denzel
+"State your unit! In two seconds or less!"
+
+[stg_009b.29328]
+{HERO}
+"M-my unit is the Tactics Research Team of the Moon Garrison, commonly known as Glory Star!"
+
+[stg_009b.29408]
+Denzel
+"And your mission?!"
+
+[stg_009b.29440]
+{HERO}
+"To test and evaluate the Virgola, the next main mass-produced machine, and to research tactics!"
+
+[stg_009b.29520]
+Denzel
+"Very good! ...That's the meaning of your life."
+
+[stg_009b.29576]
+{HERO}
+"Huh...?"
+
+[stg_009b.29600]
+Denzel
+"You know, Lieutenant... I always think that a human being never learns the meaning of his own life until he's dead."
+
+[stg_009b.29712]
+Denzel
+"To put it the other way around, I think that living is nothing else but looking for that something."
+
+[stg_009b.29808]
+Denzel
+"My own answer, for the time being, is beer."
+
+[stg_009b.29856]
+{HERO}
+"Beer... sir?"
+
+[stg_009b.29888]
+Denzel
+"That's right. Nothing can take the place of a cold beer after you've come through alive."
+
+[stg_009b.29984]
+Denzel
+"The wine at Mr. Sandman's castle isn't bad either, but beer from our own world seems to suit me best."
+
+[stg_009b.30096]
+{HERO}
+"Chief..."
+
+[stg_009b.30112]
+Denzel
+"For you, Lieutenant, is it sweets? You had a mighty fine smile when you were eating that parfait in the tearoom."
+
+[stg_009b.30208]
+{HERO}
+"...You were watching me?"
+
+[stg_009b.30240]
+Denzel
+"Watching or not, I was sitting at the next table. What surprises me is that you didn't notice."
+
+[stg_009b.30336]
+{HERO}
+"...I'm sorry... You see... when I'm eating something sweet, I... stop seeing what's around me..."
+
+[stg_009b.30432]
+Denzel
+"No, that's just fine. It's having something like that that makes us human."
+
+[stg_009b.30512]
+Denzel
+"I won't say it's bad to worry. No, you ought to worry, and plenty."
+
+[stg_009b.30576]
+Denzel
+"But here you are, doing your duty splendidly, and alive. That much I'll guarantee."
+
+[stg_009b.30672]
+{HERO}
+"Even though I'm a burden to you and the lieutenant, Chief...?"
+
+[stg_009b.30736]
+Denzel
+"Well, it's true that you're no match for us in combat skill. But you're one of the team."
+
+[stg_009b.30816]
+Denzel
+"There's no success or failure in how you live, and it's the same here. That you're with us... that you're alive, I don't call meaningless."
+
+[stg_009b.30944]
+Denzel
+"At the least, I think highly of you. You worked beyond your abilities to stop the Colony from falling."
+
+[stg_009b.31056]
+Denzel
+"You didn't want the pain and sorrow you've tasted to be repeated, did you?"
+
+[stg_009b.31136]
+{HERO}
+"Yes, sir..."
+
+[stg_009b.31152]
+Denzel
+"I like that. I'm fond of you."
+
+[stg_009b.31216]
+{HERO}
+"Ch-Chief..."
+
+[stg_009b.31248]
+Denzel
+"W-wait, hold on! That's no confession of love! I mean as a human being!"
+
+[stg_009b.31344]
+Denzel
+"Anyway! What I want to say is just one thing. So clean out your ears and listen."
+
+[stg_009b.31424]
+Denzel
+"Lieutenant {HERO_FULL}! You are to live! Until you find the answer you're looking for, even if you have to eat mud!"
+
+[stg_009b.31520]
+Denzel
+"That is your top-priority mission! And whatever it takes, we're going back to our own world!!"
+
+[stg_009b.31616]
+{HERO}
+"Sir! Yes, sir!"
+
+[stg_009b.31648]
+Toby
+"Wow... That was cool, Chief! I was moved, really."
+
+[stg_009b.31728]
+Denzel
+"Wh-why, you...! How long have you been listening?!"
+
+[stg_009b.31792]
+Toby
+"Since about your confession of love, Chief? I almost called out, 'Hold it right there!'"
+
+[stg_009b.31904]
+Denzel
+"Y-you idiot! That was me, as a superior officer, to one of my people..."
+
+[stg_009b.31984]
+Toby
+"Oh, really? Have you ever said such kind words to me? I'm one of your people too, you know."
+
+[stg_009b.32080]
+Denzel
+"All right, I'm fond of you, I'm fond of you, I'm crazy about you!! Till death do us part!! I love you, Toby Watson! With all my heart!"
+
+[stg_009b.32208]
+Denzel
+"Satisfied now, you ●●●● GUY?!"
+
+[stg_009b.32256]
+Toby
+"No, thank you, sir. I'm the one who asked for it, but now I feel sick."
+
+[stg_009b.32352]
+Denzel
+"Wh-why, youuu?!"
+
+[stg_009b.32400]
+{HERO}
+"Heh heh... heh heh heh..."
+
+[stg_009b.32432]
+Denzel
+"All right, the briefing is over. Don't forget that this is an emergency!"
+
+[stg_009b.32512]
+Denzel
+"Toby, have you found out our position?"
+
+[stg_009b.32576]
+Toby
+"Got it down pat. This place is in South America... close to the equator."
+
+[stg_009b.32672]
+Denzel
+"So it is..."
+
+[stg_009b.32704]
+Toby
+"Which means that that thing's just what we thought it was too."
+
+[stg_009b.32768]
+Denzel
+"If this is near the equator, fragments of the Colony may come raining down here... We're moving. Hurry."
+
+[stg_009b.32880]
+{HERO}
+"Where are we headed, Chief?"
+
+[stg_009b.32928]
+Denzel
+"We'll take shelter in the facility in front of us. It's so damn huge, there's got to be room for us to hide."
+
+[stg_009b.33040]
+{HERO}
+"The facility... You mean that thing that goes all the way up into the sky?"
+
+[stg_009b.33104]
+Denzel
+"That's right... A structure near the equator that reaches up to an extreme altitude..."
+
+[stg_009b.33168]
+Denzel
+"That's most likely an Orbital Elevator."
+
+[stg_009b.33232]
+{HERO}
+"An Orbital Elevator..."
+
+[stg_009b.33264]
+Denzel
+"Your Unit 3 has taken some damage, Lieutenant. Use my Unit 1 for now."
+
+[stg_009b.33360]
+{HERO}
+"But..."
+
+[stg_009b.33376]
+Denzel
+"This is an order. Transfer Unit 3's combat data to Unit 1, at the double."
+
+[stg_009b.33456]
+{HERO}
+"Roger, sir."
+
+[stg_009b.33472]
+Denzel
+"Don't forget your mission, Lieutenant. And keep the record of the battle going."
+
+[stg_009b.33552]
+Kei
+"This is no joke...! It's the Orbital Elevator that the captain and everybody gave their lives to protect!"
+
+[stg_009b.33632]
+Kei
+"Rather than let looters do what they like with it, I'll destroy it with this, just as the brass ordered!"
+
+[stg_009b.33728]
+Kei
+"Space/Time... Oscillation Bomb? Does this... really work...?"
+
+[stg_009b.33792]
+Kei
+"Oh, what the hell! Here goes nothing!"
+
+[stg_009b.33824]
+Kei
+"All right...! Now to get clear before this thing blows!"
+

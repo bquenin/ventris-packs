@@ -1,0 +1,6459 @@
+[program.2666116]
+Air only
+
+[program.2666148]
+Ground only
+
+[program.2693888]
+CQB weapon      (             )
+
+[program.2693972]
+RNG weapon     (             )
+
+[program.2694076]
+Comb.
+
+[program.2694388]
+Combination weapon
+
+[program.2694420]
+Normal weapon
+
+[program.2696620]
+Ignores size
+
+[program.2696700]
+Pierces barriers
+
+[program.3257872]
+King Beal
+
+[program.3279936]
+____________________
+
+[program.3281552]
+____________________
+
+[program.3341000]
+Ai
+
+[program.3341008]
+Gr
+
+[program.3341016]
+Se
+
+[program.3366488]
+Blocking
+
+[program.3366512]
+With a shield, triggers Shield Defense; with a sword, triggers
+Cut Down. The chance depends on the difference in SKL
+from the enemy.
+
+[program.3366640]
+Potential
+
+[program.3366656]
+Hit, evade and critical rates and defense rise as HP falls. A
+higher level has a greater effect.
+
+[program.3366760]
+Counter
+
+[program.3366784]
+When countering, strikes before the attacker. The chance
+depends on the skill's level and the difference in SKL.
+
+[program.3366896]
+Sup. Attack
+
+[program.3366912]
+Joins the attack of an adjacent squad's leader. Can be used
+as many times a turn as the skill's level.
+
+[program.3366992]
+Second Attack
+
+[program.3367008]
+With SKL at least 20 above the enemy's, supports its own
+attack after the enemy's counterattack.
+
+[program.3367088]
+Sup. Defend
+
+[program.3367104]
+Takes hits for units in the same squad or an adjacent
+battleship. Can be used as many times a turn as the skill's
+level.
+
+[program.3367208]
+SP Recovery
+
+[program.3367232]
+Recovers 10 SP every turn.
+
+[program.3367280]
+SP Up
+
+[program.3367296]
+Raises maximum SP by 5 for each level of the skill.
+
+[program.3367352]
+Fighter's Spirit
+
+[program.3367360]
+Morale +5 at sortie.
+
+[program.3367384]
+Morale Boost
+
+[program.3367408]
+Morale +3 every turn from the second turn after sortie.
+
+[program.3367448]
+Morale+ (Evade)
+
+[program.3367472]
+Evading an enemy attack gives morale +1 on top of the
+usual change.
+
+[program.3367528]
+Morale+ (Hit)
+
+[program.3367552]
+Hitting an enemy gives morale +1 on top of the usual
+change.
+
+[program.3367616]
+Morale+ (Damage)
+
+[program.3367648]
+Taking damage from an enemy gives morale +2 on top of
+the usual change.
+
+[program.3367712]
+Morale+ (Kill)
+
+[program.3367728]
+When any ally shoots down an enemy (on Hard, wipes out
+an enemy squad), morale +1 on top of the usual change.
+
+[program.3367832]
+Break Limit
+
+[program.3367856]
+Raises the morale limit to 170.
+
+[program.3367888]
+Save E
+
+[program.3367904]
+Weapons use only 80% of their usual EN.
+
+[program.3367952]
+Save B
+
+[program.3367968]
+Weapons have 1.5 times the ammo. Fractions are rounded
+down.
+
+[program.3368024]
+Co-op Attack
+
+[program.3368048]
+Support Attacks and Second Attacks are always criticals.
+
+[program.3368104]
+Assist Attack
+
+[program.3368128]
+Deals 20% more damage when joining a Squad Attack as a
+squad member.
+
+[program.3368208]
+Focused Attack
+
+[program.3368224]
+With ALL weapons, the damage penalty of -20% against 2
+units in a squad and -40% against 3 becomes -5% and -25%.
+
+[program.3368368]
+Ignore Size
+
+[program.3368400]
+Ignores the damage reduction caused by a difference in
+size.
+
+[program.3368456]
+Commander
+
+[program.3368464]
+Raises the final hit and evade rates of nearby allies. The
+effect depends on the skill's level and the distance from its
+holder.
+
+[program.3368568]
+Genius
+
+[program.3368576]
+Hit, evade and critical rates +20%.
+
+[program.3368632]
+Supreme
+
+[program.3368640]
+At morale 130 or more, final hit, evade and critical rates
++30%.
+
+[program.3368712]
+Instinct
+
+[program.3368720]
+At morale 130 or more, final hit, evade and critical rates
++10%.
+
+[program.3368792]
+Guard
+
+[program.3368800]
+At morale 130 or more, final damage taken from enemy
+attacks is cut to 80%.
+
+[program.3368864]
+Spirit End.
+
+[program.3368880]
+Nullifies P-type special effects.
+
+[program.3368912]
+Hit & Run
+
+[program.3368944]
+After attacking without moving, can still move.
+
+[program.3369000]
+Mechanic
+
+[program.3369024]
+The Repair command restores 1.5 times the usual HP.
+
+[program.3369096]
+Resupply
+
+[program.3369120]
+In a unit that can resupply, can do so after moving.
+
+[program.3369184]
+Psychic Power
+
+[program.3369200]
+Raises hit and evade rates. A higher level has a greater
+effect.
+
+[program.3369256]
+Newtype
+
+[program.3369280]
+Raises hit and evade rates and extends the range of
+certain weapons. A higher level has a greater effect.
+
+[program.3369368]
+Cyber-Newtype
+
+[program.3369392]
+Newtype (X)
+
+[program.3369424]
+Artificial Newtype
+
+[program.3369448]
+Category F
+
+[program.3369472]
+Raises hit, evade and critical rates. A higher level has a
+greater effect.
+
+[program.3369544]
+SEED
+
+[program.3369568]
+Triggers at morale 130 or more. Final damage dealt x1.1;
+final hit, evade and critical rates +20%.
+
+[program.3369680]
+Extended
+
+[program.3369704]
+Lifting
+
+[program.3369728]
+Raises hit and critical rates and at times evades an attack
+completely. A higher level has a greater effect.
+
+[program.3369832]
+Oversense
+
+[program.3369856]
+Raises hit and evade rates, the Photon Mat's effect and the
+power of certain weapons. A higher level has a greater
+effect.
+
+[program.3369960]
+Gamer
+
+[program.3369984]
+SKL +10 at morale 130 or more.
+
+[program.3370024]
+Game Champ
+
+[program.3370048]
+SKL +30 at morale 130 or more.
+
+[program.3370088]
+Negotiator
+
+[program.3370112]
+Lowers the morale of enemies fought by 2. If the holder is
+on the map when repair costs are settled, they become
+zero.
+
+[program.3370224]
+Act Twice
+
+[program.3370240]
+Can act twice in one turn.
+
+[program.3370280]
+Lucky
+
+[program.3370288]
+Credits gained for shooting down an enemy are 1.2 times
+the usual.
+
+[program.3370360]
+Attune
+
+[program.3370368]
+Bul
+
+[program.3370384]
+For one turn, the chosen ally's hit rate becomes 100%.
+
+[program.3370448]
+Focus
+
+[program.3370456]
+Foc
+
+[program.3370464]
+For one turn, hit and evade rates +30%.
+
+[program.3370520]
+Bullseye
+
+[program.3370528]
+For one turn, hit rate becomes 100%.
+
+[program.3370568]
+Intuition
+
+[program.3370592]
+Casts Bullseye and Flash together.
+
+[program.3370632]
+Flash
+
+[program.3370648]
+Fla
+
+[program.3370656]
+Evades enemy attacks completely for one battle.
+
+[program.3370696]
+Persist
+
+[program.3370704]
+Per
+
+[program.3370720]
+Cuts damage taken to 10 for one battle.
+
+[program.3370760]
+Wall
+
+[program.3370768]
+Wal
+
+[program.3370784]
+For one turn, cuts damage from enemy attacks to 1/4.
+
+[program.3370840]
+Vigor
+
+[program.3370848]
+Restores 30% of the unit's maximum HP.
+
+[program.3370888]
+Guts
+
+[program.3370896]
+Restores all of the unit's HP.
+
+[program.3370928]
+Fortune
+
+[program.3370936]
+For
+
+[program.3370944]
+Doubles the credits gained in the next battle.
+
+[program.3370984]
+Gain
+
+[program.3370992]
+Gai
+
+[program.3371008]
+Doubles the EXP gained in the next battle.
+
+[program.3371048]
+Mercy
+
+[program.3371064]
+Mer
+
+[program.3371072]
+Leaves the enemy alive with 10 HP. Works only on enemies with
+lower SKL.
+
+[program.3371152]
+Snipe
+
+[program.3371160]
+Sni
+
+[program.3371168]
+Range +2 for weapons other than MAP Weapons and those of Range 1.
+
+[program.3371216]
+Pierce
+
+[program.3371224]
+Pie
+
+[program.3371232]
+Ignores damage reductions from size and, for ALL attacks, from
+unit numbers, and nullifies the enemy's defensive abilities and
+skills.
+
+[program.3371336]
+Accel
+
+[program.3371344]
+Acc
+
+[program.3371360]
+Squad movement +2, once. Lasts until the squad moves.
+
+[program.3371416]
+Dash
+
+[program.3371424]
+Das
+
+[program.3371440]
+Squad movement +4, once. Lasts until the squad moves.
+
+[program.3371496]
+Valor
+
+[program.3371504]
+Val
+
+[program.3371520]
+Deals double damage to the enemy, once.
+
+[program.3371568]
+Soul
+
+[program.3371584]
+Deals 2.5 times the damage to the enemy, once.
+
+[program.3371632]
+Zeal
+
+[program.3371640]
+Ze
+
+[program.3371648]
+Lets the squad act one more time. Cannot be stacked.
+
+[program.3371696]
+Love
+
+[program.3371712]
+Casts Accel, Bullseye, Flash, Valor, Spirit, Gain and Fortune
+together.
+
+[program.3371792]
+Bravery
+
+[program.3371808]
+Casts Accel, Bullseye, Persist, Valor, Spirit and Pierce together.
+
+[program.3371880]
+Spirit
+
+[program.3371888]
+Raises morale by 10.
+
+[program.3371912]
+Drive
+
+[program.3371920]
+Raises morale by 30.
+
+[program.3371944]
+Rouse
+
+[program.3371952]
+Raises the morale of every pilot in the squad by 5.
+
+[program.3371992]
+Scan
+
+[program.3372000]
+Shows the stats of the chosen enemy squad.
+
+[program.3372040]
+Analyze
+
+[program.3372048]
+An
+
+[program.3372064]
+For one turn, lowers the chosen enemy squad's attack and
+defense by 10%.
+
+[program.3372136]
+Daunt
+
+[program.3372144]
+Lowers the morale of every pilot in one enemy squad by 10.
+
+[program.3372192]
+Disrupt
+
+[program.3372200]
+Dis
+
+[program.3372208]
+For one turn, halves the hit rate of every enemy.
+
+[program.3372256]
+Trust
+
+[program.3372272]
+Restores 2500 HP to one chosen ally.
+
+[program.3372320]
+Faith
+
+[program.3372336]
+Fully restores the HP of every unit in one chosen allied squad.
+
+[program.3372384]
+Bonds
+
+[program.3372400]
+Restores 50% of maximum HP to every ally on the map.
+
+[program.3372464]
+Bless
+
+[program.3372480]
+Doubles the credits one chosen allied squad gains in its next battle.
+
+[program.3372536]
+Cheer
+
+[program.3372544]
+Doubles the EXP one chosen allied squad gains in its next battle.
+
+[program.3372608]
+Resupply
+
+[program.3372624]
+Fully restores the ammo and EN of one chosen ally.
+
+[program.3372672]
+Wish
+
+[program.3372688]
+Raises the morale of every pilot in one chosen allied squad by 10
+and casts Bless, Cheer and Faith.
+
+[program.3372776]
+????
+
+[program.3372792]
+?
+
+[program.3372800]
+Rand
+
+[program.3372808]
+Travis
+
+[program.3372824]
+ZEUTH
+
+[program.3372840]
+Setsuko
+
+[program.3372848]
+Ohara
+
+[program.3372912]
+0% recorded.
+
+[program.3372936]
+Z
+
+[program.3383544]
+Mazinger Z
+
+[program.3383568]
+Great Mazinger
+
+[program.3383600]
+UFO Robo Grendizer
+
+[program.3383632]
+Getter Robo G
+
+[program.3383648]
+Space Warrior Baldios
+
+[program.3383680]
+God Sigma
+
+[program.3383712]
+Zambot 3
+
+[program.3383744]
+Daitarn 3
+
+[program.3383776]
+Orguss
+
+[program.3383808]
+Xabungle
+
+[program.3383840]
+Zeta Gundam
+
+[program.3383872]
+Char's Counterattack
+
+[program.3383904]
+Turn A Gundam
+
+[program.3383920]
+After War Gundam X
+
+[program.3383952]
+Mobile Suit Gundam SEED Destiny
+
+[program.3384000]
+Overman King Gainer
+
+[program.3384032]
+The Big O
+
+[program.3384064]
+Gravion
+
+[program.3384096]
+Gravion Zwei
+
+[program.3384128]
+Genesis of Aquarion
+
+[program.3384160]
+Eureka Seven
+
+[program.3384184]
+Original
+
+[program.3385688]
+None
+
+[program.3385696]
+G-Defenser
+
+[program.3385728]
+Satellite Cannon
+
+[program.3385760]
+Sword Silhouette
+
+[program.3385792]
+Blast Silhouette
+
+[program.3385816]
+Shiranui
+
+[program.3385840]
+Checking the memory card (PS2).
+
+[program.3385888]
+There is no memory card (PS2) in
+MEMORY CARD slot 1. To save the game, you
+need a memory card (PS2) with at least
+999 KB free.
+
+[program.3386064]
+The memory card (PS2)
+is not formatted.
+Format it?
+
+[program.3386160]
+The memory card (PS2) has been changed.
+
+[program.3386208]
+Formatting the memory card (PS2).
+Do not remove the memory card (PS2)
+or turn off the power.
+
+[program.3386320]
+Formatting failed.
+
+[program.3386352]
+Checking the system file.
+
+[program.3386400]
+Could not read the system file.
+
+[program.3386448]
+There is no system file.
+Create one?
+
+[program.3386512]
+Saving the file.
+Do not remove the memory card (PS2)
+or turn off the power.
+
+[program.3386608]
+Could not save the file.
+
+[program.3386656]
+Loading the file.
+Do not remove the memory card (PS2)
+or turn off the power.
+
+[program.3386752]
+Could not load the file.
+
+[program.3386800]
+There is no file to load.
+
+[program.3386832]
+The file is damaged.
+
+[program.3386864]
+There is not enough free space.
+To save the game, you need
+a memory card (PS2) with
+at least 999 KB free.
+
+[program.3386992]
+There is not enough free space.
+To save the stage, you need
+a memory card (PS2) with
+at least 99 KB free.
+
+[program.3387120]
+There is no memory card (PS2) in
+MEMORY CARD slot 1.
+
+[program.3387216]
+Return to the title?
+
+[program.3387248]
+The file has been loaded.
+
+[program.3387296]
+The file has been saved.
+
+[program.3387344]
+The memory card (PS2) has been checked.
+
+[program.3387664]
+SRW Z      System
+
+[program.3387768]
+ 1
+
+[program.3387776]
+ 2
+
+[program.3387784]
+ 3
+
+[program.3387792]
+ 4
+
+[program.3387800]
+ 5
+
+[program.3387808]
+ 6
+
+[program.3387816]
+ 7
+
+[program.3387824]
+ 8
+
+[program.3387832]
+ 9
+
+[program.3387840]
+10
+
+[program.3387848]
+11
+
+[program.3387856]
+12
+
+[program.3387864]
+13
+
+[program.3387872]
+14
+
+[program.3387880]
+15
+
+[program.3387888]
+16
+
+[program.3387896]
+17
+
+[program.3387904]
+18
+
+[program.3387912]
+19
+
+[program.3387920]
+20
+
+[program.3387928]
+21
+
+[program.3387936]
+22
+
+[program.3387944]
+23
+
+[program.3387952]
+24
+
+[program.3387960]
+25
+
+[program.3387968]
+26
+
+[program.3387976]
+27
+
+[program.3387984]
+28
+
+[program.3387992]
+29
+
+[program.3388000]
+30
+
+[program.3388008]
+31
+
+[program.3388016]
+32
+
+[program.3388024]
+33
+
+[program.3388032]
+34
+
+[program.3388040]
+35
+
+[program.3388048]
+36
+
+[program.3388056]
+37
+
+[program.3388064]
+38
+
+[program.3388072]
+39
+
+[program.3388080]
+40
+
+[program.3388088]
+41
+
+[program.3388096]
+42
+
+[program.3388104]
+43
+
+[program.3388112]
+44
+
+[program.3388120]
+45
+
+[program.3388128]
+46
+
+[program.3388136]
+47
+
+[program.3388144]
+48
+
+[program.3388152]
+49
+
+[program.3388160]
+50
+
+[program.3388168]
+51
+
+[program.3388176]
+52
+
+[program.3388184]
+53
+
+[program.3388192]
+54
+
+[program.3388200]
+55
+
+[program.3388208]
+56
+
+[program.3388216]
+57
+
+[program.3388224]
+58
+
+[program.3388232]
+59
+
+[program.3388240]
+60
+
+[program.3388248]
+61
+
+[program.3388256]
+62
+
+[program.3388264]
+63
+
+[program.3388272]
+64
+
+[program.3388304]
+SRW Z      Stage
+
+[program.3390128]
+{31:02}{WIDTH:10}{ADVANCE:10}{HEIGHT:08}{LINE_STEP:08}: OK
+
+[program.3390152]
+{31:02}: Back
+
+[program.3390176]
+{31:00}{WIDTH:11}{ADVANCE:11}{HEIGHT:09}{LINE_STEP:09}- Normal play, new or repeat
+
+[program.3390208]
+{31:0E}- No {31:0E}upgrades{31:0E} / No {31:0E}pilot training{31:0E} / No {31:0E}buying Power Parts{31:0E}
+
+[program.3390288]
+- Enemies are {31:0E}upgraded{31:0E} / Difficulty is {31:0E}always HARD
+
+[program.3390352]
+{31:0D}{WIDTH:12}{ADVANCE:12}{HEIGHT:09}{LINE_STEP:09}Choose a mode to play.
+
+[program.3390400]
+{WIDTH:10}{ADVANCE:10}{HEIGHT:09}{LINE_STEP:09}- Carries over {31:0A}every pilot's kills{31:0D} from the clear data.
+
+[program.3390480]
+- Carries over the {31:0A}credits, BS and PP{31:0D} of the clear data.
+
+[program.3390544]
+<2nd play: {31:0A}50%{31:0D}  3rd: {31:0A}75%  {31:0D}4th and later: {31:0A}100%{31:0D}>
+
+[program.3390624]
+{31:0E}<Clear the game with both heroes to play>
+
+[program.3390672]
+{31:0E}- Units and weapons can be {31:0E}upgraded to rank 15
+
+[program.3390720]
+{31:0E}- Start the game with {31:0E}every kind of Power Parts
+
+[program.3390784]
+{31:02}{WIDTH:10}{ADVANCE:10}{HEIGHT:08}{LINE_STEP:08}: OK
+
+[program.3390808]
+: Back
+
+[program.3390816]
+{31:00}{WIDTH:12}{ADVANCE:12}{HEIGHT:09}{LINE_STEP:09}Play the main game.
+
+[program.3390864]
+{31:0E}{WIDTH:12}{ADVANCE:12}{HEIGHT:09}{LINE_STEP:09}Learn the basics of the game. One stage.
+
+[program.3390912]
+{31:0C}{WIDTH:10}{ADVANCE:10}{HEIGHT:08}{LINE_STEP:08}Choose a scenario to play.
+
+[program.3392112]
+Z
+
+[program.3392120]
+Z
+
+[program.3392128]
+A mystery part.
+
+[program.3392160]
+Restores 10% EN every turn
+
+[program.3392192]
+Restores 10% HP every turn
+
+[program.3392224]
+Equips a Barrier Field
+
+[program.3392248]
+Can use Double Image
+
+[program.3392264]
+Fully restores EN
+
+[program.3392280]
+Fully restores ammo
+
+[program.3392296]
+Fully restores HP
+
+[program.3392320]
+Fully restores ammo, EN, HP
+
+[program.3392344]
+Restores 30 SP
+
+[program.3392360]
+Fully restores SP
+
+[program.3392376]
+Morale +5
+
+[program.3392392]
+Morale +10
+
+[program.3392416]
+Restores 10 SP every turn
+
+[program.3392448]
+Morale +3 every turn
+
+[program.3392480]
+More EXP and PP
+
+[program.3392512]
+The scrap of a Brockary that was shot down,
+beyond any repair. Still, it is a Walker Machine of the
+highest class, a derivative of the Xabungle, and
+should be good for spare parts.
+
+[program.3392704]
+A computer core that controls the drive
+system of a Walker Machine. It performs
+very well, and few machines use a computer
+of this level. The Walker Gallia and the
+Xabungle use units of the same type.
+
+[program.3392912]
+A Walker Machine engine of a type that
+boasts high output. Large combat machines
+use it, and it puts out enough power to jump
+to a great height. The Xabungle and the
+Walker Gallia use engines of the same type.
+
+[program.3393136]
+The wreck of a badly damaged Overman. Its
+muscle engine is in ruins too, and it cannot be
+repaired. It must have been a powerful
+Overman, but without its Overcoat it is only
+good for spare parts.
+
+[program.3393328]
+An Overcoat, it seems for a large Overman.
+What it does is not known, but its purple shell
+and parts like traffic lights catch the eye.
+
+[program.3393456]
+A mysterious system box. It seems to send
+out some kind of signal, but only to work
+under very special conditions, and what it is
+for is not known.
+
+[program.3393600]
+A mysterious Mobile Suit that seems to have
+been controlled from outside by some
+means. There are a good many of them, and
+they are thought to be made to fight
+together.
+
+[program.3393744]
+A book for learning inertial control, the art of
+handling a machine by controlling the laws of
+motion. It is for beginners and mostly explains
+the basic theory.
+
+[program.3393888]
+One of the machines that make up the
+Assault Type Aquarion the army developed.
+There are three Vector Machines in all; this
+bazaar sells the Vector Alpha. It seems to
+take a special ability to master.
+
+[program.3394080]
+One of the machines that make up the
+Assault Type Aquarion the army developed.
+There are three Vector Machines in all; this
+bazaar sells the Vector Omega. It seems to
+take a special ability to master.
+
+[program.3394272]
+Part of a weapon, it seems for a Mobile Suit. It
+is thought to be the barrel of a giant beam
+cannon, but whether any weapon can fire
+this much energy is not certain.
+
+[program.3394432]
+A panel that receives energy beamed from
+outside. It seems to have been part of a
+system that turned that energy into a
+weapon.
+
+[program.3394576]
+A large energy cartridge for beam weapons.
+Its capacity is considerable, but it is so big and
+unwieldy that it does not suit a beam rifle of
+normal size.
+
+[program.3394752]
+A part needed to run a high-power beam
+weapon. It has the capacity to store a great
+deal of energy.
+
+[program.3394864]
+A research report on using the Jet Scrander
+as a weapon. It seems to be the work of Dr.
+Smith, who developed the Jet Scrander.
+
+[program.3394992]
+A lizard that lives from northern Zora to
+Siberia. Mild but tender, it is loved for the
+juices that burst out at every bite. It tastes
+just as good smoked, and grilling it brings out
+the aroma.
+
+[program.3395168]
+Soybeans fermented with natto bacteria. It
+has a smell all its own, which is just what its
+fans cannot resist. The sticky, stringy part
+holds glutamic acid, so the trick to enjoying
+natto is to stir it well.
+
+[program.3395376]
+A smoked lizard that lives mostly in South
+Ameria. It is far bigger than those of the
+northern hemisphere, and savage. But its
+meat, rich in protein and light yet moreish, is
+hugely popular. It tastes just as good smoked
+and sells for a high price.
+
+[program.3395600]
+An indie magazine edited by the Gekkostate.
+It is not sold through the usual channels, but
+passed on all over by the Gekkostate's
+supporters. In the guise of a subculture
+magazine, it criticizes and questions the
+present order of society. The first issue is a
+rarity.
+
+[program.3395856]
+A Lacus Clyne music disc sold before the
+Break the World. It is signed, but whether the
+signature is real is not known. It is no longer
+on sale and has become quite a rarity.
+
+[program.3396032]
+A one-off set of wheels. Their large size
+suggests they are meant for doing tricks. Big
+wheels cost speed, so they are out of
+fashion now, but they still have many loyal
+fans. One made by hand by a craftsman
+changes hands among fans as an ultra-rare
+item.
+
+[program.3396272]
+Worn by ladies of high society on public
+occasions. A piece of silverwork full of grace,
+it adds a further touch of splendor to the
+beauty of a grown woman.
+
+[program.3396416]
+A set of skin care (toner, milky lotion,
+cleanser, moisturizer), makeup (foundation,
+eyebrow pencil, mascara, eye shadow,
+eyeliner, lipstick, gloss, blush) and all the tools.
+You could call it the whole vast, deep world of
+makeup in one box.
+
+[program.3396672]
+A beautiful bouquet based on roses of many
+colors. Even in the Multiverse, flowers mean
+what they always did and comfort people of
+many worlds. In space colonies, where nature
+is managed, flowers are worth far more than
+on Earth.
+
+[program.3396896]
+A video disc that seems to have been made
+in Hong Kong. The word "treasure" can be
+read on the case, but it is almost worn away,
+and what exactly is on it is not known.
+
+[program.3397024]
+A pennant with pictures of sights from all
+over Emaan. In the old world, pennants were
+never very popular as souvenirs, which
+makes them quite a novelty now.
+
+[program.3397168]
+A motorcycle with a big air-cooled V-twin
+engine. Its unique sound and shake have
+many fans, and even now that inertial control
+is in practical use, plenty of people keep one
+in their collection.
+
+[program.3397344]
+An armor plate of a Double Spazer damaged
+in battle. It is made of precious Super Alloy
+New-Z, but that makes it hard to work, and
+using it takes the right skills and equipment.
+
+[program.3397488]
+Power Parts
+
+[program.3397504]
+/
+
+[program.3397512]
+BS
+
+[program.3397520]
+Unit
+
+[program.3397528]
+Terr.
+
+[program.3397536]
+Cost
+
+[program.3397544]
+Spec.
+
+[program.3397552]
+Sale price
+
+[program.3397568]
+Owned
+
+[program.3397576]
+Move
+
+[program.3397584]
+HP
+
+[program.3397592]
+EN
+
+[program.3397600]
+Armor
+
+[program.3397608]
+Mobility
+
+[program.3397616]
+Sight
+
+[program.3397624]
+Range
+
+[program.3397632]
+Effect
+
+[program.3397648]
+Terrain
+
+[program.3397664]
+Ai
+
+[program.3397672]
+Gr
+
+[program.3397680]
+Se
+
+[program.3397688]
+S
+
+[program.3397696]
+A
+
+[program.3397704]
+B
+
+[program.3397712]
+C
+
+[program.3397720]
+D
+
+[program.3397728]
+X
+
+[program.3397736]
+Unequipped
+
+[program.3397752]
+To sell
+
+[program.3397768]
+Type
+
+[program.3397776]
+All
+
+[program.3397784]
+Total
+
+[program.3397792]
+Sell?
+
+[program.3397808]
+OK
+
+[program.3397816]
+Cancel
+
+[program.3397824]
+How many to sell?
+
+[program.3397856]
+Out of stock.
+
+[program.3397912]
+: OK
+
+[program.3397920]
+: Parts owned
+
+[program.3397936]
+: Who can pilot
+
+[program.3397952]
+: Items owned
+
+[program.3397968]
+:
+
+[program.3397976]
+Ai A
+
+[program.3397984]
+Sp S
+
+[program.3397992]
+Gr S
+
+[program.3398000]
+Se S
+
+[program.3398008]
+All A
+
+[program.3398024]
+All S
+
+[program.3398040]
+(Unequipped
+
+[program.3398056]
+)
+
+[program.3398064]
+-- Out of stock --
+
+[program.3398088]
+Sold out
+
+[program.3398112]
+Ai　Gr　Se　Sp
+
+[program.3398128]
+: Remove part
+
+[program.3398144]
+There are no Power Parts to sell.
+
+[program.3398240]
+": buy this.
+
+[program.3398272]
+Is this OK?
+
+[program.3398296]
+": 
+
+[program.3398304]
+ pcs
+
+[program.3398320]
+ BS: sell for this price.
+
+[program.3398544]
+: Previous line
+
+[program.3398560]
+: Next line
+
+[program.3398576]
+: Line up
+
+[program.3398592]
+: Line down
+
+[program.3398608]
+: Back
+
+[program.3398616]
+(+
+
+[program.3398624]
+: Fast)
+
+[program.3398640]
+/
+
+[program.3398656]
+: Change term
+
+[program.3398680]
+Basics
+
+[program.3398696]
+____
+
+[program.3398712]
+Special
+
+[program.3398728]
+: Fast forward
+
+[program.3398744]
++
+
+[program.3398752]
+: Skip lines
+
+[program.3398768]
+: Backlog of the lines
+
+[program.3398800]
+: Keyword glossary
+
+[program.3398824]
+(purple text)
+
+[program.3398848]
+: Auto mode and speed
+
+[program.3398928]
+AI unit data
+
+[program.3398960]
+Units the AI has the edge on
+
+[program.3399208]
+-
+
+[program.3399288]
+Kobayashi's
+
+[program.3399672]
+0
+
+[program.3399680]
+1
+
+[program.3399688]
+2
+
+[program.3399696]
+3
+
+[program.3399704]
+4
+
+[program.3399712]
+5
+
+[program.3399720]
+6
+
+[program.3399728]
+7
+
+[program.3399736]
+8
+
+[program.3399744]
+9
+
+[program.3399760]
+Glossary
+
+[program.3399784]
+Robot Library
+
+[program.3399800]
+<By series>
+
+[program.3399816]
+<By reading>
+
+[program.3399840]
+Characters
+
+[program.3399864]
+Series
+
+[program.3399880]
+Height
+
+[program.3399888]
+Mass
+
+[program.3399896]
+: Face
+
+[program.3399904]
+: Line
+
+[program.3399912]
+Alias
+
+[program.3399920]
+Voice
+
+[program.3399928]
+: Back
+
+[program.3399936]
+/
+
+[program.3399952]
+: Change term
+
+[program.3400000]
+/
+
+[program.3400016]
+Characters
+
+[program.3400040]
+After sorting
+
+[program.3400080]
+After removing what is not needed
+
+[program.3400112]
+Replaced by nicknames
+
+[program.3400288]
+(
+
+[program.3400488]
+-
+
+[program.3400608]
+Repair
+
+[program.3400616]
+Resupply
+
+[program.3400624]
+Trinity Charge
+
+[program.3400648]
+???
+
+[program.3400664]
+EVD
+
+[program.3400712]
+Shield Defense
+
+[program.3400728]
+Cut Down
+
+[program.3400744]
+Double Image
+
+[program.3400752]
+Sup. Attack
+
+[program.3400768]
+Comb. Attack
+
+[program.3400792]
+Sup. Defend
+
+[program.3400808]
+1
+
+[program.3400816]
+2
+
+[program.3400824]
+3
+
+[program.3400832]
+Form Squads
+
+[program.3400848]
+Move
+
+[program.3400864]
+/
+
+[program.3400880]
+Lv
+
+[program.3400928]
+Mach Special
+
+[program.3400952]
+Double Image
+
+[program.3401616]
+Force Silhouette
+
+[program.3401640]
+Oowashi
+
+[program.3401656]
+Divider
+
+[program.3401856]
+Disband this squad.
+
+[program.3401888]
+Is this OK?
+
+[program.3401920]
+Undo back to when this squad was chosen.
+
+[program.3401968]
+Undone.
+
+[program.3402000]
+The Basic Order squads have been formed.
+
+[program.3402048]
+Clear all marks and go back.
+
+[program.3402080]
+Form squads by the Balance Order.
+
+[program.3402112]
+The Balance Order squads have been formed.
+
+[program.3402160]
+Mark the squads to rename.
+
+[program.3402208]
+Name the squads automatically.
+
+[program.3402240]
+The squads have been named.
+
+[program.3402272]
+Mark the squads to delete.
+
+[program.3402320]
+Delete the marked squads.
+
+[program.3402352]
+The squads have been deleted.
+
+[program.3402384]
+Undo everything since entering this screen.
+
+[program.3402432]
+Everything has been undone.
+
+[program.3402480]
+This slot has no Power Parts to remove.
+
+[program.3402544]
+There are no Power Parts to equip.
+
+[program.3402592]
+Remove parts from units that are away.
+
+[program.3402640]
+Mark the units to remove parts from.
+
+[program.3402688]
+Remove all parts from the marked units.
+
+[program.3402736]
+There is a squad with no leader.
+
+[program.3402784]
+Please set a squad leader.
+
+[program.3402816]
+There is a unit with no pilot.
+
+[program.3402864]
+Give it a pilot or take it out of the squad.
+
+[program.3402928]
+This stat cannot be raised any further.
+
+[program.3402976]
+This terrain rank cannot be raised any further.
+
+[program.3403040]
+Set how much to raise it.
+
+[program.3403088]
+Not enough PP.
+
+[program.3403120]
+This pilot cannot learn this skill.
+
+[program.3403168]
+This skill cannot be learned any further.
+
+[program.3403216]
+This skill cannot be learned yet.
+
+[program.3403264]
+It cannot be learned in this slot.
+
+[program.3403312]
+HP
+
+[program.3403320]
+EN
+
+[program.3403328]
+Armor
+
+[program.3403336]
+Mobility
+
+[program.3403344]
+Sight
+
+[program.3403352]
+Weapon
+
+[program.3403360]
+RANK
+
+[program.3403376]
+Move
+
+[program.3404056]
+<No search>
+
+[program.3404144]
+: OK
+
+[program.3404160]
+~[Upgrade] Choose Unit~
+
+[program.3404192]
+HP
+
+[program.3404200]
+EN
+
+[program.3404208]
+Armor
+
+[program.3404216]
+Mobility
+
+[program.3404224]
+Sight
+
+[program.3404232]
+Weapon
+
+[program.3404240]
+Unit
+
+[program.3404248]
+Squad
+
+[program.3404256]
+Pilot
+
+[program.3404272]
+Lv
+
+[program.3404280]
+Unit rank
+
+[program.3404296]
+Weapon rank
+
+[program.3404312]
+Rank
+
+[program.3404320]
+<Weapon>
+
+[program.3404336]
+Needed
+
+[program.3404352]
+<HP>
+
+[program.3404368]
+<EN>
+
+[program.3404384]
+<Armor>
+
+[program.3404400]
+<Mob.>
+
+[program.3404416]
+<Hit>
+
+[program.3404432]
+Pilot / Lv
+
+[program.3404456]
+Rank 2
+
+[program.3404472]
+Rank 3
+
+[program.3404488]
+Rank 4
+
+[program.3404504]
+Rank 5
+
+[program.3404520]
+Rank 6
+
+[program.3404536]
+Rank 7
+
+[program.3404552]
+%
+
+[program.3404560]
+RANK
+
+[program.3404576]
+Upgrades
+
+[program.3405096]
+Z
+
+[program.3405104]
+Puts units into squads automatically.
+
+[program.3405152]
+Renames the squads automatically.
+
+[program.3405200]
+Changes the order of the squads.
+
+[program.3405232]
+Empties a squad and resets its name.
+
+[program.3405296]
+Undo everything since entering this screen.
+
+[program.3405360]
+Max HP +10%
+
+[program.3405392]
+Max EN +10%
+
+[program.3405416]
+Mobility +10%
+
+[program.3405432]
+Sight +10%
+
+[program.3405448]
+Armor +10%
+
+[program.3405464]
+Movement +1
+
+[program.3405480]
+Jamming
+
+[program.3405504]
+Terrain [Air] S
+
+[program.3405536]
+Terrain [Gr.] S
+
+[program.3405568]
+Terrain [Sea] S
+
+[program.3405600]
+Terrain [Sp.] S
+
+[program.3405632]
+Barrier/Armor
+EN cost 0
+
+[program.3405664]
+Weapon range +1
+
+[program.3405696]
+Weapon critical
+rate +10%
+
+[program.3405728]
+: OK
+
+[program.3405752]
+: See forms
+
+[program.3405776]
+~[Upgrade] Set Amount~
+
+[program.3405808]
+HP
+
+[program.3405816]
+EN
+
+[program.3405824]
+Armor
+
+[program.3405832]
+Mobility
+
+[program.3405840]
+Sight
+
+[program.3405848]
+Weapon
+
+[program.3405856]
+RANK
+
+[program.3405872]
+Credits
+
+[program.3405880]
+Cost
+
+[program.3405888]
+Left
+
+[program.3405896]
+Squad
+
+[program.3405904]
+Unit rank:
+
+[program.3405920]
+%
+
+[program.3405928]
+Weapon
+
+[program.3405936]
+Kind
+
+[program.3405944]
+Trait
+
+[program.3405952]
+Attack
+
+[program.3405960]
+Upgr.
+
+[program.3405968]
+Upgrade bonus gained
+
+[program.3406000]
+Upgrade bonus ready
+
+[program.3406032]
+~Status of Other Forms~
+
+[program.3406176]
+Adds a unit to this squad.
+
+[program.3406208]
+Takes every unit out of this squad.
+
+[program.3406256]
+Changes the order of the units.
+
+[program.3406288]
+Renames the squad.
+
+[program.3406320]
+Undoes all changes to the squad.
+
+[program.3406368]
+Shows the squad's abilities.
+
+[program.3406400]
+Upgrades units and the power of their weapons.
+
+[program.3406448]
+Raises pilots' stats and teaches them skills.
+
+[program.3406496]
+Transforms the unit.
+
+[program.3406528]
+Puts another pilot in the unit.
+
+[program.3406576]
+Equips the unit with Power Parts.
+
+[program.3406624]
+Equips the unit with its own refit parts.
+
+[program.3406664]
+<
+
+[program.3406672]
+>
+
+[program.3406680]
+: Add
+
+[program.3406688]
+: Menu
+
+[program.3406704]
+: Support
+
+[program.3406720]
+: Grab
+
+[program.3406736]
+: Drop
+
+[program.3406744]
+: Swap
+
+[program.3406760]
+: OK
+
+[program.3406816]
+@○ Menu  @□ Edit unit
+
+[program.3406896]
+: Form
+
+[program.3406912]
+: Set exclusions
+
+[program.3406928]
+[Balance Order]
+
+[program.3406952]
+(
+
+[program.3406960]
+left to mark)
+
+[program.3407024]
+: Do it
+
+[program.3407032]
+: Mark (+
+
+[program.3407048]
+: Mark all)
+
+[program.3407064]
+[Auto Name]
+
+[program.3407112]
+: Delete
+
+[program.3407128]
+: Mark (+
+
+[program.3407144]
+: Mark all)
+
+[program.3407160]
+[Delete Squads]
+
+[program.3407176]
+~Move Mode~
+
+[program.3407192]
+~Swap Mode~
+
+[program.3407208]
+: Move from
+
+[program.3407224]
+: Move to
+
+[program.3407240]
+: Swap this
+
+[program.3407256]
+: With this
+
+[program.3407272]
+: Swap mode
+
+[program.3407288]
+: Move mode
+
+[program.3407312]
+[Sort Squads　　　　　　　　　]
+
+[program.3407360]
+~[Swap Pilots] Choose Unit~
+
+[program.3407392]
+~[Swap Pilots] Choose Seat~
+
+[program.3407424]
+~[Swap Pilots] Choose Crew~
+
+[program.3407456]
+: OK
+
+[program.3407464]
+: Sub P.
+
+[program.3407480]
+Set:A
+
+[program.3407496]
+Set:B
+
+[program.3407512]
+Set:C
+
+[program.3407528]
+Set:D
+
+[program.3407544]
+Set:E
+
+[program.3407560]
+Unit
+
+[program.3407568]
+Squad
+
+[program.3407576]
+Main P.
+
+[program.3407592]
+Lv
+
+[program.3407600]
+Sub P.
+
+[program.3407608]
+Move
+
+[program.3407616]
+Armor
+
+[program.3407624]
+Mobility
+
+[program.3407632]
+Sight
+
+[program.3407640]
+Abilities
+
+[program.3407656]
+Power Parts
+
+[program.3407672]
+CQB
+
+[program.3407680]
+SKL
+
+[program.3407688]
+EVD
+
+[program.3407696]
+RNG
+
+[program.3407704]
+DEF
+
+[program.3407712]
+ACC
+
+[program.3407720]
+Skills
+
+[program.3407736]
+?????
+
+[program.3407752]
+Spirit Cmd
+
+[program.3407768]
+(
+
+[program.3407776]
+)
+
+[program.3407784]
+: OK
+
+[program.3407792]
+: Remove
+
+[program.3407808]
+~[Power Parts] Choose Unit~
+
+[program.3407840]
+S
+
+[program.3407848]
+A
+
+[program.3407856]
+B
+
+[program.3407864]
+C
+
+[program.3407872]
+D
+
+[program.3407880]
+E
+
+[program.3407896]
+Unit
+
+[program.3407904]
+Squad
+
+[program.3407912]
+Count
+
+[program.3407920]
+Pilot
+
+[program.3407936]
+Lv
+
+[program.3407944]
+Move
+
+[program.3407952]
+Armor
+
+[program.3407960]
+Mobility
+
+[program.3407968]
+Sight
+
+[program.3407976]
+Abilities
+
+[program.3407992]
+Power Parts
+
+[program.3408008]
+Ai　Gr　Se　Sp
+
+[program.3408024]
+: OK
+
+[program.3408032]
+: Equipped on
+
+[program.3408048]
+~[Power Parts] Choose Slot~
+
+[program.3408080]
+~[Power Parts] Choose Part~
+
+[program.3408112]
+Move
+
+[program.3408120]
+(Squad)
+
+[program.3408136]
+HP
+
+[program.3408144]
+EN
+
+[program.3408152]
+Armor
+
+[program.3408160]
+Mobility
+
+[program.3408168]
+Sight
+
+[program.3408176]
+Max range
+
+[program.3408192]
+Special
+
+[program.3408208]
+Ai
+
+[program.3408216]
+Gr
+
+[program.3408224]
+Se
+
+[program.3408232]
+S
+
+[program.3408240]
+A
+
+[program.3408248]
+B
+
+[program.3408256]
+C
+
+[program.3408264]
+D
+
+[program.3408272]
+E
+
+[program.3408288]
+All
+
+[program.3408296]
+Unit
+
+[program.3408304]
+Terr.
+
+[program.3408312]
+Cost
+
+[program.3408320]
+Spec.
+
+[program.3408328]
+/
+
+[program.3408336]
+Air only
+
+[program.3408344]
+Ground only
+
+[program.3408352]
+Air/Sea
+
+[program.3408360]
+Yes
+
+[program.3408368]
+No
+
+[program.3408376]
+Ai　Gr　Se　Sp
+
+[program.3408392]
+Remove
+
+[program.3408400]
+Lf
+
+[program.3408408]
+All
+
+[program.3408416]
+Type
+
+[program.3408424]
+<
+
+[program.3408432]
+>
+
+[program.3408440]
+: OK
+
+[program.3408464]
+~[Power Parts] <Remove> Choose~
+
+[program.3408496]
+Move
+
+[program.3408504]
+(Squad)
+
+[program.3408520]
+HP
+
+[program.3408528]
+EN
+
+[program.3408536]
+Armor
+
+[program.3408544]
+Mobility
+
+[program.3408552]
+Sight
+
+[program.3408560]
+Max range
+
+[program.3408576]
+Special
+
+[program.3408592]
+Ai
+
+[program.3408600]
+Gr
+
+[program.3408608]
+Se
+
+[program.3408616]
+S
+
+[program.3408624]
+A
+
+[program.3408632]
+B
+
+[program.3408640]
+C
+
+[program.3408648]
+D
+
+[program.3408656]
+E
+
+[program.3408672]
+Unit
+
+[program.3408680]
+Squad
+
+[program.3408688]
+Count
+
+[program.3408696]
+Pilot
+
+[program.3408712]
+/
+
+[program.3408720]
+Air only
+
+[program.3408728]
+Ground only
+
+[program.3408736]
+Air/Sea
+
+[program.3408744]
+Yes
+
+[program.3408752]
+No
+
+[program.3408760]
+Ai　Gr　Se　Sp
+
+[program.3408776]
+: OK
+
+[program.3408784]
+: Mark
+
+[program.3408800]
+~[Power Parts] <Remove> Choose~
+
+[program.3408832]
+Move
+
+[program.3408840]
+(Squad)
+
+[program.3408856]
+HP
+
+[program.3408864]
+EN
+
+[program.3408872]
+Armor
+
+[program.3408880]
+Mobility
+
+[program.3408888]
+Sight
+
+[program.3408896]
+Max range
+
+[program.3408912]
+Special
+
+[program.3408928]
+Ai
+
+[program.3408936]
+Gr
+
+[program.3408944]
+Se
+
+[program.3408952]
+S
+
+[program.3408960]
+A
+
+[program.3408968]
+B
+
+[program.3408976]
+C
+
+[program.3408984]
+D
+
+[program.3408992]
+E
+
+[program.3409008]
+All parts
+
+[program.3409024]
+Unit
+
+[program.3409032]
+Squad
+
+[program.3409040]
+Count
+
+[program.3409048]
+Pilot
+
+[program.3409064]
+/
+
+[program.3409072]
+Air only
+
+[program.3409080]
+Ground only
+
+[program.3409088]
+Air/Sea
+
+[program.3409096]
+Yes
+
+[program.3409104]
+No
+
+[program.3409112]
+Ai　Gr　Se　Sp
+
+[program.3409152]
+~[Power Parts] Equipped Units~
+
+[program.3409184]
+Move
+
+[program.3409192]
+(Squad)
+
+[program.3409208]
+HP
+
+[program.3409216]
+EN
+
+[program.3409224]
+Armor
+
+[program.3409232]
+Mobility
+
+[program.3409240]
+Sight
+
+[program.3409248]
+Max range
+
+[program.3409264]
+Special
+
+[program.3409280]
+Ai
+
+[program.3409288]
+Gr
+
+[program.3409296]
+Se
+
+[program.3409304]
+S
+
+[program.3409312]
+A
+
+[program.3409320]
+B
+
+[program.3409328]
+C
+
+[program.3409336]
+D
+
+[program.3409344]
+E
+
+[program.3409360]
+Unit
+
+[program.3409368]
+Squad
+
+[program.3409376]
+Count
+
+[program.3409384]
+Pilot
+
+[program.3409400]
+(
+
+[program.3409408]
+)
+
+[program.3409416]
+/
+
+[program.3409424]
+Air only
+
+[program.3409432]
+Ground only
+
+[program.3409440]
+Air/Sea
+
+[program.3409448]
+Yes
+
+[program.3409456]
+No
+
+[program.3409464]
+Ai　Gr　Se　Sp
+
+[program.3409840]
+: OK
+
+[program.3409848]
+: Back
+
+[program.3409864]
+Hiragana
+
+[program.3409888]
+Katakana
+
+[program.3409904]
+A
+
+[program.3409912]
+Letters
+
+[program.3409920]
+!?
+
+[program.3409928]
+Symbols
+
+[program.3409944]
+Kanji
+
+[program.3409960]
+Undo
+
+[program.3409976]
+Clear
+
+[program.3409984]
+Done
+
+[program.3409992]
+Random
+
+[program.3410008]
+Reading
+
+[program.3410024]
+Auto
+
+[program.3410040]
+Default
+
+[program.3410056]
+New
+
+[program.3410064]
+Cancel the change?
+
+[program.3410168]
+Not implemented.
+
+[program.3410184]
+<Insert mode>
+
+[program.3410200]
+<Overwrite mode>
+
+[program.3410216]
+On:
+
+[program.3410224]
+Kun:
+
+[program.3410264]
+Name change test
+
+[program.3410288]
+: Switch mode
+
+[program.3410304]
+: Space
+
+[program.3410312]
+: Delete
+
+[program.3410328]
+: OK
+
+[program.3410336]
+Squad
+
+[program.3410344]
+Sq
+
+[program.3410360]
+Sq
+
+[program.3410368]
+Squad
+
+[program.3410376]
+Band
+
+[program.3410384]
+Corps
+
+[program.3410392]
+Team
+
+[program.3410400]
+Force
+
+[program.3410416]
+NO DATA
+
+[program.3410432]
+Squad
+
+[program.3410440]
+Squad
+
+[program.3410448]
+Sq
+
+[program.3410456]
+Repair & Resupply
+
+[program.3410472]
+Bless & Cheer
+
+[program.3410488]
+Ace Squad
+
+[program.3410512]
+Top Ace Squad
+
+[program.3410536]
+Orguss
+
+[program.3410552]
+Ishkick
+
+[program.3410568]
+Nikick
+
+[program.3410584]
+Divider
+
+[program.3410600]
+Leopard
+
+[program.3410616]
+Airmaster
+
+[program.3410632]
+DX
+
+[program.3410640]
+Jenice Custom
+
+[program.3410656]
+Impulse
+
+[program.3410672]
+ZAKU Warrior
+
+[program.3410688]
+ZAKU Phantom
+
+[program.3410704]
+Destiny
+
+[program.3410720]
+S-Freedom
+
+[program.3410736]
+∞ Justice
+
+[program.3410752]
+Gravion
+
+[program.3410768]
+Aquarion
+
+[program.3410784]
+Nirvash
+
+[program.3410800]
+Virgola
+
+[program.3410816]
+SUMO
+
+[program.3410824]
+Bolinoak
+
+[program.3410848]
+Gundam Double X
+
+[program.3410872]
+Rename Squad
+
+[program.3410896]
+>
+
+[program.3410904]
+Strategy Q&A
+
+[program.3410920]
+.
+
+[program.3410928]
+.
+
+[program.3410936]
+Q
+
+[program.3410944]
+Q.
+
+[program.3410952]
+: OK
+
+[program.3410960]
+: Back
+
+[program.3410968]
+: Turn page
+
+[program.3410984]
+/
+
+[program.3411112]
+: OK
+
+[program.3411120]
+: Equipped on
+
+[program.3411136]
+:--
+
+[program.3411152]
+~[Parts List] Choose Type~
+
+[program.3411184]
+~[Parts List] Choose Part~
+
+[program.3411216]
+~[Parts List] View Part~
+
+[program.3411248]
+Power Parts
+
+[program.3411264]
+Refit Parts
+
+[program.3411280]
+Items
+
+[program.3411296]
+Parts
+
+[program.3411304]
+Lf
+
+[program.3411312]
+All
+
+[program.3411328]
+<The list of Power Parts.>
+
+[program.3411360]
+Equipped
+
+[program.3411376]
+<The list of refit parts.>
+
+[program.3411424]
+: refits a unit into this.
+
+[program.3411456]
+<The list of items.>
+
+[program.3411512]
+: OK
+
+[program.3411520]
+~[Pilot Training] Choose Pilot~
+
+[program.3411560]
+S
+
+[program.3411568]
+A
+
+[program.3411576]
+B
+
+[program.3411584]
+C
+
+[program.3411592]
+D
+
+[program.3411600]
+E
+
+[program.3411616]
+Pilot
+
+[program.3411632]
+PP
+
+[program.3411640]
+Lv
+
+[program.3411648]
+Squad
+
+[program.3411656]
+Unit
+
+[program.3411664]
+CQB
+
+[program.3411672]
+SKL
+
+[program.3411680]
+EVD
+
+[program.3411688]
+RNG
+
+[program.3411696]
+DEF
+
+[program.3411704]
+ACC
+
+[program.3411712]
+Ai　Gr　Se　Sp
+
+[program.3411728]
+S
+k
+i
+l
+l
+
+[program.3411744]
+S
+p
+i
+r
+i
+t
+
+[program.3411768]
+?????
+
+[program.3411784]
+(
+
+[program.3411792]
+)
+
+[program.3411984]
+~[Pilot Training] Choose What~
+
+[program.3412032]
+~[Pilot Training] Set Amount~
+
+[program.3412080]
+~[Pilot Training] Choose Skill~
+
+[program.3412128]
+~[Pilot Training] Choose Slot~
+
+[program.3412168]
+: OK
+
+[program.3412176]
+CQB
+
+[program.3412184]
+RNG
+
+[program.3412192]
+DEF
+
+[program.3412200]
+SKL
+
+[program.3412208]
+EVD
+
+[program.3412216]
+ACC
+
+[program.3412224]
+Ai
+
+[program.3412232]
+Gr
+
+[program.3412240]
+Se
+
+[program.3412248]
+Sp
+
+[program.3412256]
+S
+
+[program.3412264]
+A
+
+[program.3412272]
+B
+
+[program.3412280]
+C
+
+[program.3412288]
+D
+
+[program.3412304]
+Lv
+
+[program.3412312]
+SP
+
+[program.3412320]
+Raise Stats
+
+[program.3412336]
+Learn Skill
+
+[program.3412352]
+<Raises the pilot's stats.>
+
+[program.3412400]
+<Teaches the pilot a skill.>
+
+[program.3412440]
+PP held
+
+[program.3412456]
+PP cost
+
+[program.3412472]
+PP left
+
+[program.3412488]
+Stat
+
+[program.3412496]
+Raise
+
+[program.3412504]
+PP cost
+
+[program.3412520]
+(+
+
+[program.3412528]
+/
+
+[program.3412536]
+)
+
+[program.3412544]
+New skill
+
+[program.3412560]
+Has skill
+
+[program.3412576]
+?????
+
+[program.3412592]
+: OK
+
+[program.3412608]
+~[Refit Parts] Choose Unit~
+
+[program.3412640]
+Unit
+
+[program.3412648]
+Squad
+
+[program.3412656]
+Pilot
+
+[program.3412672]
+Lv
+
+[program.3412680]
+Move
+
+[program.3412688]
+Ai
+
+[program.3412696]
+Gr
+
+[program.3412704]
+Se
+
+[program.3412712]
+HP
+
+[program.3412720]
+EN
+
+[program.3412728]
+Armor
+
+[program.3412736]
+Mob.
+
+[program.3412744]
+Sight
+
+[program.3412752]
+Max attack
+
+[program.3412768]
+W. traits
+
+[program.3412784]
+Repair
+
+[program.3412792]
+Resupply
+
+[program.3412800]
+Barrier
+
+[program.3412808]
+Armor
+
+[program.3412832]
+Pilot / Lv
+
+[program.3412856]
+Unit stats 1
+
+[program.3412872]
+Unit stats 2
+
+[program.3412888]
+Abilities
+
+[program.3412912]
+-
+
+[program.3412920]
+Equipped part
+
+[program.3412944]
+Parts to refit with
+
+[program.3412976]
+: OK
+
+[program.3412992]
+~[Refit Parts] Choose Part~
+
+[program.3413024]
+Move
+
+[program.3413032]
+(Squad)
+
+[program.3413048]
+HP
+
+[program.3413056]
+EN
+
+[program.3413064]
+Armor
+
+[program.3413072]
+Mobility
+
+[program.3413080]
+Sight
+
+[program.3413088]
+Size
+
+[program.3413096]
+Weapons
+
+[program.3413112]
+Ai
+
+[program.3413120]
+Gr
+
+[program.3413128]
+Se
+
+[program.3413136]
+SS
+
+[program.3413144]
+S
+
+[program.3413152]
+M
+
+[program.3413160]
+L
+
+[program.3413168]
+2L
+
+[program.3413176]
+3L
+
+[program.3413192]
+A
+
+[program.3413200]
+B
+
+[program.3413208]
+C
+
+[program.3413216]
+D
+
+[program.3413224]
+E
+
+[program.3413240]
+Refit Parts
+
+[program.3413264]
+Pilot
+
+[program.3413280]
+/
+
+[program.3413288]
+Air only
+
+[program.3413296]
+Ground only
+
+[program.3413304]
+Air/Sea
+
+[program.3413312]
+Yes
+
+[program.3413320]
+Ai　Gr　Se　Sp
+
+[program.3414504]
+Nobody
+
+[program.3414528]
+Invalid pilot
+
+[program.3416384]
+ZEROS
+
+[program.3416400]
+Z Force
+
+[program.3416416]
+Zetto-gumi
+
+[program.3416424]
+Machine Squadron Z
+
+[program.3416440]
+Strike Team Z
+
+[program.3416456]
+Unit
+
+[program.3416512]
+(Given)
+
+[program.3416520]
+(Family)
+
+[program.3416528]
+Japanese
+
+[program.3416544]
+(Family)
+
+[program.3416552]
+-
+
+[program.3416560]
+(Given)
+
+[program.3416568]
+Western
+
+[program.3416584]
+Alias
+
+[program.3416592]
+Given
+
+[program.3416600]
+Family
+
+[program.3416880]
+~[Set BGM] For~
+
+[program.3416904]
+Squad
+
+[program.3416912]
+Target
+
+[program.3416920]
+BGM
+
+[program.3416928]
+<
+
+[program.3416936]
+>
+
+[program.3416960]
+The sorting table may be broken...
+
+[program.3417008]
+The BGM settings have been changed.
+
+[program.3417040]
+~[Choose BGM] Change~
+
+[program.3417072]
+Set the BGM of every unit back to the
+default?
+
+[program.3417408]
+Comb. Attack
+
+[program.3417424]
+Evd.
+
+[program.3417432]
+Def.
+
+[program.3417440]
+Sup. Defend
+
+[program.3417456]
+Disabled
+
+[program.3417472]
+Atk.
+
+[program.3417480]
+ALL
+
+[program.3417488]
+TRI
+
+[program.3417496]
+PLA
+
+[program.3417504]
+Cmb.
+
+[program.3417512]
+Wait
+
+[program.3417520]
+Ctr.
+
+[program.3417528]
+S.Def
+
+[program.3417536]
+In Comb. Attack
+
+[program.3417552]
+NO TARGET
+
+[program.3417576]
+No weapon
+
+[program.3417592]
+Low EN
+
+[program.3417608]
+No ammo
+
+[program.3417624]
+Out of range
+
+[program.3417640]
+Bad terrain
+
+[program.3417808]
+%
+
+[program.3417816]
+Mor.
+
+[program.3417824]
+Lv
+
+[program.3417880]
+S.At 0/0
+
+[program.3417896]
+Second Attack
+
+[program.3417920]
+0/0
+
+[program.3417928]
+- Counter
+
+[program.3417944]
+- Squad Attack
+
+[program.3417960]
+- Evade
+
+[program.3417976]
+- Defend
+
+[program.3417992]
+- Stay out
+
+[program.3418008]
+- Support Defend
+
+[program.3418032]
+- No Support
+
+[program.3418056]
+Attack
+
+[program.3418064]
+Danger
+
+[program.3418072]
+Armor
+
+[program.3418080]
+Mob.
+
+[program.3418120]
+Ship def.: none
+
+[program.3418136]
+Fight
+
+[program.3418152]
+Actions
+
+[program.3418168]
+Support
+
+[program.3418184]
+Demo: ON
+
+[program.3418200]
+Demo: OFF
+
+[program.3418320]
+With an All Attack, the target
+cannot be chosen.
+
+[program.3418368]
+With a Tri-Charge, the target
+cannot be chosen.
+
+[program.3418432]
+When the enemy is not in a formation, the target
+cannot be changed.
+
+[program.3418512]
+In Wide Formation, the target cannot be
+chosen.
+
+[program.3418576]
+When the enemy is in Tri Formation, the target cannot be
+changed.
+
+[program.3418752]
+A disabled unit's action
+cannot be changed.
+
+[program.3418800]
+It is taking part in a Tri-Charge, so there is no
+action to change.
+
+[program.3418880]
+There is no action to change.
+
+[program.3418912]
+The target of the attack cannot Support Defend.
+
+[program.3418960]
+This unit cannot Support Defend.
+
+[program.3419344]
+Squad
+
+[program.3419352]
+Unit
+
+[program.3419360]
+HP/MAX
+
+[program.3419376]
+EN
+
+[program.3419384]
+HP / EN
+
+[program.3419400]
+Pilot
+
+[program.3419416]
+Lv
+
+[program.3419424]
+SP
+
+[program.3419432]
+Mor.
+
+[program.3419440]
+Pilot 1
+
+[program.3419464]
+PP
+
+[program.3419472]
+Kills
+
+[program.3419480]
+Next Lv
+
+[program.3419504]
+Pilot 2
+
+[program.3419528]
+Repair
+
+[program.3419536]
+Resupply
+
+[program.3419544]
+S.Atk
+
+[program.3419552]
+S.Def
+
+[program.3419568]
+Abilities / Skills
+
+[program.3419592]
+Max attack
+
+[program.3419608]
+W. traits
+
+[program.3419624]
+Kills
+
+[program.3419632]
+Pilot data
+
+[program.3419648]
+Repairs
+
+[program.3419656]
+Move
+
+[program.3419664]
+[　　/
+
+[program.3419696]
+The sorting table may be broken...
+
+[program.3419856]
+HP
+
+[program.3419864]
+SP / Morale
+
+[program.3419880]
+PP / Kills
+
+[program.3419896]
+Ai
+
+[program.3419904]
+Gr
+
+[program.3419912]
+Se
+
+[program.3419920]
+Squad abilities
+
+[program.3419936]
+Leader attack
+
+[program.3419952]
+PLA
+
+[program.3419960]
+TRI attack
+
+[program.3419984]
+/
+
+[program.3419992]
+Move / Type
+
+[program.3420008]
+1
+
+[program.3420016]
+2
+
+[program.3420024]
+3
+
+[program.3420032]
+5K
+
+[program.3420040]
+10K
+
+[program.3420048]
+20K
+
+[program.3420056]
+40K
+
+[program.3420064]
+80K
+
+[program.3420080]
+　(
+
+[program.3420088]
+)
+
+[program.3420120]
+Credits won
+
+[program.3420136]
+BS
+
+[program.3420144]
+Power Parts
+
+[program.3420160]
+:
+
+[program.3420176]
+CLEAR-BONUS!
+
+[program.3420320]
+<Collect> Choose an allied squad.
+
+[program.3420360]
+: OK
+
+[program.3420368]
+: Mark
+
+[program.3420384]
+　　　+
+
+[program.3420408]
+"Resupply"
+
+[program.3420424]
+: Abilities
+
+[program.3420432]
+Unit / Pilot
+
+[program.3420456]
+SP/MAX
+
+[program.3420472]
+/
+
+[program.3420560]
+Lv
+
+[program.3420568]
+Mor.
+
+[program.3420576]
+Move
+
+[program.3420720]
+: OK
+
+[program.3420728]
+: Help
+
+[program.3420736]
+<Formation> Choose a formation.
+
+[program.3420784]
+T.
+
+[program.3420792]
+C.
+
+[program.3420800]
+W.
+
+[program.3420848]
+(
+
+[program.3420856]
+)
+
+[program.3420864]
+Power Parts "
+
+[program.3420880]
+" obtained
+
+[program.3420896]
+Unit "
+
+[program.3420904]
+Credits won
+
+[program.3420920]
+BS
+
+[program.3420928]
+Parts won
+
+[program.3420944]
+Squad
+
+[program.3420952]
+Unit
+
+[program.3420960]
+EXP
+
+[program.3420968]
+PP
+
+[program.3420976]
+Level
+
+[program.3420984]
+Lv
+
+[program.3421008]
+????
+
+[program.3421024]
+Skills
+
+[program.3421040]
+Spirit Cmd
+
+[program.3421056]
+SP
+
+[program.3421072]
+CQB
+
+[program.3421080]
+RNG
+
+[program.3421088]
+DEF
+
+[program.3421096]
+SKL
+
+[program.3421104]
+EVD
+
+[program.3421112]
+ACC
+
+[program.3421184]
+SR Point obtained.
+PP +25 for every allied pilot
+
+[program.3421248]
+　(
+
+[program.3421256]
+)
+
+[program.3421360]
+: OK
+
+[program.3421368]
+: Menu
+
+[program.3421384]
+: To map
+
+[program.3421400]
+: Choose
+
+[program.3421408]
+: Reverse the order
+
+[program.3421424]
+: Sortie
+
+[program.3421432]
+~Left: 
+
+[program.3421440]
+ ~
+
+[program.3421448]
+- Go to sortie
+
+[program.3421464]
+- Form squads
+
+[program.3421480]
+- View the map
+
+[program.3421496]
+- Mid-stage save
+
+[program.3421512]
+- Choose squads
+
+[program.3421536]
+- Change positions
+
+[program.3421560]
+SR Point
+
+[program.3421576]
+Turns
+
+[program.3421592]
+BS
+
+[program.3421600]
+Credits
+
+[program.3421608]
+Squads out
+
+[program.3421624]
+Sq
+
+[program.3421632]
+: OK
+
+[program.3421656]
+: Choose
+
+[program.3421664]
+: Reverse the order
+
+[program.3421680]
+: Back
+
+[program.3421688]
+: Abilities
+
+[program.3421696]
+: Sortie
+
+[program.3421800]
+Move
+
+[program.3421808]
+[　　/
+
+[program.3421832]
+1
+
+[program.3421840]
+2
+
+[program.3421848]
+3
+
+[program.3421864]
+---
+
+[program.3421872]
+Lv
+
+[program.3421880]
+?
+
+[program.3421888]
+???
+
+[program.3421896]
+??
+
+[program.3421904]
+Air only
+
+[program.3421912]
+Ground only
+
+[program.3421920]
+Air/Sea
+
+[program.3421936]
+~"Resupply" Choose Unit~
+
+[program.3421968]
+~"Repair" Choose Squad~
+
+[program.3422000]
+<Resupply> Choose an allied unit.
+
+[program.3422048]
+<Repair> Choose an allied squad.
+
+[program.3422088]
+: OK
+
+[program.3422096]
+: Choose by list
+
+[program.3422480]
+Saves the game up to here.
+
+[program.3422528]
+Is this OK?
+
+[program.3422560]
+The game has been saved.
+
+[program.3422608]
+Go on playing?
+
+[program.3422640]
+This overwrites the file. Is this OK?
+
+[program.3422720]
+" to
+
+[program.3422728]
+"
+
+[program.3422736]
+Start like this?
+
+[program.3422760]
+Move
+
+[program.3422768]
+Board
+
+[program.3422776]
+Wait
+
+[program.3422784]
+Attack
+
+[program.3422792]
+Air
+
+[program.3422800]
+Ground
+
+[program.3422808]
+Water
+
+[program.3422816]
+Launch
+
+[program.3422824]
+Repair
+
+[program.3422832]
+Resupply
+
+[program.3422840]
+Transform
+
+[program.3422848]
+Separate
+
+[program.3422856]
+Combine
+
+[program.3422864]
+Parts
+
+[program.3422880]
+Formation
+
+[program.3422904]
+Spirit
+
+[program.3422912]
+Stats
+
+[program.3422920]
+Persuade
+
+[program.3422928]
+Tactical Refit
+
+[program.3422944]
+God Combine
+
+[program.3422952]
+Trinity C.
+
+[program.3422968]
+Collect
+
+[program.3422976]
+Allies /
+
+[program.3422992]
+Enemies
+
+[program.3423000]
+Allies
+
+[program.3423016]
+/ Enemies
+
+[program.3423032]
+List of allies
+
+[program.3423048]
+List of enemies
+
+[program.3423064]
+SR Point
+
+[program.3423080]
+Turns
+
+[program.3423096]
+BS
+
+[program.3423104]
+Credits
+
+[program.3423112]
+End phase
+
+[program.3423128]
+Search
+
+[program.3423136]
+Units
+
+[program.3423144]
+Objective
+
+[program.3423160]
+Situation
+
+[program.3423184]
+Set all formations
+
+[program.3423208]
+System
+
+[program.3423224]
+Save
+
+[program.3423240]
+Aboard
+
+[program.3423248]
+Defense
+
+[program.3423256]
+Evade
+
+[program.3423264]
+HP recovery
+
+[program.3423280]
+EN recovery
+
+[program.3423296]
+  No change
+
+[program.3423312]
+%
+
+[program.3423320]
+ 
+
+[program.3423328]
+Ship
+
+[program.3423336]
+Move
+
+[program.3423344]
+Aboard
+
+[program.3423352]
+Lv
+
+[program.3423360]
+Mor.
+
+[program.3423376]
+Sortie with this carrier?
+
+[program.3423408]
+All right, launch the carrier!
+
+[program.3423440]
+Let me change positions on the map.
+
+[program.3423472]
+No, wait a moment.
+
+[program.3423496]
+Upgrade the carrier
+
+[program.3423512]
+Power Parts
+
+[program.3423528]
+Yes
+
+[program.3423536]
+No
+
+[program.3423544]
+/
+
+[program.3423552]
+%
+
+[program.3423568]
+1.
+
+[program.3423576]
+2.
+
+[program.3423584]
+3.
+
+[program.3423592]
+Victory conditions
+
+[program.3423608]
+Defeat conditions
+
+[program.3423632]
+SR Point condition
+
+[program.3423696]
+~[Choose Target]~
+
+[program.3423720]
+Power Parts
+
+[program.3423736]
+Squad
+
+[program.3423744]
+Pilot
+
+[program.3423760]
+SP/MAX
+
+[program.3423776]
+Unit
+
+[program.3423784]
+Spirit Cmd
+
+[program.3423800]
+/
+
+[program.3423848]
+HP/MAX
+
+[program.3423864]
+EN
+
+[program.3423872]
+Move
+
+[program.3423880]
+Lv
+
+[program.3423888]
+SP
+
+[program.3423896]
+Mor.
+
+[program.3423904]
+The sorting table may be broken...
+
+[program.3423984]
+: OK
+
+[program.3423992]
+: Choose by list
+
+[program.3424048]
+End the phase?
+
+[program.3424096]
+Squads yet to act: 
+
+[program.3424128]
+.
+
+[program.3424144]
+End the phase?
+
+[program.3424176]
+Val So Fla Per Wa Foc Bul Ac Da Ze Me Sni Pie Gai Dis An
+
+[program.3424224]
+Val So Fla Per Wa Foc Bul Ac Da Ze Me Sni Pie For Gai Dis
+
+[program.3424272]
+Val So Fla Per Wa Foc Bul Ac Da Ze Me Sni Pie Gai / Dis An
+
+[program.3424320]
+Val So Fla Per Wa Foc Bul Ac Da Ze Me Sni Pie For Gai / Dis
+
+[program.3424368]
+Val So Fla Per Wa Foc Bul Ac
+Da Ze Me Sni Pie Gai Dis An
+
+[program.3424416]
+Val So Fla Per Wa Foc Bul Ac
+Da Ze Me Sni Pie For Gai Dis
+
+[program.3424480]
+[Self
+
+[program.3424488]
+[Ally
+
+[program.3424496]
+[Enemy
+
+[program.3424504]
+ unit]
+
+[program.3424512]
+ squad]
+
+[program.3424520]
+ all]
+
+[program.3424528]
+ alone]
+
+[program.3424544]
+?????
+
+[program.3424816]
+Change to Tri Formation?
+
+[program.3424864]
+Choose Weapon
+
+[program.3424880]
+<Choose the weapon to use>
+
+[program.3424920]
+The 
+
+[program.3424928]
+ below are not met.
+
+[program.3424952]
+conditions
+
+[program.3424968]
+- Ammo
+
+[program.3424976]
+- EN
+
+[program.3424984]
+- Morale
+
+[program.3424992]
+- Skill
+
+[program.3425008]
+- Terrain
+
+[program.3425016]
+- Range
+
+[program.3425024]
+- Post-move
+
+[program.3425040]
+- Support Attack weapon
+
+[program.3425072]
+- Second Attack weapon
+
+[program.3425096]
+- Counter weapon
+
+[program.3425112]
+- Cannot be used
+
+[program.3425168]
+- Formation
+
+[program.3425200]
+- Units in the squad
+
+[program.3425224]
+- Combination partner
+
+[program.3425248]
+- Satellite Charge
+
+[program.3425360]
+Free:        KB
+
+[program.3425384]
+End phase
+
+[program.3425408]
+Starts the map command "End phase".
+
+[program.3425456]
+Search
+
+[program.3425472]
+Starts the map command "Search".
+
+[program.3425512]
+Units
+
+[program.3425520]
+Starts the map command "Units".
+
+[program.3425560]
+Save
+
+[program.3425568]
+Starts the map command "Save".
+
+[program.3425616]
+Faster cursor
+
+[program.3425648]
+The map cursor moves faster while the button is held.
+
+[program.3425712]
+None
+
+[program.3425728]
+Sets no quick command.
+
+[program.3425768]
+Transform
+
+[program.3425776]
+Transforms the squad leader if it can transform.
+
+[program.3425824]
+Formation
+
+[program.3425856]
+Changes the squad's formation if it can be changed.
+
+[program.3425912]
+Spirit Cmd
+
+[program.3425936]
+Starts the unit command "Spirit".
+
+[program.3425976]
+Stats
+
+[program.3425984]
+Starts the unit command "Ability".
+
+[program.3426024]
+Reorder
+
+[program.3426048]
+Rotates the order of the units in the squad.
+
+[program.3426096]
+~[Quick Commands] Settings~
+
+[program.3426144]
+Cursor on terrain [Map commands]
+
+[program.3426192]
+Cursor on a unit [Unit commands]
+
+[program.3426240]
+The quick commands have been changed.
+
+[program.3426320]
+[　　/---]
+
+[program.3426352]
+---
+
+[program.3426360]
+Air only
+
+[program.3426368]
+Ground only
+
+[program.3426376]
+Air/Sea
+
+[program.3426544]
+The unit has more abilities than can be shown.
+
+[program.3426656]
+Squad
+
+[program.3426664]
+Pilot
+
+[program.3426680]
+SP cost
+
+[program.3426696]
+SP
+
+[program.3426704]
+Unit
+
+[program.3426712]
+Spirit Cmd
+
+[program.3426728]
+/
+
+[program.3426736]
+(???)
+
+[program.3426768]
+Lv
+
+[program.3426776]
+Skill Lv
+
+[program.3426792]
+Uses
+
+[program.3426808]
+Skills
+
+[program.3426832]
+L
+
+[program.3426840]
+Leader
+
+[program.3426856]
+Pilot /
+
+[program.3426880]
+Effect
+
+[program.3426888]
+Chance
+
+[program.3426896]
+Abilities
+
+[program.3426912]
+(
+
+[program.3426920]
+)
+
+[program.3426928]
+%)
+
+[program.3426936]
+Bonus
+
+[program.3426952]
+Squad Bonus
+
+[program.3426976]
+The sorting table may be broken...
+
+[program.3427072]
+<Search results> See the units you own.
+
+[program.3427120]
+: End
+
+[program.3427136]
+: Back to results
+
+[program.3427168]
+: To Spirit
+
+[program.3427232]
+????
+
+[program.3427248]
+: Choose
+
+[program.3427256]
+Effect
+
+[program.3427264]
+Target
+
+[program.3427376]
+If you cancel, all marks will be cleared. Is this OK?
+
+[program.3427448]
+Repair Bill
+
+[program.3427464]
+Unit
+
+[program.3427472]
+Repairs
+
+[program.3427480]
+Credits
+
+[program.3427488]
+/
+
+[program.3427504]
+<Negotiation>
+
+[program.3427536]
+Roger's special skill has brought the bill to 0.
+
+[program.3427600]
+Got
+
+[program.3427608]
+Not yet
+
+[program.3427616]
+Turns taken
+
+[program.3427632]
+Total turns
+
+[program.3427648]
+Credits won
+
+[program.3427664]
+Credits
+
+[program.3427672]
+BS won
+
+[program.3427688]
+Total BS
+
+[program.3427696]
+SR Point
+
+[program.3427712]
+Forces
+
+[program.3427720]
+Parts won
+
+[program.3427736]
+Total kills
+
+[program.3427752]
+Losses
+
+[program.3427768]
+/
+
+[program.3427776]
+Sq
+
+[program.3427784]
+(
+
+[program.3427792]
+)
+
+[program.3427808]
+SPIRIT TARGET
+
+[program.3427840]
+SP cost
+
+[program.3427856]
+SP
+
+[program.3427864]
+/
+
+[program.3427888]
+ will be used.
+
+[program.3427904]
+: OK
+
+[program.3427928]
+: Back
+
+[program.3428288]
+Choose an allied unit.
+
+[program.3428320]
+Choose an enemy unit.
+
+[program.3428352]
+There was a command like that?
+
+[program.3428384]
+Choose an allied squad.
+
+[program.3428416]
+Choose an enemy squad.
+
+[program.3428440]
+: OK
+
+[program.3428448]
+: Choose by list
+
+[program.3428464]
+: Mark
+
+[program.3428496]
+If you cancel, all marks will be cleared. Is this OK?
+
+[program.3428568]
+SP cost
+
+[program.3428584]
+SP
+
+[program.3428592]
+/
+
+[program.3428600]
+Mor.
+
+[program.3428608]
+SP
+
+[program.3428616]
+/
+
+[program.3428672]
+~[Spirit Command] Choose~
+
+[program.3428704]
+~[OTHERS Command]~
+
+[program.3428736]
+Effect
+
+[program.3428744]
+Target
+
+[program.3428752]
+If you cancel, all marks will be cleared. Is this OK?
+
+[program.3428824]
+Ai
+
+[program.3428832]
+-
+
+[program.3428840]
+Gr
+
+[program.3428848]
+Se
+
+[program.3428856]
+Air/Sea
+
+[program.3428888]
+Unit
+
+[program.3428904]
+Pilot stats
+
+[program.3428920]
+Unit stats
+
+[program.3428936]
+Weapons
+
+[program.3428952]
+: Train
+
+[program.3428968]
+: Upgrade
+
+[program.3428984]
+Lv
+
+[program.3428992]
+Mor.
+
+[program.3429000]
+SP
+
+[program.3429008]
+CQB
+
+[program.3429016]
+RNG
+
+[program.3429024]
+SKL
+
+[program.3429032]
+DEF
+
+[program.3429040]
+EVD
+
+[program.3429048]
+ACC
+
+[program.3429056]
+/
+
+[program.3429064]
+Move
+
+[program.3429072]
+Armor
+
+[program.3429080]
+Mobility
+
+[program.3429088]
+Sight
+
+[program.3429096]
+Ai　Gr　Se　Sp
+
+[program.3429112]
+S
+k
+i
+l
+l
+
+[program.3429128]
+A
+b
+i
+l.
+
+[program.3429144]
+P
+a
+r
+t
+s
+
+[program.3429160]
+PP
+
+[program.3429168]
+Next
+
+[program.3429184]
+Captain
+
+[program.3429200]
+Leader
+
+[program.3429216]
++ + + +
+
+[program.3429232]
+AC
+
+[program.3429240]
+RN
+
+[program.3429248]
+EV
+
+[program.3429256]
+SK
+
+[program.3429264]
+DE
+
+[program.3429272]
+CQ
+
+[program.3429280]
+  <No unit>
+
+[program.3429304]
+Squad
+
+[program.3429312]
+HP
+
+[program.3429320]
+EN
+
+[program.3429328]
+Type
+
+[program.3429336]
+Power Parts
+
+[program.3429352]
+Abilities
+
+[program.3429368]
+Kills
+
+[program.3429376]
+EXP
+
+[program.3429384]
+Next Lv
+
+[program.3429400]
+Stats
+
+[program.3429408]
+Skills
+
+[program.3429424]
+Spirits / SP
+
+[program.3429448]
+(???)
+
+[program.3429480]
+- All stats▼
+
+[program.3429496]
+- Disabled
+
+[program.3429512]
+- Armor▼
+
+[program.3429528]
+- Mobility▼
+
+[program.3429544]
+- Sight▼
+
+[program.3429568]
+MAP Weapon (　　　)
+
+[program.3429600]
+Tri-Charge weapon (　　　)
+
+[program.3429632]
+All Attack weapon (　　　)
+
+[program.3429664]
+PLA attack weapon (　　　)
+
+[program.3429696]
+Special attack weapon
+
+[program.3429712]
+/
+
+[program.3429720]
+Usable after moving
+
+[program.3429736]
+Beam weapon
+
+[program.3429800]
+ 1~
+
+[program.3429856]
+Ammo
+
+[program.3429864]
+EN cost
+
+[program.3429880]
+Morale
+
+[program.3429896]
+Needs skill
+
+[program.3429912]
+Terrain
+
+[program.3429928]
+Effect 1
+
+[program.3429944]
+Effect 2
+
+[program.3429960]
+Rank
+
+[program.3429976]
+Ai　Gr　Se　Sp
+
+[program.3429992]
+Type
+
+[program.3430000]
+Name
+
+[program.3430008]
+Kind
+
+[program.3430016]
+Trait
+
+[program.3430024]
+Spares allies
+
+[program.3430040]
+Form
+
+[program.3430048]
+Weapon
+
+[program.3430056]
+Attack
+
+[program.3430064]
+Range
+
+[program.3430072]
+ACC
+
+[program.3430080]
+CRT
+
+[program.3430088]
+EN
+
+[program.3430096]
+Attack
+
+[program.3430104]
+Ammo
+
+[program.3430112]
+HIT
+
+[program.3430120]
+%
+
+[program.3430144]
+No Support Attack
+
+[program.3430160]
+<Support> Choose the Support Attack.
+
+[program.3430200]
+: OK
+
+[program.3430208]
+: Weapon
+
+[program.3430224]
+- BGM setting
+
+[program.3430240]
+Fixed
+
+[program.3430248]
+Switch
+
+[program.3430264]
+- BGM setting 2
+
+[program.3430280]
+Army
+
+[program.3430288]
+Unit
+
+[program.3430296]
+- Choose BGM
+
+[program.3430312]
+<To settings>
+
+[program.3430336]
+- Quick commands [　　/　　]
+
+[program.3430384]
+- Remember sorting
+
+[program.3430416]
+ON
+
+[program.3430424]
+OFF
+
+[program.3430432]
+- Vibration
+
+[program.3430448]
+- Show grid
+
+[program.3430464]
+- Cursor movement
+
+[program.3430488]
+Screen
+
+[program.3430496]
+Map
+
+[program.3430512]
+- Cursor jump
+
+[program.3430536]
+Slide
+
+[program.3430552]
+Direct
+
+[program.3430576]
+- Piece speed
+
+[program.3430600]
+Slow
+
+[program.3430608]
+Normal
+
+[program.3430616]
+Fast
+
+[program.3430624]
+- Rename the unit
+
+[program.3430640]
+- Support Defend default
+
+[program.3430664]
+On
+
+[program.3430672]
+Off
+
+[program.3430704]
+<System> Changes the settings of the game.
+
+[program.3430752]
+: Switch
+
+[program.3430760]
+: Done
+
+[program.3430800]
+The settings have been changed.
+
+[program.3431232]
+S
+
+[program.3431240]
+A
+
+[program.3431248]
+B
+
+[program.3431256]
+C
+
+[program.3431264]
+D
+
+[program.3431272]
+---:-
+
+[program.3431288]
+   :
+
+[program.3431304]
+---:
+
+[program.3431376]
+~[Sortie] Choose Squads~
+
+[program.3431408]
+<Left:　　squads>
+
+[program.3431432]
+Squad
+
+[program.3431440]
+Move
+
+[program.3431448]
+Ai
+
+[program.3431456]
+Gr
+
+[program.3431464]
+Se
+
+[program.3431472]
+Squad Bonus
+
+[program.3431488]
+Max attack
+
+[program.3431520]
+Lv
+
+[program.3431528]
+PP
+
+[program.3431536]
+SP
+
+[program.3431544]
+<
+
+[program.3431552]
+>
+
+[program.3431560]
+(
+
+[program.3431568]
+)
+
+[program.3431584]
+The sorting table may be broken...
+
+[program.3431632]
+Sortie with these members?
+
+[program.3431664]
+All right, everybody move out!
+
+[program.3431696]
+Let me change positions on the map.
+
+[program.3431728]
+No, wait a moment.
+
+[program.3431760]
+Go back to the sortie screen.
+
+[program.3431880]
+Tri
+
+[program.3431888]
+Center
+
+[program.3431904]
+Wide
+
+[program.3431928]
+-
+
+[program.3431936]
+Ai
+
+[program.3431944]
+Gr
+
+[program.3431952]
+Se
+
+[program.3431984]
+Air only
+
+[program.3431992]
+Ground only
+
+[program.3432000]
+Air/Sea
+
+[program.3432008]
+%
+
+[program.3432016]
+In the carrier
+
+[program.3432064]
+:PLATOON:VIEW
+
+[program.3432096]
+1.
+
+[program.3432104]
++15%
+
+[program.3432120]
+No change
+
+[program.3432136]
+%
+
+[program.3432144]
+Move
+
+[program.3432152]
+Captain
+
+[program.3432168]
+Leader
+
+[program.3432216]
+?
+
+[program.3432224]
+???
+
+[program.3432232]
+Defense
+
+[program.3432240]
+Evade
+
+[program.3432248]
+HP Rec.
+
+[program.3432264]
+EN Rec.
+
+[program.3432280]
+<
+
+[program.3432288]
+>
+
+[program.3432368]
+<HP Repair 10%>
+
+[program.3432400]
+<EN Resupply 10%>
+
+[program.3432432]
+<Jamming>
+
+[program.3432464]
+<Lifter>
+
+[program.3432488]
+Squad Bonus
+
+[program.3432504]
+Lv
+
+[program.3432512]
+SP
+
+[program.3432520]
+Mor.
+
+[program.3432528]
+0
+
+[program.3432536]
+1
+
+[program.3432544]
+2
+
+[program.3432552]
+3
+
+[program.3432560]
+4
+
+[program.3432568]
+5
+
+[program.3432576]
+6
+
+[program.3432584]
+7
+
+[program.3432592]
+8
+
+[program.3432600]
+9
+
+[program.3432624]
++
+
+[program.3432688]
+Away
+
+[program.3432928]
+/
+
+[program.3432944]
+:PLATOON:VIEW
+
+[program.3432976]
+Guidance Scenario
+
+[program.3433008]
+Final
+
+[program.3433032]
+Spirit Cmd
+
+[program.3433048]
+Skills
+
+[program.3433064]
+Leader
+
+[program.3433080]
+Abilities
+
+[program.3433096]
+Squad Bonus
+
+[program.3433120]
+SP down (P-type)
+
+[program.3433152]
+Mobility down (R-type)
+
+[program.3433184]
+Morale down (P-type)
+
+[program.3433216]
+Disabled (P-type)
+
+[program.3433248]
+Armor down (R-type)
+
+[program.3433280]
+Stats halved (P-type)
+
+[program.3433312]
+Sight down (R-type)
+
+[program.3433344]
+EN down (R-type)
+
+[program.3433368]
+No effect
+
+[program.3433376]
+Works
+
+[program.3433400]
+Around the unit
+
+[program.3433416]
+At a chosen point
+
+[program.3433432]
+In a straight line
+
+[program.3433448]
+In a direction
+
+[program.3433640]
+/
+
+[program.3433656]
+Move / Type
+
+[program.3433672]
+Lv
+
+[program.3433680]
+1
+
+[program.3433688]
+2
+
+[program.3433696]
+3
+
+[program.3433712]
+-
+
+[program.3433792]
+Squad
+
+[program.3433800]
+: 
+
+[program.3433808]
+"Add" is canceled.
+
+[program.3433840]
+: confirm "Add".  
+
+[program.3433872]
+-
+
+[program.3433888]
+Ai
+
+[program.3433896]
+Gr
+
+[program.3433904]
+Se
+
+[program.3433976]
+S
+
+[program.3433984]
+M
+
+[program.3433992]
+L
+
+[program.3434264]
+Unit
+
+[program.3434272]
+Squad
+
+[program.3434280]
+Pilot
+
+[program.3434296]
+Lv
+
+[program.3434304]
+Pilot / Lv
+
+[program.3434328]
+Move
+
+[program.3434336]
+HP
+
+[program.3434344]
+EN
+
+[program.3434352]
+Unit stats 1
+
+[program.3434368]
+Armor
+
+[program.3434376]
+Mob.
+
+[program.3434384]
+Sight
+
+[program.3434392]
+Unit stats 2
+
+[program.3434408]
+Max attack
+
+[program.3434424]
+W. traits
+
+[program.3434440]
+Repair
+
+[program.3434448]
+Resupply
+
+[program.3434456]
+Barrier
+
+[program.3434464]
+Armor
+
+[program.3434480]
+Abilities
+
+[program.3434496]
+Spirit Cmd
+
+[program.3434512]
+Cost / SP held
+
+[program.3434528]
+Skills
+
+[program.3434544]
+Skill Lv
+
+[program.3434560]
+Leader
+
+[program.3434576]
+Vs effect
+
+[program.3434584]
+Chance
+
+[program.3434592]
+Effect
+
+[program.3434600]
+Squad Bonus
+
+[program.3434664]
+/
+
+[program.3434672]
+%
+
+[program.3434680]
+(All traits)
+
+[program.3434696]
+(
+
+[program.3434704]
+:
+
+[program.3434712]
+)
+
+[program.3434720]
+all):
+
+[program.3434736]
+others):
+
+[program.3434752]
+(---)
+
+[program.3434816]
+The sorting table may be broken...
+
+[program.3434864]
+Spirit Cmd
+
+[program.3434880]
+Skills
+
+[program.3434896]
+Leader
+
+[program.3434912]
+Abilities
+
+[program.3434928]
+Squad Bonus
+
+[program.3434944]
+*****
+
+[program.3434960]
+Priority OFF
+
+[program.3434976]
+Priority ON
+
+[program.3434992]
+: Switch
+
+[program.3435008]
+: Set the search
+
+[program.3435032]
+: Done
+
+[program.3435048]
+: Priority
+
+[program.3435064]
+: Clear
+
+[program.3435088]
+None of the units that can be added now
+matches this search.
+
+[program.3435176]
+Show first
+
+[program.3435192]
+<ON>
+
+[program.3435208]
+<OFF>
+
+[program.3435224]
+: search by this.
+
+[program.3435296]
+Choose the Full Upgrade Bonus
+
+[program.3435320]
+HP
+
+[program.3435328]
+EN
+
+[program.3435336]
+Mobility
+
+[program.3435344]
+Sight
+
+[program.3435352]
+Armor
+
+[program.3435360]
+Movement
+
+[program.3435376]
+Gain Jamming
+
+[program.3435408]
+Terrain [Air]
+
+[program.3435424]
+Terrain [Ground]
+
+[program.3435440]
+Terrain [Sea]
+
+[program.3435456]
+Terrain [Space]
+
+[program.3435472]
+Barrier/Armor EN cost 0
+
+[program.3435504]
+Weapon range +1
+
+[program.3435520]
+Weapon critical
+
+[program.3435536]
+<You can put off choosing the Full Upgrade Bonus.>
+
+[program.3435584]
+: Check
+
+[program.3435600]
+ is chosen. Is this OK?
+
+[program.3435632]
+Next time, choose 
+
+[program.3435648]
+ on the upgrade screen
+
+[program.3435680]
+to choose the Full Upgrade Bonus again.
+
+[program.3435736]
+Add
+
+[program.3435744]
+Disband
+
+[program.3435752]
+Reorder
+
+[program.3435768]
+Rename
+
+[program.3435784]
+Undo
+
+[program.3435800]
+Stats
+
+[program.3435808]
+Upgrade Units
+
+[program.3435824]
+Pilot Training
+
+[program.3435840]
+Transform
+
+[program.3435848]
+Swap Pilots
+
+[program.3435864]
+Power Parts
+
+[program.3435880]
+Refit Parts
+
+[program.3435896]
+Auto Form
+
+[program.3435912]
+Auto Name
+
+[program.3435928]
+Sort Squads
+
+[program.3435944]
+Delete Squad
+
+[program.3435960]
+Undo All
+
+[program.3435976]
+Unit List
+
+[program.3435992]
+Upgrade Units
+
+[program.3436008]
+Refit Parts
+
+[program.3436024]
+Power Parts
+
+[program.3436040]
+Parts List
+
+[program.3436056]
+Search
+
+[program.3436064]
+Pilot List
+
+[program.3436080]
+Pilot Training
+
+[program.3436096]
+Swap Pilots
+
+[program.3436112]
+Next Map
+
+[program.3436136]
+<
+
+[program.3436144]
+>
+
+[program.3436152]
+ /
+
+[program.3436160]
+Turns
+
+[program.3436240]
+: form the squads by this.
+
+[program.3436272]
+Is this OK?
+
+[program.3436304]
+: name the squads by this.
+
+[program.3436336]
+: Main P.
+
+[program.3436352]
+: Sub P.
+
+[program.3436368]
+:---
+
+[program.3436384]
+~[Swap Pilots] Confirm~
+
+[program.3436416]
+~Status of the Other Unit~
+
+[program.3436464]
+This unit will have no pilot, so it will be
+
+[program.3436512]
+taken out of its squad. Is this OK?
+
+[program.3436560]
+Swap the pilots in this way.
+
+[program.3436608]
+Is this OK?
+
+[program.3436640]
+These pilots have been swapped.
+
+[program.3436680]
+Squad
+
+[program.3436688]
+Lv
+
+[program.3436696]
+CQB
+
+[program.3436704]
+SKL
+
+[program.3436712]
+EVD
+
+[program.3436720]
+RNG
+
+[program.3436728]
+DEF
+
+[program.3436736]
+ACC
+
+[program.3436744]
+Skills
+
+[program.3436768]
+Spirit Cmd
+
+[program.3436792]
+(
+
+[program.3436800]
+)
+
+[program.3436808]
+??
+
+[program.3436816]
+Squad
+
+[program.3436824]
+Pilot
+
+[program.3436840]
+Lv
+
+[program.3436848]
+The sorting table may be broken...
+
+[program.3436904]
++
+
+[program.3436912]
+Set
+
+[program.3436944]
+This unit will have no pilot, so it will be
+
+[program.3436992]
+taken out of its squad. Is this OK?
+
+[program.3437040]
+Swap the pilots in this way.
+
+[program.3437088]
+Is this OK?
+
+[program.3437120]
+There is no pilot to choose.
+
+[program.3437168]
+~[Options] Choose~
+
+[program.3437232]
+<Robot Library>
+
+[program.3437264]
+<Characters>
+
+[program.3437288]
+<Glossary>
+
+[program.3437312]
+<Sound Select>
+
+[program.3437344]
+<Scenario Chart>
+
+[program.3437368]
+<Strategy Q&A>
+
+[program.3437424]
+~[Pilot List]~
+
+[program.3437448]
+Pilot
+
+[program.3437464]
+Lv
+
+[program.3437472]
+Squad
+
+[program.3437480]
+Unit
+
+[program.3437488]
+CQB
+
+[program.3437496]
+RNG
+
+[program.3437504]
+SKL
+
+[program.3437512]
+DEF
+
+[program.3437520]
+EVD
+
+[program.3437528]
+ACC
+
+[program.3437536]
+Stats 1
+
+[program.3437544]
+PP
+
+[program.3437552]
+SP
+
+[program.3437560]
+Kills
+
+[program.3437568]
+Ai Gr Se Sp
+
+[program.3437584]
+Stats 2
+
+[program.3437592]
+Sup. Attack
+
+[program.3437608]
+Sup. Defend
+
+[program.3437624]
+Commander
+
+[program.3437632]
+Skills
+
+[program.3437648]
+Pilot stats
+
+[program.3437664]
+??
+
+[program.3437672]
+Spirit Cmd
+
+[program.3437696]
+The sorting table may be broken...
+
+[program.3437744]
+-
+
+[program.3437752]
+---
+
+[program.3437760]
+Ai
+
+[program.3437768]
+Gr
+
+[program.3437776]
+Se
+
+[program.3437824]
+~[Unit List]~
+
+[program.3437848]
+Unit
+
+[program.3437856]
+Squad
+
+[program.3437864]
+Pilot
+
+[program.3437880]
+Lv
+
+[program.3437888]
+Pilot / Lv
+
+[program.3437912]
+Move
+
+[program.3437920]
+HP
+
+[program.3437928]
+EN
+
+[program.3437936]
+Unit stats 1
+
+[program.3437952]
+Armor
+
+[program.3437960]
+Mob.
+
+[program.3437968]
+Sight
+
+[program.3437976]
+Unit stats 2
+
+[program.3437992]
+Max attack
+
+[program.3438008]
+W. traits
+
+[program.3438024]
+Repair
+
+[program.3438032]
+Resupply
+
+[program.3438040]
+Barrier
+
+[program.3438048]
+Armor
+
+[program.3438064]
+Abilities
+
+[program.3438080]
+SP
+
+[program.3438088]
+PP
+
+[program.3438104]
+/
+
+[program.3438128]
+The sorting table may be broken...
+
+[program.3438304]
+Save
+
+[program.3438312]
+Load
+
+[program.3438320]
+Choose Command~
+
+[program.3438336]
+Choose File~
+
+[program.3438392]
+.
+
+[program.3438424]
+ 
+
+[program.3438432]
+ cleared
+
+[program.3438496]
+  The Wandering Repairman
+
+[program.3438528]
+  The Right Stuff
+
+[program.3438552]
+Hero
+
+[program.3438560]
+Lv
+
+[program.3438568]
+Scenario
+
+[program.3438584]
+Turns
+
+[program.3438600]
+BS
+
+[program.3438608]
+Credits
+
+[program.3438616]
+Name
+
+[program.3438624]
+Story
+
+[program.3438632]
+St.
+
+[program.3438640]
+SR Point
+
+[program.3438672]
+: OK
+
+[program.3438680]
+Free
+
+[program.3438696]
+KB
+
+[program.3438704]
+: OK
+
+[program.3438736]
+~[Power Parts] <Remove> Choose~
+
+[program.3438768]
+Move
+
+[program.3438776]
+(Squad)
+
+[program.3438792]
+HP
+
+[program.3438800]
+EN
+
+[program.3438808]
+Armor
+
+[program.3438816]
+Mobility
+
+[program.3438824]
+Sight
+
+[program.3438832]
+Max range
+
+[program.3438848]
+Special
+
+[program.3438864]
+Ai
+
+[program.3438872]
+Gr
+
+[program.3438880]
+Se
+
+[program.3438888]
+S
+
+[program.3438896]
+A
+
+[program.3438904]
+B
+
+[program.3438912]
+C
+
+[program.3438920]
+D
+
+[program.3438928]
+E
+
+[program.3438944]
+Unit
+
+[program.3438952]
+Squad
+
+[program.3438960]
+Count
+
+[program.3438968]
+Pilot
+
+[program.3438984]
+/
+
+[program.3438992]
+Air only
+
+[program.3439000]
+Ground only
+
+[program.3439008]
+Air/Sea
+
+[program.3439016]
+Yes
+
+[program.3439024]
+No
+
+[program.3439032]
+Ai　Gr　Se　Sp
+
+[program.3439072]
+Gunleon
+
+[program.3439104]
+Virgola
+
+[program.3439160]
+Type A
+
+[program.3439168]
+Type B
+
+[program.3439176]
+Type AB
+
+[program.3439184]
+Type O
+
+[program.3439200]
+Choose a character.
+
+[program.3439240]
+: Male hero
+
+[program.3439256]
+: Female hero
+
+[program.3439272]
+Type A
+
+[program.3439280]
+Type B
+
+[program.3439288]
+Type AB
+
+[program.3439296]
+Type O
+
+[program.3439344]
+Start the game?
+
+[program.3439424]
+1. About SR Points
+
+[program.3439456]
+2. About Spirit Commands
+
+[program.3439488]
+3. About saving mid-stage
+
+[program.3439520]
+4. About Tri Formation
+
+[program.3439568]
+5. About Center Formation
+
+[program.3439616]
+6. About Wide Formation
+
+[program.3439664]
+7. About the three formations
+
+[program.3439712]
+8. About Select Help
+
+[program.3439744]
+9. About Retry
+
+[program.3439776]
+10. About Strategy Q&A
+
