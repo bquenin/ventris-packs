@@ -1,0 +1,279 @@
+[bev-347.000]
+The Harbor in Ambush
+
+[bev-347.001]
+\#g0000Lieutenant Tsukuba, what is all this uproar?#b#S#l#S
+
+[bev-347.002]
+\#g0200It's an attack by a Wilkian fleet that#ncame to "take custody of deserters"#b#S#l#S
+
+[bev-347.003]
+\#g0000The Defense Force... no, the rebels...?#nBut why would they do anything so foolish?#b#S#l#S
+
+[bev-347.004]
+\#g0200It seems Kimizuka's fleet let them in#b#S#l#S
+
+[bev-347.005]
+\#g0000Kimizuka... Who is that?#b#S#l#S
+
+[bev-347.006]
+\#g0200One of the fleet commanders here...#nThe man who ordered your detention#b#S#l#S
+
+[bev-347.007]
+\#g0500It seems the plan was to use the#nconfusion of this attack to hand the King#nand the government over to the rebels#b#S#l#S
+
+[bev-347.008]
+\#g0002What did you say? Th-Then#nwhat of His Majesty?#b#S#l#S
+
+[bev-347.009]
+\#g0500Don't worry. We rescued them and#nescorted them to their ship. They#nshould be leaving port about now#b#S#l#S
+
+[bev-347.010]
+\#g0000Captain Amagi, Lieutenant#nTsukuba... You have our gratitude#b#S#l#S
+
+[bev-347.011]
+\#g0500No thanks needed. In any case,#nyou must get out of here at once#b#S#l#S
+
+[bev-347.012]
+\#g0500Kimizuka's fleet has#nalready begun a blockade.#b#lMy men are holding them off for#nnow, but to be honest, I don't#nknow how long they can last#b#S#l#S
+
+[bev-347.013]
+\#g0200And I can't believe they'd attack#nonly to have prisoners handed over#b#S#l#S
+
+[bev-347.014]
+\#g0500Let Tsukuba's ship guide you to the open sea#b#S#l#S
+
+[bev-347.015]
+\#g0000Captain Amagi... Why would#nyou go so far for us...?#b#S#l#S
+
+[bev-347.016]
+\#g0504To unlawfully detain an ally's#npeople and then sell off their#nking would disgrace any navy man#b#S#l#S
+
+[bev-347.017]
+\#g0501I must hurry back to my men too. I pray for#nyour fortune in battle and a safe voyage!#b#S#l#S
+
+[bev-347.018]
+\#g0001You be safe too, Captain!#b#S#l#S
+
+[bev-347.019]
+\#g0204Come on, we'd better hurry too! Can you#nfollow me without getting lost, sonny?#b#S#l#S
+
+[bev-347.020]
+\#g0000Yes, Instructor!#b#S#l#S
+
+[bev-347.021]
+\#g0403The damage to the ships at anchor#nwas more serious than we imagined#b#S#l#S
+
+[bev-347.022]
+\#g0000Let's just be glad this ship was left#b#S#l#S
+
+[bev-347.023]
+\#g0000Ensign Nagi, how is the main#nbody of the Royal Fleet?#b#S#l#S
+
+[bev-347.024]
+\#g0400It appears to be breaking through#nthe enemy's encirclement,#nescorted by Captain Amagi's fleet#b#S#l#S
+
+[bev-347.025]
+\#g0200We're the only rear guard#nthere is. Be ready for that#b#S#l#S
+
+[bev-347.026]
+\#g0203Now then, let's take out the radar sites#nand rob our pursuers of their eyes#b#S#l#S
+
+[bev-347.027]
+\#g0000But Lieutenant Tsukuba, we can hardly#nattack Japanese installations...#b#S#l#S
+
+[bev-347.028]
+\#g0200Is this any time to fuss over that?#b#S#l#S
+
+[bev-347.029]
+Your mission now is to get the Royal Fleet#nout safely, by whatever means. Isn't it?#b#S#l#S
+
+[bev-347.030]
+\#g0206Bah, it was they who struck#nfirst. They can hardly complain#b#S#l#S
+
+[bev-347.031]
+\#g0000...Understood. Could you tell#nus where the radars are?#b#S#l#S
+
+[bev-347.032]
+\#g0203There's no end to them if you count#nthe small ones... But the most#nimportant is this one, I'd say#b#S#l#S
+
+[bev-347.033]
+Hit it, and they'll have trouble#ntracking ships on the open sea. We'll#nbuy some time until it is repaired#b#S#l#S
+
+[bev-347.034]
+\#g0200Once the radar is gone, head south#nand break through the encirclement.#b#lMy ship will stick to covering#nyou, so lead the way properly, eh?#b#S#l#S
+
+[bev-347.035]
+\#g0102I'll do my best not to get#na failing mark, Instructor#b#S#l#S
+
+[bev-347.036]
+\#g0206Now... Shall we have ourselves#na practical exercise?#b#S#l#S
+
+[bev-347.037]
+\#g0002We go straight into battle once#nwe leave port! All hands, prepare#nto sortie, on the double!!#b#S#l#S
+
+[bev-347.038]
+Destroy the radar sites
+
+[bev-347.039]
+Let's hurry and destroy the radar sites!
+
+[bev-347.040]
+The radar sites have been destroyed!
+
+[bev-347.041]
+Withdraw to the waters to the south
+
+[bev-347.042]
+Well done. We'll escape to the south as well
+
+[bev-347.043]
+We have broken through the encirclement!
+
+[bev-347.044]
+Sink at least 3 of the blockading ships
+
+[bev-347.045]
+Kimizuka's blockade confirmed all across the southern waters!
+
+[bev-347.046]
+I'd like to sink a few of them if we can, but...
+
+[bev-347.047]
+Don't overdo it
+
+[bev-347.048]
+We have dealt the blockading fleet a blow!
+
+[bev-347.049]
+\#A#g0403Captain! We've taken heavy damage!#S#l#S
+
+[bev-347.050]
+\#A#g0002Damage control! Report status!#S#l#S
+
+[bev-347.051]
+\#A#g0800Fire in the engine room!#nWe can't make more than cruising speed!#S#l#S
+
+[bev-347.052]
+\#A#g0402Captain...! Battleships dead ahead!#S#l#S
+
+[bev-347.053]
+\#A#g0000Kuh... Is there nothing left but to surrender...?#S#l#S
+
+[bev-347.054]
+\#A#g0204Commander, it's too soon to give up!#S#l#S
+
+[bev-347.055]
+\#A#g0002Lieutenant... What are you...? This is madness!!#S#l#S
+
+[bev-347.056]
+\#A#g0204Leave this to me, and get your ship out at least!#S#l#S
+
+[bev-347.057]
+\#A#g0002This is madness! You run, Lieutenant!#nThis is our battle!#S#l#S
+
+[bev-347.058]
+\#A#g0202Call it amends, from a navy that betrayed friends#S#l#S
+
+[bev-347.059]
+\#AGo, Commander! Go and take back your country!#S#l#S
+
+[bev-347.060]
+\#A#g0204Your own justice!#nShow me you can fulfill your mission#nas a true Wilkian fighting man!!#S#l#S
+
+[bev-347.061]
+\#A#g0002Instructor Tsukuba!!#S#l#S
+
+[bev-347.062]
+\#A#g0204As if I'd let the likes of you traitors...#nlay hands on my pupils!!#S#l#S
+
+[bev-347.063]
+\#A#g0002Instructor!#S#l#S
+
+[bev-347.064]
+\#A#g0204Gwoooh!#S#l#S
+
+[bev-347.065]
+\#A#g0407Lieutenant Tsukuba's ship has been sunk...#S#l#S
+
+[bev-347.066]
+\#A#g0800Captain, the fire's out! We can go full speed!#S#l#S
+
+[bev-347.067]
+\#A#g0000...Engines full ahead. #nWe withdraw from these waters#S#l#S
+
+[bev-347.068]
+\#g0403It looks as if we have managed#nto shake off the pursuit#b#S#l#S
+
+[bev-347.069]
+\#g0000Instructor Tsukuba...#b#S#l#S
+
+[bev-347.070]
+\#g0400Captain, message from Lieutenant Tsukuba#b#S#l#S
+
+[bev-347.071]
+\#g0200Phew. We broke through the#nencirclement somehow, eh#b#S#l#S
+
+[bev-347.072]
+\#g0202The trouble is, my ship has taken#nfatal damage to her engines. She#ncan't sail much longer#b#S#l#S
+
+[bev-347.073]
+As an emergency measure, I request#nthat you take my crew aboard your ship#b#S#l#S
+
+[bev-347.074]
+\#g0000Understood. Please begin#npreparing to transfer at once#b#S#l#S
+
+[bev-347.075]
+Ensign Nagi, have our launches#nlowered too, to help Lieutenant#nTsukuba and his crew come across#b#S#l#S
+
+[bev-347.076]
+\#g0401Understood#b#S#l#S
+
+[bev-347.077]
+\#g0000As soon as the transfer is#ncomplete, we follow the main body#nof the Royal Fleet ahead of us#b#S#l#S
+
+[bev-347.078]
+\#g0000...#b#S#l#S
+
+[bev-347.079]
+\#g0100Senpai... are you thinking#nabout the Instructor?#b#S#l#S
+
+[bev-347.080]
+\#g0000Yeah. I hope he made it out all right#b#S#l#S
+
+[bev-347.081]
+\#g0100Yes, so do I. He used to bellow#nat me all the time, though...#b#S#l#S
+
+[bev-347.082]
+\#g0000Stubborn, upright, and harder on#nhimself than on anyone. Just like#nsomebody's old man, isn't he?#b#S#l#S
+
+[bev-347.083]
+\#g0100Somebody's old man... I see. I#nsuppose that is what a father is like#b#S#l#S
+
+[bev-347.084]
+\#g0000Werner?#b#S#l#S
+
+[bev-347.085]
+\#g0104Fortunately or not... I never#nhad anyone I could call a father#b#S#l#S
+
+[bev-347.086]
+And even supposing I had... No,#n"supposing" is nonsense, isn't it#b#S#l#S
+
+[bev-347.087]
+\#g0000I see... I'm sorry#b#S#l#S
+
+[bev-347.088]
+\#g0100Please don't let it bother you. I was#nsure I'd told you ages ago, senpai#b#S#l#S
+
+[bev-347.089]
+\#g0102Besides... I'm sure he's fine. That#ndemon of an instructor, making a#nquiet exit in a place like this?#b#lI can't quite picture it, can you?#b#S#l#S
+
+[bev-347.090]
+I bet he's waiting for us to#nblunder, and then he'll come back#nto bring the thunder down on us#b#S#l#S
+
+[bev-347.091]
+\#g0000...You're right#b#S#l#S
+
+[bev-347.092]
+\#g0102Still... I could do without that thunder.#nLet's make a good job of it, Captain!#b#S#l#S
+
