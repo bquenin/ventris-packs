@@ -1,0 +1,166 @@
+[stg_403.3616]
+Heizaemon
+"You say that terrorist attacks are happening one after another in this area?"
+
+[stg_403.3664]
+Bright
+"According to ZAFT's investigation, there are explosions in towns and ports without any warning, with many dead and injured."
+
+[stg_403.3776]
+Bright
+"But there's been no claim of responsibility, no pattern to them, and not even any trace of explosives being planted."
+
+[stg_403.3904]
+Heizaemon
+"With no message and no political demands from the culprits, terrorism may not be the right word for it..."
+
+[stg_403.4032]
+Heizaemon
+"And since there are signs that unknown technology's being used, it's very likely the work of the aliens."
+
+[stg_403.4144]
+Bright
+"Do you think the Alien Alliance is doing it to spread fear among the public?"
+
+[stg_403.4224]
+Heizaemon
+"What they intend isn't clear, but it needs to be looked into."
+
+[stg_403.4288]
+Heizaemon
+"Captain Bright, let the King Beal investigate the incidents and keep watch over the surroundings."
+
+[stg_403.4368]
+Bright
+"Understood. We'll join up with the AEUG's supply unit, and then head for Gibraltar together with the Minerva."
+
+[stg_403.4480]
+Bright
+"A meeting with Chairman Dullindal is planned at Gibraltar Base as well."
+
+[stg_403.4576]
+Heizaemon
+"The AEUG's cooperating with ZAFT as an organization. Ye ought to meet the Chairman, Captain Bright."
+
+[stg_403.4688]
+Heizaemon
+"We can expect to be fighting the aliens. Let me have a formation built around the Super Robots."
+
+[stg_403.4800]
+Bright
+"Then Zambot 3, the Mazinger Team, God Sigma and the Gran Knights will go to the King Beal..."
+
+[stg_403.4912]
+Bright
+"And with us we'll place the AEUG and ZAFT, and Loran and the others from the Militia."
+
+[stg_403.5008]
+Heizaemon
+"What do you mean to do about {HERO}?"
+
+[stg_403.5056]
+Bright
+"She seems to have recovered to some extent, but her state of mind is still unstable."
+
+[stg_403.5152]
+Bright
+"Captain Lowen is staying by her side, but I can't decide which unit to put them in."
+
+[stg_403.5264]
+Heizaemon
+"But now she's turning her sorrow into the resolve to fight."
+
+[stg_403.5328]
+Heizaemon
+"Whichever one she's placed in, she won't lose sight of herself."
+
+[stg_403.5392]
+Bright
+"Then let me be the one to decide where {HERO} and Captain Lowen go."
+
+[stg_403.5472]
+Bright
+"Bright chooses"
+"1. Send {HERO} to Gibraltar Base"
+"2. Have {HERO} patrol the area"
+
+[stg_403.5584]
+Bright
+"Lieutenant Emma, Lieutenant Reccoa, Lunamaria and the others are worried about her."
+
+[stg_403.5664]
+Bright
+"They're all women, too, so I think I'll leave the matter of {HERO} to them."
+
+[stg_403.5760]
+Heizaemon
+"Understood. Then the King Beal will go off on its own, as soon as everyone's been moved."
+
+[stg_403.5856]
+Bright
+"We'll look into joining up again later. I'll pray for everyone's safety."
+
+[stg_403.5936]
+Heizaemon
+"And I for yours. Give my regards to Chairman Dullindal, too."
+
+[stg_403.6016]
+Bright
+"There'll be other people's eyes on her at Gibraltar Base. I don't want to make her think about anything but the fighting now."
+
+[stg_403.6144]
+Heizaemon
+"Understood. Then I'll take {HERO} into my care, on my own responsibility."
+
+[stg_403.6224]
+Heizaemon
+"My wife and Hanae have been worried about her too, ye see."
+
+[stg_403.6304]
+Bright
+"Then the Argama and the Minerva will go straight to Gibraltar Base, as soon as everyone's been moved."
+
+[stg_403.6400]
+Heizaemon
+"We'll look into joining up again later. I'll get in touch as soon as any information comes in."
+
+[stg_403.6496]
+Bright
+"Take care, Mr. Heizaemon. I'll pray for everyone's safety."
+
+[stg_403.6576]
+Heizaemon
+"And I for yours. I'd like ye to give my regards to Chairman Dullindal, too."
+
+[stg_403.6672]
+{HERO}
+"...Is there something on the table?"
+
+[stg_403.6704]
+Luna
+"We all baked chocolate cookies for you, Miss {HERO}."
+
+[stg_403.6768]
+Leele
+"We heard that it's good to eat something sweet when you're tired, so we put in extra sugar."
+
+[stg_403.6864]
+Maria
+"We baked lots of them, so please have some, Miss {HERO}."
+
+[stg_403.6928]
+{HERO}
+"Thank you, everyone... I will have one..."
+
+[stg_403.6976]
+{HERO}
+"Oh..."
+
+[stg_403.6992]
+{HERO}
+"It is not sweet...? No... It does not even have any taste..."
+
+[stg_403.7056]
+{HERO}
+"Has my tongue... stopped working...?"
+

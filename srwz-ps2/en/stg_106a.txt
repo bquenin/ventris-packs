@@ -1,0 +1,5376 @@
+[stg_106a.091392]
+Stoner
+"...Hey, are you listening?"
+
+[stg_106a.091440]
+Matthieu
+"To what?"
+
+[stg_106a.091472]
+Stoner
+"Like I said, with music and movies, it's not so much what's in them... It's more like the memories of that time..."
+
+[stg_106a.091584]
+Stoner
+"What you often remember is how things were between you and the people around you, right?"
+
+[stg_106a.091648]
+Matthieu
+"What's this? Popping up with that out of nowhere, at a time like this."
+
+[stg_106a.091712]
+Stoner
+"Come on, hear me out. I'm about to say something good."
+
+[stg_106a.091776]
+Stoner
+"You see... Memory never exists all by itself..."
+
+[stg_106a.091856]
+Stoner
+"It's ruled by the surroundings that enfold it... ...Know whose words those are, Matthieu?"
+
+[stg_106a.091968]
+Matthieu
+"Kai Shiden's?"
+
+[stg_106a.092000]
+Stoner
+"Mine."
+
+[stg_106a.092032]
+Matthieu
+"Oh, right..."
+
+[stg_106a.092064]
+Sara
+"All ships and machines of {SQUAD} are in position."
+
+[stg_106a.092112]
+Ichitaro
+"The Argama and the other ships are getting ready to leave the atmosphere."
+
+[stg_106a.092192]
+Heizaemon
+"To all hands. We have three hours left until 23:00, when we make contact with the Great Singularity."
+
+[stg_106a.092272]
+Shaya
+"Three more hours... The fate of the world will soon be decided..."
+
+[stg_106a.092336]
+Toga
+"......"
+
+[stg_106a.092352]
+Loran
+"......"
+
+[stg_106a.092384]
+Dianna
+"Edel Bernal will surely come to this place herself, to stop us."
+
+[stg_106a.092480]
+Elchi
+"You all know what to do! We're paying that woman back double for everything she's done to us!"
+
+[stg_106a.092576]
+Gainer
+"Is that all right...? Saying that we're fighting over a personal grudge..."
+
+[stg_106a.092640]
+Jiron
+"Why not?"
+
+[stg_106a.092672]
+Jiron
+"We say that it's for the world and for everybody, but at bottom it's for ourselves first of all."
+
+[stg_106a.092768]
+Shinn
+"But that's..."
+
+[stg_106a.092800]
+{HERO}
+"Be honest, Shinn. That's what people are like."
+
+[stg_106a.092864]
+Banjo
+"Wanting to do something for the world is one person's selfishness too, if you look at it another way."
+
+[stg_106a.092960]
+Kei
+"In that sense, a champion of justice and a boss of evil are much the same."
+
+[stg_106a.093040]
+Kira
+"You understand, don't you, Shinn?"
+
+[stg_106a.093072]
+Shinn
+"Yes..."
+
+[stg_106a.093088]
+Kamille
+"Let's fight for ourselves. And what we wish for is..."
+
+[stg_106a.093168]
+Shinn
+"Peace and freedom."
+
+[stg_106a.093200]
+Amuro
+"We're people who live in this world too. We just fight for our own wish."
+
+[stg_106a.093280]
+{HERO}
+"This gives me the shivers...! It really is the big match, with the future at stake!"
+
+[stg_106a.093344]
+Gain
+"For all that, aren't you short on tension?"
+
+[stg_106a.093408]
+{HERO}
+"For me it's always for real. I just do things the way I always do."
+
+[stg_106a.093488]
+Gain
+"Exactly. You sure know what's what, The Heat."
+
+[stg_106a.093552]
+{HERO}
+"So do you."
+
+[stg_106a.093584]
+Gainer
+"You're taking the wind out of us, so would you two please be quiet?"
+
+[stg_106a.093648]
+{HERO}
+"...It's fine to get fired up, but I ain't plannin' to burn myself out here."
+
+[stg_106a.093728]
+Gainer
+"Oh..."
+
+[stg_106a.093760]
+Gain
+"He means that the fighting doesn't end today."
+
+[stg_106a.093824]
+Gain
+"The fight to go on living lasts until the day your life runs out."
+
+[stg_106a.093904]
+{HERO}
+"Well... If we lose here, then that day's gonna turn out to be today, though."
+
+[stg_106a.093984]
+Mel
+"Don't say such unlucky things!"
+
+[stg_106a.094032]
+Jie
+"Hyo ho ho, things are heating up! Now, who'll win? Lady Edel, or {SQUAD}...?!"
+
+[stg_106a.094128]
+Toshiya
+"Sheesh, what's going on inside that old geezer's head?"
+
+[stg_106a.094208]
+Roger
+"Even so, it was thanks to his cooperation that we could make the truth known to the world."
+
+[stg_106a.094288]
+Sirius
+"Even now, people all over the world must be watching our broadcast, and turning their thoughts to the future."
+
+[stg_106a.094384]
+Tetsuya
+"Edel Bernal is sure to come here, to stop us and the UN broadcast."
+
+[stg_106a.094480]
+Duke
+"The professor cooperated with us in his own way. From here on, it's our job."
+
+[stg_106a.094576]
+Renton
+"Everybody... I'm counting on you!"
+
+[stg_106a.094608]
+Garrod
+"Renton, you're our trump card. So wait there."
+
+[stg_106a.094672]
+Ryoma
+"We'll defend this UN station to the end, no matter what."
+
+[stg_106a.094736]
+Koji
+"Three hours from now, Renton! We'll carry the hopes of people all over the world, and go see Eureka!"
+
+[stg_106a.094832]
+Renton
+"Yes!"
+
+[stg_106a.094864]
+Mome
+"There's something on the radar! The enemy's coming!"
+
+[stg_106a.094912]
+Jie
+"Sound the gong! The curtain rises on the deciding battle!!"
+
+[stg_106a.094976]
+{HERO}
+"You're too worked up, old man. You're gonna burst a blood vessel."
+
+[stg_106a.095040]
+Marin
+"So you've come, Chimera...!"
+
+[stg_106a.095072]
+Jamil
+"So that's Lemures...!"
+
+[stg_106a.095120]
+Edel
+"......"
+
+[stg_106a.095152]
+Athrun
+"The Chimera's trump card, with Edel Bernal on board...!"
+
+[stg_106a.095216]
+Gain
+"It's just as we expected, but she really did come in person."
+
+[stg_106a.095296]
+Edel
+"My name is Edel Bernal... I, the ruler of the New World, advise you in person to surrender."
+
+[stg_106a.095392]
+Edel
+"I have no memory of giving you permission for these actions, nor for the Space-Time Repair."
+
+[stg_106a.095488]
+Edel
+"Disarm completely at once, and swear obedience to me."
+
+[stg_106a.095552]
+Matthieu
+"Talk about high and mighty!"
+
+[stg_106a.095600]
+Eiji
+"I don't like it! Making yourself the master of the world, just like that?!"
+
+[stg_106a.095664]
+Edel
+"I am no master. I am the rightful ruler, who brings law and order to this world."
+
+[stg_106a.095760]
+Edel
+"Resistance is useless. The New Federation Forces have surrounded the area around this UN station."
+
+[stg_106a.095856]
+Boss
+"Th-that smile... I can't take it!"
+
+[stg_106a.095904]
+Sayaka
+"What are you talking about, Boss?! After all this, you're going to let that woman fool you again?!"
+
+[stg_106a.096000]
+Edel
+"Fool you...?"
+
+[stg_106a.096032]
+Sara
+"We mean how you've used the UN to twist the facts to suit yourself!"
+
+[stg_106a.096128]
+Athena
+"We won't let you say now that you don't know about it!"
+
+[stg_106a.096192]
+Edel
+"If you say that what I have given to you and the citizens was a lie, then you are greatly mistaken."
+
+[stg_106a.096288]
+Edel
+"The truth is what I create. Only what I have approved is the truth of this world."
+
+[stg_106a.096384]
+Pierre
+"So if you're great enough, even white turns black? It makes me sick just listening to you...!"
+
+[stg_106a.096480]
+Sirius
+"To think that you were so base a person...!"
+
+[stg_106a.096560]
+Apollo
+"You fight dirty! You hid behind a mask and threw people all over the world into confusion!"
+
+[stg_106a.096656]
+Edel
+"Now answer me, {SQUAD}. I am Edel Bernal... The ruler of the New World."
+
+[stg_106a.096736]
+Edel
+"Swear obedience to me, and devote your power to me as the guardians of law and order."
+
+[stg_106a.096816]
+Holland
+"So we surrender to you, Eureka turns into the Command Cluster, and everybody's happy?"
+
+[stg_106a.096928]
+Edel
+"That is correct. The awakening of the Coralian is nothing but a calamity."
+
+[stg_106a.097024]
+Edel
+"If you surrender, the humanoid Coralian will lose her support and run out of strength, and the self-destruction program will be activated."
+
+[stg_106a.097136]
+Garrod
+"Didn't you hear Captain Quattro's speech?!"
+
+[stg_106a.097200]
+Gainer
+"Are you saying that you'll abandon the lives of the countless people who live inside the Scub?!"
+
+[stg_106a.097296]
+Edel
+"I am the ruler of this world. I do not concern myself with other worlds."
+
+[stg_106a.097376]
+Olson
+"Even if our Space-Time Repair is carried out with the consent of all humanity, do you mean not to accept it?"
+
+[stg_106a.097472]
+Edel
+"However many hundreds of millions of the ignorant masses may gather, it means nothing. This world exists to be ruled by me."
+
+[stg_106a.097600]
+Shinn
+"You...! How selfish can you get?!!"
+
+[stg_106a.097664]
+Quattro
+"Then, Edel Bernal, let us hear it."
+
+[stg_106a.097728]
+Quattro
+"Once you've annihilated the Coralian and the world is stable again, in what way do you mean to rule it?"
+
+[stg_106a.097840]
+Edel
+"With law and order, I shall bring tranquility to this world."
+
+[stg_106a.097904]
+Jamil
+"Even if we get over the crisis of the Space-Time Collapse, the scars of war will remain in this world."
+
+[stg_106a.097984]
+Jamil
+"How do you say that you'll heal them, and bring tranquility to the world?!"
+
+[stg_106a.098080]
+Edel
+"All in the name of law and order."
+
+[stg_106a.098128]
+{HERO}
+"Hey, hey, Miss General! What's got into ya?!"
+
+[stg_106a.098192]
+Dianna
+"I am not asking about principles. I am asking about concrete measures."
+
+[stg_106a.098256]
+Dianna
+"Under cover of those flowery words, do you mean to hold down by force those who oppose you?"
+
+[stg_106a.098352]
+Loran
+"What is she, this person...?!"
+
+[stg_106a.098400]
+Sochie
+"Some ruler of the world! She hasn't given a thought to what comes after!"
+
+[stg_106a.098480]
+Witz
+"So she's nothing but a dictator, possessed by a lust for power!"
+
+[stg_106a.098544]
+Roybea
+"You can put on that lovely smile, but you won't fool us anymore!"
+
+[stg_106a.098608]
+{HERO}
+"There ya have it, Miss General. I bet you've got your reasons, but be a good girl an' back off."
+
+[stg_106a.098704]
+Edel
+"Silence, ignorant rabble!!"
+
+[stg_106a.098736]
+Edel
+"Who do you think I am?! I am none other than Edel Bernal!"
+
+[stg_106a.098816]
+Edel
+"You are the representatives of the ignorant rabble! You have no right to open your mouths before the ruler of the New World!"
+
+[stg_106a.098912]
+Benkei
+"Wh-what's this?!"
+
+[stg_106a.098944]
+Hayato
+"She's changed completely... Or rather, is this what that woman's really like?!"
+
+[stg_106a.099024]
+Jie
+"Bingo! Right you are, meow!"
+
+[stg_106a.099072]
+Edel
+"Jie! Have you betrayed me and gone over to them?!"
+
+[stg_106a.099152]
+Jie
+"I love youuu! Lady Edel, give this useless dunce a good hard spanking!!"
+
+[stg_106a.099248]
+Jie
+"Gyoooooooh! What a shock, what a twist, up to heaven I go!!"
+
+[stg_106a.099312]
+Mel
+"Dr. Jie!"
+
+[stg_106a.099344]
+Raita
+"She... She shot her own man...!"
+
+[stg_106a.099408]
+Oliver
+"Maybe he did betray her, but she didn't hesitate for a second!"
+
+[stg_106a.099488]
+Edel
+"There are any number who can take the place of the likes of Jie!"
+
+[stg_106a.099552]
+Edel
+"And the same goes for you!"
+
+[stg_106a.099600]
+Tetsuya
+"What?!"
+
+[stg_106a.099632]
+Edel
+"You have been able to live to this day because I gave you permission to exist!"
+
+[stg_106a.099728]
+Edel
+"Just as I foresaw, you got rid of those who were in my way, Scirocco, Dullindal, and the aliens."
+
+[stg_106a.099840]
+Banjo
+"So that's why you declared war on us openly, but didn't make a move yourself...!"
+
+[stg_106a.099936]
+Edel
+"But now you have outlived your use! I need only look for new people to be my pawns!"
+
+[stg_106a.100032]
+Edel
+"You have let yourselves get carried away! If you do not suit my will, you are nothing but a blight on this world!!"
+
+[stg_106a.100128]
+Edel
+"Your very existence is treason against me!!"
+
+[stg_106a.100192]
+Holland
+"Tch...! So the holy mother of the Earth turns out to be one hell of an egoist!"
+
+[stg_106a.100272]
+Jamil
+"There's no more room for talk...! This woman robs the world of the truth, robs it of freedom..."
+
+[stg_106a.100368]
+Jamil
+"And above all, she doesn't accept our existence...!"
+
+[stg_106a.100416]
+Heizaemon
+"All machines, prepare to intercept! We shall strike down Edel Bernal, and win back the truth for this world!"
+
+[stg_106a.100512]
+Dianna
+"Before the Space-Time Repair, let us settle this battle with our own hands!"
+
+[stg_106a.100576]
+Edel
+"As if the likes of you could do it! I am Edel Bernal!"
+
+[stg_106a.100656]
+Edel
+"First I shall stop the UN, and once I have defeated you, I shall dye the ignorant rabble again in the color I desire!"
+
+[stg_106a.100752]
+Quattro
+"We won't hand the world over to that ego of yours!"
+
+[stg_106a.100800]
+Sara
+"Edel Bernal is out to destroy the UN station!"
+
+[stg_106a.100880]
+Elchi
+"We won't let you! The UN is being used to make the truth known!"
+
+[stg_106a.100976]
+Ichitaro
+"I've found out which point Lemures is heading for!"
+
+[stg_106a.101040]
+Gengoro
+"All machines, stop Lemures! If it reaches that point, the UN will be destroyed!"
+
+[stg_106a.101136]
+Kappei
+"Before that, we'll take her down with our own hands!"
+
+[stg_106a.101200]
+Shinn
+"For the peace and freedom of this world!"
+
+[stg_106a.101248]
+Sandman
+"And for the one and only truth!"
+
+[stg_106a.101296]
+{HERO}
+"Miss General... No, Black Charisma...! If you're gonna get in the way o' repairin' the world, we'll take ya on!"
+
+[stg_106a.101408]
+Edel
+"Let flies and ants swarm as they will! Before this Lemures, they count for nothing!"
+
+[stg_106a.101504]
+Edel
+"Praise me! And kneel! My name is Edel Bernal! The ruler of the New World!!"
+
+[stg_106a.101616]
+Mel
+"Auh!"
+
+[stg_106a.101648]
+Chill
+"What's wrong, big sis Mel?!"
+
+[stg_106a.101696]
+Mel
+"It's coming... It's coming!"
+
+[stg_106a.101728]
+{HERO}
+"That's just what I want! Let's settle this, Asakim!"
+
+[stg_106a.101792]
+Ziene
+"Asakim...!"
+
+[stg_106a.101824]
+Asakim
+"It has been a while, Ziene. So that is your choice."
+
+[stg_106a.101888]
+Ziene
+"......"
+
+[stg_106a.101920]
+Asakim
+"Revenge on that which warped your own fate... As a Singularity, did you find that in the Space-Time Repair?"
+
+[stg_106a.102016]
+Ziene
+"Because he allowed me that too..."
+
+[stg_106a.102064]
+Asakim
+"That is well. Exercise your freedom."
+
+[stg_106a.102128]
+Asakim
+"I have kept you waiting, The Heat."
+
+[stg_106a.102176]
+Toshiya
+"What the hell are you here for?! To help Edel?!"
+
+[stg_106a.102240]
+Asakim
+"The ruler of the New World would have no need of such a thing."
+
+[stg_106a.102304]
+Edel
+"That is right, Asakim. I no longer need your cooperation."
+
+[stg_106a.102384]
+Edel
+"But you have served me. As long as you do not get in my way, I shall allow you to act as you please."
+
+[stg_106a.102496]
+Asakim
+"I am grateful for those words. You have my thanks."
+
+[stg_106a.102544]
+{HERO}
+"You're awful humble, comin' from you."
+
+[stg_106a.102608]
+Asakim
+"I have Edel Bernal's leave, too. The Heat, and you, Mel... Let us begin the holy war."
+
+[stg_106a.102704]
+Matthieu
+"He's a persistent one too! Even with things like this, he's after the Repairman?!"
+
+[stg_106a.102784]
+Asakim
+"{SQUAD}. If you cannot forgive my existence, come at me, all of you."
+
+[stg_106a.102864]
+Roger
+"You need not tell us. You are the Chimera's collaborator, and there is no longer any room for negotiation."
+
+[stg_106a.102960]
+Jiron
+"Thanks to you, we've had a bad time of it too! You'd better be ready!"
+
+[stg_106a.103040]
+{HERO}
+"So they say, Asakim. I'm gonna settle this with ya in a team match."
+
+[stg_106a.103120]
+Asakim
+"That is fine too. As long as I can fight you."
+
+[stg_106a.103184]
+Asakim
+"And before we fight, let me give you my thanks."
+
+[stg_106a.103248]
+{HERO}
+"If it's about that drink, don't worry about it. I owed ya one too, after all."
+
+[stg_106a.103328]
+Asakim
+"It is not that. I was deeply struck by something you said."
+
+[stg_106a.103392]
+{HERO}
+"What's that?"
+
+[stg_106a.103424]
+Asakim
+"It is as you say. I was hanging back."
+
+[stg_106a.103472]
+Asakim
+"My existence is accursed, but my heart can be free. You reminded me of that."
+
+[stg_106a.103568]
+{HERO}
+"Asakim..."
+
+[stg_106a.103600]
+Asakim
+"Your body screams with pain each time you draw out the Origin Law."
+
+[stg_106a.103680]
+Asakim
+"But your soul does not give in to it. You are the very man who is fit to be the bearer of the Wounded Lion."
+
+[stg_106a.103776]
+{HERO}
+"Sorry to tell ya, Asakim. This Gunleon's on loan from the Chief."
+
+[stg_106a.103856]
+{HERO}
+"An' while we're at it, next to the Chief, I'm still just a chick with a bit o' fluff on it!"
+
+[stg_106a.103952]
+Mel
+"Chicks have fluff from the start."
+
+[stg_106a.104000]
+{HERO}
+"That ain't what I'm talkin' about!"
+
+[stg_106a.104048]
+Asakim
+"Heh..."
+
+[stg_106a.104080]
+{HERO}
+"Anyway! Today The Crusher's goin' outta business! From tomorrow on, I'm just a Repairman!"
+
+[stg_106a.104176]
+{HERO}
+"An' for that, I can't go messin' up today's big job! You ain't gettin' in the way, Asakim!"
+
+[stg_106a.104272]
+Asakim
+"I shall annihilate you, and obtain the 'key.' To take true freedom into my hands."
+
+[stg_106a.104368]
+{HERO}
+"Key, Great Ultimate, I dunno what it's all about, but it's showdown time, Asakim!"
+
+[stg_106a.104448]
+Mel
+"Let's go, Darling! Together with the Gunleon!"
+
+[stg_106a.104512]
+{HERO}
+"I'm countin' on ya, Mel! It's the big match before the big job!"
+
+[stg_106a.104576]
+Mimsy
+"Uh..."
+
+[stg_106a.104608]
+Shaya
+"What's wrong, Mimsy?! Aren't you feeling well?!"
+
+[stg_106a.104672]
+Mimsy
+"I'm all right, Shaya...! Never mind that, concentrate on the battle now!"
+
+[stg_106a.104752]
+Shaya
+"What are you saying?! We're going back to the station!"
+
+[stg_106a.104816]
+Jabby
+"Shaya! It's the enemy! The enemy's coming!"
+
+[stg_106a.104880]
+Shaya
+"What?!"
+
+[stg_106a.104912]
+Kei
+"The Chiram!"
+
+[stg_106a.104928]
+Henry
+"Damn you, Singularity! I won't let you people do as you like!"
+
+[stg_106a.104992]
+Olson
+"1st Lieutenant Henry?!"
+
+[stg_106a.105040]
+Athena
+"That man, he still hasn't given up?!"
+
+[stg_106a.105088]
+Henry
+"First I'll crush your home!!"
+
+[stg_106a.105136]
+Shaya
+"Evade, hurry!"
+
+[stg_106a.105168]
+Mome
+"It's no good! They're much too fast!!"
+
+[stg_106a.105216]
+Henry
+"You're not getting away!!"
+
+[stg_106a.105248]
+Mimsy
+"Eek!!"
+
+[stg_106a.105280]
+Leeg
+"The energy bypass is hit! At this rate, the Glomar's going down!"
+
+[stg_106a.105360]
+Lieea
+"Our Glomar...!"
+
+[stg_106a.105408]
+Maaie
+"It'll be shot down?!"
+
+[stg_106a.105440]
+Henry
+"Before that, I'll finish you off myself! This is the end!!"
+
+[stg_106a.105520]
+Kei
+"Stop!! If it's me you hate, then come straight at me!!"
+
+[stg_106a.105584]
+Henry
+"You're for later! First I'll take away everything that you hold dear!"
+
+[stg_106a.105664]
+Henry
+"That's how I'll mourn Captain Roberto!"
+
+[stg_106a.105712]
+Kei
+"Mimsy! Everybody!!"
+
+[stg_106a.105744]
+Dorothy
+"There's somebody on top of the Glomar."
+
+[stg_106a.105792]
+Roger
+"Is that...?!"
+
+[stg_106a.105824]
+Captain
+"Don't worry, Kei! Leave this to me!!"
+
+[stg_106a.105888]
+Kei
+"Captain...!"
+
+[stg_106a.105904]
+Henry
+"Damn Mu robot! What can the likes of you do?!"
+
+[stg_106a.105968]
+Captain
+"You brat! You're not much of an opponent for my last one, but it can't be helped!"
+
+[stg_106a.106040]
+Kei
+"Don't..."
+
+[stg_106a.106064]
+Kei
+"Stop it, Captain!!"
+
+[stg_106a.106096]
+Captain
+"Take care of yourselves, everybody!!"
+
+[stg_106a.106128]
+Henry
+"I-impossible! He made his energy explode?!"
+
+[stg_106a.106192]
+Kei
+"Captaaain!!"
+
+[stg_106a.106224]
+Gauli
+"He sacrificed himself to protect the Glomar...!"
+
+[stg_106a.106288]
+Adette
+"Captain... You were... a real man..."
+
+[stg_106a.106336]
+Maaie
+"But the way things are going, the Glomar's going to crash!!"
+
+[stg_106a.106400]
+Mome
+"It's all right!"
+
+[stg_106a.106432]
+Kei
+"Mome!"
+
+[stg_106a.106448]
+Shaya
+"Mome... You..."
+
+[stg_106a.106480]
+Mome
+"I'll protect the Glomar... and Miss Mimsy! So please defeat the enemy, Master Kei!"
+
+[stg_106a.106576]
+Kei
+"Got it, Mome! I'm counting on you!!"
+
+[stg_106a.106624]
+Edel
+"Fools! Do you still not see that what you are doing means nothing?!"
+
+[stg_106a.106704]
+Ryoma
+"What?!"
+
+[stg_106a.106736]
+Edel
+"You think that you have become the representatives of the world, but what is the reality?!"
+
+[stg_106a.106832]
+Edel
+"There are also those who detest you, like that Chiram soldier!"
+
+[stg_106a.106912]
+Kei
+"That's because they're selfish people!"
+
+[stg_106a.106976]
+Edel
+"That is what humans are! And all the more so in this Multiverse, where none can count on tomorrow!"
+
+[stg_106a.107072]
+Edel
+"That is why I shall rule! To give order to the ignorant rabble!"
+
+[stg_106a.107152]
+Sandman
+"And for that, you rob people of their freedom?!"
+
+[stg_106a.107200]
+Edel
+"To the ignorant rabble, freedom is the same as a curse! Giving them such a thing means nothing!"
+
+[stg_106a.107296]
+Edel
+"Once you are defeated, the rabble will obey my words again! One need only give them their feed!"
+
+[stg_106a.107392]
+Edel
+"Let those who defy me vanish from the world completely!"
+
+[stg_106a.107472]
+Anemone
+"Me, me, me! Give it a rest, will you?!"
+
+[stg_106a.107536]
+Holland
+"The black Nirvash...!"
+
+[stg_106a.107584]
+Dominic
+"{SQUAD}! We shall now give you support!"
+
+[stg_106a.107632]
+Gainer
+"Captain Dominic!"
+
+[stg_106a.107664]
+Mu
+"How did you guys get all the way here?!"
+
+[stg_106a.107728]
+Lancerow
+"Is the area not surrounded by units of the New Federation Forces?!"
+
+[stg_106a.107808]
+Jurgens
+"Not every soldier of the Federation's following that woman!"
+
+[stg_106a.107888]
+Jurgens
+"They know what they have to protect as soldiers, and they've got the firm will to refuse unjust orders!"
+
+[stg_106a.108000]
+Dominic
+"More than half of the New Federation Forces have already left Edel Bernal's command."
+
+[stg_106a.108096]
+Dominic
+"They're supporting us around here, along with the volunteers who've come together from all over the world."
+
+[stg_106a.108192]
+Jurgens
+"The Chiram and the Emaan are here, and units of ZAFT and Axis from space too!"
+
+[stg_106a.108288]
+Athrun
+"PLANT's lending us a hand too?!"
+
+[stg_106a.108352]
+Yzak
+"And their commander's Dearka...! He's got style!"
+
+[stg_106a.108416]
+David
+"This is David Wayne of the Blue Fixer. Leave the enemies around here to us."
+
+[stg_106a.108512]
+Marin
+"David! You're here too!"
+
+[stg_106a.108560]
+David
+"Of course I am. This is a battle for our future, isn't it?"
+
+[stg_106a.108640]
+Matthieu
+"Another machine's closing in! It's... a KLF!"
+
+[stg_106a.108704]
+Stoner
+"What's that?!"
+
+[stg_106a.108736]
+Holland
+"A Spearhead! It's Charles and Ray!"
+
+[stg_106a.108800]
+Garrod
+"Those are the folks who looked after Renton when he ran away!"
+
+[stg_106a.108864]
+Hilda
+"But those two... in the fight with us..."
+
+[stg_106a.108928]
+Charles
+"We're pros too, you know. When it comes to being hard to kill, we've got some confidence in ourselves."
+
+[stg_106a.109024]
+Holland
+"You ain't gonna tell me that you've come here to settle things with me, are ya?"
+
+[stg_106a.109120]
+Charles
+"You're joking. I'm not so bad at reading the mood that I'd say that in the middle of all this."
+
+[stg_106a.109216]
+Pala
+"Then you're going to help us too!"
+
+[stg_106a.109280]
+Gain
+"Did somebody hire you, Mr. Mercenary?"
+
+[stg_106a.109328]
+Charles
+"I'm my own employer. My lovable son's giving it all he's got, so I couldn't just sit and watch it on the UN."
+
+[stg_106a.109440]
+Ray
+"......"
+
+[stg_106a.109456]
+Charles
+"Ray..."
+
+[stg_106a.109488]
+Ray
+"...Even now, I haven't forgiven Eureka..."
+
+[stg_106a.109552]
+Ray
+"But if Renton's trying to save that girl, then I want to help him do it."
+
+[stg_106a.109648]
+Holland
+"Thank you, both of ya..."
+
+[stg_106a.109696]
+Kai
+"This is great! Ladies, get the battles around here on camera too!"
+
+[stg_106a.109776]
+Reika
+"Roger! Leave it to us!"
+
+[stg_106a.109824]
+Garrison
+"This is a magnificent sight. Reinforcements are coming in one after another."
+
+[stg_106a.109904]
+Norman
+"We simply must deliver this to the people all over the world."
+
+[stg_106a.109984]
+Kozuki
+"Can you hear me, Kappei?! See how many people there are who've understood your battle!"
+
+[stg_106a.110080]
+Kappei
+"I know that without you tellin' me! Damn it...! Damn iiit!! This makes me so happy!!"
+
+[stg_106a.110192]
+Edel
+"Ignorant rabble! You mean to defy me?!"
+
+[stg_106a.110256]
+Anemone
+"The way you look down on everybody...! Give it a rest already!"
+
+[stg_106a.110320]
+Anemone
+"I'm not letting somebody like you, who doesn't care about people's lives, do what you like with Eureka!"
+
+[stg_106a.110416]
+Koji
+"That Anemone girl's lendin' us a hand too?!"
+
+[stg_106a.110480]
+Garrod
+"We've had fight after fight with her, but if she's on our side, she's one heck of a helper!"
+
+[stg_106a.110576]
+Anemone
+"Eureka saved me. Now it's my turn to save her!"
+
+[stg_106a.110672]
+Edel
+"Little girl! Know your place!!"
+
+[stg_106a.110720]
+???
+"That is enough of your useless struggling!"
+
+[stg_106a.110768]
+Loran
+"That voice!"
+
+[stg_106a.110800]
+Gain
+"If it isn't Big Brother Asuham Boone! So you've come too!"
+
+[stg_106a.110864]
+Asuham
+"Of course, Gain! A crisis for my friend, and for the very existence of the world..."
+
+[stg_106a.110928]
+Asuham
+"And above all, I fight for the child of my sister Karin!!"
+
+[stg_106a.111008]
+Kejinan
+"Oh, boy... The doting uncle, going full steam ahead..."
+
+[stg_106a.111056]
+Enge
+"And a right pain it is for us, who get dragged along."
+
+[stg_106a.111104]
+Bello
+"It's Bow-legs and Eyepatch from the Siberian Railway!"
+
+[stg_106a.111152]
+Adette
+"You've gone up in my eyes, boys. Coming all the way out here."
+
+[stg_106a.111216]
+Horla
+"Boss Asuham! Leave this area to us!"
+
+[stg_106a.111280]
+Greta
+"I feel like going on a rampage too. I'll give you a discount on the pay."
+
+[stg_106a.111360]
+Elchi
+"No way! Horla and Greta are helping us too?!"
+
+[stg_106a.111440]
+Asuham
+"I hired them. For I wanted every bit of fighting power I could get."
+
+[stg_106a.111504]
+Jiron
+"Fine by me! If they'll help us out now, we'll welcome anybody!"
+
+[stg_106a.111584]
+Asuham
+"{SQUAD}! We too shall lend you our strength, for the sake of this world!"
+
+[stg_106a.111648]
+Cynthia
+"Unbelievable...! And you're the one who fell under Overdevil's spell, and tried to freeze the whole world!"
+
+[stg_106a.111760]
+Ana
+"Isn't it fine?! Let's say that that's freedom too!"
+
+[stg_106a.111824]
+Kira
+"Everyone's living freely... With all their might..."
+
+[stg_106a.111888]
+Silvia
+"Even if they make mistakes at times, and fight with others..."
+
+[stg_106a.111968]
+Apollo
+"All of that together's the world we live in! Like we'd let somebody have it all their way!"
+
+[stg_106a.112064]
+{HERO}
+"Ya get it, Miss General?! The world ain't made up only o' that ignorant rabble o' yours!"
+
+[stg_106a.112160]
+Edel
+"Curse you...! Curse youuuuuu!!"
+
+[stg_106a.112224]
+Edel
+"This is your punishment for defying me! First I shall give you despair!"
+
+[stg_106a.112304]
+Edel
+"I shall go up to space ahead of you, damage that little girl, and hasten her change into the Command Cluster!"
+
+[stg_106a.112416]
+Holland
+"You hysterical witch! We won't..."
+
+[stg_106a.112464]
+Renton
+"Let you!!"
+
+[stg_106a.112496]
+Gainer
+"The Nirvash! Is that Renton?!"
+
+[stg_106a.112560]
+Holland
+"What are you doing, Renton?! What do you think'll happen if you get shot down?!"
+
+[stg_106a.112656]
+Renton
+"I'm going to fight too! Against anybody who tries to hurt Eureka and my big sister!"
+
+[stg_106a.112736]
+Garrod
+"Renton!"
+
+[stg_106a.112768]
+Renton
+"...Listen, Nirvash. Ever since you came crashing down into my house, we've been on a journey together, haven't we?"
+
+[stg_106a.112880]
+Renton
+"We met all kinds of people, and parted from them... To me... they're precious memories."
+
+[stg_106a.112960]
+Renton
+"But on that journey, Eureka was always next to me. We made that journey together the whole time."
+
+[stg_106a.113056]
+Renton
+"And yet... And yet..."
+
+[stg_106a.113088]
+Renton
+"Lend me your strength, Nirvash! I don't want a sad ending! I need Eureka next to me!"
+
+[stg_106a.113200]
+Hilda
+"The Seven Swell?!"
+
+[stg_106a.113232]
+Holland
+"No! This is...!"
+
+[stg_106a.113280]
+Anemone
+"Whoa!!"
+
+[stg_106a.113312]
+Renton
+"Uooooooooh!!"
+
+[stg_106a.113360]
+Gainer
+"Renton! What's happened to the Nirvash?!"
+
+[stg_106a.113424]
+Renton
+"The Nirvash answered me! It answered my feelings!"
+
+[stg_106a.113504]
+Tiffa
+"I can feel a strong power from the Nirvash... And a will..."
+
+[stg_106a.113568]
+Charles
+"Whooaa! Way to go, Renton!"
+
+[stg_106a.113632]
+Ray
+"You're wonderful, Renton! You really are the son your mama's proud of!"
+
+[stg_106a.113712]
+Renton
+"Charles, Ray! I'll do it!"
+
+[stg_106a.113776]
+Renton
+"Just like the two of you taught me, I'm... going to stay true to myself, right to the end!"
+
+[stg_106a.113856]
+Garrod
+"Let's go, Renton! We'll defeat her, and go meet Eureka!"
+
+[stg_106a.113952]
+Renton
+"Yeah!"
+
+[stg_106a.113984]
+Edel
+"Here too! Is there another here who does not obey me?!"
+
+[stg_106a.114048]
+Banjo
+"It's not just the people here! There are people all over the world who won't accept you!"
+
+[stg_106a.114128]
+Kira
+"It's people who give in to fear and worry, and end up clinging to something..."
+
+[stg_106a.114208]
+Shinn
+"But it's people, too, who can stake their lives for what's precious to them!!"
+
+[stg_106a.114272]
+Kappei
+"So we're not gonna lose to the likes of you!!"
+
+[stg_106a.114336]
+Duke
+"As if we'd hand over the future of the world, or our freedom, to you!!"
+
+[stg_106a.114400]
+Kamille
+"Begone, Edel Bernal! You don't have the power to lead the world!"
+
+[stg_106a.114480]
+Quattro
+"Know the wish of the people who live in this world!"
+
+[stg_106a.114544]
+Edel
+"Kieeeeaaaaah!! You...! How dare you!! How dare youuuuaaaaah!!"
+
+[stg_106a.114656]
+Mel
+"How uncool! Some holy mother of the Earth! She's nothing but a hysterical witch!"
+
+[stg_106a.114736]
+{HERO}
+"Sorry to all the fans who got fooled, but we're gonna finish this good an' proper here, Edel Bernal!!"
+
+[stg_106a.114832]
+Kei
+"You just watch, Captain! The goal's right in front of us!!"
+
+[stg_106a.114880]
+Holland
+"Can you hear me, Eureka?! We're bringin' your boyfriend to you now!"
+
+[stg_106a.114960]
+Renton
+"Let's go, Nirvash!"
+
+[stg_106a.115008]
+Renton
+"I can flyyyyyyyyyyy!!"
+
+[stg_106a.115072]
+Holland
+"Can you hear me, Eureka?! We're bringin' your boyfriend to you now!"
+
+[stg_106a.115152]
+Edel
+"Impossible...! I do not accept such an outcome!"
+
+[stg_106a.115216]
+Edel
+"I am Edel Bernal! The ruler of the New World!!"
+
+[stg_106a.115280]
+Jamil
+"That's the end of Edel Bernal... Of the Black Charisma."
+
+[stg_106a.115344]
+Heizaemon
+"So with her defeat, the Chimera is destroyed as well."
+
+[stg_106a.115408]
+Ichitaro
+"We've had word that the battles around here are coming to an end too."
+
+[stg_106a.115472]
+Asakim
+"Edel Bernal... So you lived as the ruler to your last moment..."
+
+[stg_106a.115552]
+Asakim
+"You are happy."
+
+[stg_106a.115584]
+{HERO}
+"Where do ya think you're goin', Asakim?!"
+
+[stg_106a.115632]
+Asakim
+"Now that Edel has fallen, you will head for the Space-Time Repair... I have no intention of getting in the way."
+
+[stg_106a.115728]
+Mel
+"Oh..."
+
+[stg_106a.115744]
+Asakim
+"Let me see it, The Heat. And you, {SQUAD}..."
+
+[stg_106a.115808]
+Asakim
+"See how you defy the Great Ultimate."
+
+[stg_106a.115856]
+{HERO}
+"Are ya all right with that?"
+
+[stg_106a.115888]
+Asakim
+"I have time without end. Until the very day when the universe comes to its close..."
+
+[stg_106a.115968]
+Asakim
+"Let us meet again, The Heat. On that day, I shall take your life."
+
+[stg_106a.116048]
+Ziene
+"Asakim has changed too... Did {HERO}'s words move his heart...?"
+
+[stg_106a.116128]
+{HERO}
+"...He never warns ya about anythin', that guy."
+
+[stg_106a.116176]
+Gain
+"Deep down you're relieved, aren't you?"
+
+[stg_106a.116216]
+{HERO}
+"Well, yeah."
+
+[stg_106a.116240]
+{HERO}
+"Looks like I'm gonna be stuck with him for a good long while..."
+
+[stg_106a.116304]
+Mel
+"Are you happy, Darling?"
+
+[stg_106a.116336]
+{HERO}
+"Well... It ain't a bad feelin'. I can't explain it too well, though."
+
+[stg_106a.116400]
+Mel
+"It's the same for me. ...After all, Asakim saved both you and me, Darling."
+
+[stg_106a.116496]
+{HERO}
+"There ya have it. Next time we meet, maybe I'll teach him how to drink."
+
+[stg_106a.116576]
+Elchi
+"So now there's nothing left to stand in our way!"
+
+[stg_106a.116640]
+Dianna
+"However, this is no more than the first step."
+
+[stg_106a.116704]
+Dianna
+"Now that we have won back the truth for the people, we go to save the girl who fights on alone."
+
+[stg_106a.116800]
+Loran
+"Yes!"
+
+[stg_106a.116832]
+Gain
+"Thanks, Asuham. Wait here for us to come back."
+
+[stg_106a.116912]
+Asuham
+"I pray for your safety, Gain. When you return, I want to drink the night away with you, as we have not done in a long time."
+
+[stg_106a.117008]
+Asuham
+"But I will not let you see Karin's child! I have decided to take the responsibility and raise the child myself!"
+
+[stg_106a.117104]
+Gain
+"That's OK. I'm in no position to ask you this, but take care of the kid."
+
+[stg_106a.117168]
+Cynthia
+"Isn't that lovely, Asuham? You're way cooler now than you used to be."
+
+[stg_106a.117264]
+Asuham
+"Heh... And so are you, Miss Cynthia."
+
+[stg_106a.117296]
+Dominic
+"Renton..."
+
+[stg_106a.117328]
+Renton
+"Thank you, Dominic. We're... off now."
+
+[stg_106a.117392]
+Renton
+"And thank you too, Charles, Ray."
+
+[stg_106a.117472]
+Charles
+"Guts, Renton. From here on it's your fight."
+
+[stg_106a.117536]
+Ray
+"We can't help you anymore. So fly with your own strength."
+
+[stg_106a.117616]
+Renton
+"I'm off! For Eureka, for me, and for this world!"
+
+[stg_106a.117712]
+Heizaemon
+"{SQUAD}, all hands, return to your ships! Crews of the Freeden and the Iron Gear, board your own vessels!"
+
+[stg_106a.117808]
+Heizaemon
+"We shall now head for the Command Cluster!"
+
+[stg_106a.117872]
+Renton
+"For Eureka, for me, and for this world!"
+
+[stg_106a.117952]
+Anemone
+"Eureka's so lucky... She's got so many people who'll stake their lives for her."
+
+[stg_106a.118048]
+Jurgens
+"Don't be greedy. You've got one too, don't you? A man named Dominic."
+
+[stg_106a.118128]
+Dominic
+"C-Captain!"
+
+[stg_106a.118160]
+Anemone
+"Tee-hee... That's true."
+
+[stg_106a.118192]
+Dominic
+"Anemone..."
+
+[stg_106a.118224]
+Anemone
+"I've got Dominic, after all. And he's waaay more handsome than Eureka's boyfriend."
+
+[stg_106a.118304]
+Anemone
+"Huh...? What's the matter, theEND?"
+
+[stg_106a.118352]
+Dominic
+"theEND has turned white..."
+
+[stg_106a.118400]
+Anemone
+"Thank you, theEND! You're giving us your blessing!"
+
+[stg_106a.118480]
+Anemone
+"I feel so wonderful, I wouldn't even mind dying!"
+
+[stg_106a.118544]
+Dominic
+"You mustn't, Anemone. The world and the two of us aren't over yet."
+
+[stg_106a.118624]
+Dominic
+"...Well, for this once I'll give up the hero's seat. To Renton and {SQUAD}..."
+
+[stg_106a.118720]
+Dominic
+(I'm counting on you... For the future of all people...)
+
+[stg_106a.118784]
+Asakim
+"...I have lost, The Heat."
+
+[stg_106a.118832]
+{HERO}
+"Don't play dumb with me. You oughta be able to do more than that."
+
+[stg_106a.118912]
+Asakim
+"Heh... I came to regret ending my fight with you."
+
+[stg_106a.118976]
+{HERO}
+"Sheesh, ya do whatever ya like!"
+
+[stg_106a.119008]
+{HERO}
+"Well... I'm used to it by now, though!"
+
+[stg_106a.119040]
+Asakim
+"See how you defy the will of the Great Ultimate."
+
+[stg_106a.119088]
+Mel
+"Asakim..."
+
+[stg_106a.119120]
+Sara
+"Lemures has broken through the defense line!"
+
+[stg_106a.119184]
+Jamil
+"No! At this rate...!"
+
+[stg_106a.119232]
+Edel
+"No fact that does not suit my will may exist in this world!"
+
+[stg_106a.119312]
+Edel
+"Ignorant rabble! You have no need of such a thing as the truth!"
+
+[stg_106a.119376]
+Edel
+"I am Edel Bernal! I create the truth of this world!!"
+
+[stg_106a.119456]
+Koji
+"Edel Bernal! And to think that I trusted you!"
+
+[stg_106a.119520]
+Edel
+"Silence, Koji Kabuto! If only you had gone on moving at my will!"
+
+[stg_106a.119616]
+Edel
+"Repent of your own foolishness! I, the ruler of the New World, shall pass judgment on you!"
+
+[stg_106a.119712]
+Koji
+"Some ruler you are! Like we could leave this world to somebody who looks down on everybody like that!"
+
+[stg_106a.119792]
+Edel
+"Tetsuya Tsurugi! You should have gone on moving as my faithful soldier!"
+
+[stg_106a.119872]
+Tetsuya
+"I've lived as a warrior, but I haven't been fighting to be used by a villain like you!"
+
+[stg_106a.119984]
+Edel
+"You call me evil, who have fought for law and order?!"
+
+[stg_106a.120048]
+Tetsuya
+"You rob people of their freedom! That's evil, and nothing else!"
+
+[stg_106a.120112]
+Tetsuya
+"That's why I'll defeat you! That's my mission as a warrior!!"
+
+[stg_106a.120192]
+Edel
+"Prince from an alien star! Your existence is a foreign body to the Earth! And so I shall erase you!"
+
+[stg_106a.120288]
+Duke
+"You who rob people of the truth! Know that it's your own existence that shuts this world up in darkness!"
+
+[stg_106a.120400]
+Edel
+"I am Edel Bernal! I am the light of the New World!"
+
+[stg_106a.120464]
+Duke
+"I'll strike down that warped lust for power! As one person who lives in this world!"
+
+[stg_106a.120544]
+Edel
+"Come at me, Getter Robo! Even if the three of you join forces, you are no match for me!"
+
+[stg_106a.120656]
+Benkei
+"That's some confidence! I guess you didn't twist the world around your finger for nothing!"
+
+[stg_106a.120736]
+Hayato
+"But you know, Edel Bernal, you don't get how strong we are!"
+
+[stg_106a.120832]
+Edel
+"What?!"
+
+[stg_106a.120864]
+Ryoma
+"It's not just the three of us who defy you! The hopes of everybody who wishes for peace and freedom are pushing us on!"
+
+[stg_106a.120976]
+Ryoma
+"With that behind us, our power's infinite! We won't give in to the ambitions of the likes of you!!"
+
+[stg_106a.121056]
+Edel
+"Jin Family. If you wish it, I could punish those who persecuted you."
+
+[stg_106a.121168]
+Uchuta
+"Tch...! Even now, you're trying to win us over?!"
+
+[stg_106a.121232]
+Edel
+"I shall hold all power in my hands. Nothing is impossible for me."
+
+[stg_106a.121296]
+Keiko
+"We'd never work under you!"
+
+[stg_106a.121344]
+Kappei
+"Clean out your ears and listen, Edel Bernal!"
+
+[stg_106a.121408]
+Kappei
+"We don't hold a grudge against anybody! We just fight the ones who smash up the peace, like you!!"
+
+[stg_106a.121504]
+Edel
+"Banjo Haran...! How dare you get in my way from the shadows?!"
+
+[stg_106a.121584]
+Banjo
+"I was chasing the evil that's trying to cover this world, but I never thought that it'd lead me to you."
+
+[stg_106a.121680]
+Banjo
+"It's a shame, Edel Bernal."
+
+[stg_106a.121728]
+Edel
+"Damn you! If only you had stayed buried in the soil of Mars!"
+
+[stg_106a.121808]
+Banjo
+"If you know that much about me, then we don't need any more words!"
+
+[stg_106a.121888]
+Banjo
+"Here I come, Edel Bernal! The Sun does not forgive the darkness of evil! I'll strike you down with my own hands!!"
+
+[stg_106a.121984]
+Kiraken
+"To think that the holy mother of the Earth was a witch like this!"
+
+[stg_106a.122048]
+Edel
+"I am the ruler of the New World! You have no right to speak to me in such a way!"
+
+[stg_106a.122144]
+Julie
+"We can't leave such a great task to an egoist who only recites pretty words!"
+
+[stg_106a.122224]
+Edel
+"Silence, ignorant rabble! I am Edel Bernal! The one who rules the world with law and order!"
+
+[stg_106a.122320]
+Toshiya
+"...If Dr. Kazami was possessed by science, then this woman's possessed by her lust for power...!"
+
+[stg_106a.122416]
+Toshiya
+"I've had enough, Edel Bernal! Now take the anger of all the people you've fooled!!"
+
+[stg_106a.122528]
+Edel
+"You should be grateful, Marin Reigan. Because I shall be the ruler, the S-1 that you hate will never be born."
+
+[stg_106a.122640]
+Raita
+"Don't flatter yourself! You're not the one who saved the Earth's tomorrow!"
+
+[stg_106a.122720]
+Oliver
+"It's the people who fought for peace who protected this planet's future!"
+
+[stg_106a.122800]
+Edel
+"And all of that, too, is the result of my control over the world! In other words, I am the savior!"
+
+[stg_106a.122896]
+Marin
+"Let me tell you, Edel Bernal! I loved S-1... Because it's my own planet!"
+
+[stg_106a.123008]
+Marin
+"And we'll never forgive you, who's trying to dye the Earth that we love with your ambition!!"
+
+[stg_106a.123104]
+Edel
+"Gran Knights! If you call yourselves the fangs that protect the Earth, then work under me!"
+
+[stg_106a.123200]
+Eiji
+"Don't mess with us! Like we'd fight for a dictator!"
+
+[stg_106a.123264]
+Edel
+"I am the ruler of the New World! Know that this world exists to be governed by me!"
+
+[stg_106a.123360]
+Eina
+"That is an amazingly forced theory!"
+
+[stg_106a.123392]
+Mizuki
+"She won't listen to a word... She's beyond help."
+
+[stg_106a.123456]
+Leele
+"We haven't been fighting for a person like this...!"
+
+[stg_106a.123520]
+Luna
+"Let's do it, everybody! We're the Gran Knights, after all!"
+
+[stg_106a.123600]
+Toga
+"Edel Bernal! The future isn't for you to decide! It's what each and every person wishes for!"
+
+[stg_106a.123696]
+Toga
+"It's the mission of us Gran Knights to strike you down! Let's go!!"
+
+[stg_106a.123776]
+Edel
+"Klein Sandman! No, Zieg Erickmaier!"
+
+[stg_106a.123856]
+Edel
+"In the place of the people of Cerius and Llambias, I shall pass judgment on you!"
+
+[stg_106a.123952]
+Sandman
+"I judge my own sins myself! That is the way of life I have chosen!"
+
+[stg_106a.124032]
+Sandman
+"This life I offer up to sweep away the darkness! Edel Bernal, dark cloud that covers the world! I shall strike you down with my own hands!"
+
+[stg_106a.124144]
+Edel
+"Curse you, Aquarion! I shall crush you before you awaken to the true Solar Wing!"
+
+[stg_106a.124224]
+Silvia
+"The true Solar Wing...?!"
+
+[stg_106a.124272]
+Sirius
+"As the Tree of Life was not pollinated, so the light of that time was not the true awakening after all...!"
+
+[stg_106a.124384]
+Apollo
+"Who cares about that?! Right now we're taking down the one in front of us!"
+
+[stg_106a.124464]
+Edel
+"I am the ruler of the New World! As if the likes of you could do it!"
+
+[stg_106a.124544]
+Apollo
+"With somebody like you, there's nothin' for it but to teach you by force! Get ready, Edel Bernal!"
+
+[stg_106a.124656]
+Edel
+"How shameful, Negotiator. You forget your own duty, and challenge me by force?!"
+
+[stg_106a.124752]
+Dorothy
+"So she says. Well?"
+
+[stg_106a.124800]
+Roger
+"I have no tongue with which to speak to a base villain. That is why I can only do this."
+
+[stg_106a.124880]
+Edel
+"You sore loser! Go and lament your own incompetence in the gap between dimensions!"
+
+[stg_106a.124960]
+Roger
+"I never regret what I do. For I have always lived true to my own feelings."
+
+[stg_106a.125072]
+Roger
+"You who steal that freedom... Edel Bernal! My law does not accept your existence!"
+
+[stg_106a.125168]
+Kamille
+"Edel Bernal! You only think of people's lives as pawns for your ambition!"
+
+[stg_106a.125264]
+Edel
+"I am the ruler. The lives of the people who are ruled are also mine to manage!"
+
+[stg_106a.125344]
+Kamille
+"I won't accept that kind of logic! Your existence warps the way people ought to be!"
+
+[stg_106a.125424]
+Edel
+"Know this, Newtype! Human potential, the future, all of it is mine to govern!"
+
+[stg_106a.125520]
+Kamille
+"As if I could forgive that ego of yours! Know that the world doesn't belong to you!!"
+
+[stg_106a.125600]
+Edel
+"Char Aznable! Atone with your own life for the sin of leading the world into chaos!"
+
+[stg_106a.125696]
+Quattro
+"Say those words to yourself, Edel Bernal!"
+
+[stg_106a.125776]
+Edel
+"Silence! A world that lacks me can only wait for its ruin!"
+
+[stg_106a.125840]
+Edel
+"Know that my existence is itself the future of this Multiverse!"
+
+[stg_106a.125904]
+Quattro
+"There's no controlling egoism like that...! So you're the source of all this fighting!"
+
+[stg_106a.125968]
+Amuro
+"Edel Bernal! We won't let this world go the way you want it to!"
+
+[stg_106a.126048]
+Edel
+"How shameful, Amuro Ray! That you can use the power of a Newtype for nothing but fighting!"
+
+[stg_106a.126144]
+Edel
+"Die as a mere soldier! At my hands, the hands of the strongest pilot!"
+
+[stg_106a.126240]
+Amuro
+"I'm one human being! Just like all the people who live in this world!"
+
+[stg_106a.126320]
+Amuro
+"That's why I know! That your existence must not be forgiven!"
+
+[stg_106a.126400]
+Edel
+"Loran Cehack! History began to move when you dug up the Turn A!"
+
+[stg_106a.126496]
+Edel
+"Know that you yourself are one link in the ring that leads to the Black History!"
+
+[stg_106a.126560]
+Loran
+"I'm... the beginning of the Black History...?"
+
+[stg_106a.126608]
+Edel
+"That is right. I shall give you your punishment!"
+
+[stg_106a.126672]
+Loran
+"If what you say is right, then I have to fight!"
+
+[stg_106a.126752]
+Loran
+"Because I'm fighting to stop the Black History!"
+
+[stg_106a.126832]
+Loran
+"So I'll strike you down! What you've been doing is what destroys this world!"
+
+[stg_106a.126928]
+Edel
+"Shinn Asuka. Are you not fighting to do away with war?!"
+
+[stg_106a.127016]
+Shinn
+"!"
+
+[stg_106a.127040]
+Edel
+"Then why do you defy me?! It is I who give law and order to this world!"
+
+[stg_106a.127136]
+Shinn
+"Wrong! You take away freedom, and that's the same as turning people into cattle!!"
+
+[stg_106a.127216]
+Shinn
+"That's why I won't accept you! There's no way I'll accept a false peace that you've made!!"
+
+[stg_106a.127312]
+Edel
+"Kira Yamato! I do not accept your existence, which throws the world into chaos!"
+
+[stg_106a.127392]
+Edel
+"Know the weight of your own sins! And receive your judgment!"
+
+[stg_106a.127472]
+Kira
+"I... may have done things that make it only right for you to say that..."
+
+[stg_106a.127552]
+Edel
+"So you admit your sins! Then..."
+
+[stg_106a.127600]
+Kira
+"But I can't stop! Carrying my sins... Losing my way... I'll go on fighting!"
+
+[stg_106a.127696]
+Kira
+"Because I believe that we can make the world a little better!!"
+
+[stg_106a.127776]
+Edel
+"You common man! Do not think that the likes of you can beat my Lemures!"
+
+[stg_106a.127856]
+Garrod
+"It looks like you've got it into your head that you're somebody special!"
+
+[stg_106a.127936]
+Garrod
+"But you know what?! Everybody's special! Everybody's got the right to look for happiness and freedom!"
+
+[stg_106a.128048]
+Edel
+"I shall give it to them! For I am the ruler of the New World!"
+
+[stg_106a.128128]
+Garrod
+"Knock it off! We don't belong to you!"
+
+[stg_106a.128208]
+Garrod
+"Peace and freedom aren't something you get given! We'll beat you, and win them back for everybody!!"
+
+[stg_106a.128320]
+Edel
+"Jamil Neate! Will you burn this world in the fires of war, as you did 15 years ago?!"
+
+[stg_106a.128400]
+Jamil
+"!"
+
+[stg_106a.128416]
+Edel
+"Know that what you are doing only gives birth to needless conflict in the world!"
+
+[stg_106a.128496]
+Jamil
+"But that ends too... No, we shall end it! By striking down you, its source!"
+
+[stg_106a.128592]
+Jamil
+"And I shall fight on! The fight to make this world a better one! That's the answer I've found!!"
+
+[stg_106a.128704]
+Holland
+"You're somethin' else! Even we got fooled by that fake smile!"
+
+[stg_106a.128784]
+Holland
+"That's why I can't forgive it! No way are we handin' our world over to a con artist!!"
+
+[stg_106a.128880]
+Edel
+"Such insolence to me, the ruler! I will not let a hoodlum like you get in the way of my New World!"
+
+[stg_106a.128976]
+Edel
+"Holland! I shall send you after your brother Dewey!"
+
+[stg_106a.129040]
+Edel
+"So you have come, the one who makes the pair! I shall crush you, and give despair to that imitation of a human!"
+
+[stg_106a.129136]
+Renton
+"Eureka's the same as us! She's got a heart that laughs and gets sad!"
+
+[stg_106a.129232]
+Renton
+"You can't understand that, so you're the one who's something else in the shape of a human!!"
+
+[stg_106a.129312]
+Edel
+"You brat! How dare you speak that way to me, the most excellent of all humans!!"
+
+[stg_106a.129392]
+Edel
+"Come at me, Civilian! I shall complete the ideal society that the Innocent wished for!"
+
+[stg_106a.129504]
+Jiron
+"Arthur accepted our freedom, and trusted the future to us!"
+
+[stg_106a.129584]
+Jiron
+"But what the heck are you?! We're not your property!"
+
+[stg_106a.129664]
+Edel
+"That understanding is mistaken! I am the ruler... All of this world exists for my sake!"
+
+[stg_106a.129760]
+Jiron
+"You just don't get it! We'll smash that thick skull of yours! Get ready, Edel Bernal!!"
+
+[stg_106a.129856]
+Edel
+"Exodus, indeed! If only you lived in the world of the UN that I gave you, you would be happy!"
+
+[stg_106a.129952]
+Gainer
+"The world's much bigger! Now that I know that, I'm never going back to that room!"
+
+[stg_106a.130048]
+Gainer
+"And now that I know the truth, I'll fight to spread it to the world!"
+
+[stg_106a.130128]
+Edel
+"Fool! The truth is created by Edel Bernal! That is my duty as the ruler!"
+
+[stg_106a.130224]
+Gainer
+"That's so selfish! I won't forgive it!!"
+
+[stg_106a.130272]
+Edel
+"Here too, is there a fool who defies me?!"
+
+[stg_106a.130336]
+Gain
+"Sorry, Edel Bernal. I'm an Exodus Contractor."
+
+[stg_106a.130416]
+Gain
+"Dealing with those who take away freedom is my job!"
+
+[stg_106a.130480]
+Edel
+"Singularity Kei Katsuragi! If I crush you here, there can be no Space-Time Repair!"
+
+[stg_106a.130560]
+Kei
+"Sorry, but hysterical witches aren't my type. Nor anybody else's, all over the world."
+
+[stg_106a.130640]
+Edel
+"Are you saying that the ignorant rabble mean to defy me?!"
+
+[stg_106a.130704]
+Kei
+"The people who've seen the UN broadcast gave up on you long ago!"
+
+[stg_106a.130784]
+Kei
+"We're taking their hopes to the Great Singularity! And you're not getting in the way!!"
+
+[stg_106a.130880]
+Edel
+"Curse you, The Crusher! I will not let you destroy my law and order!"
+
+[stg_106a.130960]
+Mel
+"Get mad, Darling! Send people who say things like that flying!"
+
+[stg_106a.131032]
+{HERO}
+"......"
+
+[stg_106a.131056]
+Mel
+"Darling?"
+
+[stg_106a.131088]
+Edel
+"Have you lost your nerve, The Crusher?!"
+
+[stg_106a.131136]
+{HERO}
+"I feel sorry for ya..."
+
+[stg_106a.131168]
+Edel
+"What?!"
+
+[stg_106a.131200]
+{HERO}
+"What's so fun about doin' all this? I just don't get it!"
+
+[stg_106a.131280]
+Edel
+"The ignorant rabble are happy to be ruled by me. I shall teach you that too!"
+
+[stg_106a.131376]
+{HERO}
+"Sorry to tell ya, Miss General! Livin' with somebody holdin' us down just don't suit us!"
+
+[stg_106a.131472]
+{HERO}
+"My happiness is a good drink after workin' as hard as I can! I don't need any more than that!!"
+
+[stg_106a.131568]
+Edel
+"Ziene! You betray me?!"
+
+[stg_106a.131616]
+Ziene
+"I've only followed my own will...! I won't allow you to violate that!"
+
+[stg_106a.131696]
+Ziene
+"I'll hold to my feelings, even if it turns the whole world against me! I fight to take back what I lost that day!"
+
+[stg_106a.131808]
+Edel
+"If only you had obeyed me meekly! Fool, receive what you deserve!"
+
+[stg_106a.131904]
+Ziene
+"Like I'd die here...! I'll defeat you, to protect the world on the other side of the Scub!!"
+
+[stg_106a.132000]
+Elchi
+"Target, Lemures! We're going all out!!"
+
+[stg_106a.132064]
+Edel
+"Even if my opponent is a Landship, it is no match for the power of this Lemures!"
+
+[stg_106a.132160]
+Elchi
+"Shut up, you liar! Give me back the feelings I had when I looked up to you, even if it was only for a moment!"
+
+[stg_106a.132256]
+Elchi
+"You'd better be ready! Me and people all over the world are mad at you!!"
+
+[stg_106a.132336]
+Toniya
+"W-wait a minute, Sara! We're at a disadvantage if we fight her head-on!"
+
+[stg_106a.132416]
+Sara
+"We'll do it all the same! So that we don't hand the world over to that woman!"
+
+[stg_106a.132496]
+Edel
+"You fools, who mistake recklessness for courage! Learn the power that Lemures and I have!"
+
+[stg_106a.132592]
+Sara
+"Even if we go down, there are others to follow us! They'll strike down your ambition!"
+
+[stg_106a.132688]
+Sara
+"The Freeden will clear the way! For the future of all people!"
+
+[stg_106a.132752]
+Edel
+"Curse you, Emaan! Now that I hold the New Earth Federation, I shall crush both you and the Chiram!"
+
+[stg_106a.132848]
+Mimsy
+"That's not how it's going to go, Edel Bernal!"
+
+[stg_106a.132912]
+Shaya
+"We're fighting for all people! We won't let you do as you like with the Emaan or the Federation!"
+
+[stg_106a.133024]
+Shaya
+"We'll strike you down, for the sake of this world that we love!"
+
+[stg_106a.133088]
+Edel
+"Curse you, Jin Family! You ought to know how foolish and ugly the masses are!"
+
+[stg_106a.133184]
+Ichitaro
+"You mean how we were persecuted, out of misunderstanding and prejudice...!"
+
+[stg_106a.133264]
+Gengoro
+"Maybe humans are foolish creatures... But they should be able to learn something from that, and change!"
+
+[stg_106a.133376]
+Hanae
+"And yet you! All you do is give yourself airs!"
+
+[stg_106a.133440]
+Umee
+"Nobody who does things that they can't show to the Sun in heaven has any business standing over other people!"
+
+[stg_106a.133536]
+Heizaemon
+"Edel Bernal! We won't let ye do as ye like with the world! Not though it cost us our lives!!"
+
+[stg_106a.133632]
+Edel
+"Dianna Soriel! If I defeat you, who are their idol, the people of the Moon will surrender to me as well!"
+
+[stg_106a.133728]
+Dianna
+"The Moonrace of old might well have done so... But now it is different...!"
+
+[stg_106a.133824]
+Dianna
+"Through this battle, they too have learned what is precious."
+
+[stg_106a.133888]
+Dianna
+"Even if I should fall, they will carry on my will, and fight to defeat the enemy that is you!"
+
+[stg_106a.134000]
+Edel
+"Nonsense! As if the ignorant rabble had such power! It is I who shall rule them!!"
+
+[stg_106a.134096]
+{HERO}
+"Come on, brother! I'll watch how ya live, right to the end!"
+
+[stg_106a.134176]
+Asakim
+"The Heat, if you want to defeat me, use the power of the Sphere to its very limit."
+
+[stg_106a.134272]
+{HERO}
+"Ya want me to scream in pain?! Like I could do anythin' that embarrassin'!"
+
+[stg_106a.134352]
+Asakim
+"Heh... What a modest man you are..."
+
+[stg_106a.134400]
+Asakim
+"But then there is no meaning in it. Now, awaken the Sphere."
+
+[stg_106a.134480]
+{HERO}
+"Bring it on! I got the message, ya really mean to kill me!"
+
+[stg_106a.134528]
+{HERO}
+"I'll answer it my own way! Here I come, Asakiiim!!"
+
+[stg_106a.134608]
+Ziene
+"Asakim..."
+
+[stg_106a.134640]
+Asakim
+"I see... So he has granted you freedom."
+
+[stg_106a.134704]
+Asakim
+"There is nothing for me to say. Live as your own heart leads you."
+
+[stg_106a.134784]
+Ziene
+"Thank you, Asakim... The meaning of freedom that you taught me... I'll... never forget it..."
+
+[stg_106a.134880]
+Ziene
+"I fight for myself...! Even if it's you I have to fight...!"
+
+[stg_106a.134960]
+Anemone
+"Now let's go, theEND! We'll clear the way so that he can go and meet Eureka!"
+
+[stg_106a.135072]
+Anemone
+"And then I'll tell Eureka! I'll tell her thank you!!"
+
+[stg_106a.135152]
+Asuham
+"Let us go, Kejinan, Enge! The fate of the world hangs on this one battle!"
+
+[stg_106a.135232]
+Enge
+"The Chief's all fired up, isn't he?"
+
+[stg_106a.135280]
+Kejinan
+"Well, it's true that I couldn't stand having the world ruled by that hysterical woman."
+
+[stg_106a.135360]
+Enge
+"So we're doing it?"
+
+[stg_106a.135392]
+Kejinan
+"Yeah! This is our Exodus too!"
+
+[stg_106a.135440]
+Asuham
+"Karin, my sister! Your brother fights for the sake of the world too!!"
+
+[stg_106a.135504]
+Gain
+(You never change, Asuham...)
+
+[stg_106a.135552]
+Jurgens
+"All hands, rouse yourselves! This ship's going to fight with the hopes of those who aren't here on its shoulders too!"
+
+[stg_106a.135648]
+Dominic
+(Renton... I'll fight too. For Anemone, and for the world she lives in...)
+
+[stg_106a.135728]
+Dominic
+(So don't you lose either. The two of you are the hope of all people!)
+
+[stg_106a.135808]
+Charles
+"Hiring yourself. Not a bad thing, this."
+
+[stg_106a.135872]
+Ray
+"We're freelance. So we're always free."
+
+[stg_106a.135936]
+Charles
+"And I can't forgive anybody who tries to take that away!"
+
+[stg_106a.136000]
+Ray
+"Let's go, Charles! For our lovable Renton... And for this world that we love!"
+
+[stg_106a.136112]
+ 
+                                - Nocis, city streets -
+
+[stg_106a.136160]
+Citizen
+"No... You mean that Edel Bernal's been deceiving us citizens all along...?"
+
+[stg_106a.136240]
+Citizen
+"What are you talking about?! You believe what those terrorists announced?!"
+
+[stg_106a.136320]
+Citizen
+"But... They had all that footage as evidence, too..."
+
+[stg_106a.136368]
+Citizen
+"It's all made up! That footage is computer graphics, of course!"
+
+[stg_106a.136448]
+Citizen
+"If you put it like that, then everything the New Federation's announced up to now might be made up too."
+
+[stg_106a.136544]
+Citizen
+"You people are being fooled! Edel Bernal would never tell a lie!"
+
+[stg_106a.136640]
+Citizen
+"You don't even understand that?! You're out of your minds!"
+
+[stg_106a.136704]
+Citizen
+"I don't want to admit it either... If I did, everything that I've believed in up to now would fall apart..."
+
+[stg_106a.136832]
+Citizen
+"But it's because the world is like this that I want to know the truth...!"
+
+[stg_106a.136896]
+Citizen
+"I want to know the truth, and then think about what we ought to do."
+
+[stg_106a.136976]
+Citizen
+"Edel Bernal gives us the truth!"
+
+[stg_106a.137040]
+Citizen
+"And even if what those terrorists announced is true, I won't allow this Space-Time Repair!"
+
+[stg_106a.137136]
+Citizen
+"We don't have to run such a risk! If we just annihilate the Coralian, the world will be stable!"
+
+[stg_106a.137232]
+Citizen
+"But if the people who were caught up in the Space-Time Shifts are alive inside the Scub..."
+
+[stg_106a.137312]
+Citizen
+"My wife and child might be there, too..."
+
+[stg_106a.137360]
+Citizen
+"!"
+
+[stg_106a.137376]
+Citizen
+"If so, I could never accept the annihilation of the Scub Coral!"
+
+[stg_106a.137456]
+Citizen
+"B-but..."
+
+[stg_106a.137488]
+Citizen
+"Who cares about all that? A fight over who's at the top of the world has nothing to do with us anyway."
+
+[stg_106a.137600]
+Citizen
+"Whether it's {SQUAD} or Edel, only an idiot would swallow official announcements like that."
+
+[stg_106a.137712]
+Citizen
+"The truth's always in the darkness. That's right... The Black Charisma holds it."
+
+[stg_106a.137792]
+Citizen
+"Even at a time like this, you believe in the wild rumors on the UN?!"
+
+[stg_106a.137856]
+Citizen
+"What of it?"
+
+[stg_106a.137888]
+Citizen
+"I've had enough of being led around by information that comes from who knows where...! We want to know what's true!"
+
+[stg_106a.138000]
+Citizen
+"Anyway, it'll soon be settled between Edel and {SQUAD}."
+
+[stg_106a.138080]
+Citizen
+"Edel's lost face, so she's sure to try and crush them."
+
+[stg_106a.138160]
+Citizen
+"23:00 tonight... So that's the time limit."
+
+[stg_106a.138224]
+Citizen
+"The beginning of the Space-Time Repair... The time when each of us prays for the future we wish for..."
+
+[stg_106a.138288]
+Titans
+"You there! Political gatherings on the street are forbidden! Break it up, now!"
+
+[stg_106a.138368]
+Citizen
+"Before that, the military and the government ought to make some kind of statement on what {SQUAD} announced!"
+
+[stg_106a.138448]
+Citizen
+"That's right! If it's a lie, then show us the proof!"
+
+[stg_106a.138528]
+Federation Soldier
+"Sh-shut up! We can't answer every single thing that terrorists say!"
+
+[stg_106a.138624]
+Titans
+"That stuff is a fabrication! Brigadier General Edel's going to take a resolute stand against the terrorists!"
+
+[stg_106a.138736]
+Citizen
+"So you suppress free speech by force?! Then that really is how Edel Bernal does things!"
+
+[stg_106a.138832]
+Titans
+"Shut up! Any more resistance, and we'll charge you with high treason!"
+
+[stg_106a.138912]
+Lily
+"Do you truly believe that this is right?"
+
+[stg_106a.138992]
+Titans
+"What?!"
+
+[stg_106a.139024]
+Lily
+"You have seen what {SQUAD} announced too, have you not?"
+
+[stg_106a.139088]
+Lily
+"If you say that you can still believe in Brigadier General Edel after that, then I have nothing to say to you."
+
+[stg_106a.139184]
+Federation Soldier
+"......"
+
+[stg_106a.139216]
+Lily
+"However, before you are soldiers, you too are people who live in this world."
+
+[stg_106a.139296]
+Lily
+"The meaning of what that Mr. Quattro Bajeena said... Why not think it over once more?"
+
+[stg_106a.139408]
+Titans
+"......"
+
+[stg_106a.139440]
+Lily
+"Whether we laugh or cry, in half a day the time will come for what they call the last decision... The Space-Time Repair."
+
+[stg_106a.139536]
+Lily
+"Until then... Let us each think slowly about what is to come."
+
+[stg_106a.139616]
+Federation Soldier
+"...It is just as you say..."
+
+[stg_106a.139664]
+Titans
+"...We're going back to base. Let's watch what {SQUAD} announced on the UN once more."
+
+[stg_106a.139744]
+Citizen
+"Hey, you guys! You're going to believe that {SQUAD} bunch?!"
+
+[stg_106a.139808]
+Titans
+"We'll look at their announcement again so that we can judge that too."
+
+[stg_106a.139888]
+Federation Soldier
+"We're people who live in this world as well. We don't want to leave its future to others."
+
+[stg_106a.139984]
+Citizen
+"What good is that going to do?! There's no future in a messed-up world like this!"
+
+[stg_106a.140080]
+Citizen
+"Brigadier General Edel will decide the future for us! We just have to follow her! We won't understand it anyway, however much we think!"
+
+[stg_106a.140208]
+Citizen
+"If you want to think so, then please do. ...I'll decide my future for myself."
+
+[stg_106a.140304]
+Titans
+"I agree. ...I'm sorry that we were so rough."
+
+[stg_106a.140384]
+Citizen
+"No... I don't mind. I'm grateful for your understanding."
+
+[stg_106a.140464]
+Lily
+"It seems that they have understood."
+
+[stg_106a.140512]
+Guin
+"Splendidly done, Lily Borjarno. You have the makings of one who stands above others."
+
+[stg_106a.140608]
+Lily
+"It seems that even you have lost your confidence, Lord Guin."
+
+[stg_106a.140688]
+Guin
+"It is only starting now. Edel and {SQUAD}... Whichever of them wins, both the world and I are only starting now."
+
+[stg_106a.140784]
+Guin
+"Even without the legacy of the Black History, I shall do it. You will see."
+
+[stg_106a.140848]
+Guin
+"The people who live in this world of chaos need a leader after all."
+
+[stg_106a.140928]
+Lily
+"I wish you good luck, Lord Guin. But the world is sure to change."
+
+[stg_106a.141008]
+Lily
+"Let me give you a warning. Do not think that your way of looking down from a high place will go well forever."
+
+[stg_106a.141120]
+Guin
+"I shall remember those words."
+
+[stg_106a.141168]
+Guin
+(Laura... And {SQUAD}...)
+
+[stg_106a.141200]
+Guin
+(Your last battle... As a man who lives in this Multiverse, let me watch over it too...)
+
+[stg_106a.141344]
+ 
+                     - \n~UN Station - Briefing Room -
+
+[stg_106a.141408]
+Heizaemon
+"...The time now is 13:30... So we have less than ten hours until we make contact with the Great Singularity..."
+
+[stg_106a.141504]
+Bright
+"The announcement that tells the truth is being broadcast over the UN without a break."
+
+[stg_106a.141584]
+Jie
+"The UN of the whole world is managed from here, you know, meow. The local terminals can't cut off what's being sent!"
+
+[stg_106a.141696]
+Jie
+"That's when putting it all under one roof turns out to be a bad idea, meow!"
+
+[stg_106a.141776]
+Murrue
+"Thank you, Dr. Jie. It's thanks to your cooperation that we could tell the truth to the whole world."
+
+[stg_106a.141888]
+Jie
+"Neeho ho ho ho ho! I promised to help, so of course I'm going to do my best too!"
+
+[stg_106a.141984]
+Kai
+"Looks like the stories we brought were some use too."
+
+[stg_106a.142048]
+Amuro
+"I'm grateful, Kai. The information that you and your group of journalists gave us backs up our announcement."
+
+[stg_106a.142176]
+Kai
+"It's our mission to tell the world the truth. So of course we'll take this chance and jump on board."
+
+[stg_106a.142272]
+Shaya
+"According to the reports from caravans all over, a lot of people have started to have doubts about Brigadier General Edel."
+
+[stg_106a.142384]
+Sara
+"That's only natural, when they're shown that much evidence."
+
+[stg_106a.142448]
+Holland
+"There's a part of it that doesn't sit right with me, though."
+
+[stg_106a.142496]
+Elchi
+"Are you saying that you don't like it that we're winning?"
+
+[stg_106a.142560]
+Holland
+"That's not what I mean..."
+
+[stg_106a.142608]
+Holland
+"It's just... Truth or not, somethin' bugs me about people who change their minds that easily."
+
+[stg_106a.142720]
+Heizaemon
+"It's an unstable world, where none can count on tomorrow. Folk have their hands full with each day. Who can blame them if they cling to something...?"
+
+[stg_106a.142848]
+Kai
+"The Lost Syndrome, huh...?"
+
+[stg_106a.142896]
+Sandman
+"That is why we cannot forgive Edel Bernal, who made use of it to control the hearts of the people."
+
+[stg_106a.143008]
+Amuro
+"I want to believe that what's happened now will change the way people think."
+
+[stg_106a.143088]
+Holland
+"So, Quattro... Do you mean to take responsibility to the end?"
+
+[stg_106a.143168]
+Quattro
+"......"
+
+[stg_106a.143200]
+Holland
+"You stirred up the citizens that much. You can't just go poof and vanish once it's all cleaned up, can you?"
+
+[stg_106a.143312]
+Quattro
+"...I'm aware of that."
+
+[stg_106a.143344]
+Holland
+"Oh..."
+
+[stg_106a.143376]
+Quattro
+"I don't think that I can run away forever from what I have to do, either."
+
+[stg_106a.143456]
+Quattro
+"Just as you, Captain Jamil, and Mr. Sandman faced your pasts."
+
+[stg_106a.143536]
+Sandman
+"I have received your resolve, without a doubt."
+
+[stg_106a.143584]
+Holland
+"Hmph... I'll be expectin' great things."
+
+[stg_106a.143632]
+Haman
+(Very well, Char. If you have made up your mind, then I shall meet it head-on.)
+
+[stg_106a.143728]
+Haman
+(Not that I pray for that day to come...)
+
+[stg_106a.143792]
+Lancerow
+"PLANT and the colonies have heard {SQUAD}'s announcement as well, and I am told that they are in confusion."
+
+[stg_106a.143888]
+Waltfeld
+"We should take it that over there, it's not so much support for us as a growing number of voices that see Edel as a danger."
+
+[stg_106a.144000]
+Waltfeld
+"Depending on how things go, what's left of their forces may move to bring Edel down."
+
+[stg_106a.144096]
+Lacus
+"However, they wish for peace just as the people who live on the Earth do."
+
+[stg_106a.144176]
+Dianna
+"For everyone, tonight's Space-Time Repair will mark the end of one chapter."
+
+[stg_106a.144256]
+Dianna
+"After that, I hope that we will discuss anew where the world should go."
+
+[stg_106a.144336]
+Dianna
+"With the will of all people gathered together."
+
+[stg_106a.144384]
+Gengoro
+"How are the New Federation Forces?"
+
+[stg_106a.144416]
+Ichitaro
+"According to the reports from Captain Jurgens and Captain Henken, the Federation Forces are in the middle of confusion everywhere, too."
+
+[stg_106a.144528]
+Ichitaro
+"They say that the chain of command's in disorder, and that there are skirmishes going on inside too."
+
+[stg_106a.144608]
+Lancerow
+"It seems that there is no unit that can move to retake this station."
+
+[stg_106a.144688]
+Jie
+"Hold it right there! You're a million years too early to relax!"
+
+[stg_106a.144768]
+Shaya
+"Are you trembling, Grandpa...?"
+
+[stg_106a.144816]
+Elchi
+"What on earth are you so scared of?"
+
+[stg_106a.144864]
+Jie
+"That's not it, meow! I'm trembling with joy!"
+
+[stg_106a.144928]
+Shaya
+"Huh...?"
+
+[stg_106a.144960]
+Jie
+"Lady Edel's sure to come...! Right about now, the veins must be popping out on her forehead, meow!"
+
+[stg_106a.145040]
+Bright
+"You mean that Edel Bernal's going to move in person to strike us down?"
+
+[stg_106a.145120]
+Elchi
+"If that makes you happy, then I knew it... You're going to betray us!"
+
+[stg_106a.145216]
+Jie
+"Wrong, meow! I... I've sworn from the bottom of my heart to help you, meow!"
+
+[stg_106a.145296]
+Jie
+"And when Lady Edel finds that out, she's sure to give me the most super-duper intense punishment, meow!"
+
+[stg_106a.145408]
+Jie
+"I just can't wait, I can't wait! I feel like I'm going to faint right now!"
+
+[stg_106a.145488]
+Holland
+"I can't keep up with this geezer..."
+
+[stg_106a.145552]
+Haman
+"Vulgar creature... So you followed Edel Bernal to satisfy your own personal desires."
+
+[stg_106a.145648]
+Jie
+"Eheh... I'm a teeny bit embarrassed!"
+
+[stg_106a.145712]
+Jie
+"But I love that about myself!"
+
+[stg_106a.145760]
+Haman
+"...This is unbearable..."
+
+[stg_106a.145792]
+Quattro
+"If Edel Bernal's coming out in person, does that mean we'll see the Chimera's trump card that Captain Henken reported?"
+
+[stg_106a.145904]
+Jie
+"And its name is Lemures! The first and the last of its kind, the absolutely invincible super-robot, meow!"
+
+[stg_106a.145984]
+Shaya
+"It sounds like an amazing weapon."
+
+[stg_106a.146016]
+Jie
+"Of course it is, meow! I built it, after all!"
+
+[stg_106a.146080]
+Jie
+"I put together the technology of all the different worlds I know of to build it, meow! It's really, seriously strong!"
+
+[stg_106a.146192]
+Jie
+"And Lady Edel's skill at handling it is super-duper too! She's a perfect superwoman, for real, meow!"
+
+[stg_106a.146288]
+Amuro
+"So it's not just her political skill. She's outstanding as a pilot too..."
+
+[stg_106a.146368]
+Jamil
+"Is that the source of the confidence with which she calls herself the ruler?"
+
+[stg_106a.146432]
+Murrue
+"Doesn't it have some kind of weak point?"
+
+[stg_106a.146480]
+Jie
+"Nope! It's seriously perfect and invincible!"
+
+[stg_106a.146528]
+Holland
+"I didn't think we'd get a straight answer out of you."
+
+[stg_106a.146608]
+Bright
+"Then, Doctor... Do you have any idea who the person called the Black Charisma is?"
+
+[stg_106a.146688]
+Jie
+"You mean the mystery man who shows up on the UN, meow?"
+
+[stg_106a.146736]
+Murrue
+"I'm asking you about his true identity...!"
+
+[stg_106a.146784]
+Jie
+"D-don't yell at me, meow! When you do that, I..."
+
+[stg_106a.146864]
+Murrue
+"You...?"
+
+[stg_106a.146896]
+Jie
+"I'll fall in love with you, little lady, meow!"
+
+[stg_106a.146944]
+Murrue
+"What...?!"
+
+[stg_106a.146976]
+Shaya
+"This grandpa... Is he all right...?"
+
+[stg_106a.147024]
+Heizaemon
+"They do say that there's but a hair's breadth between a genius and a you-know-what..."
+
+[stg_106a.147072]
+Gengoro
+"By the look of him, it'd be no use asking him about the Black Charisma."
+
+[stg_106a.147152]
+Bright
+"But if Edel Bernal's the Black Charisma, as we expect, everything will soon be settled."
+
+[stg_106a.147264]
+Sandman
+"And it is a fact that this machine called Lemures, and the woman herself, are powerful enemies."
+
+[stg_106a.147344]
+Waltfeld
+"Now that we've come this far, we can only be ready for whatever comes."
+
+[stg_106a.147424]
+Gengoro
+"If Edel Bernal won't accept the Space-Time Repair because of her own ambition, then there's nothing for it but to meet her head-on."
+
+[stg_106a.147536]
+Kai
+"If this UN station's going to be a battlefield, leave the job of reporting it to us."
+
+[stg_106a.147616]
+Waltfeld
+"And the one who wins will lead the world... Though we're no more than the guides."
+
+[stg_106a.147728]
+Lacus
+"Yes... To go on ahead from there takes the strength of each and every person."
+
+[stg_106a.147808]
+Dianna
+"However, to lose to Edel Bernal would mean that both the future and the truth are buried in darkness."
+
+[stg_106a.147920]
+Sandman
+"We are aware of it. ...We have pierced a hole through the black clouds that cover this world, and let in the light."
+
+[stg_106a.148016]
+Sandman
+"If darkness tries to cover up that small light again, then let us fight to protect it."
+
+[stg_106a.148128]
+Dianna
+"I believe that everyone in {SQUAD} feels as you do."
+
+[stg_106a.148192]
+Heizaemon
+"Ten hours until it's all settled... They must each be looking back on the battles we've fought..."
+
+[stg_106a.148304]
+Ichitaro
+"No... They're playing soccer."
+
+[stg_106a.148352]
+Heizaemon
+"What?!"
+
+[stg_106a.148384]
+Quattro
+(Haman... Do you mean to look on quietly...?)
+
+[stg_106a.148448]
+Dianna
+"With the will of all people gathered together."
+
+[stg_106a.148496]
+Kai
+"If this UN station's going to be a battlefield, leave the job of reporting it to us."
+
+[stg_106a.148624]
+Pierre
+"Take that! The scorching Fire Goal!!"
+
+[stg_106a.148688]
+Benkei
+"That's not fair, Pierre! Don't use your Element power for soccer!"
+
+[stg_106a.148768]
+Pierre
+"Take a good look, Benkei! I didn't use my power for that shot!"
+
+[stg_106a.148848]
+Gainer
+"But you called it a Fire Goal..."
+
+[stg_106a.148896]
+Tetsuya
+"That burnt smell...! Are you saying that the ball burned with the heat of its friction against the air?!"
+
+[stg_106a.148992]
+Pierre
+"Heh heh... Something like that."
+
+[stg_106a.149024]
+Kamille
+"Damn it...! I thought he'd come with a shot that drops off sharply, not a power shot!"
+
+[stg_106a.149120]
+Banjo
+"Don't worry, Kamille. The Ryo and Moondoggie combo's sure to win it back for us."
+
+[stg_106a.149216]
+Ryoma
+"Here we come, Pierre! My shooting power and Moondoggie's technique are going to smash you!"
+
+[stg_106a.149312]
+Moondoggie
+"I'll show ya... My Panther Shoot!"
+
+[stg_106a.149376]
+Pierre
+"Bring it on, Ryo, Doggie! I'll teach you amateurs how tough a pro is!"
+
+[stg_106a.149472]
+Tsugumi
+"Pierre is so full of life."
+
+[stg_106a.149520]
+Silvia
+"Well, he's a soccer pro. In a situation like this, it's only natural that he gets fired up."
+
+[stg_106a.149616]
+Sara
+"But I was surprised. I didn't know that Moondoggie was so good at soccer."
+
+[stg_106a.149696]
+Gidget
+"He's a hick when he talks, but apart from that Doggie's perfect!"
+
+[stg_106a.149776]
+Stoner
+"Ryo and Doggie are doing their best too, but it looks like Pierre's Team A is going to win."
+
+[stg_106a.149872]
+Julie
+"But over there it's a one-man team, with nobody but Pierre. If we cut off the passes to him, we've got a chance."
+
+[stg_106a.149968]
+Raita
+"Leave it to me, Julie! When we play Team A, I'll mark Pierre!"
+
+[stg_106a.150064]
+Gain
+"That's a good idea. Raita's persistence is guaranteed, after all."
+
+[stg_106a.150128]
+Jiron
+"You said it. He was at Marin's throat forever."
+
+[stg_106a.150192]
+Raita
+"Th-that was just...!"
+
+[stg_106a.150224]
+Marin
+"That's all over, Raita. I'm counting on you to mark Pierre!"
+
+[stg_106a.150288]
+Raita
+"You bet!"
+
+[stg_106a.150320]
+Kappei
+"Well, ain't you folks o' Team C all excited!"
+
+[stg_106a.150384]
+Garrod
+"When you've got a match with us, Team D, waiting for you before that."
+
+[stg_106a.150464]
+Pala
+"But is this all right...? We're about to fight for the fate of the Earth, and here we are playing..."
+
+[stg_106a.150560]
+Eiji
+"It's not playing...! This is a fight!"
+
+[stg_106a.150608]
+Shinn
+"Yeah...! So we're going to go at it for real too!"
+
+[stg_106a.150672]
+Lunamaria
+"Shinn and Eiji are both getting too hot about it!"
+
+[stg_106a.150720]
+Eiji
+"It's a pep rally before the deciding battle! To get us fired up, Team D's going to walk off with the championship!"
+
+[stg_106a.150800]
+Anya
+"Please do your best, Lord Eiji."
+
+[stg_106a.150848]
+Cecile
+"We'll have towels and sports drinks ready for you."
+
+[stg_106a.150912]
+Brigitta
+"We're cheering for you, so if you lose, you'll be punished!"
+
+[stg_106a.150992]
+Toga
+"There is no need to worry. The Gran Knights never lose."
+
+[stg_106a.151056]
+Toga
+"...Just kidding."
+
+[stg_106a.151088]
+Lunamaria
+"That's the spirit, Toga!"
+
+[stg_106a.151136]
+Luna
+"It'd be great if the Space-Time Repair went just like that too!"
+
+[stg_106a.151200]
+Roger
+"The match is over! Team A wins, 3 to 1!"
+
+[stg_106a.151264]
+Moondoggie
+"Damn it...! If only my Golden Falcon Shoot had gone in!"
+
+[stg_106a.151360]
+Sirius
+"You are naive, Doggie. Your technique is elegant, but you cannot win by relying on that alone."
+
+[stg_106a.151472]
+Apollo
+"Heh heh... Looks like even you've started to get what fightin' is, Sirius."
+
+[stg_106a.151552]
+Sirius
+"Though to leave everything to power, like a certain someone, would end even more shamefully."
+
+[stg_106a.151632]
+Apollo
+"What'd ya say?!"
+
+[stg_106a.151664]
+Hanae
+"OK, OK, that's enough fighting. How about something to eat before the second match?"
+
+[stg_106a.151744]
+Apollo
+"I'm all for that!"
+
+[stg_106a.151776]
+Jiron
+"Me too, me too!"
+
+[stg_106a.151808]
+Umee
+"I've made some rice balls. Let's all eat together."
+
+[stg_106a.151872]
+Kappei
+"What a pile! Did you an' Grandma make all of these, Mom?!"
+
+[stg_106a.151952]
+Michi
+"Beauty and the others and I helped too."
+
+[stg_106a.152016]
+Beauty
+"Everybody! It's lunchtime! Wash your hands and come here!"
+
+[stg_106a.152080]
+Uchuta
+"I can't believe it. That the future of the Earth's going to be decided in half a day."
+
+[stg_106a.152160]
+Kappei
+"Now that we've come this far, it's no use kickin' an' screamin'. If the enemy comes, we just fight with all we've got."
+
+[stg_106a.152256]
+Toppo
+"We're counting on you for the fighting, big brother Kappei."
+
+[stg_106a.152304]
+Kozuki
+"Toppo and I are going to be Mr. Kai's assistants, and film your battle. So win, Kappei."
+
+[stg_106a.152416]
+Kappei
+"We will... For Hamamoto and the others who died too, and for Aki, who's waiting for a world at peace."
+
+[stg_106a.152512]
+Banjo
+"If you've got that resolve, I'm sure you won't lose."
+
+[stg_106a.152560]
+Kappei
+"Big buddy Banjo..."
+
+[stg_106a.152592]
+Banjo
+"Kappei, you're a full-fledged warrior now."
+
+[stg_106a.152640]
+Kappei
+"I could never be a sun that shines on everybody like you, though, big buddy."
+
+[stg_106a.152720]
+Kappei
+"A light like mine's about as good as moonlight, at best."
+
+[stg_106a.152784]
+Banjo
+"But the light of the Moon shines in the dark of the night."
+
+[stg_106a.152832]
+Kappei
+"The dark of the night..."
+
+[stg_106a.152864]
+Banjo
+"Kappei, your battle is to shine on the people who've lost sight of their way in the dark of the night."
+
+[stg_106a.152944]
+Kappei
+"Heh heh... When you put it like that, moonlight ain't so bad."
+
+[stg_106a.153008]
+Uchuta
+"You praise him too much, Banjo. If you tell him that, Kappei's going to get carried away again."
+
+[stg_106a.153104]
+Kappei
+"Don't say stuff you don't need to, Uchuta!"
+
+[stg_106a.153152]
+Keiko
+"Thank you, Banjo. If it hadn't been for your words, maybe neither Kappei nor the rest of us could have kept on fighting."
+
+[stg_106a.153280]
+Banjo
+"No... You don't need to thank me. I was only being a busybody."
+
+[stg_106a.153376]
+Kappei
+"I asked you this before, but why're you so kind to us, big buddy?"
+
+[stg_106a.153456]
+Banjo
+"...Let me see... Maybe it's because I envy you."
+
+[stg_106a.153520]
+Kappei
+"You're filthy rich, and you envy me?!"
+
+[stg_106a.153568]
+Banjo
+"You've got a family and friends. ...You have something that I don't."
+
+[stg_106a.153648]
+Kappei
+"Big buddy..."
+
+[stg_106a.153680]
+Banjo
+"My mother and my brother as good as died because of my father, you see."
+
+[stg_106a.153760]
+Keiko
+"So you'd lost your family..."
+
+[stg_106a.153808]
+Kappei
+"But big buddy, if it's friends, you've got some! You've got Toppo, and us!"
+
+[stg_106a.153888]
+Banjo
+"...That's right. It's just as you say."
+
+[stg_106a.153936]
+Kappei
+"So let's do our best! For this planet!"
+
+[stg_106a.154000]
+Banjo
+"Yeah..."
+
+[stg_106a.154016]
+Kappei
+(Wait for me, Aki... We're gonna win back the peace, no matter what...)
+
+[stg_106a.154096]
+Kappei
+(Let's meet again when the world's at peace. Together with Kazuki, Michi and the others...)
+
+[stg_106a.154176]
+Kappei
+"We will... For Hamamoto and Aki and the others who died."
+
+[stg_106a.154240]
+Kappei
+(Watch us, Aki... We're gonna win back the peace, no matter what...)
+
+[stg_106a.154320]
+Rubina
+"This food called rice balls... I can feel the warmth of people in them."
+
+[stg_106a.154400]
+Daisuke
+"It must be because the wishes of Hanae and Grandma Umee and the others are in them."
+
+[stg_106a.154480]
+Koji
+"So soon the wishes of people all over the world are gonna gather to us like this..."
+
+[stg_106a.154560]
+Tetsuya
+"Are you nervous, Koji? That's not like you."
+
+[stg_106a.154624]
+Koji
+"No way! I'm gettin' excited just thinkin' about the world after the Space-Time Repair!"
+
+[stg_106a.154704]
+Sayaka
+"What kind of world are you going to wish for at the Space-Time Repair, Koji?"
+
+[stg_106a.154768]
+Maria
+"I want to hear that too. Koji's wish."
+
+[stg_106a.154832]
+Koji
+"Um... Well, that's..."
+
+[stg_106a.154864]
+Boss
+"Kabuto...! You're not thinkin' of using the Space-Time Repair to make a world where two-timing's OK, are you?!"
+
+[stg_106a.154960]
+Koji
+"S-stop it, Boss! This is no time to talk about that!"
+
+[stg_106a.155040]
+Tetsuya
+"What kind of world you wish for is up to each of us. You can do as you like, Koji."
+
+[stg_106a.155120]
+Jun
+"Tetsuya... Aren't you finding this funny?"
+
+[stg_106a.155168]
+Tetsuya
+"I wonder..."
+
+[stg_106a.155200]
+Tetsuya
+"But one thing's for certain. It's wonderful to have the freedom to wish for something like that."
+
+[stg_106a.155312]
+Boss
+"What about you, Tetsuya? Do you wish for a world without fighting?"
+
+[stg_106a.155392]
+Tetsuya
+"Even if the Space-Time Repair creates the world we wished for, a peace that you get by some kind of magic won't last long."
+
+[stg_106a.155520]
+Tetsuya
+"Whatever kind of world it turns out to be, I'm going to live to win peace with my own strength."
+
+[stg_106a.155616]
+Daisuke
+"That's a choice just like you, Tetsuya."
+
+[stg_106a.155664]
+Tetsuya
+"It's the same as you doing your duty as the prince of Planet Fleed, Daisuke."
+
+[stg_106a.155744]
+Daisuke
+"But my strength alone is a small thing. It's because I met you all on the Earth that I could overcome those devils."
+
+[stg_106a.155856]
+Koji
+"Daisuke..."
+
+[stg_106a.155888]
+Daisuke
+"I'd like you to lend me your strength even when this battle's over. ...Won't you, Hikaru?"
+
+[stg_106a.155984]
+Hikaru
+"Oh..."
+
+[stg_106a.156000]
+Daisuke
+"When the battle's over, I'm thinking of going back to Planet Fleed for a while, together with Maria and Rubina."
+
+[stg_106a.156096]
+Daisuke
+"Hikaru... I want you to see Planet Fleed too."
+
+[stg_106a.156160]
+Hikaru
+"Daisuke... I'd be glad to."
+
+[stg_106a.156192]
+Koji
+"Me too! I wanna go to Planet Fleed too!"
+
+[stg_106a.156240]
+Boss
+"Hold it, Kabuto! If it's a trip through space, I can't sit still either!"
+
+[stg_106a.156320]
+Maria
+"Come on! We're not going there to play around!"
+
+[stg_106a.156368]
+Daisuke
+"That's right... It's the beginning of a new battle."
+
+[stg_106a.156416]
+Tetsuya
+"Before that, we've got to finish this one, and create the new world."
+
+[stg_106a.156496]
+Koji
+"Whatever kind of world it turns out to be, we're still us. That won't change."
+
+[stg_106a.156560]
+Tetsuya
+"We fight, and grasp peace and the future. That's our mission."
+
+[stg_106a.156640]
+Daisuke
+"For the future of all the worlds and all people, let's fight with all our strength too."
+
+[stg_106a.156720]
+Maria
+"This rice ball's so good!"
+
+[stg_106a.156768]
+Daisuke
+"When the battle's over, I'm thinking of going back to Planet Fleed for a while, together with Maria."
+
+[stg_106a.156864]
+Marin
+"So Daisuke's going back to his own planet..."
+
+[stg_106a.156912]
+Jamie
+"Marin... What are you going to do?"
+
+[stg_106a.156976]
+Raita
+"He doesn't have to go anywhere. This Earth's his home, after all."
+
+[stg_106a.157056]
+Oliver
+"You're a member of the Blue Fixer. We won't have you leaving as you please."
+
+[stg_106a.157136]
+Marin
+"...But in Fortress Algol, hundreds of millions of S-1 people are still asleep..."
+
+[stg_106a.157216]
+Marin
+"I can't be the only one to find a place here to live in peace."
+
+[stg_106a.157296]
+Raita
+"That's... um..."
+
+[stg_106a.157328]
+Jamie
+"I'm sure there's a place that'll accept those people too. They're people of the same planet, after all."
+
+[stg_106a.157440]
+Marin
+"For that, Earthlings and the people of S-1 have spilled too much of each other's blood..."
+
+[stg_106a.157520]
+Raita
+"Marin... You..."
+
+[stg_106a.157552]
+Toshiya
+"You don't have to come to a conclusion yet, Marin."
+
+[stg_106a.157600]
+Marin
+"Toshiya..."
+
+[stg_106a.157632]
+Toshiya
+"Maybe your mind's made up, but first we have to get through today."
+
+[stg_106a.157712]
+Julie
+"It's just as Toshiya says. If the Space-Time Repair doesn't go well, there's no sense in talking about tomorrow."
+
+[stg_106a.157808]
+Kiraken
+"Don't say such unlucky things! When it's you who says them, they don't sound like a joke!"
+
+[stg_106a.157888]
+Oliver
+"Now that we've come this far, we can only steel ourselves. No use worrying about luck."
+
+[stg_106a.157968]
+Marin
+"......"
+
+[stg_106a.158000]
+Toshiya
+"What...? You still can't put it behind you?"
+
+[stg_106a.158048]
+Marin
+"It's not something you can settle in your mind that easily."
+
+[stg_106a.158096]
+Toshiya
+"Then I'll tell you in advance, Marin. We're going to lend a hand to you and the people of S-1."
+
+[stg_106a.158192]
+Julie
+"We won't let the Trinity Energy become the power of the devil."
+
+[stg_106a.158256]
+Julie
+"That's one more reason why we mean to put this power to use for the peace of the whole universe."
+
+[stg_106a.158336]
+Kiraken
+"So don't you go worrying about things you don't need to. Let's start by dealing with what's in front of us."
+
+[stg_106a.158432]
+Marin
+"Yeah..."
+
+[stg_106a.158464]
+Raita
+"It goes without saying, but it's the same with us."
+
+[stg_106a.158512]
+Marin
+"Raita, Oliver..."
+
+[stg_106a.158544]
+Oliver
+"Marin, we've put our lives and the Baldios in your hands."
+
+[stg_106a.158608]
+Oliver
+"That's right... Ever since that day when we first rushed into subspace."
+
+[stg_106a.158688]
+Marin
+"Let's do it, Raita, Oliver. We'll save tomorrow with our own hands."
+
+[stg_106a.158752]
+Renton
+(Sis, Eureka... Can we really save... all the people and the world...?)
+
+[stg_106a.158848]
+Tiffa
+"Renton, strength is born from believing."
+
+[stg_106a.158896]
+Renton
+"Tiffa..."
+
+[stg_106a.158928]
+Tiffa
+"Eureka's waiting for you. She can hold on because she believes that you'll come for her."
+
+[stg_106a.159024]
+Renton
+"Thank you..."
+
+[stg_106a.159056]
+Garrod
+"We're counting on you, Renton. You're our trump card, after all."
+
+[stg_106a.159136]
+Garrod
+"Just so you know, I'm not talking about soccer."
+
+[stg_106a.159184]
+Renton
+"I know that much!"
+
+[stg_106a.159232]
+Roybea
+"I was surprised, though. That you're so good at soccer."
+
+[stg_106a.159312]
+Renton
+"Before I got hooked on Lifting, I used to play all by myself all the time."
+
+[stg_106a.159376]
+Pala
+"If you become Pierre's pupil, couldn't you get even better?"
+
+[stg_106a.159456]
+Renton
+"I've got Lifting now. ...And besides, Eureka and I can't play soccer with just the two of us."
+
+[stg_106a.159552]
+Roybea
+"Oh my, oh my... Thanks for sharing."
+
+[stg_106a.159584]
+Witz
+"From what Dr. Bear says, you're the only one who can make contact with Eureka now that she's turned into the Command Cluster."
+
+[stg_106a.159696]
+Gidget
+"And once we've set Eureka free, it's finally time for the Space-Time Repair..."
+
+[stg_106a.159776]
+Moondoggie
+"But ya know... This Great Singularity, what is it in the end? Is it a person, or a thing?"
+
+[stg_106a.159872]
+Roybea
+"We don't really know the details, but it seems it's a 'field.'"
+
+[stg_106a.159952]
+Gidget
+"You mean, a place?"
+
+[stg_106a.159984]
+Carris
+"If I had to say, the word 'space' would be fitting."
+
+[stg_106a.160048]
+Moondoggie
+"So if we go there an' make a wish, we can do the Space-Time Repair...?"
+
+[stg_106a.160128]
+Pala
+"But that Great Singularity's in a different dimension from this world, right? How do we get there?"
+
+[stg_106a.160240]
+Toniya
+"They say that we can make contact with it because we're Singularities, but it's all a bit vague, isn't it...?"
+
+[stg_106a.160336]
+Witz
+"But there's no other way. No use kicking and screaming now."
+
+[stg_106a.160416]
+Garrod
+"We just have to believe in it and go. ...Right, Tiffa?"
+
+[stg_106a.160496]
+Tiffa
+"Yeah..."
+
+[stg_106a.160528]
+Renton
+(Garrod and Tiffa overcame their troubles, and deepened the bond between them...)
+
+[stg_106a.160608]
+Renton
+(Eureka... I wonder if we can become like Garrod and Tiffa...)
+
+[stg_106a.160688]
+Loran
+(Let's do our best, Renton... We'll back you up.)
+
+[stg_106a.160768]
+Sochie
+"Hey, Loran. What are you going to wish for at the Space-Time Repair?"
+
+[stg_106a.160832]
+Loran
+"Our role is to receive the wishes of the people all over the world, so for myself I haven't really..."
+
+[stg_106a.160912]
+Miashei
+"We know that. But don't we have the right to wish for something too?"
+
+[stg_106a.161008]
+Sochie
+"We live in this world as well, after all."
+
+[stg_106a.161072]
+Loran
+"That's true..."
+
+[stg_106a.161104]
+Chill
+"Maybe I'll pray that I can eat a whole roast giant lizard."
+
+[stg_106a.161184]
+Ana
+"Chill...! The Space-Time Repair isn't the same as begging God for something!"
+
+[stg_106a.161264]
+Jiron
+"So what it comes down to is that we have to think about what kind of world would be good, right?"
+
+[stg_106a.161344]
+Chill
+"Then I want a world with lots and lots of giant lizards living in it!"
+
+[stg_106a.161424]
+Blume
+"It's no good... She just doesn't get it..."
+
+[stg_106a.161488]
+Rag
+"To tell the truth, I don't really know what I should do either."
+
+[stg_106a.161568]
+Birin
+"That's true. They say a world that we wish for, but it doesn't really click..."
+
+[stg_106a.161648]
+Maria
+"Are you thinking of anything, Sara?"
+
+[stg_106a.161696]
+Sara
+"Hmmm... Hmmmm..."
+
+[stg_106a.161728]
+Sara
+"Hmmmm... Hmmmmm... Hmmmmmm......"
+
+[stg_106a.161776]
+Gainer
+"The Exodus was a success, so maybe I don't have any wish in particular..."
+
+[stg_106a.161856]
+Cynthia
+"As long as I can have fun living with Gainer and Sara, I don't mind what kind of world it is."
+
+[stg_106a.161952]
+Bello
+"Isn't that a bit too rough and ready?"
+
+[stg_106a.162000]
+Ana
+"But I think it's important. Fighting to live and war aren't the same thing, after all."
+
+[stg_106a.162096]
+Adette
+"For that, we've first got to stop the world from being destroyed."
+
+[stg_106a.162176]
+Gauli
+"That's right. If that goes well, maybe I'll go back to Siberia for a while."
+
+[stg_106a.162256]
+Gavane
+"You're going back to the Yapan Ceiling?"
+
+[stg_106a.162304]
+Gauli
+"That's the place I started from, after all. I'll need to, to think about what comes next."
+
+[stg_106a.162400]
+Adette
+"I'll come with you, Gauli. Wherever you go, I'll go."
+
+[stg_106a.162480]
+Gavane
+"That doesn't sound bad. ...Miss Sochie, shall we go back to Inglessa too?"
+
+[stg_106a.162576]
+Sochie
+"Huh...? With you, Captain Gavane?"
+
+[stg_106a.162624]
+Gavane
+"So that we can think about all that at our leisure."
+
+[stg_106a.162672]
+Sochie
+"Y-yes..."
+
+[stg_106a.162704]
+Miashei
+(Captain Gavane's going to propose when this battle's over.)
+
+[stg_106a.162784]
+Birin
+(Oh ho... I've got to see how that turns out with my own eyes, no matter what.)
+
+[stg_106a.162848]
+Kihel
+"What do you intend to do, Captain Harry?"
+
+[stg_106a.162896]
+Harry
+"Nothing will change from what it has been. I shall only protect the one whom I love and respect."
+
+[stg_106a.162976]
+Kihel
+"You do not say... Lady Dianna."
+
+[stg_106a.163024]
+Harry
+"There is not only one lady whom I love and respect, Kihel Heim."
+
+[stg_106a.163104]
+Kihel
+"Yes..."
+
+[stg_106a.163136]
+Jiron
+"Whatever kind of future it is, all we can do is live with all our might."
+
+[stg_106a.163216]
+Loran
+"So tonight that future will be decided."
+
+[stg_106a.163264]
+Gainer
+"Now that the truth's come out, people all over the world must be asking for peace and freedom."
+
+[stg_106a.163360]
+Gain
+"What'll you do, Negotiator? You might be out of a job."
+
+[stg_106a.163440]
+Roger
+"There is no need for that concern. Even if the world comes to be at peace, conflict will never vanish from between people."
+
+[stg_106a.163552]
+Roger
+"As long as the world exists, the profession of Negotiator will be needed."
+
+[stg_106a.163632]
+Roger
+(Is that not so, Angel...?)
+
+[stg_106a.163680]
+Dorothy
+"That's a shame. If you lost your job, I'd have been set free too."
+
+[stg_106a.163760]
+Roger
+"R. Dorothy Wayneright. I have never once bound you."
+
+[stg_106a.163856]
+Roger
+"If you wish to leave me, then do not wait for the Space-Time Repair. You are free to go."
+
+[stg_106a.163952]
+Dorothy
+"I'll think about that tomorrow."
+
+[stg_106a.164000]
+Gain
+(Tomorrow, huh...? So she believes that it'll come.)
+
+[stg_106a.164064]
+Gain
+(The people here will live on, whatever kind of world it turns out to be.)
+
+[stg_106a.164144]
+Gain
+(And for that, we can't let the world itself be destroyed...)
+
+[stg_106a.164224]
+Gainer
+"Gain..."
+
+[stg_106a.164256]
+Gain
+"We don't need words, Gainer my boy."
+
+[stg_106a.164304]
+Gain
+"Shall we go on an Exodus? To a new world."
+
+[stg_106a.164368]
+Gainer
+"Yes!"
+
+[stg_106a.164400]
+Shinn
+"...I wonder if the world will change tonight..."
+
+[stg_106a.164448]
+Kamille
+"Who knows...? But we've done all that we had to do."
+
+[stg_106a.164512]
+Shinn
+"You mean, play soccer and eat rice balls?"
+
+[stg_106a.164560]
+Kamille
+"No, I mean fighting up to today."
+
+[stg_106a.164624]
+Kamille
+"What's left is how everybody thinks about what's happened in this world."
+
+[stg_106a.164704]
+Fa
+"I think that people who've learned how empty and sad war is will wish for a peaceful world."
+
+[stg_106a.164784]
+Kamille
+"But the Space-Time Repair won't make a peaceful world by itself."
+
+[stg_106a.164864]
+Lunamaria
+"Huh...? It won't?"
+
+[stg_106a.164896]
+Kamille
+"All that the Space-Time Repair does is repair the Dimensional Boundary, which is close to collapse."
+
+[stg_106a.164976]
+Kamille
+"What becomes of the mosaic of a world is decided then by people's hopes..."
+
+[stg_106a.165072]
+Kamille
+"But that doesn't decide the way the newly born world's going to be."
+
+[stg_106a.165152]
+Lunamaria
+"Then even if the world's stable, there might be fighting again."
+
+[stg_106a.165232]
+Shinn
+"In that case, I'll go on fighting. Until the day that war ends."
+
+[stg_106a.165296]
+Rey
+"So that is your choice."
+
+[stg_106a.165328]
+Shinn
+"Whatever kind of world it turns out to be, I've decided that much."
+
+[stg_106a.165392]
+Rey
+"That is an answer just like you."
+
+[stg_106a.165424]
+Kamille
+"It's the same for me, Shinn. No... I think it's the same for everybody in {SQUAD}."
+
+[stg_106a.165504]
+Shinn
+"At first I... couldn't forgive this crazy, messed-up world..."
+
+[stg_106a.165568]
+Shinn
+"But I think that it was good that I could meet you, and everybody in {SQUAD}."
+
+[stg_106a.165632]
+Kamille
+"Break the World gave birth to countless partings, and to countless meetings at the same time. It wasn't meaningless."
+
+[stg_106a.165744]
+Rey
+"What we find in that must be the duty of us who live in this world."
+
+[stg_106a.165824]
+Rey
+(Gil... I will fight too. To give a meaning to my life...)
+
+[stg_106a.165904]
+Shinn
+(Rey... I... think that I understand a little of what I'm fighting for now...)
+
+[stg_106a.166000]
+Shinn
+(So I'll do it. So that there won't be any more people like you, or like me on that day...)
+
+[stg_106a.166080]
+Shinn
+(I'll protect the future, together with everybody in {SQUAD}.)
+
+[stg_106a.166128]
+Sarah
+"......"
+
+[stg_106a.166144]
+Katz
+"Sarah... Did some rice get stuck in your throat? Do you want some tea?"
+
+[stg_106a.166208]
+Sarah
+"Thank you, Katz... But that's not it..."
+
+[stg_106a.166272]
+Katz
+"Sarah... Are you thinking about Scirocco?"
+
+[stg_106a.166320]
+Sarah
+"He was everything to me... I can't just forget him."
+
+[stg_106a.166400]
+Reccoa
+"But you know, Sarah... We're alive. Even after Scirocco's death."
+
+[stg_106a.166480]
+Reccoa
+"Maybe we're the same as the people who danced to the tune of false information."
+
+[stg_106a.166560]
+Reccoa
+"Out of worry and fear, we'd left our way of life in somebody else's hands."
+
+[stg_106a.166624]
+Sarah
+"I'm the same as those that Lord Paptimus wrote off as ignorant rabble...?"
+
+[stg_106a.166704]
+Reccoa
+"That's right. ...So we have to look for it. For our own way of life, with our own strength."
+
+[stg_106a.166800]
+Emma
+"Reccoa, so that's the answer you've found."
+
+[stg_106a.166864]
+Reccoa
+"Yes..."
+
+[stg_106a.166896]
+Reccoa
+(Captain Quattro has cut himself loose from the past too, and is trying to play his part for this new world...)
+
+[stg_106a.167008]
+Reccoa
+(So I'll walk on too... Without relying on anybody, on my own two feet...)
+
+[stg_106a.167088]
+Luna
+"Shinn's changed, hasn't he...?"
+
+[stg_106a.167136]
+Mizuki
+"He's not the only one. So have Toga, and Eiji... and everybody in {SQUAD}."
+
+[stg_106a.167216]
+Eina
+"That is true. I believe that everyone has grown in the course of the fighting."
+
+[stg_106a.167296]
+Mizuki
+"In your case, Eina, you've changed too much, though."
+
+[stg_106a.167344]
+Leele
+"I could change too, thanks to everybody."
+
+[stg_106a.167392]
+Leele
+"And I could meet my father, too."
+
+[stg_106a.167440]
+Eiji
+"But you know... In the end, I never found Ayaka."
+
+[stg_106a.167504]
+Toga
+"When this battle's over, I will help you look for Ayaka too."
+
+[stg_106a.167584]
+Eiji
+"What's this...? Once we're at peace, the Gran Knights are disbanded?"
+
+[stg_106a.167648]
+Toga
+"We'll only rest for a while. Until the day when a new enemy comes."
+
+[stg_106a.167712]
+Leele
+"And if that day never comes...?"
+
+[stg_106a.167760]
+Toga
+"That would be better. It would mean that the peaceful days go on forever."
+
+[stg_106a.167824]
+Leele
+"You're right, Toga."
+
+[stg_106a.167856]
+Toga
+"Leele... I'm sorry... I... want to apologize to you for what I said that time."
+
+[stg_106a.167920]
+Leele
+"It's all right now. I understood... what you meant, Toga. I wasn't all alone."
+
+[stg_106a.168016]
+Toga
+"Leele... Long ago, I made a promise to Sandman. That I'd get strong and protect the Earth... That I'd be a fang that fights for those who can't hold a sword."
+
+[stg_106a.168144]
+Toga
+"Eiji and everyone else made me remember it. I will protect the Earth, without fail."
+
+[stg_106a.168224]
+Leele
+"The Earth... What a beautiful planet... I feel like I understand why my father chose it."
+
+[stg_106a.168304]
+Luna
+"...Leele's smiling..."
+
+[stg_106a.168336]
+Eiji
+"Luna...?"
+
+[stg_106a.168368]
+Luna
+"Leele's looking at the same scenery as Toga... The place that I couldn't reach..."
+
+[stg_106a.168448]
+Eiji
+"...It's right before the deciding battle. Cheer up, like you always do."
+
+[stg_106a.168528]
+Luna
+"I know that."
+
+[stg_106a.168560]
+Faye
+"Our enemy is Edel Bernal... A dictator who's trying to rule people's hearts."
+
+[stg_106a.168640]
+Faye
+"To strike down that woman, who robs this world of its freedom, is our duty as soldiers too."
+
+[stg_106a.168720]
+Alex
+"You're too stiff, Captain. We're not with the military anymore."
+
+[stg_106a.168800]
+Faye
+"That's true."
+
+[stg_106a.168832]
+Mizuki
+"You two are members of the Earthgertz now, too. When this battle's over, you can come to Saint-Germain Castle."
+
+[stg_106a.168944]
+Alex
+"So we don't have to worry about being out of a job, at least."
+
+[stg_106a.169008]
+Luna
+"Then what's going to happen to everybody in {SQUAD}...?"
+
+[stg_106a.169056]
+Ryoma
+"We'll just go back to our own lives."
+
+[stg_106a.169104]
+Pierre
+"Then we'll be going back to DEAVA, and it's nothing but the commander's special training again?!"
+
+[stg_106a.169184]
+Jun
+"What?! Even though there aren't any Shadow Angels anymore?"
+
+[stg_106a.169248]
+Sirius
+"A warrior may have rest, but his battle has no end. It is just when there is peace that we must train ourselves, and aim for the heights."
+
+[stg_106a.169360]
+Sirius
+"For we are called upon to evolve still further, against the threats to come."
+
+[stg_106a.169440]
+Apollo
+"Go ahead and do it by yourselves. When this fight's over, I'm gettin' outta there right away."
+
+[stg_106a.169536]
+Silvia
+"Come on! Why do you always have to say things that throw cold water on everybody's spirit?!"
+
+[stg_106a.169632]
+Tsugumi
+"Everybody's... Well, I have a feeling that it's only Sirius's..."
+
+[stg_106a.169712]
+Apollo
+"Sheesh, you're noisy. I've had enough of trainin'."
+
+[stg_106a.169792]
+Ryoma
+"If you whimper over a little thing like that, you're soft, Apollo."
+
+[stg_106a.169856]
+Hayato
+"The way I see it, your union's still full of openings."
+
+[stg_106a.169920]
+Hayato
+"You guys haven't seen the world of a tenth of a second yet."
+
+[stg_106a.169984]
+Sirius
+"Interesting. Someday I shall master the secret of the Getter Team's combination without fail."
+
+[stg_106a.170064]
+Reika
+"You can't unite by yourself, Sirius."
+
+[stg_106a.170112]
+Sirius
+"Will you lend me your strength, Reika?"
+
+[stg_106a.170160]
+Reika
+"Of course. I'll never leave your side again."
+
+[stg_106a.170224]
+Silvia
+"......"
+
+[stg_106a.170256]
+Benkei
+"You're not getting mad like you always do, Silvia?"
+
+[stg_106a.170320]
+Silvia
+"My brother has a way of life of his own."
+
+[stg_106a.170384]
+Silvia
+(And besides, we're joined by a bond that's thicker than blood...)
+
+[stg_106a.170464]
+Apollo
+"Heh... You've really grown up."
+
+[stg_106a.170512]
+Silvia
+"That's right. I'm of the blood of the warrior Celiane and Apollonius, after all."
+
+[stg_106a.170608]
+Silvia
+"I won't lose to the Getter Team, or my brother, or Reika."
+
+[stg_106a.170688]
+Silvia
+"So let's unite, Apollo!"
+
+[stg_106a.170736]
+Apollo
+"Y-you want to drag me into it?!"
+
+[stg_106a.170784]
+Michiru
+"It's right before the last battle, but the Elements don't seem to be nervous."
+
+[stg_106a.170864]
+Hayato
+"That must be the fruit of Commander Fudo's special training."
+
+[stg_106a.170912]
+Benkei
+"Come to think of it, where is that Commander Fudo?"
+
+[stg_106a.170960]
+Ryoma
+"He's gone back to DEAVA. He said that something urgent had come up."
+
+[stg_106a.171008]
+Tekkoki
+"He comes and goes like a demon. Though it's a strange thing for me to say, being one."
+
+[stg_106a.171088]
+Ryoma
+"Tekkoki... What are you going to do when this battle's over?"
+
+[stg_106a.171168]
+Tekkoki
+"This world is still full of things that I should learn."
+
+[stg_106a.171232]
+Tekkoki
+"I'll set out on a journey to nowhere in particular, and mourn the warriors of the Hyakki Empire on the way."
+
+[stg_106a.171312]
+Ryoma
+"I see..."
+
+[stg_106a.171344]
+Tekkoki
+"Ryoma... What is it that you're wavering over?"
+
+[stg_106a.171384]
+Ryoma
+"Huh...?"
+
+[stg_106a.171408]
+Tekkoki
+"Hayato and Benkei pretend not to notice, so I'll ask you. I can see that something in you is wavering."
+
+[stg_106a.171504]
+Ryoma
+"......"
+
+[stg_106a.171520]
+Ryoma
+"Lately, I've been feeling it... A me who isn't me..."
+
+[stg_106a.171568]
+Benkei
+"What's that supposed to mean?"
+
+[stg_106a.171616]
+Ryoma
+"...In this world, there's only one me. But in another world... another universe, there must be another me..."
+
+[stg_106a.171728]
+Hayato
+"You mean the Ryoma Nagare of a parallel world?"
+
+[stg_106a.171776]
+Ryoma
+"I can feel him... I can feel that he's come close..."
+
+[stg_106a.171856]
+Hayato
+"You must be imagining it. The same person from parallel worlds can't exist in one world."
+
+[stg_106a.171952]
+Hayato
+"They say that if those two ever came into contact, they'd either fuse into one existence, or be annihilated."
+
+[stg_106a.172064]
+Benkei
+"There you have it, Ryo. If you think about things you don't need to before the last battle, you'll wear yourself out."
+
+[stg_106a.172160]
+Ryoma
+"You're right. For now, let's focus only on what's in front of us."
+
+[stg_106a.172224]
+Hayato
+"We're counting on you, leader. It's your job to steer us, after all."
+
+[stg_106a.172304]
+Ryoma
+(But if another me did appear before my eyes, then I...)
+
+[stg_106a.172368]
+Michiru
+"They say that he's gone back to DEAVA. Something urgent came up."
+
+[stg_106a.172432]
+Benkei
+"You really never know when he'll come or go."
+
+[stg_106a.172480]
+Ryoma
+"...I see..."
+
+[stg_106a.172512]
+Hayato
+"Did you mean to ask Commander Fudo for advice or something?"
+
+[stg_106a.172560]
+Hayato
+"It's right before the deciding battle. Let's not have any silly secrets, Ryo."
+
+[stg_106a.172624]
+Benkei
+"As if Hayato and I wouldn't notice. What are you wavering over, Ryo?"
+
+[stg_106a.172704]
+Hayato
+"They say that if those two ever came into contact, they'd either fuse into one existence, or be annihilated."
+
+[stg_106a.172816]
+Olson
+"...You know what this means, Kei?"
+
+[stg_106a.172864]
+Kei
+"Yeah... This row's got bonito flakes, and that row over there's got pickled plum."
+
+[stg_106a.172944]
+Olson
+"That's not it. What I'm trying to say is..."
+
+[stg_106a.173008]
+Kei
+"You don't have to spell it out. ...Our role in the Space-Time Repair, right?"
+
+[stg_106a.173072]
+Olson
+"Everybody in {SQUAD}'s a Singularity, but the two of us were also right there when the Space/Time Oscillation Bomb went off at Break the World..."
+
+[stg_106a.173184]
+Olson
+"You could say that we're double Singularities."
+
+[stg_106a.173248]
+Kei
+"The will of the people all over the world, riding on the trapar, gets gathered to {SQUAD} with the Psycho-Frame..."
+
+[stg_106a.173344]
+Kei
+"And it's our job to let that touch the Great Singularity, huh?"
+
+[stg_106a.173408]
+Olson
+"If either of us is missing, there's no telling what'll happen. Keep that in mind."
+
+[stg_106a.173504]
+Mome
+"It's all right, Master Olson. I'll protect Master Kei."
+
+[stg_106a.173584]
+Kei
+"You're a big help, Mome. ...But you don't have to worry. We've got friends we can rely on."
+
+[stg_106a.173680]
+Captain
+"Do you mean me, Kei?"
+
+[stg_106a.173712]
+Kei
+"Say that once you've taken part in the fighting."
+
+[stg_106a.173776]
+Mome
+"You can't, Master Kei! If the Captain or I use up all our energy, we'll never be able to move again."
+
+[stg_106a.173888]
+Captain
+"That's right. Now that Mu's no more, robots like us that were made in Mu can't be resupplied."
+
+[stg_106a.173984]
+Kei
+"OK, OK. I'll do my best not to cause you two any trouble."
+
+[stg_106a.174064]
+Mome
+"Do your best, Master Kei. I'll be rooting for you on the Glomar."
+
+[stg_106a.174144]
+Kei
+"Then instead of me, look after Mimsy, will you?"
+
+[stg_106a.174208]
+Mome
+"What?! Miss Mimsy?!"
+
+[stg_106a.174256]
+Kei
+"It looks like she hasn't been feeling well lately. So I don't want to make her push herself too hard."
+
+[stg_106a.174336]
+Kei
+"Please, Mome."
+
+[stg_106a.174368]
+Mome
+"If you ask me to, Master Kei, then I don't have a choice. Leave it to me!"
+
+[stg_106a.174432]
+Olson
+"Speaking of Mimsy, she's been waiting for you over there for a while."
+
+[stg_106a.174512]
+Mimsy
+"......"
+
+[stg_106a.174544]
+Kei
+"Hey, Mimsy. How are you feeling?"
+
+[stg_106a.174592]
+Mimsy
+"I'm all right. This is sure to be the last battle, so I can't be resting."
+
+[stg_106a.174688]
+Mimsy
+"I'll do my best too, for the sake of Slay, who lost his life in the fighting."
+
+[stg_106a.174768]
+Kei
+"That's right. ...But don't push yourself too hard, please."
+
+[stg_106a.174832]
+Mimsy
+"Listen, Kei..."
+
+[stg_106a.174864]
+Athena
+"So this is where you're having lunch. The captains were looking for you."
+
+[stg_106a.174928]
+Mome
+"What?!"
+
+[stg_106a.174960]
+Kei
+"Those clothes... A new look, now of all times...?"
+
+[stg_106a.175008]
+Olson
+"Athena..."
+
+[stg_106a.175040]
+Athena
+"...I'll go and call Shaya and the others. Excuse me for a moment."
+
+[stg_106a.175104]
+Olson
+"......"
+
+[stg_106a.175136]
+Mimsy
+"...She's put on Emaan clothes... She's trying to say that she's thrown away her place as a Chiram soldier..."
+
+[stg_106a.175248]
+Kei
+"So she's the same as you, Olson. Now you're not superior and subordinate anymore at all."
+
+[stg_106a.175344]
+Kei
+"It's about time you answered that girl's feelings. I won't let you say that you haven't noticed."
+
+[stg_106a.175424]
+Olson
+"Right now, there's something we have to do..."
+
+[stg_106a.175472]
+Olson
+"Let's go, Kei... We need to get ready to launch too."
+
+[stg_106a.175536]
+Kei
+"...Yeah, got it. But we're going to have a good long talk about this later."
+
+[stg_106a.175616]
+Mimsy
+"Kei..."
+
+[stg_106a.175648]
+Kei
+"Mimsy... What was it you were going to say just now?"
+
+[stg_106a.175696]
+Mimsy
+"That's all right. I'll tell you once the battle's over."
+
+[stg_106a.175760]
+Kei
+"Roger. One more reason why I can't die, if I want to hear it."
+
+[stg_106a.175824]
+Kei
+"See you later, then!"
+
+[stg_106a.175856]
+Papty
+"Is it all right that you didn't tell him?"
+
+[stg_106a.175904]
+Mimsy
+"Kei can't afford to think about things he doesn't need to right now..."
+
+[stg_106a.175968]
+Talho
+"It's not something he doesn't need to. For you and him, isn't it just as important as the world?"
+
+[stg_106a.176080]
+Mimsy
+"But it's all right... Because I believe that Kei's sure to come back."
+
+[stg_106a.176160]
+Mome
+"Miss Mimsy..."
+
+[stg_106a.176192]
+Mimsy
+(Be sure to come back, Kei... Then I'll tell you everything...)
+
+[stg_106a.176304]
+Athrun
+"...It's about time. Shall we have lunch, Kira?"
+
+[stg_106a.176368]
+Kira
+"Yeah..."
+
+[stg_106a.176384]
+Athrun
+"What's wrong, Kira? Is there something you've left undone?"
+
+[stg_106a.176448]
+Kira
+"No, I've got nothing like that. I... just fight."
+
+[stg_106a.176512]
+Kira
+"I'm sorry, Athrun. For making you keep me company."
+
+[stg_106a.176576]
+Athrun
+"Oh..."
+
+[stg_106a.176608]
+Kira
+"You've got friends in {SQUAD} who've fought alongside you..."
+
+[stg_106a.176672]
+Kira
+"By rights, wouldn't you have been spending this time with them...?"
+
+[stg_106a.176752]
+Athrun
+"What are you saying, Kira?"
+
+[stg_106a.176800]
+Athrun
+"Of course they're my friends. And so are you."
+
+[stg_106a.176864]
+Athrun
+"I was here because I wanted to talk to you. That's all it is."
+
+[stg_106a.176960]
+Kira
+"But..."
+
+[stg_106a.176976]
+Shinn
+"So this is where you were, Kira."
+
+[stg_106a.177024]
+Kira
+"Shinn... And everybody else too..."
+
+[stg_106a.177072]
+Eiji
+"We've been looking for you guys. By the way, Athrun's on Team C, and Kira's on Team D."
+
+[stg_106a.177168]
+Athrun
+"Is that the formation for the sortie?"
+
+[stg_106a.177216]
+Shinn
+"What are you talking about? It's the teams for soccer."
+
+[stg_106a.177280]
+Kira
+"Soccer...?"
+
+[stg_106a.177312]
+Kappei
+"First we're gonna fill our stomachs. You two come too, big buddies."
+
+[stg_106a.177376]
+Gainer
+"Kappei's mother and grandmother and the others made rice balls for us. They're delicious."
+
+[stg_106a.177472]
+Koji
+"Don't be shy. There's plenty."
+
+[stg_106a.177520]
+Garrod
+"But if we don't hurry, Boss and Fatman might eat them all up."
+
+[stg_106a.177600]
+Jiron
+"So make it quick. We slipped out halfway through too, you know."
+
+[stg_106a.177680]
+Kira
+"To look for us...?"
+
+[stg_106a.177712]
+Koji
+"With all that's happened, we've been kinda keepin' our distance, but..."
+
+[stg_106a.177776]
+Amuro
+"Right now, we're fighting for the same purpose. ...Isn't that so?"
+
+[stg_106a.177840]
+Kira
+"Y-yes, it is..."
+
+[stg_106a.177872]
+Toshiya
+"Well, sure. I was mad back then, so I had some mixed feelings."
+
+[stg_106a.177952]
+Marin
+"But if you put it that way, it's the same for everybody in {SQUAD}."
+
+[stg_106a.178016]
+Kamille
+"We've hurt each other among friends too, out of misunderstandings."
+
+[stg_106a.178080]
+Loran
+"But now, here we all are, joining forces for one purpose."
+
+[stg_106a.178176]
+Apollo
+"Enough with the complicated talk. Let's eat, and get this Space-Time Repair over with."
+
+[stg_106a.178256]
+Kiraken
+"And while we're at it, how about you and I team up as the Kira-Kira combo?"
+
+[stg_106a.178336]
+Athrun
+"That joke... Don't tell me that you've been saving it up all this time?"
+
+[stg_106a.178416]
+Kiraken
+"You bet! Now, at long last, I've been able to use it!"
+
+[stg_106a.178480]
+Kira
+"......"
+
+[stg_106a.178496]
+Shinn
+"Let's go, Kira. You too, Athrun."
+
+[stg_106a.178544]
+Athrun
+"Yeah..."
+
+[stg_106a.178576]
+Kira
+"Thank you, Shinn... Thank you, everybody..."
+
+[stg_106a.178640]
+Gainer
+"...By the way, have you seen {HERO}?"
+
+[stg_106a.178704]
+Athrun
+"No... He doesn't seem to be on the Archangel..."
+
+[stg_106a.178800]
+{HERO}
+"...An' that's the Gunleon all tuned up."
+
+[stg_106a.178848]
+Mel
+"Is this all right? Everybody's playing soccer in the courtyard."
+
+[stg_106a.178912]
+{HERO}
+"I'm a Repairman. I ain't a soccer player."
+
+[stg_106a.178976]
+Ziene
+"Listen to you. When you got a red card in the first match, and were sent off after ten minutes."
+
+[stg_106a.179088]
+Ziene
+"You really are The Cru..."
+
+[stg_106a.179136]
+{HERO}
+"Stop, sister. For the sake of our relationship, you'd better not say any more."
+
+[stg_106a.179232]
+Ziene
+"All right. I don't mean to bring in any needless trouble either."
+
+[stg_106a.179312]
+Mel
+"Just so you know, I... haven't started trusting you!"
+
+[stg_106a.179392]
+Ziene
+"That's fine. I know my own position, and I don't mean to be one of you."
+
+[stg_106a.179504]
+Ziene
+"In fact, I haven't told you all the information that I know..."
+
+[stg_106a.179584]
+Ziene
+"And I'm aware that I, one of the Chimera, am kept alive because I was there when the Space/Time Oscillation Bomb went off... Because I'm a Singularity."
+
+[stg_106a.179712]
+{HERO}
+"Don't be so stiff about it, sister."
+
+[stg_106a.179760]
+{HERO}
+"I owe you, an' you owe me... You could say we're fifty-fifty. Let's take it easy."
+
+[stg_106a.179856]
+Mel
+"Whaaat?! You're accepting a woman like this as one of us, Darling...?!"
+
+[stg_106a.179936]
+Ziene
+"One of us... huh...?"
+
+[stg_106a.179968]
+{HERO}
+"I dunno what the others think, but when ya make a face like that, there's nothin' more for me to say."
+
+[stg_106a.180080]
+{HERO}
+"Don't worry. If ya betray us, sister, I'll take the responsibility an' deal with ya."
+
+[stg_106a.180160]
+{HERO}
+"If you're gonna atone for your sins, then do it once we've seen tomorrow."
+
+[stg_106a.180224]
+Ziene
+"...All right, The Heat... Now that things have come this far, I won't be stubborn over nothing either..."
+
+[stg_106a.180320]
+Ziene
+"I for myself, and you for yourself. Let's both give it all the strength we have."
+
+[stg_106a.180400]
+Ziene
+"Is that all right with you too, little lady?"
+
+[stg_106a.180448]
+Mel
+"...OK. I'll think about the hard stuff tomorrow."
+
+[stg_106a.180512]
+Ziene
+"You believe that tomorrow will come..."
+
+[stg_106a.180560]
+Mel
+"Of course I do. Beater Service and {SQUAD} are going to repair the world, after all."
+
+[stg_106a.180640]
+Mel
+"With honest service and the smiles of our staff, we'll repair the Earth's tomorrow too."
+
+[stg_106a.180720]
+{HERO}
+"That's how it is. ...The first match oughta be over about now. Well... Shall we go back to the field?"
+
+[stg_106a.180816]
+Gain
+"You're too late. The match was over long ago, and it's lunchtime now."
+
+[stg_106a.180912]
+{HERO}
+"Seriously?! A decidin' battle with no lunch is too rough!"
+
+[stg_106a.180960]
+Holland
+"Don't eat too much. There's another match on in the afternoon."
+
+[stg_106a.181040]
+{HERO}
+"OK! 'Cause we can't have the Space-Time Repair called off for a stomachache!"
+
+[stg_106a.181104]
+Mel
+"What are you talking about?! You just got a red card in the first match, and had nothing to do."
+
+[stg_106a.181200]
+{HERO}
+"This is no good... Looks like an old bad habit o' mine came out."
+
+[stg_106a.181264]
+{HERO}
+"But that's over today too. Once the great big repair o' the Earth's done, Beater Service's back in business."
+
+[stg_106a.181376]
+Mel
+"Yeah! We'll look for Papa, and our journey starts again."
+
+[stg_106a.181440]
+{HERO}
+"There ya have it. ...The first match oughta be over about now. Well... Shall we go back to the field?"
+
+[stg_106a.181552]
+Talho
+"Where are you going, Renton?!"
+
+[stg_106a.181600]
+Moondoggie
+"Hey, what's with that outfit?!"
+
+[stg_106a.181648]
+Renton
+"I'm going to meet Eureka, so I thought I'd dress up a little."
+
+[stg_106a.181728]
+Gidget
+"It's too early for that! You're not going to Eureka until we've defeated that Lemures!"
+
+[stg_106a.181840]
+Talho
+"Do you know what your role is?! If you go strolling out there and get shot down, it's all over!"
+
+[stg_106a.181952]
+Renton
+"I... won't lose. Charles and Ray are going to help me too..."
+
+[stg_106a.182048]
+Renton
+"And above all, Eureka's waiting for me."
+
+[stg_106a.182112]
+Maurice
+"Renton..."
+
+[stg_106a.182144]
+Renton
+"I'm off, Maurice. You're the big brother, so look after Maeter and Linck."
+
+[stg_106a.182256]
+Maeter
+"Do your best, Renton!"
+
+[stg_106a.182304]
+Linck
+"Go and save Mama!"
+
+[stg_106a.182336]
+Maurice
+"The only one who can save our mama is our papa, after all!"
+
+[stg_106a.182416]
+Talho
+"Renton..."
+
+[stg_106a.182448]
+Renton
+"I'm off, Talho..."
+
+[stg_106a.182496]
+Talho
+"You've turned into a fine man, haven't you?"
+
+[stg_106a.182544]
+Renton
+"I... won't lose. Eureka's waiting for me, after all."
+
+[stg_106a.182656]
+Kei
+"Mome..."
+
+[stg_106a.182672]
+Mome
+"Please don't make a face like that, Master Kei... I... did just as you told me to..."
+
+[stg_106a.182768]
+Leeg
+"Mome took the place of the Glomar's broken energy bypass..."
+
+[stg_106a.182848]
+Leeg
+"She used her own energy, and protected the Glomar."
+
+[stg_106a.182912]
+Kei
+"Then resupply her! At this rate Mome's going to die!"
+
+[stg_106a.182992]
+Mome
+"I'm... a robot, so... it's strange... to say that I'll die..."
+
+[stg_106a.183072]
+Kei
+"That's not what matters! Hang on, Mome! I'll do something for you right away!"
+
+[stg_106a.183168]
+Mome
+"It's all right, Master Kei... I'm a robot of Mu, so... I can't be... resupplied with energy..."
+
+[stg_106a.183280]
+Mome
+"But I'm... happy. Because I could... do just what you told me to, Master Kei..."
+
+[stg_106a.183376]
+Mimsy
+"Mome..."
+
+[stg_106a.183408]
+Kei
+"...I'm sorry, Mome... It's because I made you push yourself..."
+
+[stg_106a.183472]
+Mome
+"Never mind that, Master Kei... Please be kind to Miss Mimsy..."
+
+[stg_106a.183552]
+Mome
+"Because your baby's inside Miss Mimsy's tummy, Master Kei..."
+
+[stg_106a.183624]
+Kei
+"Huh...?"
+
+[stg_106a.183648]
+Mimsy
+"So you'd noticed, Mome..."
+
+[stg_106a.183696]
+Mome
+"I'm... a nursing robot, so... if I look at Miss Mimsy... I can tell..."
+
+[stg_106a.183792]
+Mome
+"...I wanted... to see it... Your baby, Master Kei... and Miss Mimsy's..."
+
+[stg_106a.183856]
+Kei
+"Mome, stay with me! I'll make a world with Mu in it with the Space-Time Repair!"
+
+[stg_106a.183936]
+Kei
+"Then you can be resupplied with energy too!"
+
+[stg_106a.184000]
+Mome
+"You mustn't, Master Kei... You have to take... the wishes of the people all over the world... to the Great Singularity..."
+
+[stg_106a.184112]
+Kei
+"But still..."
+
+[stg_106a.184128]
+Roger
+"...There is a way to save Mome."
+
+[stg_106a.184176]
+Kei
+"Roger!"
+
+[stg_106a.184208]
+Roger
+"Dorothy... Bring him here."
+
+[stg_106a.184240]
+Dorothy
+"We're here, Captain."
+
+[stg_106a.184272]
+Captain
+"Sorry about this, Dorothy. Having you carry me here..."
+
+[stg_106a.184336]
+Jabby
+"Captain!"
+
+[stg_106a.184368]
+Kei
+"You were alive!"
+
+[stg_106a.184400]
+Captain
+"...That said, I'll run out of energy soon too..."
+
+[stg_106a.184480]
+Leeg
+"The same as Mome..."
+
+[stg_106a.184512]
+Captain
+"...And that's why I'm here. Put my energy into Mome."
+
+[stg_106a.184592]
+Captain
+"Worn-out as I am, I'm still a combat robot. I can manage enough energy for one nursing robot."
+
+[stg_106a.184704]
+Mome
+"But Captain..."
+
+[stg_106a.184736]
+Kei
+"If we do that, you'll...!"
+
+[stg_106a.184784]
+Captain
+"...Hey, Kei... The war'll soon be over, won't it?"
+
+[stg_106a.184848]
+Kei
+"Y-yeah..."
+
+[stg_106a.184880]
+Captain
+"Then my role as a combat robot's over too."
+
+[stg_106a.184944]
+Captain
+"Mome will be more use, babysitting for you and Mimsy."
+
+[stg_106a.185040]
+Mome
+"Captain..."
+
+[stg_106a.185072]
+Captain
+"I'm leaving the rest to you, Mome. Don't forget your pride as a robot of Mu."
+
+[stg_106a.185152]
+Mome
+"Yes, sir..."
+
+[stg_106a.185184]
+Kei
+"Thank you... Captain..."
+
+[stg_106a.185216]
+Captain
+"Pull yourselves together. You've got a big job waiting for you now, don't you?"
+
+[stg_106a.185296]
+Captain
+"I'm counting on you, Kei. I'm a robot of Mu, but I don't dislike you people, or this world."
+
+[stg_106a.185392]
+Captain
+"For the people all over the world, for Mimsy... and for the child who's going to be born, protect the future."
+
+[stg_106a.185488]
+Roger
+"Your feelings... We shall not let them go to waste."
+
+[stg_106a.185536]
+Dorothy
+"I won't forget you."
+
+[stg_106a.185584]
+Captain
+"Now that I've heard that, I have no regrets. Go on, do it..."
+
+[stg_106a.185648]
+Kei
+"Captain... I'm proud that I could meet you..."
+
+[stg_106a.185712]
+Captain
+"So am I, Kei... Give my regards... to everybody... in {SQUAD}......"
+
+[stg_106a.185808]
+Eureka
+(...I have something precious... Linck, Maeter, Maurice... And Renton...)
+
+[stg_106a.185904]
+Eureka
+(I like you all... I love you. My precious ones, my family...)
+
+[stg_106a.185984]
+Eureka
+(You taught me so many things, when I had nothing... You accepted all of me, when I had nothing...)
+
+[stg_106a.186096]
+Eureka
+(I love the me who lets me be myself... And what I want to protect the most...)
+
+[stg_106a.186176]
+Eureka
+(I want to be with Linck... I want to be with Maeter... I want to be with Maurice...)
+
+[stg_106a.186272]
+Eureka
+(And with Renton...)
+
+[stg_106a.186320]
+Eureka
+(But if wishing for that means that my precious ones will be lost...)
+
+[stg_106a.186400]
+Eureka
+(If wishing for that means that the planet they live on will be gone, then I'll stop wishing...)
+
+[stg_106a.186496]
+Eureka
+(But if I'm allowed to...)
+
+[stg_106a.186544]
+Eureka
+(I want to see them all once more... I want to see you... I want to see you, Renton...)
+
