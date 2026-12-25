@@ -95,7 +95,7 @@
 "It's the Overfreeze Bullet!"
 
 [battle_079.09360]
-"Even if the King Gainer was a servant of the Overdevil...!"
+"Even if the King Gainer was a servant of Overdevil...!"
 
 [battle_079.09423]
 "Overheat is!"
@@ -131,7 +131,7 @@
 "See that?! Even I get things done when it counts!"
 
 [battle_079.09870]
-"If I can't go over the Overdevil, I'm no king!"
+"If I can't go over Overdevil, I'm no king!"
 
 [battle_079.09933]
 "Let's go, King Gainer!"
@@ -143,7 +143,7 @@
 "I'm... I'm the champ!!"
 
 [battle_079.10024]
-"If I can't go over the Overdevil, I'm no king!"
+"If I can't go over Overdevil, I'm no king!"
 
 [battle_079.10087]
 "Let's go, King Gainer!"
@@ -410,7 +410,7 @@
 "It gives me the chills...! That means I can't let it hit me!"
 
 [battle_079.13279]
-"The Overdevil's attack... I can't let it hit me...!"
+"Overdevil's attack... I can't let it hit me...!"
 
 [battle_079.13328]
 "I've already seen how strong that attack is!"
@@ -1373,7 +1373,7 @@
 "It's the Overfreeze Bullet!"
 
 [battle_079.27824]
-"If I can't go over the Overdevil, I'm no king!"
+"If I can't go over Overdevil, I'm no king!"
 
 [battle_079.27887]
 "Let's go, King Gainer!"
@@ -1385,7 +1385,7 @@
 "(silence: not shown in the finished game)..............."
 
 [battle_079.27988]
-"If I can't go over the Overdevil, I'm no king!"
+"If I can't go over Overdevil, I'm no king!"
 
 [battle_079.28051]
 "Let's go, King Gainer!"
