@@ -1,8 +1,8 @@
 # G.O.D pure in English: notes
 
 Working notes for the pack: how the strings are written, the names and terms chosen, and what is still
-open. The pack is a first full pass: every area's dialogue, the menus, the lists, the shops, the notebook
-and the diary. The party's names and the main ones below are agreed with the owner.
+open. The pack is a first full pass: every area's dialogue, what the bosses say in battle, the menus, the
+lists, the shops, the notebook and the diary. The party's names and the main ones below are agreed with the owner.
 
 ## How it is made
 
@@ -182,6 +182,11 @@ renames each member when they join. A name is at most 6 cells, one character to 
 | チャーチル長官, ピエール長官 | Director Churchill, Director Pierre | |
 | エリザ | Eliza | |
 | クリューエル将軍 | General Crewel | |
+| Ｔレックス様 | Lord T-Rex | |
+| ツタンカ様 | Lord Tutanka | what Batty calls Tutankhamen |
+| カタストロフ大帝 | Emperor Catastrophe | the Great Catastrophe, as Batty calls him |
+| エイリアンソルジャー | Alien Soldier | |
+| ブレス隊員 | Bless soldier | |
 
 ## Ways of speaking
 
@@ -191,6 +196,19 @@ renames each member when they join. A name is at most 6 cells, one character to 
 - Free Paris says `darling` (ざんす); Free London speaks plainly (だす is dropped).
 - Kansai speakers (Dengana, the info dealer) speak like a street hustler: `ya`, `whaddaya`.
 - Osore Village (Tohoku) speaks rural: `ain't`, `I tell ya`.
+
+## What the bosses say in battle
+
+`battle.txt`, in the battle's own smaller window.
+
+- Batty names each of his remodeled selves: Batty Dandy (バットくんダンディ), Batty Umbrella (アンブレラ), Batty Gold
+  (ゴールド), Batty Special Turbo (スペシャルターボ), Batty Mecha Type (メカタイプ), Batty Special Great WX.
+- The dots of an ellipsis that come one by one keep their pauses: three dots where the Japanese has three or
+  four.
+- A speech keeps the `{WAIT}` or `{PAUSE}` it ends with, or the window closes on it. A string that the game's
+  Yes/No follows ends with a line break.
+- The same Japanese has the same English wherever it repeats.
+- `battle.630895` has a slip of the game's own: Ｄしめ！ for 悲しめ！, written `Grieve!` as the others.
 
 ## Areas written short
 
@@ -210,7 +228,7 @@ with the door patch and letter pairs every area now has tens of KB to spare, so 
 
 - Area 178, the developers' debug room, and the placeholder lines such as `エアーズロックのＮＰＣ１です`.
 - The phone keypads (digits and marks), which are not words.
-- The battle scripts' text (battle.txt) is not changed.
+- Eight strings of the battle scripts that draw nothing.
 
 ## Open
 
@@ -220,9 +238,10 @@ with the door patch and letter pairs every area now has tens of KB to spare, so 
 
 ## Built
 
-The whole pack builds with nothing refused (ventris main 0e8d3d7): 8,794 dialogue strings in 91 areas, 3,297
-program strings taking 43,073 of the room's 70,379 bytes, 61 menu labels; 85 characters and 155 pairs in the
-renderer; 105,220 bytes of the heap free at the tightest moment.
+The whole pack builds with nothing refused: 8,794 dialogue strings in 91 areas, 3,297 program strings taking
+43,090 of the room's 70,379 bytes, 61 menu labels, 136 battle strings in the scripts of 37 battles, taking
+11,395 bytes; 85 characters and 155 pairs in the renderer; 105,220 bytes of the heap free at the tightest
+moment.
 
 ## Seen on screen
 
@@ -234,6 +253,11 @@ not by playing to them.
 - The caption that names Tsukubane Village on a first visit, whole and centred.
 - A shop: its title centred, its labels (`BUY`, `SEL`, `LEAVE`), the clerk's greeting, the item list and prices.
 - A battle: monster names with their letters, the command labels, the Tactics lines, damage messages.
+- What the bosses say: speeches of the battles 200, 201, 203, 205, 210 to 212, 214 to 219, 222, 224 to 226,
+  228, 231 to 233, 237 to 242, 244, 248, 250 and 252 to 255, some of them only in part, with the Yes/No
+  questions, the messages when the battles 200, 217 and 233 are won, and those when 238 and 239 are settled.
+  The battles were started by setting the game's state in memory, and the hit points on both sides were set
+  too.
 - The equipment screen, the camp diary with its Overwrite? Yes/No, the notebook (Croiset Notes).
-- Not seen: the Chakra, Psycho and Skills screens, story dialogue past the first areas, the ending, field
+- Not seen: the bosses' other speeches, the Chakra, Psycho and Skills screens, story dialogue past the first areas, the ending, field
   "Got" messages and battle drops, and real hardware.
