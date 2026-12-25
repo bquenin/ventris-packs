@@ -1,0 +1,2860 @@
+[stg_086d.080256]
+Asuham
+"Now come, {SQUAD}! I shall crush you, before I turn the world to ice!"
+
+[stg_086d.080352]
+Asuham
+"I'll give you credit for coming after me instead of running away, Gain!"
+
+[stg_086d.080416]
+Gain
+"I don't want your boring compliments. Just bring out Gainer and the others."
+
+[stg_086d.080480]
+Asuham
+"Do you want to see your former comrades so badly?"
+
+[stg_086d.080528]
+Garrod
+"Don't go putting them in the past tense! They're still our friends!"
+
+[stg_086d.080608]
+Asuham
+"What a beautiful friendship! But in the face of Overdevil, even the hearts of men freeze!"
+
+[stg_086d.080704]
+Asuham
+"Let that be brought home to you!"
+
+[stg_086d.080752]
+Gainer
+"Heheheh... Shall we go, Sara, Mr. Gauli?"
+
+[stg_086d.080816]
+Sara
+"Master Gainer and Lady Cynthia's orders, I will carry them out."
+
+[stg_086d.080880]
+Gauli
+"By your will."
+
+[stg_086d.080896]
+Adette
+"Gauli! And Sara too!"
+
+[stg_086d.080944]
+Kamille
+"So those two have been taken in by Overdevil too!"
+
+[stg_086d.081024]
+Toshiya
+"How're we supposed to get 'em to hear our voices?!"
+
+[stg_086d.081104]
+Tetsuya
+"The way they are now, they won't listen to a word we say! First we stop them moving!"
+
+[stg_086d.081200]
+Loran
+"Gainer, Sara! Captain Gauli! Please bear with it for just a little while!"
+
+[stg_086d.081280]
+Cynthia
+"There you go, trying to take away what's precious to me."
+
+[stg_086d.081360]
+Gainer
+"Don't worry, Cynthia. Soon they'll be our friends too."
+
+[stg_086d.081440]
+Gain
+"Gainer...! I'll settle this with my own hands!"
+
+[stg_086d.081504]
+Gainer
+"That's just what I want, Gain, old boy. Now I can finally pay you back for everything!"
+
+[stg_086d.081600]
+Tsugumi
+"A-Apollo... Do we have to fight Gainer and the others after all...?"
+
+[stg_086d.081680]
+Apollo
+"'Course we do! We'll make our voices reach 'em, even if we have to punch 'em!"
+
+[stg_086d.081760]
+Silvia
+"I get that, but why can't I go out?!"
+
+[stg_086d.081840]
+Apollo
+"Shut up! You stay there and watch! Let's do it, Jun, Tsugumi!"
+
+[stg_086d.081920]
+Jun
+"Y-yeah!"
+
+[stg_086d.081952]
+Cynthia
+"Then shall we begin, Gainer?"
+
+[stg_086d.082000]
+Gainer
+"Let's go, Overdevil. Let's put everything in the Overfreeze, and cover this world with beautiful ice."
+
+[stg_086d.082112]
+Fatman
+"!"
+
+[stg_086d.082144]
+Kotsett
+"Miss! Something's coming from the sky over there!"
+
+[stg_086d.082208]
+Elchi
+"Who is it, at a time like this?!"
+
+[stg_086d.082240]
+{HERO}
+"The Chaos Anguis...! Is it Captain Schlan?!"
+
+[stg_086d.082304]
+Schlan
+"It is."
+
+[stg_086d.082336]
+Quattro
+"It doesn't look as if you came to support us."
+
+[stg_086d.082400]
+Schlan
+"To us, Overdevil and you are equally in the way."
+
+[stg_086d.082480]
+Schlan
+"Therefore I will dispose of you here."
+
+[stg_086d.082528]
+Banjo
+"So the Chimera have added the Assault Type Aquarion to their strength!"
+
+[stg_086d.082592]
+Glen
+"......"
+
+[stg_086d.082624]
+Reika
+"Glen..."
+
+[stg_086d.082656]
+Olson
+"But why is there a Chiram unit with them?"
+
+[stg_086d.082720]
+Henry
+"You've got some nerve saying that, Olson D. Verne!"
+
+[stg_086d.082800]
+Olson
+"Is that 1st Lieutenant Henry of the special unit?!"
+
+[stg_086d.082848]
+Athena
+"The Chiram are supposed to be backing up {SQUAD}, together with the Emaan!"
+
+[stg_086d.082928]
+Athena
+"Then why do you attack us, together with the New Federation?!"
+
+[stg_086d.082992]
+Henry
+"Countries and organizations have nothing to do with it! We're here to take you down, to avenge our dead Captain Roberto!"
+
+[stg_086d.083104]
+Kei
+"If you kill us Singularities, what are you going to do about the Space-Time Repair?!"
+
+[stg_086d.083184]
+Henry
+"The New Federation's Ageha Plan will do that for us!"
+
+[stg_086d.083248]
+Henry
+"And even if space-time does collapse, I'll never forgive you for existing!"
+
+[stg_086d.083328]
+Schlan
+"There you have it. You should recognize how much hatred you have earned."
+
+[stg_086d.083424]
+Duke
+"You put your personal feelings before the survival of the world?!"
+
+[stg_086d.083488]
+Shinn
+"It's people like this who make the fighting spread...!"
+
+[stg_086d.083536]
+Sirius
+"That is the nature of humans... An unforgivable sin."
+
+[stg_086d.083584]
+Apollo
+"That voice... Is it Sirius?!"
+
+[stg_086d.083616]
+Moroha
+"You deep in sin! Taste but one ten-thousandth of our pain!"
+
+[stg_086d.083696]
+Mel
+"It's the Chimera's snake mech!"
+
+[stg_086d.083744]
+{HERO}
+"So the guy with the glasses has shown up!"
+
+[stg_086d.083776]
+Schlan
+"I have a name, and it is Schlan Opel. ...Though I do not mind if you forget it."
+
+[stg_086d.083872]
+Roger
+"Hypno-Sound and signs of a Space-Time Shift?!"
+
+[stg_086d.083936]
+Toga
+"This is...!"
+
+[stg_086d.083968]
+Gainer
+"Where are we?!"
+
+[stg_086d.084000]
+Sirius
+"The gap between the dimensions."
+
+[stg_086d.084032]
+Corin
+"Nnngh! Shadow Angels, is it?!"
+
+[stg_086d.084064]
+Sirius
+"......"
+
+[stg_086d.084080]
+Jun
+"Aquarion Mars?! No... It's not!"
+
+[stg_086d.084144]
+Pierre
+"That Mars...! Its lower half's a Cherubim Soldier!"
+
+[stg_086d.084208]
+Sirius
+"This is my new power, Cherubim Mars."
+
+[stg_086d.084272]
+Silvia
+"Brother..."
+
+[stg_086d.084304]
+Sirius
+"Silvia, it is time that you too admitted how hideous humans are."
+
+[stg_086d.084384]
+Sirius
+"Though the world itself is facing its end, they still go on killing their own kind."
+
+[stg_086d.084464]
+Sirius
+"And they even make a weapon of their own comrade, as they did with Glen there."
+
+[stg_086d.084528]
+Ryoma
+"Sirius! Don't give up on humans after seeing only one part of them!"
+
+[stg_086d.084592]
+Sirius
+"Do not speak my name so lightly. The one who is here is not the Sirius de Alisia whom you know."
+
+[stg_086d.084688]
+Sirius
+"I am Sirius of the Wings, who has awakened to his Past Life of a hundred million and two thousand years ago."
+
+[stg_086d.084768]
+Loran
+"A hundred million and two thousand years ago...? Not 12,000 years ago...?"
+
+[stg_086d.084848]
+Sirius
+"To see Gainer, with his black desires laid bare, is enough to make the hideousness of men plain."
+
+[stg_086d.084928]
+Sirius
+"And in space, no fewer than a million humans lost their lives in a conflict among their own kind."
+
+[stg_086d.085008]
+Amuro
+"What do you mean...?!"
+
+[stg_086d.085040]
+Schlan
+"Logos made a direct attack on PLANT, using the new weapon on the moon."
+
+[stg_086d.085120]
+Lunamaria
+"What did you say?!"
+
+[stg_086d.085152]
+Shinn
+"Then... those million people were the people of PLANT..."
+
+[stg_086d.085216]
+Schlan
+"I hear that the high-output beam fired from the surface of the moon destroyed several Colonies."
+
+[stg_086d.085312]
+Lunamaria
+"It can't be...! It can't be!!"
+
+[stg_086d.085360]
+Shinn
+"PLANT..."
+
+[stg_086d.085392]
+Sirius
+"Now you must understand. Men have neither a reason nor a right to live."
+
+[stg_086d.085456]
+Apollo
+"Sirius!"
+
+[stg_086d.085488]
+Moroha
+"This is a closed space. A place cut off from the world you were in."
+
+[stg_086d.085568]
+Emma
+"It's no good! Neither radio waves nor light can break through this space!"
+
+[stg_086d.085648]
+Quattro
+"So it's a place that is completely sealed off...!"
+
+[stg_086d.085712]
+Marin
+"This is bad...! This space has begun to contract!"
+
+[stg_086d.085776]
+Eiji
+"If it's contracting, are we, right here inside it, going to get crushed?!"
+
+[stg_086d.085856]
+Asuham
+"Damn those Shadow Angels...! To resort to a trick like this, for fear of Overdevil's power!"
+
+[stg_086d.085936]
+Gainer
+"A lovers' suicide with {SQUAD}, huh...? Space-time's going to collapse anyway, so maybe that's not so bad."
+
+[stg_086d.086016]
+Julie
+"I've got the result of the calculation! This space will vanish in three minutes!"
+
+[stg_086d.086096]
+Toshiya
+"You mean we've gotta do somethin' in those three minutes, or it's curtains for us?!"
+
+[stg_086d.086176]
+Moroha
+"It does not come near our torment of a hundred million and two thousand years, but I shall make this place your grave!"
+
+[stg_086d.086272]
+Holland
+"What do we do?! We can't take on the Chimera and Overdevil and the Shadow Angels, all of 'em!"
+
+[stg_086d.086368]
+Apollo
+"We go for the Shadow Angels! If we beat 'em, I bet we'll find some way outta here!"
+
+[stg_086d.086464]
+Ryoma
+"But that is..."
+
+[stg_086d.086496]
+Apollo
+"That's a Shadow Angel over there! He says so himself!"
+
+[stg_086d.086576]
+Elchi
+"If it's come to this, we've just got to do it! We can't afford to die in a place like this either!"
+
+[stg_086d.086688]
+{HERO}
+"Captain Schlan! Let us cooperate here and fight together!"
+
+[stg_086d.086752]
+Schlan
+"I refuse."
+
+[stg_086d.086784]
+Kei
+"What are you saying?! Do you want to get crushed by the wall of dimensions here?!"
+
+[stg_086d.086864]
+Schlan
+"That too is one possible end. It would not be a bad way to bring down the curtain on the person that I am."
+
+[stg_086d.086944]
+{HERO}
+"That man thinks nothing of his own life...!"
+
+[stg_086d.087008]
+Amuro
+"And that's why he can be so cruel to others as well?!"
+
+[stg_086d.087088]
+Holland
+"We've got no time to waste on a guy who wants to die! Go for the Shadow Angels!"
+
+[stg_086d.087152]
+Sirius
+"You hideous... and foolish creatures..."
+
+[stg_086d.087200]
+Sirius
+"This is my last act of mercy, for having been with you as a comrade, if only for a while. I shall be your opponent."
+
+[stg_086d.087280]
+{HERO}
+"Lend us a hand, Schlan! Let's call a truce, till we're outta here anyway!"
+
+[stg_086d.087360]
+{HERO}
+"That guy... He don't give a damn even about his own life?!"
+
+[stg_086d.087424]
+Moroha
+"You Wingless! Do not underestimate the power of the War Wing that I am!"
+
+[stg_086d.087488]
+Sirius
+"Do you think that you have beaten me with this?"
+
+[stg_086d.087536]
+Apollo
+"What?!"
+
+[stg_086d.087568]
+Sirius
+"The power that is mine, now that I have awakened as an Angel, is far more than this!"
+
+[stg_086d.087632]
+Glen
+"!"
+
+[stg_086d.087648]
+Pierre
+"Whoa... So that's a Shadow Angel's power..."
+
+[stg_086d.087696]
+Hayato
+"Tch...! We've wasted time on this!"
+
+[stg_086d.087760]
+Ryoma
+"By rights he shouldn't be our enemy... To think that we've ended up fighting him...!"
+
+[stg_086d.087856]
+Sirius
+"You still struggle, {SQUAD}?! Do not turn your eyes from the hideousness of men!"
+
+[stg_086d.087920]
+Apollo
+"Sirius, you bastard!!"
+
+[stg_086d.087952]
+Sirius
+"Glen... You are a pitiful victim. At least I shall kill you without pain."
+
+[stg_086d.088032]
+Reika
+"Stop it, Sirius, Glen! Why must the two of you fight each other?!"
+
+[stg_086d.088128]
+Sirius
+"Reika..."
+
+[stg_086d.088144]
+Reika
+"Sirius...! If you became a Shadow Angel because of me, I'll make up for it in any way you like!"
+
+[stg_086d.088240]
+Reika
+"So please...! Please stop it!!"
+
+[stg_086d.088288]
+Gainer
+"Ahahahahaha! I've had enough of farces like that!"
+
+[stg_086d.088352]
+Garrod
+"Gainer!!"
+
+[stg_086d.088384]
+Gainer
+"Let everybody perish here already! Our fighting and that world, there's no meaning in any of it!"
+
+[stg_086d.088496]
+Apollo
+"Shut up, Gainer! Who's gonna listen to you, when your heart's frozen solid?!"
+
+[stg_086d.088576]
+Sirius
+"Hmph... He, who is ruled by Overdevil, understands the truth better than you."
+
+[stg_086d.088656]
+Sirius
+"Look at what has become of Glen! Creatures who can do such a thing have no right to be welcomed into the New World!"
+
+[stg_086d.088752]
+Reika
+"That's not true! It's not true!!"
+
+[stg_086d.088816]
+Reika
+"Glen! Hear my voice!!"
+
+[stg_086d.088864]
+Reika
+"Glen!!"
+
+[stg_086d.088896]
+Rena
+"Reika's cry... has reached him..."
+
+[stg_086d.088928]
+Silvia
+"Oh..."
+
+[stg_086d.088960]
+Glen
+"Rei...ka... Reika...!"
+
+[stg_086d.088992]
+Reika
+"Glen! Are you conscious again?!"
+
+[stg_086d.089040]
+Glen
+"...I think I was having a bad dream. I'm sorry to have worried you."
+
+[stg_086d.089120]
+Reika
+"Oh, Glen!"
+
+[stg_086d.089152]
+Moroha
+"You Wingless! Such insolenceeeee!!"
+
+[stg_086d.089216]
+Glen
+"Aah!"
+
+[stg_086d.089248]
+Reika
+"Glen!"
+
+[stg_086d.089280]
+Glen
+"Reika...! I'll fight to protect you! Even if I have to throw away this life!!"
+
+[stg_086d.089360]
+Moroha
+"L-let go of me, Wingless!"
+
+[stg_086d.089408]
+Glen
+"Unfortunately, my machine has no strength left to fight...! But there's something it can do!"
+
+[stg_086d.089504]
+Sirius
+"Do you mean to blow yourself up?!"
+
+[stg_086d.089536]
+Reika
+"Stop it, Glen! If you do that, you'll die too!"
+
+[stg_086d.089600]
+Glen
+"Reika... I leave the future of the world... to you and your friends!"
+
+[stg_086d.089664]
+Moroha
+"Guh! The likes of you! Nuooooooh!!"
+
+[stg_086d.089728]
+Glen
+"Uooooooooh!!"
+
+[stg_086d.089760]
+Reika
+"Gleeeen!!"
+
+[stg_086d.089792]
+Sirius
+"Glen... You gave your own life, to protect Reika..."
+
+[stg_086d.089856]
+Tsugumi
+"That's right, Sirius! No... Shadow Angel Sirius!"
+
+[stg_086d.089920]
+Reika
+"Tsugumi..."
+
+[stg_086d.089952]
+Tsugumi
+"Glen's heart didn't lose to the evil power! Do you know why?!"
+
+[stg_086d.090048]
+Sirius
+"That is..."
+
+[stg_086d.090080]
+Jun
+"Tsugumi's heart rate is rising! Aura power, critical reaction!"
+
+[stg_086d.090144]
+Rena
+"The beating of a burning heart..."
+
+[stg_086d.090176]
+Tsugumi
+"Glen's feelings beat the evil power! His feelings for Reika!"
+
+[stg_086d.090272]
+Tsugumi
+"And me too! I've got feelings for Reika too...!"
+
+[stg_086d.090320]
+Gainer
+"What's that girl saying?!"
+
+[stg_086d.090368]
+Adette
+"Shut up and listen, Gainer! To Tsugumi's once-in-a-lifetime confession!"
+
+[stg_086d.090448]
+Eureka
+"So this is... the power of feelings... I can sense it through the Trapar..."
+
+[stg_086d.090512]
+Eina
+"Amazing...! Power is... love is overflowing from Aquarion!!"
+
+[stg_086d.090592]
+Pierre
+"Go, Tsugumi!"
+
+[stg_086d.090624]
+Kei
+"Let us hear it! Everything that's in your heart, Tsugumi!"
+
+[stg_086d.090688]
+Jun
+"I'll turn your aura into power, Tsugumi!"
+
+[stg_086d.090752]
+Tsugumi
+"I... I love you, Reika! I love how straight you are, and how you never give in, no matter how hard things get!"
+
+[stg_086d.090832]
+Tsugumi
+"And I love everybody in {SQUAD}, too!"
+
+[stg_086d.090880]
+Jiron
+"Tsugumi!"
+
+[stg_086d.090912]
+Asuham
+"Damn it! What is this unpleasant wave?!"
+
+[stg_086d.090976]
+Sara
+"This is..."
+
+[stg_086d.091008]
+Tsugumi
+"Because! There's no limit to the feeling of loving someone!"
+
+[stg_086d.091072]
+Apollo
+"Go, Tsugumi!!"
+
+[stg_086d.091104]
+Toga
+"We've returned to normal space!"
+
+[stg_086d.091136]
+Marin
+"So Tsugumi's cry opened the wall of dimensions!"
+
+[stg_086d.091200]
+Tsugumi
+"Reika... I did it..."
+
+[stg_086d.091248]
+Reika
+"Thank you."
+
+[stg_086d.091280]
+Pierre
+"All right! Leave the rest to us! Jun, we're switching!"
+
+[stg_086d.091344]
+Jun
+"Right!"
+
+[stg_086d.091376]
+Asuham
+"Nonsense! Power of feelings, indeed! Such a thing has no effect on Overdevil's Overfreeze!"
+
+[stg_086d.091488]
+Asuham
+"Wh-what?! Where do you think you are going?!"
+
+[stg_086d.091552]
+Roger
+"They too have noticed that a battle like this is not worth their while."
+
+[stg_086d.091632]
+Duke
+"The cry from the souls of that man, who had a wing implanted in him, and of Tsugumi..."
+
+[stg_086d.091712]
+Duke
+"must have set free their hearts, which were bound by their awe of Overdevil."
+
+[stg_086d.091792]
+Maria
+"But there are some who are still here, too!"
+
+[stg_086d.091840]
+Geraba
+"Boss! Let's run for it too! I can't take any more of this!"
+
+[stg_086d.091920]
+Horla
+"Sh-shut up! We were too late to run, so now a man fights to the bitter end!"
+
+[stg_086d.092016]
+Garrod
+"Heh... Be stubborn and you'll get hurt, droopy-eyed mister!"
+
+[stg_086d.092096]
+Greta
+"The power of love, isn't it wonderful...?!"
+
+[stg_086d.092144]
+Greta
+"I'm all fired up now! I don't care about that monster, but I'm going to see this through to the end!"
+
+[stg_086d.092240]
+Renton
+"That old lady's... got amazing power!"
+
+[stg_086d.092288]
+Timp
+"Hmph... A cry from the soul, huh? Then maybe I'll do as I please for once too, without any calculating."
+
+[stg_086d.092384]
+Jiron
+"What do you mean by that, Timp?!"
+
+[stg_086d.092432]
+Timp
+"Bun Face! You've done nothing but spoil my life for me, so I'm going to crush you here!"
+
+[stg_086d.092544]
+Gauli
+"Nnnngh! Kuohhh! Aaah!"
+
+[stg_086d.092592]
+Bello
+"Something's wrong with Captain Gauli!"
+
+[stg_086d.092640]
+Miashei
+"Maybe he's been shaken by Tsugumi's cry?!"
+
+[stg_086d.092704]
+Adette
+"Pull yourself together, Gauli! Have you forgotten a fine woman like me?!"
+
+[stg_086d.092784]
+Gauli
+"!"
+
+[stg_086d.092800]
+Yassaba
+"Hughes Gauli! You're supposed to be the strong man who won Adette's heart!"
+
+[stg_086d.092896]
+Adette
+"Gauli! Come back to me!"
+
+[stg_086d.092960]
+Gauli
+"Uoooooh!!"
+
+[stg_086d.092992]
+Bello
+"Captain Gauli!"
+
+[stg_086d.093024]
+Gauli
+"Don't worry about me! Yapan ninpo, the art of slipping ropes!"
+
+[stg_086d.093088]
+Gavane
+"You've come to, Gauli?!"
+
+[stg_086d.093136]
+Gauli
+"Adette's voice melted my ice, you see."
+
+[stg_086d.093200]
+Adette
+"I knew it! You really are the man I took you for!"
+
+[stg_086d.093264]
+Sara
+"Ah... aah..."
+
+[stg_086d.093296]
+Chill
+"Sis Sara! You're the only one who can melt Gainer's ice!"
+
+[stg_086d.093392]
+Rag
+"This time it's you who's got to hit him with your feelings, and save him!"
+
+[stg_086d.093472]
+Sara
+"Me... save Master Gainer...?"
+
+[stg_086d.093520]
+Sochie
+"Not Master Gainer! Gainer!"
+
+[stg_086d.093568]
+Bello
+"He's not much to look at, but he always tries his hardest for you! He's our Gainer Sanga!!"
+
+[stg_086d.093664]
+Sara
+"Gainer...!"
+
+[stg_086d.093696]
+Sara
+"Gainer!"
+
+[stg_086d.093728]
+Gain
+"You can do it, can't you, Sara Kodama?"
+
+[stg_086d.093776]
+Sara
+"Yes! I'm the one who'll save Gainer!"
+
+[stg_086d.093840]
+Gain
+"But the ice on his heart is thick. We'll have to knock him down a peg first."
+
+[stg_086d.093920]
+Sara
+"I know that! If he won't listen, I'll slap him!"
+
+[stg_086d.094000]
+Gain
+"Brunhilde's Arm! Now's the time to take your revenge on Overdevil!"
+
+[stg_086d.094080]
+Gainer
+"Sara...! So you're just like that after all!"
+
+[stg_086d.094128]
+Sara
+"I won't be led astray by words like that anymore! Overdevil that binds Gainer, get out of him!"
+
+[stg_086d.094240]
+Cynthia
+"Sara...! If you're going to abandon us, then I'll freeze you and smash you!"
+
+[stg_086d.094320]
+Kizz
+"Cynthia! I'm here at your side!"
+
+[stg_086d.094384]
+Joseph
+"That Overman... Is that Kizz Munt in it?!"
+
+[stg_086d.094464]
+Loran
+"Did you come to help us?!"
+
+[stg_086d.094528]
+Kizz
+"Ooh, Cynthia! Overdevil!! Please accept me!"
+
+[stg_086d.094608]
+Kizz
+"I want to gain the true power of Overdevil, and make this world a pure and clean one!"
+
+[stg_086d.094704]
+Kizz
+"For that, I wouldn't grudge even half of my body!"
+
+[stg_086d.094768]
+Asuham
+"Kizz Munt! So you are the same as me after all!"
+
+[stg_086d.094832]
+Ana
+"So he was bewitched by Overdevil after all!"
+
+[stg_086d.094912]
+Kizz
+"Kejinan, thank you for escorting me this far."
+
+[stg_086d.094976]
+Kejinan
+"Yeah, well..."
+
+[stg_086d.095008]
+Kizz
+"As promised, I'll grant you your promotion of 46 ranks, and appoint you as the next President of the Siberian Railway."
+
+[stg_086d.095088]
+Kejinan
+"......"
+
+[stg_086d.095120]
+Kizz
+"For Enge there's the post of Vice President, and for Jaboli a seat as a bureau chief at the head office."
+
+[stg_086d.095200]
+Enge
+"I'm sorry, Mr. President... We don't need any of that anymore."
+
+[stg_086d.095264]
+Jaboli
+"Because the Siberian Railway's already finished."
+
+[stg_086d.095328]
+Kizz
+"What?!"
+
+[stg_086d.095360]
+Enge
+"We've woken up, ex-President!"
+
+[stg_086d.095408]
+Kejinan
+"The world's going to be frozen in ice! This is no time to be going on about the Railway!"
+
+[stg_086d.095504]
+Kizz
+"Nngh! You stand before Overdevil, and still you feel no awe?!"
+
+[stg_086d.095584]
+Kejinan
+"If you're siding with that thing, then I'll get you back for working us to the bone all this time!"
+
+[stg_086d.095680]
+Adette
+"I've got a better opinion of you now, you lot! So you do have some guts!"
+
+[stg_086d.095744]
+Kejinan
+"We've seen Sis and the rest of you pull off miracle comebacks over and over, after all!"
+
+[stg_086d.095840]
+Jaboli
+"Sister! Please let us get on that side too!"
+
+[stg_086d.095904]
+Sirius
+"Ngh... Curse you, Wingless!"
+
+[stg_086d.095936]
+Apollo
+"Look at that, Sirius! Ain't one of us givin' up!"
+
+[stg_086d.096000]
+Pierre
+"That's what humans are! They don't throw away their dreams and hopes!"
+
+[stg_086d.096064]
+Reika
+"This is the power of humans... The strength that the people you cast aside have!"
+
+[stg_086d.096144]
+Sirius
+"Very well. Then I shall strike you down, and teach you that you have no future."
+
+[stg_086d.096224]
+Sara
+"Everybody! First we teach Gainer a good lesson!"
+
+[stg_086d.096288]
+Garrod
+"Roger! We'll smash that rock-hard ice of his by force!"
+
+[stg_086d.096352]
+Renton
+"Big Brother Gainer, I'm going in without holding back!"
+
+[stg_086d.096416]
+Koji
+"This is tough love too! Don't hold it against us!"
+
+[stg_086d.096480]
+Apollo
+"If that's settled, I'll punch him with all I've got, friend or no friend!"
+
+[stg_086d.096544]
+Sara
+"Overdevil! You'll get your turn after we've saved Gainer!"
+
+[stg_086d.096624]
+Gainer
+"Sara...!"
+
+[stg_086d.096656]
+Sara
+"Gainer! This time you're going to listen to my confession!"
+
+[stg_086d.096720]
+{HERO}
+"Roger! Let's give him a nice hot one!"
+
+[stg_086d.096784]
+Gainer
+"It can't be! Me, the champ, losing?!"
+
+[stg_086d.096848]
+Sara
+"You're not the champ now! With a frozen heart, you can't use your real strength!"
+
+[stg_086d.096944]
+Renton
+"That's right, Big Brother Gainer! The real you is a hotter man than anybody!"
+
+[stg_086d.097040]
+{HERO}
+"That confession on the ice field! Even we who heard it felt our hearts grow warm!"
+
+[stg_086d.097104]
+Apollo
+"You even did special trainin' to beat that Cynthia girl, didn't you?!"
+
+[stg_086d.097184]
+Amuro
+"You've been on an Exodus of your very own, searching for the meaning of your life!"
+
+[stg_086d.097264]
+Loran
+"Remember, Gainer! You're strong in the real world too, not just in games!"
+
+[stg_086d.097360]
+Jiron
+"If you shut yourself up in a world of your own like that, you'll go back to the way you used to be!"
+
+[stg_086d.097456]
+Shinn
+"Is this where it ends for you?!"
+
+[stg_086d.097504]
+Garrod
+"Show us your real power!"
+
+[stg_086d.097552]
+Gain
+"Gainer! Do you hear my voice?!"
+
+[stg_086d.097600]
+Sara
+"Hear my voice...! Hear everybody's voices, Gainer!"
+
+[stg_086d.097664]
+Gainer
+"Gain... Sara... And everybody..."
+
+[stg_086d.097712]
+Mel
+"That confession on the ice field! That was super duper hot!"
+
+[stg_086d.097776]
+{HERO}
+"You're a man who could be an even bigger The Heat than me!"
+
+[stg_086d.097840]
+Gainer
+"I...!"
+
+[stg_086d.097872]
+Sara
+"Gainer! Get the King Gainer and Cynthia!"
+
+[stg_086d.097936]
+Gainer
+"Yeah!"
+
+[stg_086d.097968]
+Cynthia
+"Gainer!"
+
+[stg_086d.098000]
+Bello
+"Gainer's been swallowed up again!"
+
+[stg_086d.098048]
+Adette
+"No! This is...!"
+
+[stg_086d.098080]
+Gain
+"Gainer! Exodus!!"
+
+[stg_086d.098128]
+Gainer
+"Right!"
+
+[stg_086d.098160]
+Sara
+"Gainer!!"
+
+[stg_086d.098192]
+Cynthia
+"Gainer! You can't stand up to the Overfreeze with a Freeze!"
+
+[stg_086d.098272]
+Gainer
+"Then how about thiiiis!!"
+
+[stg_086d.098320]
+Mel
+"Amazing! You're amazing, Gainer!"
+
+[stg_086d.098368]
+{HERO}
+"That's what ya call an Overheat! I'm burnin' up!!"
+
+[stg_086d.098416]
+Gainer
+"I'm sorry I worried you, Sara! Cynthia's safe too!"
+
+[stg_086d.098480]
+Kei
+"Is Sara the only one you're apologizing to?"
+
+[stg_086d.098512]
+Toshiya
+"We had a rough time of it too, y'know!"
+
+[stg_086d.098560]
+Gainer
+"I'm sorry, everybody! I'm sorry for all of it!"
+
+[stg_086d.098624]
+Gain
+"That's another one you owe me, Gainer."
+
+[stg_086d.098688]
+Gainer
+"I'll pay you back right here! By beating that Overdevil!"
+
+[stg_086d.098768]
+Gain
+"OK! I'll help you with that!"
+
+[stg_086d.098816]
+Sirius
+"I cannot believe it...! He broke that devil's spell?!"
+
+[stg_086d.098880]
+Apollo
+"Don't underestimate the bond between Gainer and us! You still won't accept humans?!"
+
+[stg_086d.098960]
+Kizz
+"You Overman with the hair! You're a servant of Overdevil, and you dare to wound it?!!"
+
+[stg_086d.099056]
+Kizz
+"Overdevil is mine! I won't let anybody else touch it!"
+
+[stg_086d.099136]
+Cynthia
+"Master Kizz..."
+
+[stg_086d.099168]
+Kizz
+"Come, Overdevil! Take me in! Become one with meeeee!!"
+
+[stg_086d.099264]
+Chill
+"That old man got swallowed up by Overdevil!"
+
+[stg_086d.099328]
+Cynthia
+"Goodbye, Master Kizz... So Overdevil's what matters most to you, after all..."
+
+[stg_086d.099424]
+Gainer
+"Cynthia... Living is hard in all sorts of ways, and there are painful things too, but..."
+
+[stg_086d.099504]
+Gainer
+"even so, this is our world! We mustn't let it be Overfrozen!"
+
+[stg_086d.099600]
+Cynthia
+"I understand. I understand what you're saying, Gainer!"
+
+[stg_086d.099664]
+Gain
+"Shall we, Gainer?"
+
+[stg_086d.099696]
+Gainer
+"Yes...!"
+
+[stg_086d.099728]
+Gainer
+"Here I go, Overdevil! I'm King Gaineeeeer!!"
+
+[stg_086d.099808]
+Overdevil
+"!"
+
+[stg_086d.099840]
+Asuham
+"This is absuuuuurd! The Dominator's power is being lost!!"
+
+[stg_086d.099904]
+Bello
+"That faceless Overman's gone and exploded."
+
+[stg_086d.099968]
+Gain
+"With Overdevil beaten, its power must have flowed backwards."
+
+[stg_086d.100048]
+Geraba
+"Boss! We've done more than enough! Let's run, while the Gear Gear still moves!"
+
+[stg_086d.100144]
+Horla
+"...I'll tell you just one thing, though, Geraba!"
+
+[stg_086d.100192]
+Geraba
+"Y-yes, sir!"
+
+[stg_086d.100224]
+Horla
+"I'm the captain of a Landship! From now on, call me Captain!"
+
+[stg_086d.100304]
+Geraba
+"Yes, sir!"
+
+[stg_086d.100336]
+Greta
+"Heheheh... Watching that boy, I feel my own body getting hot."
+
+[stg_086d.100416]
+Greta
+"I'm through with fighting. I think I'll go and look for a new love."
+
+[stg_086d.100480]
+Timp
+"So the curtain's coming down... Well... It was quite a show, good for you."
+
+[stg_086d.100544]
+Jiron
+"Are you running away, Timp?!"
+
+[stg_086d.100592]
+Timp
+"Let's meet again somewhere, brother. I'm immortal, after all."
+
+[stg_086d.100672]
+Chill
+"Jiron, ain't you gonna go after him?"
+
+[stg_086d.100720]
+Jiron
+"There's no need to. It's like he said, we're bound to run into him again somewhere anyway."
+
+[stg_086d.100816]
+Schlan
+"So Overdevil has vanished. With that, the minimum of my mission is accomplished."
+
+[stg_086d.100896]
+Schlan
+"Impressive, {SQUAD}. You people are useful."
+
+[stg_086d.100944]
+Apollo
+"Sirius! You're the only one left!"
+
+[stg_086d.100992]
+Pierre
+"You mean to take on all of us, all by yourself?!"
+
+[stg_086d.101056]
+Sirius
+"I am not so conceited."
+
+[stg_086d.101104]
+Sirius
+"Today, out of a certain respect for you, who defeated that devil, and for Glen, I shall withdraw."
+
+[stg_086d.101200]
+Apollo
+"You bastard...!"
+
+[stg_086d.101232]
+Sirius
+"But when next we meet, we settle this! For the sake of our New World!"
+
+[stg_086d.101312]
+Gainer
+"Overdevil's been beaten..."
+
+[stg_086d.101360]
+Sara
+"It's over, isn't it, Gainer...?"
+
+[stg_086d.101408]
+Gainer
+"No. It's going to start again now."
+
+[stg_086d.101464]
+Sara
+"Oh..."
+
+[stg_086d.101488]
+Gainer
+"I've found it. My Exodus."
+
+[stg_086d.101552]
+Sara
+"Gainer..."
+
+[stg_086d.101584]
+Asuham
+"Not yet! I shall not fall until I have seen the new world that Overdevil creates!"
+
+[stg_086d.101680]
+Rag
+"He's awfully tough for a former elite!"
+
+[stg_086d.101728]
+Gain
+"He can wait! First we deal with the Shadow Angels!"
+
+[stg_086d.101792]
+Cynthia
+"This much won't stop Overdevil!!"
+
+[stg_086d.101856]
+Blume
+"Hold on a second! That's cheating, isn't it?!"
+
+[stg_086d.101920]
+Daiku
+"If we waste our time on that thing, this place will be our grave!"
+
+[stg_086d.102000]
+Birin
+"We've got to beat the Shadow Angels over there first, and get out of here!"
+
+[stg_086d.102080]
+Gainer
+"Ahahahahaha! I'm the champ because I don't lose!"
+
+[stg_086d.102160]
+Witz
+"Tch! That damn Gainer's getting carried away!"
+
+[stg_086d.102224]
+Roybea
+"Have you forgotten what you owe us for helping with your special training, too?!"
+
+[stg_086d.102288]
+Ennil
+"We'll deal with him later! First we have to beat the Shadow Angels!"
+
+[stg_086d.102352]
+Sara
+"I fight for Master Gainer and Lady Cynthia...!"
+
+[stg_086d.102416]
+Sochie
+"I-it's no good! Sara won't stop!"
+
+[stg_086d.102464]
+Loran
+"Getting out of here comes first now! Leave Gainer and Sara for later, and fight the Shadow Angels!"
+
+[stg_086d.102576]
+Gauli
+"Devil ninpo! The art of regeneration!"
+
+[stg_086d.102624]
+Gavane
+"What the hell's that?! That's cheating!"
+
+[stg_086d.102672]
+Adette
+"Gauli! Has even your pride as a Yapan ninja been frozen?!"
+
+[stg_086d.102768]
+Ana
+"You mustn't, everyone! The ones we have to fight now are the Shadow Angels!"
+
+[stg_086d.102832]
+Schlan
+"...I have changed my mind. It would not be bad to see how this battle ends."
+
+[stg_086d.102912]
+Holland
+"Tch! Hurry up and drop dead, you snake bastard!"
+
+[stg_086d.102992]
+Schlan
+"To me, curses of that kind are words of praise."
+
+[stg_086d.103056]
+Jamil
+"Don't bother with the Chimera! Beat the Shadow Angels first, and get out of this space!"
+
+[stg_086d.103152]
+Cynthia
+"You're all so annoying! Cut it out!"
+
+[stg_086d.103216]
+Gain
+"So that girl's Oversense is giving it power!"
+
+[stg_086d.103280]
+Gainer
+"Exactly! The Cynthia of now is the queen of ice!"
+
+[stg_086d.103344]
+Sara
+"To save Cynthia, we need Gainer's power...!"
+
+[stg_086d.103408]
+Sara
+"You just wait, Gainer! I'll open your eyes for you right now!"
+
+[stg_086d.103488]
+Geraba
+"This is bad! At this rate even the Gear Gear won't hold out for long!"
+
+[stg_086d.103584]
+Horla
+"Don't panic, Geraba! It's times like this that you use your ace in the hole!"
+
+[stg_086d.103664]
+Horla
+"Here I gooooo!!"
+
+[stg_086d.103696]
+Horla
+"Transformation complete!"
+
+[stg_086d.103728]
+Horla
+"Mmmm! I've always wanted to do that, just once!"
+
+[stg_086d.103792]
+Kotsett
+"Miss! That Horla means to fight us in Walker Machine form!"
+
+[stg_086d.103888]
+Elchi
+"He's got some nerve! We'll show him what the original Iron Gear can do!"
+
+[stg_086d.103984]
+Horla
+"U-uoooooh! My shiiiip!!"
+
+[stg_086d.104048]
+Geraba
+"This is no time to be saying that! We're getting out of here!"
+
+[stg_086d.104128]
+Birin
+"He's so tough! It looks like he got out of that explosion!"
+
+[stg_086d.104192]
+Rag
+"What an idiot. If he'd pulled out before his ship was wrecked, he could've been the captain that he always wanted to be."
+
+[stg_086d.104288]
+Chill
+"But it's Horla, so even if he had a grand Landship, he'd go to the dogs sooner or later!"
+
+[stg_086d.104384]
+Jiron
+"Yeah, you've got a point!"
+
+[stg_086d.104416]
+Greta
+"Aaah! So I lost in the end!"
+
+[stg_086d.104464]
+Elchi
+"Give it up already! You're not young anymore!"
+
+[stg_086d.104528]
+Greta
+"Mind your own business, you little girl!"
+
+[stg_086d.104576]
+Greta
+"Well... But maybe it is about time. I think I'll retire from being a Breaker and run a bar."
+
+[stg_086d.104672]
+Renton
+"Th-that suits her way too well!"
+
+[stg_086d.104704]
+Greta
+"So long, boys! Grow up into fine men, now!"
+
+[stg_086d.104768]
+Maria
+"She's gone..."
+
+[stg_086d.104800]
+Jiron
+"Good for her! Let's call it the start of a new life for Greta the widow!"
+
+[stg_086d.104880]
+{HERO}
+(For now, I'm just gonna pray that big mama don't turn up where I go drinkin'...)
+
+[stg_086d.104960]
+Timp
+"So the curtain's coming down... Well... I guess that's about it."
+
+[stg_086d.105024]
+Jiron
+(Don't you let anybody beat you till then, Timp. 'Cause I'm the one who's gonna take you down.)
+
+[stg_086d.105120]
+Asuham
+"Wh-why?! Tell me, Overdevil! Why am I beaten?!"
+
+[stg_086d.105216]
+Gain
+"You don't know when to give up, Asuham! You'd already lost, the moment you relied on a monster's power like that!"
+
+[stg_086d.105328]
+Asuham
+"Charlet Feriebe!! You...!!"
+
+[stg_086d.105392]
+Gain
+"Asuham..."
+
+[stg_086d.105424]
+Roger
+"Is this all right, Gain? To you, he is more than just an enemy, is he not?"
+
+[stg_086d.105520]
+Gain
+"He won't die from a thing like that. I was his partner, so you can take my word for it."
+
+[stg_086d.105616]
+Gain
+(Isn't that right, Asuham...?)
+
+[stg_086d.105648]
+{HERO}
+"Is it okay to leave him be, Gain? He's an old pal of yours, ain't he?"
+
+[stg_086d.105728]
+Kizz
+"Nuooooooooh!!"
+
+[stg_086d.105760]
+Adette
+"It's time to pay the piper! Get ready, Kizz Munt!"
+
+[stg_086d.105824]
+Kizz
+"I won't fall! I won't fall until I see the world that Overdevil creates!"
+
+[stg_086d.105904]
+Kizz
+"Overdevil is mine! I won't let anybody else touch it!"
+
+[stg_086d.105984]
+Gain
+"Kizz Munt!"
+
+[stg_086d.106016]
+Bello
+"The old guy... He's been swallowed up by Overdevil!"
+
+[stg_086d.106096]
+Adette
+"So this is the end of Kizz Munt, the railroad king..."
+
+[stg_086d.106160]
+Gain
+"That's where being charmed by Overdevil led him. I bet it's just what he wanted."
+
+[stg_086d.106240]
+Schlan
+"You people are interesting. You are showing a power beyond what I had assumed."
+
+[stg_086d.106320]
+Kappei
+"Don't be a sore loser, you snake bastard!"
+
+[stg_086d.106384]
+Schlan
+"To me, curses like that are words of praise."
+
+[stg_086d.106448]
+{HERO}
+"Captain Schlan! You are going to tell me what Brigadier General Edel is after!"
+
+[stg_086d.106528]
+Schlan
+"As a ruler, she is concerned for the tomorrow of this world. That is no lie."
+
+[stg_086d.106624]
+Banjo
+"And for that she lures us into a trap, uses the UN, and controls all the people as it suits her?!"
+
+[stg_086d.106736]
+Schlan
+"Let us meet again, {SQUAD}. I can enjoy myself with you."
+
+[stg_086d.106800]
+{HERO}
+"Hold it, Glasses Man! You're gonna spill everythin' about what Edel's after!"
+
+[stg_086d.106880]
+Quattro
+"So the Chimera have finally begun to act in the open."
+
+[stg_086d.106944]
+Jamil
+"Paptimus Scirocco and Dewey Novac, and Edel Bernal..."
+
+[stg_086d.107040]
+Jamil
+"Unless we defeat those three who lead the New Federation, the fighting won't end..."
+
+[stg_086d.107120]
+Henry
+"I won't forget this, you Singularities! I won't accept your existence!"
+
+[stg_086d.107200]
+Henry
+"I don't care what becomes of the world! I'll finish you off with my own hands!"
+
+[stg_086d.107280]
+Athena
+"1st Lieutenant Henry...! To fight out of a personal grudge, even in a situation like this!"
+
+[stg_086d.107344]
+Olson
+"His own feelings over the future of the world... As long as there are people like that man, the Space-Time Repair is going to be a hard road..."
+
+[stg_086d.107456]
+Apollo
+"How d'you like that, Sirius?! We win!!"
+
+[stg_086d.107520]
+Sirius
+"Do you still not understand...?! My true power!"
+
+[stg_086d.107584]
+Hayato
+"Tch...! What regenerative power!"
+
+[stg_086d.107632]
+Tetsuya
+"So his abilities as a Shadow Angel have awakened!"
+
+[stg_086d.107696]
+Silvia
+"Stop it, Brother!"
+
+[stg_086d.107744]
+Pierre
+"Silvia! You got off the ship?!"
+
+[stg_086d.107792]
+Sirius
+"My sister... I have come for you."
+
+[stg_086d.107840]
+Silvia
+"!"
+
+[stg_086d.107872]
+Sirius
+"Come, Silvia... Come to my side."
+
+[stg_086d.107936]
+Silvia
+"......"
+
+[stg_086d.107968]
+Apollo
+"Don't go, Silvia!"
+
+[stg_086d.108000]
+Silvia
+"Apollo...!"
+
+[stg_086d.108032]
+Reika
+"Sirius! Why do you make Silvia suffer?! It's you who should come back!"
+
+[stg_086d.108128]
+Sirius
+"Do you tell me to fall into that herd of hideous creatures?!"
+
+[stg_086d.108176]
+Reika
+"Sirius... You...!"
+
+[stg_086d.108208]
+Sirius
+"Silvia... You and I are the only two in this world who share the same blood, brother and sister..."
+
+[stg_086d.108288]
+Sirius
+"If your single wing and my single wing are joined, there is nothing we cannot do."
+
+[stg_086d.108352]
+Jun
+"S-so Silvia had a wing too, after all!"
+
+[stg_086d.108432]
+Apollo
+"Is that such a big deal?! Bein' born a human, or bein' born a Shadow Angel, does it matter that much?!"
+
+[stg_086d.108528]
+Sirius
+"Apollo...!"
+
+[stg_086d.108560]
+Apollo
+"That old man Fudo said it!"
+
+[stg_086d.108608]
+Apollo
+"'If birth decided what a man is, there'd be no need for dreams! By seizin' a dream, he rises above his birth! That's a man, and that's a dream!'"
+
+[stg_086d.108752]
+Shinn
+"How a person lives isn't decided by their birth..."
+
+[stg_086d.108800]
+Renton
+"Apollo's right! We can get along with Coralians, and with people from other stars too!"
+
+[stg_086d.108912]
+Marin
+"Sirius! You must know that too!"
+
+[stg_086d.108976]
+Silvia
+"Everyone..."
+
+[stg_086d.109008]
+Sirius
+"Do not listen to that one's nonsense! Come, take my hand, Silvia."
+
+[stg_086d.109088]
+Sirius
+"And let us fly. To the heights of the far-off sky!"
+
+[stg_086d.109152]
+Apollo
+"Is it that much fun, flyin' in the sky and lookin' down on people?! Is that all you wanna do?!"
+
+[stg_086d.109248]
+Sirius
+"Is that all, you say... What can you do? You, a mere Wingless who cannot even fly!"
+
+[stg_086d.109360]
+Apollo
+"I can! I can seize my dream of protectin' this world!"
+
+[stg_086d.109440]
+Sirius
+"Hahahahahaha! I did not think that you were that foolish, Apollo!"
+
+[stg_086d.109520]
+Sirius
+"A beast like you, seize a dream? What a joke."
+
+[stg_086d.109584]
+Sirius
+"Come, Silvia... To my side..."
+
+[stg_086d.109632]
+Silvia
+"...Now I understand..."
+
+[stg_086d.109664]
+Silvia
+"This hand of mine isn't there to be held by you, Brother..."
+
+[stg_086d.109736]
+Apollo
+"!"
+
+[stg_086d.109760]
+Silvia
+"It's there to join with people... with the people who matter to me!!"
+
+[stg_086d.109824]
+Pierre
+"Get on, Silvia!"
+
+[stg_086d.109856]
+Silvia
+"Yeah!"
+
+[stg_086d.109888]
+Sirius
+"...Do you not mind? Even if you cannot fly?"
+
+[stg_086d.109936]
+Silvia
+"Even if I have to crawl on the ground!"
+
+[stg_086d.109984]
+Sirius
+"...This pain in my heart... The pain of not being understood by my dearest sister... The one who is the cause of it..."
+
+[stg_086d.110080]
+Reika
+"Sirius!"
+
+[stg_086d.110112]
+Sirius
+"I shall sever with this hand!"
+
+[stg_086d.110144]
+Silvia
+"Everybody, lend me your strength! So that my brother and I can understand each other once more!!"
+
+[stg_086d.110240]
+Sirius
+"Here I come, Silvia!"
+
+[stg_086d.110272]
+Sirius
+"Heh... Silvia... A fine technique."
+
+[stg_086d.110320]
+Sirius
+"I shall not forget this pain. I shall defeat {SQUAD} without fail, and welcome you to Atlandia."
+
+[stg_086d.110416]
+Sirius
+"Farewell until then."
+
+[stg_086d.110448]
+Apollo
+"Are you okay, Silvia...?!"
+
+[stg_086d.110496]
+Silvia
+"Thank you, Apollo... But I'm all right..."
+
+[stg_086d.110560]
+Silvia
+"I'm... a member of {SQUAD} too, after all..."
+
+[stg_086d.110624]
+Apollo
+"...Yeah? Then today you stay there and watch me fight."
+
+[stg_086d.110688]
+Apollo
+"I'm gonna beat that Overdevil and show that damn Sirius what humans can do!"
+
+[stg_086d.110784]
+Marin
+"The Dimensional Boundaries are crossing! It's no good anymore!"
+
+[stg_086d.110848]
+Sirius
+"{SQUAD}! Vanish into the gap between the dimensions, together with Overdevil!"
+
+[stg_086d.110928]
+Apollo
+"Damn iiiiiiiiiit!!"
+
+[stg_086d.110976]
+Gain
+"Who'd have thought that it would come to this?"
+
+[stg_086d.111024]
+Gainer
+"Now I can finally pay you back for what I've owed you since Wulgusk. By beating you."
+
+[stg_086d.111104]
+Gain
+"You're conscientious about the dumbest things...! But a man who's hung up on something that tiny can't beat me!"
+
+[stg_086d.111200]
+Gainer
+"Do you think you can win against me as I am now? Then I'll teach you about reality, Gain, old boy!"
+
+[stg_086d.111296]
+Gainer
+"Along with the taste of defeat!"
+
+[stg_086d.111344]
+Adette
+"You're a disgrace, Gainer! You're supposed to be a man who can spit out hotter words than grudges!"
+
+[stg_086d.111456]
+Gainer
+"You're the same as Sara. You flatter me with sweet words, and spur me on with harsh ones..."
+
+[stg_086d.111552]
+Gainer
+"But it's no use! I won't be fooled by that!"
+
+[stg_086d.111616]
+Adette
+"What a small man you've turned into! Once you're back to normal, I'm going to train you again from scratch!"
+
+[stg_086d.111696]
+Adette
+"Get ready, Gainer! We'll start with your punishment!"
+
+[stg_086d.111760]
+Renton
+"Please remember, Big Brother Gainer! All the days that we've traveled together!"
+
+[stg_086d.111856]
+Gainer
+"Shut up, Renton. You call me big brother, but in your heart you're making fun of me."
+
+[stg_086d.111968]
+Renton
+"That's not...!"
+
+[stg_086d.112000]
+Gainer
+"I still remember. You made fun of me when I lost the snowball fight."
+
+[stg_086d.112080]
+Gainer
+"This is my revenge for that. You and Eureka and the Coralians, I'll freeze you all in ice."
+
+[stg_086d.112176]
+Eureka
+"Renton... Gainer is..."
+
+[stg_086d.112224]
+Renton
+"My big brother's just being controlled by Overdevil now!"
+
+[stg_086d.112304]
+Renton
+"The Big Brother Gainer that I look up to would never say such awful thiiiings!"
+
+[stg_086d.112384]
+Garrod
+"Stop it, Gainer! If you go any further, you'll really get to where you can't come back from!"
+
+[stg_086d.112480]
+Gainer
+"I'm just going on ahead. To the spotless, clean world that Overdevil leads us to."
+
+[stg_086d.112576]
+Gainer
+"You come too, Garrod. If you like, I'll freeze you and Tiffa together, the two of you."
+
+[stg_086d.112672]
+Garrod
+"No thanks! If you lay a hand on Tiffa, I won't forgive even you!"
+
+[stg_086d.112768]
+Gainer
+"Hahahahahaha! Come on, Garrod! I'll show you my real power!"
+
+[stg_086d.112864]
+Loran
+"Why, Gainer?! Is the goal of your Exodus to freeze the world in ice?!"
+
+[stg_086d.112976]
+Gainer
+"That's right. That's what Cynthia and I are fighting for."
+
+[stg_086d.113040]
+Gainer
+"Overdevil will create a New World. The new Black History starts here."
+
+[stg_086d.113120]
+Loran
+"If you've become Overdevil's henchman, then we'll stop you!"
+
+[stg_086d.113200]
+Gainer
+"So you're like that too. You can't have your way with me, so you use force."
+
+[stg_086d.113296]
+Loran
+"No...! I'm stopping you because you're my friend! Please understand, Gainer!"
+
+[stg_086d.113392]
+Mel
+"Wake up, Gainer! Being in a rebellious phase at your age is so uncool!"
+
+[stg_086d.113488]
+Gainer
+"Be quiet, you underdeveloped kid. You're not even worth freezing."
+
+[stg_086d.113568]
+Mel
+"Gainer!"
+
+[stg_086d.113600]
+{HERO}
+"So they froze your heart, an' all the black stuff in your belly came out, is that it?!"
+
+[stg_086d.113680]
+{HERO}
+"That's small, Gainer! Where'd that big heart go, that surprised me an' Gain?!"
+
+[stg_086d.113776]
+Adette
+"You wait, Gauli! I'll melt that ice of yours!"
+
+[stg_086d.113856]
+Adette
+"With these hot feelings of mine!"
+
+[stg_086d.113888]
+{HERO}
+"Pull yourself together, Sara! If you're like that, who's gonna slap Gainer?!"
+
+[stg_086d.113984]
+{HERO}
+"If that's how it is, I'll melt your ice with my heat!"
+
+[stg_086d.114048]
+Sara
+"You're so stifling...!"
+
+[stg_086d.114080]
+Gain
+"I'm amazed at you, Asuham! Taken in by Overdevil or not, to go this far!"
+
+[stg_086d.114192]
+Asuham
+"Say what you will, Gain! But look at reality!"
+
+[stg_086d.114256]
+Asuham
+"I have gained the mightiest power, and I have you and the world cornered! Yes! I have won!"
+
+[stg_086d.114352]
+Gain
+"You always were careless at the finish...! Count your chickens like that, and you'll get hurt!"
+
+[stg_086d.114448]
+Gain
+"By this shot of mine!"
+
+[stg_086d.114480]
+Apollo
+"Sirius! You bastard, you're seriously gonna fight us?!"
+
+[stg_086d.114544]
+Sirius
+"You are not the only enemies that I must strike down. It is all the foolish Wingless who fill the earth!"
+
+[stg_086d.114640]
+Silvia
+"Brother...! Do you mean to destroy this world?!"
+
+[stg_086d.114704]
+Sirius
+"You need not worry, Silvia. The world will not be destroyed. It will be reborn."
+
+[stg_086d.114800]
+Sirius
+"Yes...! With the pollination of the Tree of Life, a beautiful New World will be born!"
+
+[stg_086d.114880]
+Apollo
+"New World, my ass! Like I'm gonna forgive bastards who take humans' lives for that!!"
+
+[stg_086d.114976]
+Apollo
+"Get ready, Sirius! If you've turned into a Shadow Angel, I ain't gonna go easy on you!!"
+
+[stg_086d.115072]
+Sirius
+"You whom I once called friends... If you cannot understand your own foolishness, you have no right to live in the New World."
+
+[stg_086d.115184]
+Sirius
+"This much mercy I shall show you... I shall send you to your end with this sword of mine!"
+
+[stg_086d.115264]
+Moroha
+"The pollination of the Tree of Life is near..."
+
+[stg_086d.115296]
+Moroha
+"You Wingless, offer up your lives to us! That is the only worth you have!"
+
+[stg_086d.115376]
+Loran
+"I don't know what sort of history there is between the White Doll and Overdevil, but...!"
+
+[stg_086d.115472]
+Loran
+"I won't let you freeze the world we live in!"
+
+[stg_086d.115536]
+Jiron
+"Like we'd let a monster like you do what you want with our world!"
+
+[stg_086d.115616]
+Jiron
+"No matter how many times you show up, we'll smash you!!"
+
+[stg_086d.115680]
+Gainer
+"I won't lose to you, or to the King Gainer!"
+
+[stg_086d.115744]
+Gainer
+"I'm the champ! I'll beat everything, and tell Sara how my heart is pounding!!"
+
+[stg_086d.115840]
+Sara
+"Y-you idiot! What are you saying?!"
+
+[stg_086d.115888]
+Gainer
+"Let's go, King Gainer! We'll melt everything with our hot feelings!!"
+
+[stg_086d.115968]
+Apollo
+"...So this one too has crossed the ages, to destroy without end once more..."
+
+[stg_086d.116048]
+Apollo
+"Though we once fought side by side, I shall not forgive one who forgets its mission and leads the world to ruin...!"
+
+[stg_086d.116160]
+Apollo
+"Vanish, devil of ice! There is no place for you in this world!"
+
+[stg_086d.116240]
+Roger
+"Overdevil, the devil of the Black History... It seems that your existence is recorded in the Memories that sleep in Big O."
+
+[stg_086d.116368]
+Roger
+"But that has nothing to do with it! Whatever ties you may have with Big O, I do not accept your existence!"
+
+[stg_086d.116480]
+Roger
+"Farewell, Overdevil! Vanish into the darkness!"
+
+[stg_086d.116544]
+{HERO}
+"A monster that freezes even hearts... Its existence must not be forgiven...!"
+
+[stg_086d.116624]
+{HERO}
+"Sorrow too is a memory of mine... a memory of Glory Star...! I will not hand it over!"
+
+[stg_086d.116704]
+{HERO}
+"Bring it on, ya monster! If you're the devil of ice, then I'm The Heat... the angel of flame!!"
+
+[stg_086d.116784]
+Mel
+"A-an angel is way too much of a stretch, darling!"
+
+[stg_086d.116832]
+{HERO}
+"Never mind that!"
+
+[stg_086d.116864]
+{HERO}
+"It's fire against ice! Don't think ya can freeze this heat of mine!!"
+
+[stg_086d.116928]
+Horla
+"How's this, Jiron?! Just as I once declared, I'll smash you with the mightiest machine!"
+
+[stg_086d.117024]
+Jiron
+"You may have more size and power, but as a man, I'm bigger than you!"
+
+[stg_086d.117104]
+Horla
+"Hahaha, say what you like! Before you get crushed by the giant body of this Gear Gear!"
+
+[stg_086d.117200]
+Jiron
+"Like I'd lose to you, now that you're a monster's flunkyyyy!!"
+
+[stg_086d.117280]
+Timp
+"This tension, I can't get enough of it. It's not bad to ride a Walker Machine once in a while."
+
+[stg_086d.117376]
+Jiron
+"Don't be a sore loser, Timp! You kept on failing, so they took your Landship away from you!"
+
+[stg_086d.117472]
+Timp
+"And whose fault do you think that is?!"
+
+[stg_086d.117536]
+Jiron
+"It's all your own fault! There are things in this world you mustn't do, not even for money!"
+
+[stg_086d.117648]
+Timp
+"Is that a line for you to say, the biggest outlaw on all of Zola?!"
+
+[stg_086d.117712]
+Jiron
+"Sorry, Timp! I've got no time for you today!"
+
+[stg_086d.117792]
+Jiron
+"The one I'm fighting is Overdevil! If you get in the way, I'll take care of the lot of you!!"
+
+[stg_086d.117888]
+Jiron
+"Is this okay with you, Greta?! If even people's hearts are frozen, you'll never be able to fall in love again!"
+
+[stg_086d.117984]
+Greta
+"That would be a problem!"
+
+[stg_086d.118016]
+Jiron
+"Right? So stop fighting, and..."
+
+[stg_086d.118064]
+Greta
+"I'm not falling for that! You're not going to sweet-talk me that easily!"
+
+[stg_086d.118160]
+Greta
+"My new love comes after I've paid you back! Now get ready!"
+
+[stg_086d.118256]
+Jiron
+"So close to Overdevil, and still so much passion! I've got to respect that!"
+
+[stg_086d.118336]
+{HERO}
+"Captain Schlan! Are you saying that you will let Overdevil freeze the world in ice?!"
+
+[stg_086d.118432]
+Schlan
+"If that is how it ends, I will simply accept it."
+
+[stg_086d.118496]
+Schlan
+"I have no expectations of this Multiverse, and no attachment to it."
+
+[stg_086d.118576]
+{HERO}
+"That may be so for you, but many people are living in this world!"
+
+[stg_086d.118656]
+{HERO}
+"I will never lose to a person who does not understand what their lives mean!"
+
+[stg_086d.118736]
+Schlan
+"And for that, you do not mind if your own life is absorbed by the Sphere...? How touching."
+
+[stg_086d.118832]
+{HERO}
+"Hey, Schlan! Ya mean to let Overdevil run wild?!"
+
+[stg_086d.118912]
+Schlan
+"If the world is to be frozen in ice, then so be it."
+
+[stg_086d.118976]
+Schlan
+"My heart is as good as frozen to begin with."
+
+[stg_086d.119040]
+{HERO}
+"That cool-guy act of yours is outta fashion!"
+
+[stg_086d.119104]
+{HERO}
+"I'll light a fire in that heart of yours with my heat!"
+
+[stg_086d.119168]
+Schlan
+"What a stifling man..."
+
+[stg_086d.119200]
+Kejinan
+"Let's do it, Enge, Jaboli! We've got nothing to do with the Railway anymore!"
+
+[stg_086d.119280]
+Enge
+"...So even if we win this battle, we're out of a job..."
+
+[stg_086d.119344]
+Jaboli
+"Haah... Finding new work in this recession... It's going to be so hard..."
+
+[stg_086d.119424]
+Kejinan
+"Then we'll just go to where the jobs are!"
+
+[stg_086d.119488]
+Kejinan
+"Here we go! If that's how it is, we're going on an Exodus too!"
+
+[stg_086d.119552]
+Ana
+"Then to commemorate our victory, today is a festival! Let's all dance!"
+
+[stg_086d.119632]
+Ana
+"Kiiing, kiiing, King Gainer♪"
+
+[stg_086d.119680]
+Ana
+"Metal Oooverman, King Gainer♪"
+
+[stg_086d.119744]
+Asuham
+"...Ngh, damn it! Overdevil may have fallen, but it is not over for me yet!"
+
+[stg_086d.119840]
+Kejinan
+"...Now that's really not knowing when to give up, isn't it?"
+
+[stg_086d.119920]
+Asuham
+"You three?!"
+
+[stg_086d.119952]
+Enge
+"Hey, Black Southern Cross! We've found Asuham Boone."
+
+[stg_086d.120032]
+Gain
+"Good work, you three from the ex-Railway."
+
+[stg_086d.120080]
+Asuham
+"Gain...! Did you come to laugh at how pathetic I am?!"
+
+[stg_086d.120144]
+Gain
+"I don't mean to do that. I just came to see an old friend off on his journey."
+
+[stg_086d.120224]
+Asuham
+"You would still call me a friend?"
+
+[stg_086d.120272]
+Gain
+"I'll stop, if you don't like it."
+
+[stg_086d.120304]
+Asuham
+"No... Well... That is... I mean... If you absolutely insist..."
+
+[stg_086d.120384]
+Jaboli
+"He's happy about it..."
+
+[stg_086d.120416]
+Kejinan
+"What's this...? So all that hate for the Black Southern Cross was just love turned inside out?"
+
+[stg_086d.120512]
+Asuham
+"It was not! This man is the scoundrel who hurt my sister Karin, and then went off and left her!"
+
+[stg_086d.120608]
+Karin
+"Please stop it, Brother!"
+
+[stg_086d.120656]
+Asuham
+"Karin! What are you doing here?!"
+
+[stg_086d.120704]
+Jaboli
+"This lady is Lord Asuham's sister?!"
+
+[stg_086d.120752]
+Asuham
+"It can't be... Karin! Did you come all this way after Gain?!"
+
+[stg_086d.120832]
+Karin
+"I did not! I came to take back my brother, who goes charging in without listening to a word people say!"
+
+[stg_086d.120928]
+Asuham
+"Nguh!"
+
+[stg_086d.120960]
+Gain
+"Your sister seems to know your character well."
+
+[stg_086d.121024]
+Asuham
+"B-but... Gain is here too! What will you do, Karin?!"
+
+[stg_086d.121104]
+Karin
+"With wild gentlemen, a love of one night is enough... Come, let us go back to London and start over."
+
+[stg_086d.121200]
+Asuham
+"Huh...? Ah... aah..."
+
+[stg_086d.121232]
+Kejinan
+"What a wimp. He can't stand up to his own little sister."
+
+[stg_086d.121296]
+Karin
+"As far as I can see, you are members of the Siberian Railway..."
+
+[stg_086d.121376]
+Karin
+"If you like, why not come with us? You seem to have been good to my brother, so allow me at least to find you work."
+
+[stg_086d.121504]
+Kejinan
+"Really?! We've only just lost our jobs, right at this moment!"
+
+[stg_086d.121584]
+Enge
+"Whew... This is what you call meeting Buddha in hell."
+
+[stg_086d.121632]
+Jaboli
+"And on top of that, you'll take us to London, the city of my dreams...!"
+
+[stg_086d.121712]
+Karin
+"Brother, I shall have you become aware of your position as the heir to our house."
+
+[stg_086d.121792]
+Asuham
+"Ah... aah..."
+
+[stg_086d.121824]
+Gain
+"Um... Well... Karin Boone..."
+
+[stg_086d.121872]
+Karin
+"I wish you well too, Charlet. I shall be praying from afar for your ever greater success."
+
+[stg_086d.121968]
+Gain
+"Uh... about our child..."
+
+[stg_086d.122016]
+Karin
+"You need not trouble yourself. My child is growing up healthy. Well then, good day to you."
+
+[stg_086d.122112]
+Gain
+"'My' child, huh...? She's a harder lady than I thought..."
+
+[stg_086d.122192]
+Gain
+"...Shaking off my regrets, and going on an Exodus... That's not bad either."
+
+[stg_086d.122272]
+Sara
+"Gainer... Have you found an Exodus of your very own?"
+
+[stg_086d.122336]
+Gainer
+"When I was Overfrozen, I heard everybody's voices, and I understood..."
+
+[stg_086d.122416]
+Gainer
+"I'm still nowhere near being a champ or a king."
+
+[stg_086d.122480]
+Jiron
+"That goes without saying!"
+
+[stg_086d.122528]
+Garrod
+"The only place you're the champ is in the world of games!"
+
+[stg_086d.122592]
+Gainer
+"That's why...! I thought I'd try harder in the real world too!"
+
+[stg_086d.122672]
+Matthieu
+"Looks like we got in the way of your closing line. Now, go on with the rest."
+
+[stg_086d.122752]
+Gainer
+"Never mind... The mood's broken now anyway..."
+
+[stg_086d.122816]
+Renton
+"You were going to say your big line, weren't you? 'Sara... I want to be your champ,' or something."
+
+[stg_086d.122896]
+Gainer
+"The mind-reading Overskill?!"
+
+[stg_086d.122944]
+Stoner
+"So he hit the bull's-eye..."
+
+[stg_086d.122976]
+{HERO}
+"Heehee... It is your second bold confession, is it not?"
+
+[stg_086d.123024]
+Sara
+"Please stop teasing us like that!"
+
+[stg_086d.123072]
+Eureka
+"Sara... Your face is all red."
+
+[stg_086d.123104]
+Cynthia
+"Hmm... I didn't know you were so passionate, Gainer."
+
+[stg_086d.123168]
+Gainer
+"That's... um..."
+
+[stg_086d.123200]
+Cynthia
+"When I first played you in the Overman Battle, you were a little champ who was only in a world of his own."
+
+[stg_086d.123312]
+Gainer
+"I was able to change. By going on an Exodus."
+
+[stg_086d.123360]
+Cynthia
+"Then maybe I'll do it too. An Exodus, together with you and Sara."
+
+[stg_086d.123440]
+Sara
+"You're joining {SQUAD} too, Cynthia?"
+
+[stg_086d.123472]
+Cynthia
+"I found a Dominator that still moves, you see. I think it'll be useful."
+
+[stg_086d.123552]
+Martina
+"That's a good idea, Cynthia. Go and experience all sorts of things, to hone your Oversense too."
+
+[stg_086d.123648]
+Cynthia
+"Yes, Grandmother. I'm going to see all kinds of things besides games and fighting."
+
+[stg_086d.123728]
+Gainer
+"And for that, we've got to start by protecting our world."
+
+[stg_086d.123808]
+Bello
+"Look who's got the cool lines! That's our guy, aiming to be the real champ!"
+
+[stg_086d.123888]
+Adette
+"But our next destination's a bit far away, you lot!"
+
+[stg_086d.123952]
+Gainer
+"Where are we going?"
+
+[stg_086d.124000]
+Gauli
+"To the moon. If we don't stop Logos and the aliens who are nesting there, the fighting will cover the whole world."
+
+[stg_086d.124096]
+Loran
+"So the day has finally come to go to the moon..."
+
+[stg_086d.124144]
+Garrod
+(Wait for me, Tiffa... We'll be there to save you soon...)
+
+[stg_086d.124224]
+Sara
+"Well then! For Cynthia joining us, and before our new departure!"
+
+[stg_086d.124288]
+Sara
+"{SQUAD}, hey, hey, hooo!!"
+
+[stg_086d.124336]
+Cynthia
+"Hooo!"
+
+[stg_086d.124368]
+Gainer
+"Hooo!"
+
+[stg_086d.124400]
+{HERO}
+"Sorry for gettin' in the way of your closin' line. Now, go on with the rest."
+
+[stg_086d.124480]
+{HERO}
+"I hit the bingo, did I?!"
+
+[stg_086d.124512]
+Mel
+"Eeeek! His second bold confession!!"
+
+[stg_086d.124560]
+Sara
+"Stop teasing us like that, will you?!"
+
+[stg_086d.124608]
+Bello
+"Look who's got the cool lines! Mr. Overheat!"
+
+[stg_086d.124688]
+Sara
+"Don't call Gainer by such a stifling name!"
+
+[stg_086d.124752]
+{HERO}
+"That kinda stung me too!"
+
+[stg_086d.124816]
+Arthur
+"Orders to return...?!"
+
+[stg_086d.124848]
+Talia
+"The official ones came down just now. We're to rejoin the main ZAFT force as quickly as possible."
+
+[stg_086d.124928]
+Arthur
+"You mean that we're to leave {SQUAD}, don't you...?"
+
+[stg_086d.124992]
+Talia
+"That's not the only instruction that was given to us."
+
+[stg_086d.125056]
+Arthur
+"What do you mean by that...?"
+
+[stg_086d.125088]
+Talia
+"...Give me a little time, Arthur. I want to take my time and think over the intent of that order for myself..."
+
+[stg_086d.125200]
+Arthur
+"Understood. I'll treat this matter as top secret."
+
+[stg_086d.125280]
+Talia
+"Thank you. ...What's the schedule for {SQUAD} from here on?"
+
+[stg_086d.125360]
+Arthur
+"After resupplying at Trinity City, they'll go straight up to space."
+
+[stg_086d.125456]
+Arthur
+"The Iron Gear and the Freeden will stay on the ground, and take charge of the search for the Great Singularity."
+
+[stg_086d.125552]
+Arthur
+"Also, Captain Elchi and several others from those two ships will be going along to space."
+
+[stg_086d.125648]
+Talia
+(If {SQUAD} goes up to space, they'll be a force that tips the balance of the war...)
+
+[stg_086d.125728]
+Talia
+(Will I be able to do it...? To shoot them from behind...?)
+
+[stg_086d.125808]
+Gainer
+"Renton, what are you going to do with that Wheel?"
+
+[stg_086d.125872]
+Renton
+"It's one I've got two of, so I thought I'd sell it at the bazaar and put the money toward a Blue Stone."
+
+[stg_086d.125968]
+Garrod
+"{SQUAD}'s going up to space, so there'll be no Lifting for a while."
+
+[stg_086d.126048]
+Renton
+"But I want to feel the Trapar in my heart all the time."
+
+[stg_086d.126112]
+Gainer
+"You know... sometimes you turn into a poet."
+
+[stg_086d.126160]
+Citizen
+"You there...! Could you let me see that Wheel for a moment?!"
+
+[stg_086d.126240]
+Renton
+"Y-yes!"
+
+[stg_086d.126272]
+Citizen
+"This is the novelty version that Crie made in collaboration with Ponte Presse!"
+
+[stg_086d.126368]
+Garrod
+"Crie? Ponte Presse?"
+
+[stg_086d.126416]
+Renton
+"Crie's a sports brand in our world, and Ponte Presse is a magazine for young people."
+
+[stg_086d.126512]
+Citizen
+"The rare item that I've been looking for all this time, in a world like this... and by chance! What a stroke of luck!"
+
+[stg_086d.126624]
+Citizen
+"You! Please sell me this Wheel! I'll get the money together!"
+
+[stg_086d.126688]
+Renton
+"Mister... If you like, you can have it."
+
+[stg_086d.126752]
+Citizen
+"Do you mean it, my boy?!"
+
+[stg_086d.126784]
+Moondoggie
+"Hey, y'know... Weren't you gonna sell that thing?"
+
+[stg_086d.126864]
+Renton
+"It's okay, Doggie. ...I'm sure he'll take good care of the Wheel."
+
+[stg_086d.126976]
+Renton
+"I think it'll be happier too, if somebody like that has it."
+
+[stg_086d.127056]
+Citizen
+"Thank you! Thank you so much!"
+
+[stg_086d.127104]
+Citizen
+"If you like, please take this in return."
+
+[stg_086d.127168]
+Garrod
+"What's this round thing?"
+
+[stg_086d.127216]
+Gidget
+"Is it a toy robot? It's kind of cute..."
+
+[stg_086d.127280]
+Citizen
+"I bought it at the market over there. Though it seems that the electronic brain in it is broken."
+
+[stg_086d.127392]
+Renton
+"Then since you're offering, I'll take it. Take good care of the Wheel, won't you?"
+
+[stg_086d.127488]
+Citizen
+"Thank you. As a fellow Lifter, I'll never forget you."
+
+[stg_086d.127568]
+Renton
+"That's nice... Being able to be so wild about something you love, even when you're older."
+
+[stg_086d.127664]
+Garrod
+"But hey, your rare item's turned into a broken toy."
+
+[stg_086d.127744]
+Renton
+"Oh well, it's fine. It'll make a present for Maeter and Linck."
+
+[stg_086d.127824]
+Gidget
+"But maybe this little guy... is hiding an amazing secret..."
+
+[stg_086d.127904]
+Garrod
+"What secret?"
+
+[stg_086d.127936]
+Gidget
+"Like working as the sub-pilot of a Mobile Suit, or turning into a giant and eating up the enemy..."
+
+[stg_086d.128032]
+Moondoggie
+"That's goin' too far, no matter how you look at it."
+
+[stg_086d.128080]
+Gainer
+"Anyway, let's try to repair the electronic brain. Mr. Amuro or Kamille might be able to fix it."
+

@@ -1,0 +1,2156 @@
+[stg_071.48128]
+President
+"The capital's garrison has been all but wiped out too...!"
+
+[stg_071.48176]
+Wesley
+"Mr. President, please evacuate, quickly! We have begun to transfer the Space-Time Control Device too!"
+
+[stg_071.48256]
+President
+"To think that what I thought of as the worst case would come true..."
+
+[stg_071.48320]
+Chiram Soldier
+"All machines, charge! Buy time until the President and the Space-Time Control Device have been evacuated!"
+
+[stg_071.48400]
+Olson
+"Stop! Don't go near that thing carelessly!"
+
+[stg_071.48464]
+Stellar
+"Stay away, you gnats!!"
+
+[stg_071.48512]
+Athena
+"That machine, is it a monster?!"
+
+[stg_071.48544]
+Olson
+"Damn those Federation Forces...! To burn the city down indiscriminately, even if it's to get the Space-Time Control Device!"
+
+[stg_071.48640]
+Bask
+"Hmph... Not bad at all, for a machine that Djibril put together, and the dregs of Phantom Pain."
+
+[stg_071.48752]
+Bask
+"Watch closely, Scirocco. I'll teach you how a war is fought."
+
+[stg_071.48848]
+Sting
+"Tch... If I were in the Destroy, I could do that too. It'd be a piece of cake."
+
+[stg_071.48944]
+Neo
+"Don't complain, Sting. There's such a thing as being suited to a machine."
+
+[stg_071.49024]
+Sting
+"But where'd you find that woman Stellar? I've got a feeling I've seen her before..."
+
+[stg_071.49120]
+Neo
+"...She's a replacement from above. It's nothing for you to worry about."
+
+[stg_071.49184]
+Neo
+(Sting, who's lost Auel, went through adjustment again, to stabilize his mind...)
+
+[stg_071.49280]
+Neo
+(Stellar, who'd been a prisoner of the enemy, was terribly weak too, and there was nothing for it but to readjust her...)
+
+[stg_071.49376]
+Neo
+(And then Stellar was adjusted to be the pilot of that machine... of the Destroy...)
+
+[stg_071.49472]
+Stellar
+"Haah... haah..."
+
+[stg_071.49504]
+Neo
+(That they've forgotten each other must be a mercy to them... Considering what's to come...)
+
+[stg_071.49600]
+Neo
+(...Sorry, ZAFT kid... I swore to you, who set Stellar free, that I wouldn't make her fight anymore, but...)
+
+[stg_071.49712]
+Neo
+(I've gone and broken my promise to you...)
+
+[stg_071.49760]
+Jamaican
+"Colonel Bask! The ships of {SQUAD} are coming!"
+
+[stg_071.49824]
+Bask
+"Damn that ZAFT...! So they've come to make the Chiram owe them a favor."
+
+[stg_071.49888]
+Jamaican
+"No, sir! This is the unit that was active in South Ameria!"
+
+[stg_071.49984]
+Olson
+"It's Kei and the others...!"
+
+[stg_071.50016]
+{HERO}
+"This is awful...! The city's a wreck!"
+
+[stg_071.50064]
+Duke
+"It may be a war, but to destroy a city like this..."
+
+[stg_071.50144]
+Marin
+"Is that the power of that machine...?!"
+
+[stg_071.50192]
+Renton
+"A huge black Gundam...?!"
+
+[stg_071.50240]
+Garrod
+"The New Federation's even built a thing like that?!"
+
+[stg_071.50304]
+Jamil
+"A strategic weapon for wide-area destruction...! Is this the machine that wiped out the Chiram garrison?!"
+
+[stg_071.50400]
+Roger
+"It has an ominous shape... It is truly an apostle of destruction."
+
+[stg_071.50464]
+Kei
+"It's you in that Device, isn't it, Olson?! Are you all right?!"
+
+[stg_071.50544]
+Olson
+"More or less. Athena's made it through too."
+
+[stg_071.50608]
+Athena
+(Kei Katsuragi... A Singularity, just like Uncle Olson... And my father...)
+
+[stg_071.50704]
+Kei
+"Olson! We're going to hit that monster machine! You two help us too!"
+
+[stg_071.50784]
+Olson
+"Have you made up your mind to come back to the Chiram?"
+
+[stg_071.50832]
+Kei
+"That's not it! ...But how can I leave it alone, when they do something like this right in front of my eyes?!"
+
+[stg_071.50912]
+Jiron
+"It's true that we're... wanted drifters, but we won't stand for a thing like this."
+
+[stg_071.50992]
+Ryoma
+"The New Earth Federation...! To think that they'd go this far...!"
+
+[stg_071.51040]
+Holland
+"That's how it is with the military... They never think any more of people's lives than of insects!"
+
+[stg_071.51152]
+Kei
+"Did you hear that, Olson? We're not fighting for the sake of some country..."
+
+[stg_071.51232]
+Kei
+"We're fighting for the people who are alive!"
+
+[stg_071.51296]
+Olson
+"For the people..."
+
+[stg_071.51328]
+Kei
+"If you think that all's well as long as your own country's fine, then you're no different from the New Federation."
+
+[stg_071.51408]
+Kei
+"If you get that, then you help too! And you, Athena!"
+
+[stg_071.51472]
+Athena
+"Don't you give me orders!"
+
+[stg_071.51504]
+Kei
+"If you're a daughter, then listen to your father!"
+
+[stg_071.51552]
+Athena
+"I haven't accepted you...! As if I'd accept a man who made Mother unhappy as my father!"
+
+[stg_071.51648]
+Olson
+"...We're falling back, Athena."
+
+[stg_071.51696]
+Athena
+"But! To leave the protection of our own country to people from other countries...!"
+
+[stg_071.51776]
+Olson
+"A country can be rebuilt... But if the world collapses, everything's over."
+
+[stg_071.51864]
+Athena
+"!"
+
+[stg_071.51888]
+Olson
+"Let's go. We're going to join up with the unit transferring the Space-Time Control Device."
+
+[stg_071.51968]
+Athena
+"Roger that."
+
+[stg_071.52000]
+Kei
+"Olson..."
+
+[stg_071.52032]
+Olson
+"Kei... I understand what you think now. ...Now it's your turn to give me some time."
+
+[stg_071.52112]
+Kei
+"Then leave this place to us. I've been in your debt ever since our days at the military academy."
+
+[stg_071.52208]
+Olson
+"I'm grateful, Kei. But don't die on me..."
+
+[stg_071.52272]
+Gainer
+"That man from the Chiram just now... Do you know him, Kei?"
+
+[stg_071.52352]
+Kei
+"Olson D. Verne... He's been my best friend since before Break the World."
+
+[stg_071.52432]
+Kei
+"Though he was thrown into this world five years earlier than me, so he's gotten a bit old."
+
+[stg_071.52528]
+Mimsy
+"So he's the Singularity of the Chiram..."
+
+[stg_071.52576]
+Kei
+"Don't worry, Mimsy. He did invite me, but I don't mean to go to the Chiram."
+
+[stg_071.52656]
+{HERO}
+"Talk later, Kei! Now that ya've shown off in front o' your pal, don't ya go an' mess it up!"
+
+[stg_071.52736]
+Jamil
+"All machines, get ready to attack! The target's that huge Gundam, the core of the enemy's strength!"
+
+[stg_071.52832]
+Matthieu
+"We're counting on you, Freedom guy! I'm expecting a lot from you!"
+
+[stg_071.52912]
+Kira
+"Y-yes...!"
+
+[stg_071.52944]
+Apollo
+"What's with that guy...? I thought so the last time, too. He's good, but he's got a weird smell..."
+
+[stg_071.53040]
+Apollo
+"I can't tell if he's up for it or not."
+
+[stg_071.53104]
+Hayato
+"Heh... He must be surprised at how ill-mannered we are."
+
+[stg_071.53168]
+Silvia
+"Even though they kidnapped a bride from Orb themselves?!"
+
+[stg_071.53232]
+Cagalli
+"That couldn't be helped! That's how I think of it now, too!"
+
+[stg_071.53312]
+Jun
+"Isn't that... Cagalli Yula Athha, the princess of Orb?!"
+
+[stg_071.53392]
+Sirius
+"That is quite a different impression from the footage that I saw on the UN..."
+
+[stg_071.53456]
+Pierre
+"Princesses who don't live up to the name aren't that rare, are they, big brother?"
+
+[stg_071.53536]
+Silvia
+"What's that supposed to mean, Pierre?!"
+
+[stg_071.53600]
+Apollo
+"Shut up, Princess Ditz! This ain't the day to be ditzy!"
+
+[stg_071.53680]
+Kira
+"...If this kind of fighting goes on, our world will repeat that tragedy all over again..."
+
+[stg_071.53776]
+Kira
+"That... can't be allowed... For the sake of that, I..."
+
+[stg_071.53840]
+Cagalli
+"Kira..."
+
+[stg_071.53872]
+Ennil
+(Kira Yamato... You're too kind... Yes... so kind that it's only a step away from being soft.)
+
+[stg_071.53968]
+Ennil
+(You're going to let me see it... that resolve of yours...)
+
+[stg_071.54032]
+Chandra
+"There's a unit approaching this area!"
+
+[stg_071.54096]
+Miriallia
+"That signal's...?!"
+
+[stg_071.54128]
+Kira
+"Athrun...!"
+
+[stg_071.54160]
+Elchi
+"If it's the Minerva...! Then it's the {SQUAD} from ZAFT!"
+
+[stg_071.54208]
+Duke
+"Koji..."
+
+[stg_071.54240]
+Shinn
+"You people...! What are you doing with the likes of the Archangel?!"
+
+[stg_071.54320]
+Gainer
+"Shinn..."
+
+[stg_071.54352]
+Quattro
+"Captain Jamil, are you mercenaries of the Chiram now?"
+
+[stg_071.54432]
+Jamil
+"No, we're not. We're fighting of our own will."
+
+[stg_071.54496]
+Tetsuya
+"It sounds good, but that means you're still drifting around on a whim, like always."
+
+[stg_071.54576]
+Sirius
+"I cannot let that pass, Tetsuya Tsurugi."
+
+[stg_071.54624]
+Kamille
+"First you joined hands with the Federation, and today you're fighting the Federation... I can't trust people like that...!"
+
+[stg_071.54736]
+{HERO}
+"H-hey! Wait a second, Kamille! What are ya talkin' about?!"
+
+[stg_071.54816]
+Holland
+"Leave 'em alone, Repairman! These guys are ZAFT's pets now, and they've gone rotten to the core!"
+
+[stg_071.54912]
+Marin
+"The massacre of the aliens was one example of that, huh...?"
+
+[stg_071.54960]
+Kappei
+"Shut up, S-1er! As if you people could understand how we feel!"
+
+[stg_071.55040]
+Duke
+"Stop it, Kappei!"
+
+[stg_071.55072]
+Koji
+"Duke Fleed... We're already walking different roads..."
+
+[stg_071.55152]
+Ryoma
+"What are you talking about, Koji?! You're the ones who've changed!"
+
+[stg_071.55216]
+Apollo
+"Damn it! Looks like these guys really have turned into lapdogs!"
+
+[stg_071.55296]
+Shinn
+"What...?! Say that one more time!"
+
+[stg_071.55344]
+Athrun
+"Stop it, Shinn! For now, stopping the Federation in front of us comes first!"
+
+[stg_071.55424]
+Amuro
+"Loran and Toshiya and the others are holding off the enemies around us! We'll hit the enemy's main body!"
+
+[stg_071.55520]
+Talia
+"All machines, concentrate your attacks on that black machine, the core of the enemy!"
+
+[stg_071.55600]
+Shaya
+"Wh-what shall we do...? Are we going to have to fight the other {SQUAD}...?"
+
+[stg_071.55680]
+Jamil
+"As long as they've come to stop the Federation too, they won't attack us."
+
+[stg_071.55776]
+Holland
+"But be careful. If they make any funny moves, don't hold back."
+
+[stg_071.55856]
+Renton
+"No... To fight people who used to be our comrades...!"
+
+[stg_071.55920]
+{HERO}
+"Calm down, Renton! That's only if they come at us!"
+
+[stg_071.55984]
+Jiron
+"Damn it! I just pray that it won't come to that!"
+
+[stg_071.56048]
+Kira
+"Athrun..."
+
+[stg_071.56080]
+Cagalli
+"Why...?! Why won't you understand, Athrun?!"
+
+[stg_071.56160]
+Athrun
+"Kira, Cagalli... I..."
+
+[stg_071.56208]
+Stellar
+"Uaaaaaaaah!!"
+
+[stg_071.56240]
+Jiron
+"Damn iiiit! There's no handling that thing!"
+
+[stg_071.56304]
+Roger
+"It appears that the pilot is fighting in a state of derangement!"
+
+[stg_071.56368]
+Shinn
+"Damn it! What the hell is that monster?!"
+
+[stg_071.56416]
+Stellar
+"Uuh... uoooooooh! Uooooooh!!"
+
+[stg_071.56480]
+Shinn
+"Why are you doing something like this?! Why do you want to kill people that badly?!"
+
+[stg_071.56560]
+Neo
+"...Stop it..."
+
+[stg_071.56592]
+Neo
+"Stop it, kid!"
+
+[stg_071.56624]
+Shinn
+"Neo Lorrnoke...?!"
+
+[stg_071.56656]
+Neo
+"The one in that thing is... Stellar!"
+
+[stg_071.56704]
+Shinn
+"!"
+
+[stg_071.56720]
+Lunamaria
+"What's the matter, Shinn?!"
+
+[stg_071.56768]
+Shinn
+"In that thing... Stellar's inside..."
+
+[stg_071.56816]
+Amuro
+"The Federation's Extended, the one that Shinn let go?!"
+
+[stg_071.56880]
+Kamille
+"Shinn! If we don't stop Stellar, this battle won't end!"
+
+[stg_071.56960]
+Shinn
+"But how?!"
+
+[stg_071.57008]
+Kamille
+"They're that huge...! We'll stop them moving without hitting the cockpit!"
+
+[stg_071.57104]
+Shinn
+"How could I do something like that in a melee like this?!"
+
+[stg_071.57168]
+Kamille
+"You're going to do it! If you don't, it'll be like it was with Four!"
+
+[stg_071.57248]
+Shinn
+"Kamille..."
+
+[stg_071.57280]
+Gainer
+"The pilot of that black machine... Is it somebody Shinn knows?"
+
+[stg_071.57360]
+Gain
+"But there's nothing we can do. That young lady's... in no state to listen to what we say."
+
+[stg_071.57456]
+Garrod
+"What does Shinn mean to do...?!"
+
+[stg_071.57504]
+Amuro
+"Shinn... It's as Kamille says. Settle this with your own hands."
+
+[stg_071.57584]
+Shinn
+"...If that's the only way... then I'll do it...! I've got no choice but to do it!"
+
+[stg_071.57664]
+Stellar
+"......"
+
+[stg_071.57696]
+Shinn
+"Stellar...! I'll keep my promise to protect you!"
+
+[stg_071.57760]
+Stellar
+"No... Don't... Nooooo!!"
+
+[stg_071.57808]
+Shinn
+"Stellar! I'm coming now! I'm coming for you!!"
+
+[stg_071.57856]
+Stellar
+"Noooooooo!!"
+
+[stg_071.57904]
+Athrun
+"That pilot! Has she lost control?!"
+
+[stg_071.57968]
+Stellar
+"Nooooo! Dying's bad... No... I'm scared!!"
+
+[stg_071.58032]
+Cagalli
+"At this rate the city really will be wiped out!!"
+
+[stg_071.58096]
+Stellar
+"No! Noooooooo!!"
+
+[stg_071.58144]
+Shinn
+"Stellar! Stellar! It's me! It's Shinn!!"
+
+[stg_071.58208]
+Stellar
+"No! Nooooooooo!! Dying's bad! No! I'm scared!!"
+
+[stg_071.58288]
+Shinn
+"Stellar! It's all right, Stellar! You're not going to die!"
+
+[stg_071.58344]
+Stellar
+"!"
+
+[stg_071.58368]
+Shinn
+"I'll...! I'll protect yooou!"
+
+[stg_071.58416]
+Stellar
+"...Shinn..."
+
+[stg_071.58448]
+Shinn
+"Stellar...?"
+
+[stg_071.58480]
+Stellar
+"Shinn! Shinn!!"
+
+[stg_071.58512]
+Murrue
+"It's stopped moving?!"
+
+[stg_071.58544]
+Kira
+"!"
+
+[stg_071.58560]
+Neo
+"I won't let you get Stellar!"
+
+[stg_071.58592]
+Stellar
+"Neo!"
+
+[stg_071.58624]
+Neo
+"So this is as far as I go...!"
+
+[stg_071.58656]
+Stellar
+"Neooo!!"
+
+[stg_071.58688]
+Stellar
+"How dare you do that to Neo!"
+
+[stg_071.58720]
+Shinn
+"Stop it, Stellar! Stellaaar!"
+
+[stg_071.58768]
+Stellar
+"Uwaaaaaaaah!!"
+
+[stg_071.58816]
+Kira
+"Enough! Stop iiit!!"
+
+[stg_071.58864]
+Stellar
+"Stay awaaay!!"
+
+[stg_071.58896]
+Stellar
+"Ah..."
+
+[stg_071.58912]
+Shinn
+"Stellaaaaar!!"
+
+[stg_071.58944]
+Stellar
+"Shinn... you came... to see me...?"
+
+[stg_071.58992]
+Shinn
+"Yeah...! Yeah!"
+
+[stg_071.59024]
+Stellar
+"Shinn... said... he'd protect... Stellar..."
+
+[stg_071.59072]
+Shinn
+"Stellar!"
+
+[stg_071.59104]
+Stellar
+"Shinn... I love you..."
+
+[stg_071.59136]
+Shinn
+"Stellaaaaaaaar!!"
+
+[stg_071.59184]
+Garrod
+"Damn it... Was there... no other way for it to end...?"
+
+[stg_071.59248]
+Kira
+"I've... done it again... But... there was no other way..."
+
+[stg_071.59312]
+Kira
+"But... like this..."
+
+[stg_071.59344]
+Mome
+"The Federation Forces are going home!"
+
+[stg_071.59392]
+Captain
+"Their trump card has been taken out. It is only natural."
+
+[stg_071.59440]
+Mimsy
+"I wonder if the attack on the Chiram will stop now..."
+
+[stg_071.59504]
+Kei
+"It'd be nice if it did, but..."
+
+[stg_071.59536]
+Ryoma
+"The King Beal and the Argama..."
+
+[stg_071.59584]
+Elchi
+"Please explain it to us, Mr. Heizaemon! What's the meaning of this?!"
+
+[stg_071.59664]
+Heizaemon
+"...Now that we've taken different roads, there's no need for words between us."
+
+[stg_071.59728]
+Bright
+"We have no intention of interfering with you. We only hope that you won't become our enemies..."
+
+[stg_071.59824]
+Pala
+"What are you talking about?! You're under ZAFT's command, and you're doing all sorts of terrible things!"
+
+[stg_071.59920]
+Kamille
+"...You're the ones who take advantage of a world in confusion, and disturb the order...!"
+
+[stg_071.60000]
+Kappei
+"I've lost all respect for you guys...! If you mean to become our enemies, then I won't go easy on you!"
+
+[stg_071.60096]
+Duke
+"Kappei..."
+
+[stg_071.60128]
+Athrun
+"Kira... I'm going my own way... Please don't... turn up in front of me anymore..."
+
+[stg_071.60208]
+Shinn
+"Stellar... Stellar......"
+
+[stg_071.60240]
+Kamille
+"We're falling back, Shinn..."
+
+[stg_071.60272]
+Raita
+"What on earth is going on...?"
+
+[stg_071.60320]
+Oliver
+"Just what it looks like. That bunch got absorbed into ZAFT, and they've changed."
+
+[stg_071.60400]
+Sara
+"And that's how they attack civilians, and force people to obey PLANT...!"
+
+[stg_071.60496]
+Lowen
+"I am sure that they appeared today, too, because of some strategic intention of ZAFT's."
+
+[stg_071.60576]
+Hap
+"Did they come to hit the Federation while we wore it down, to loot in the confusion, or to make the Chiram owe them a favor...?"
+
+[stg_071.60704]
+Gain
+"Whichever it is, it doesn't feel good."
+
+[stg_071.60768]
+{HERO}
+"Let's go home. We've got no business stayin' here, either."
+
+[stg_071.60816]
+Mel
+"Darling... Won't we... ever be able to see Loran and Koji and the others again...?"
+
+[stg_071.60896]
+{HERO}
+"Who knows...? But if we stay here like this, I'm gonna start thinkin' about stuff I don't wanna..."
+
+[stg_071.60976]
+Bask
+"Eeeh! We've all but achieved our goal! There's no need to stay here any longer!"
+
+[stg_071.61072]
+Bask
+"I'm falling back! I leave the rest to you!!"
+
+[stg_071.61120]
+Neo
+"And the rest can be left to the pawns, is that it...?"
+
+[stg_071.61184]
+Neo
+"I just can't stand it... honestly!"
+
+[stg_071.61216]
+Sting
+"Gaaah! If only I had a stronger machine too!"
+
+[stg_071.61280]
+Sting
+"Then Auel! And Stellar!!"
+
+[stg_071.61344]
+Neo
+(Forgive me, Sting... In the end I couldn't save anyone, not you, not Auel, not Stellar...)
+
+[stg_071.61440]
+Neo
+"But I'm the captain of Phantom Pain! I'll avenge my men!"
+
+[stg_071.61520]
+Neo
+"Ngh... So this is as far as I go too!!"
+
+[stg_071.61568]
+Stellar
+"Neo! Neooo!!"
+
+[stg_071.61600]
+Stellar
+"Uaaaaaaaaaah!!"
+
+[stg_071.61648]
+Hikaru
+"That pilot, has she lost control?!"
+
+[stg_071.61712]
+Duke
+"I do not know! But at this rate the city will be wiped out!"
+
+[stg_071.61776]
+Garrod
+"Damn it! Won't the battle end unless we beat that thing?!"
+
+[stg_071.61856]
+Shinn
+"I'm going to save Stellar, no matter what! As if I'd get shot down!!"
+
+[stg_071.61920]
+Witz
+"That Shinn... Can he still fight?!"
+
+[stg_071.61968]
+Roybea
+"I give up... Does that mean his explosive power's gotten even better?"
+
+[stg_071.62064]
+Talia
+"If we're shot down here, there'll be no way to stop the New Federation from running wild! Hold her together somehow!"
+
+[stg_071.62160]
+Arthur
+"Roger! Maintenance crew, quickly, patch up the damaged sections!!"
+
+[stg_071.62224]
+Shinn
+"Stellar! It's me, it's Shinn! Don't you know me?!"
+
+[stg_071.62288]
+Stellar
+"Uaaaah! Go away from here!!"
+
+[stg_071.62352]
+Athrun
+"What are you doing, Shinn?! First, stop that machine!"
+
+[stg_071.62416]
+Shinn
+"I know that! But...!"
+
+[stg_071.62464]
+Stellar
+"Uaaaaaaaah!"
+
+[stg_071.62496]
+Shinn
+"Stellar...! Just hold on for a little while! I'm going to save you now!!"
+
+[stg_071.62576]
+Stellar
+"Stay away! Disappear!! Just disappeeeear!!"
+
+[stg_071.62640]
+Kamille
+"This girl... has been readjusted...!"
+
+[stg_071.62688]
+Kamille
+"People aren't weapons! Like something like this can be allowed!!"
+
+[stg_071.62768]
+Shinn
+"You...! You promised that you wouldn't make Stellar fight!!"
+
+[stg_071.62848]
+Neo
+"I won't make excuses... I broke my promise to you..."
+
+[stg_071.62912]
+Shinn
+"I won't forgive you! Anyone who tries to make Stellar fight, I'll never!"
+
+[stg_071.62992]
+Neo
+"Even so, I can't let myself be killed! For the sake of protecting Stellar, too!!"
+
+[stg_071.63088]
+Garrod
+"If we beat this thing, the enemy will fall apart! I'll stop it!"
+
+[stg_071.63152]
+Tiffa
+"Garrod...! You mustn't take that person's life!"
+
+[stg_071.63216]
+Garrod
+"I know, Tiffa! I don't know what the story is, but this is somebody Shinn knows!"
+
+[stg_071.63312]
+Garrod
+"I don't know if I can do it, but I'll try to stop just the machine from moving!"
+
+[stg_071.63392]
+Jamil
+"This pilot...! She isn't simply deranged...! Is something disturbing her mind...?!"
+
+[stg_071.63504]
+Jamil
+"If I knew that, could I not only stop the machine, but save the pilot too...?!"
+
+[stg_071.63600]
+Jiron
+"The Greta Gary, the same model as the Iron Gear, was bigger than this thing!"
+
+[stg_071.63696]
+Jiron
+"As if I'd flinch at a difference in size! With men, it's how big your heart is that counts!!"
+
+[stg_071.63776]
+Gainer
+"What's this... feeling...?! I feel the same kind of unease as when I was fighting Cynthia!"
+
+[stg_071.63872]
+Sara
+"What do you mean, Gainer?!"
+
+[stg_071.63920]
+Gainer
+"This pilot's heart is being bound by something!"
+
+[stg_071.63984]
+Gainer
+"Don't aim for the cockpit! Just stop the machine from moving!"
+
+[stg_071.64064]
+Gain
+"We're up against a machine as big as this...! We won't get anywhere by the book!"
+
+[stg_071.64144]
+Gain
+"I don't want any needless damage...! Sorry, but I'm going to shoot through the cockpit!!"
+
+[stg_071.64240]
+Duke
+"This figure, destroying the city indiscriminately, is a devil's...!"
+
+[stg_071.64304]
+Duke
+"How can you do something so cruel to your fellow human beings?! Do you mean to destroy each other?!"
+
+[stg_071.64400]
+Ryoma
+"The Getter won't lose in power! I'll stop it head-on!"
+
+[stg_071.64480]
+Ryoma
+"There must be a minimum of rules, even in a war! I'll show no mercy to anybody who doesn't keep them!"
+
+[stg_071.64576]
+Marin
+"This machine... It's clearly made for large-scale destruction!"
+
+[stg_071.64656]
+Marin
+"Damn it! How can the Earthlings use a weapon like this on people of their own planet?!"
+
+[stg_071.64752]
+Apollo
+"I don't like it one bit! That huge thing, just blastin' away at everybody from up there!"
+
+[stg_071.64848]
+Apollo
+"I'm used to beatin' up bastards like that! Ya'd better be ready!!"
+
+[stg_071.64928]
+Kei
+"You've been too naughty, young lady! I can't leave you alone when you've done this much!"
+
+[stg_071.65024]
+Kei
+"It isn't because Chiram's my home country, but I'm going to stop you!"
+
+[stg_071.65104]
+Holland
+"How many people do you think are dyin' 'cause you're runnin' wild?!"
+
+[stg_071.65200]
+Holland
+"There are things you can't do, even if it's a war! Get that through your head!!"
+
+[stg_071.65296]
+Renton
+"Stop it! The people of the city have got nothing to do with the war!"
+
+[stg_071.65360]
+Eureka
+"...That pilot... I'm sure that she's just like I was before... Fighting without knowing what it means..."
+
+[stg_071.65456]
+Renton
+"Then we've got to stop her all the more! Somebody's got to teach her that you mustn't do things like this!"
+
+[stg_071.65568]
+Roger
+"A city being destroyed... A black giant standing among the flames..."
+
+[stg_071.65632]
+Roger
+"This sight stirs my Memories..."
+
+[stg_071.65696]
+Roger
+"Are these memories mine, or are they the Big O's...?!"
+
+[stg_071.65776]
+Kira
+"Stop it already! If this fighting goes on, our world will...!"
+
+[stg_071.65840]
+Kira
+"...I've got no choice but to be ready for it...! To stop this machine!!"
+
+[stg_071.65920]
+{HERO}
+"That's enough o' that, little lady! You're goin' way too far!"
+
+[stg_071.66000]
+Mel
+"It's no good, Darling! This pilot's... completely lost herself!"
+
+[stg_071.66080]
+{HERO}
+"If she's like that, there's no point in lecturin' her! Then we'll stop her by force!"
+
+[stg_071.66176]
+Kei
+"You're the Captain who saved me when I came to this world!"
+
+[stg_071.66256]
+Neo
+"Sorry, but I'm a soldier... I only saved you because I was ordered to."
+
+[stg_071.66336]
+Kei
+"And this massacre's a mission too, is it?! Then just quit an army that gives orders like that!!"
+
+[stg_071.66432]
+Shinn
+"If we let the Federation do as it likes any longer, the war won't end...!"
+
+[stg_071.66512]
+Shinn
+"I'll stop it! You people, and the war, with this power!"
+
+[stg_071.66576]
+Kamille
+"Why do you spread the fighting?! Do you want to satisfy your own ambitions so badly that you'd go this far?!"
+
+[stg_071.66672]
+Kamille
+"It was people like you who killed Four...! I... won't allow fighting like this!"
+
+[stg_071.66768]
+Koji
+"Stop it, just stop it! What are you people after?!"
+
+[stg_071.66832]
+Koji
+"Don't drag in people who've got nothing to do with it! If you want to fight, then we'll take you on!!"
+
+[stg_071.66928]
+Tetsuya
+"To you people, are the lives of anybody who's not from your own country the same as insects'...?!"
+
+[stg_071.67008]
+Tetsuya
+"There's no need to hold back with people like that! I'll crush you!!"
+
+[stg_071.67072]
+Kappei
+"Stop it, you guuuys!! Stop dragging in people who've got nothing to do with the war!!"
+
+[stg_071.67168]
+Kappei
+"Think about how the people whose homes got burned down feel! I'll never forgive you guys!!"
+
+[stg_071.68992]
+Jamil
+"Captain Ramius, how does the battle in the Chiram stand?"
+
+[stg_071.69056]
+Murrue
+"The New Federation Forces are moving south through North Ameria. The Chiram garrisons along the border seem to have been all but wiped out."
+
+[stg_071.69152]
+Lowen
+"The New Federation is a gathering of the greatest powers of each of the worlds, and its national strength is immense."
+
+[stg_071.69232]
+Lowen
+"A sudden invasion by such a power is not something that a single country can withstand."
+
+[stg_071.69312]
+Sara
+"I'd heard that the Archangel had gone to Gallia, after covering us at the Great Cavern..."
+
+[stg_071.69408]
+Sara
+"How did you learn of the Federation's invasion of the Chiram?"
+
+[stg_071.69472]
+Murrue
+"We exchange information with journalists who are gathering news all over the world."
+
+[stg_071.69568]
+Murrue
+"It was a message from one of them that let us know about this invasion of the Chiram."
+
+[stg_071.69664]
+Shingo
+"So it's real-time information, faster than the UN's bulletins..."
+
+[stg_071.69728]
+Toniya
+"And that's why you contacted us through Ennil."
+
+[stg_071.69808]
+Murrue
+"Yes... I thought that she was sure to go to you."
+
+[stg_071.69888]
+Murrue
+"It was a good thing that we'd decided on a communication code, just in case."
+
+[stg_071.69968]
+Sara
+"But at this rate, won't the Chiram's capital fall before we get there, too?"
+
+[stg_071.70064]
+Murrue
+"About that... It seems that ZAFT has also sent a unit to intercept the Federation."
+
+[stg_071.70160]
+Jamil
+"So PLANT supports the Chiram..."
+
+[stg_071.70208]
+Sara
+"Then it looks like they'll be able to hold out somehow."
+
+[stg_071.70272]
+Murrue
+"But it seems that the unit they sent isn't being very active."
+
+[stg_071.70352]
+Jamil
+"They're waiting to see what happens... What on earth are they after...?"
+
+[stg_071.70416]
+Lowen
+"This is only a guess, but might Chairman Dullindal not be thinking of using this chance to annex the Chiram?"
+
+[stg_071.70528]
+Murrue
+"...It isn't out of the question."
+
+[stg_071.70576]
+Jamil
+"I thought that Chairman Dullindal wanted the war to end soon, but to resort to something like that..."
+
+[stg_071.70688]
+Lowen
+"That is exactly why he will wait until the New Federation and the Chiram have exhausted each other, and then form an alliance."
+
+[stg_071.70800]
+Lowen
+"That way, he can strengthen his footing against the Federation without wearing down ZAFT."
+
+[stg_071.70896]
+Jamil
+"So winning is the quickest way to end the war... There's something to be said for that, but..."
+
+[stg_071.70992]
+Murrue
+"We think that both the way the New Federation does things and ZAFT's way of doing things warp the world."
+
+[stg_071.71104]
+Jamil
+"I agree, Captain Ramius. ...We're a gathering of people who belong to no nation and no organization."
+
+[stg_071.71200]
+Jamil
+"That's exactly why we want to resist such an outrage, as a gathering of individuals."
+
+[stg_071.71280]
+Jamil
+"Though I don't know how far we'll be able to go..."
+
+[stg_071.71344]
+Murrue
+"Captain Jamil... So it wasn't a mistake to contact you after all."
+
+[stg_071.71440]
+Murrue
+"We, too, mean to do everything we can for this world."
+
+[stg_071.71520]
+Jamil
+"We'll probably join up in the capital of the Chiram... And that will be the greatest battlefield."
+
+[stg_071.71632]
+Murrue
+"We've been ready for it since the day we left Orb."
+
+[stg_071.71744]
+ 
+                    - Chiram - Office of the President -
+
+[stg_071.71792]
+President
+"How does the battle stand, Vice Admiral Wesley?"
+
+[stg_071.71840]
+Wesley
+"After the border garrison, the New Federation's new weapon is breaking through our interception lines too, one after the other."
+
+[stg_071.71936]
+Wesley
+"At this rate, we expect the enemy to reach this capital the day after tomorrow."
+
+[stg_071.72016]
+President
+"Wesley... Prepare to evacuate. We'll move the Space-Time Control Device out."
+
+[stg_071.72096]
+Wesley
+"But...!"
+
+[stg_071.72128]
+President
+"There can be no mistake that what the New Federation's after is the Space-Time Control Device that we've developed."
+
+[stg_071.72208]
+Wesley
+"Damn them...! To burn the land of the Chiram because they want the device...!"
+
+[stg_071.72288]
+President
+"The Space-Time Control Device and Project D mean that much."
+
+[stg_071.72352]
+President
+"It's ironic... Just when I thought that the fools had finally realized how serious things are, this is the result..."
+
+[stg_071.72464]
+Wesley
+"The New Federation includes the Atlantic Federation, which was a puppet of Blue Cosmos. It's as self-righteous and aggressive as ever..."
+
+[stg_071.72592]
+President
+"But I won't let either the world or the Chiram come to an end. That's what Project D is for."
+
+[stg_071.72672]
+Wesley
+"Then I'll arrange for the transfer at once."
+
+[stg_071.72736]
+President
+"I'm counting on you... The survival of the Chiram depends on Project D."
+
+[stg_071.72816]
+Olson
+"......"
+
+[stg_071.72848]
+President
+"Olson... You will take command of the capital's defense force."
+
+[stg_071.72912]
+Olson
+"Roger, sir."
+
+[stg_071.72944]
+President
+"But I won't allow you to die... If the worst comes to the worst, survive, even if you have to sacrifice others."
+
+[stg_071.73040]
+Olson
+"Mr. President..."
+
+[stg_071.73072]
+President
+"Space-Time Repair, by the newly developed Space-Time Control Device..."
+
+[stg_071.73136]
+President
+"I don't doubt our country's technology, but it's only a partial application of the Space/Time Oscillation Bomb that brought about Break the World."
+
+[stg_071.73264]
+Olson
+"You mean that you have doubts about how complete it is...?"
+
+[stg_071.73312]
+President
+"I'm not saying that. ...But I have to think of the worst case. And that includes an attack by the Federation."
+
+[stg_071.73408]
+President
+"For that, I need you to survive. As a Singularity, who can repair space-time."
+
+[stg_071.73504]
+Olson
+"I'll engrave those words on my heart..."
+
+[stg_071.73552]
+President
+"I'm counting on you, Captain Olson. If anything happens to Project D, you and Kei Katsuragi will repair space-time."
+
+[stg_071.73648]
+President
+"I believe that the two of you will let the Chiram live on."
+
+[stg_071.73712]
+Olson
+"Yes, sir..."
+
+[stg_071.73744]
+Shinn
+"...Stellar... Can you hear me...? It's all right now..."
+
+[stg_071.73808]
+Shinn
+"There's nothing scary anymore... and nothing that hurts... so..."
+
+[stg_071.73872]
+Shinn
+"There's nothing left... that'll frighten you... Nobody's... going to come and bully you..."
+
+[stg_071.73968]
+Shinn
+"So... don't worry... and sleep well... Become one of those stars..."
+
+[stg_071.74032]
+Shinn
+"...I said that I'd protect you... I... said that I'd protect you..."
+
+[stg_071.74096]
+Shinn
+"Stellar... I'm sorry... I'm sorry... Uuh..."
+
+[stg_071.74144]
+Kamille
+"Shinn..."
+
+[stg_071.74176]
+Shinn
+"Kamille... We..."
+
+[stg_071.74208]
+Kamille
+"...We... couldn't do anything again... Not a thing..."
+
+[stg_071.74272]
+Shinn
+"I'll... never... forgive them... War... the people who make war..."
+
+[stg_071.74352]
+Kamille
+"Neither... will I... So that they'll... never again... create girls like Four..."
+
+[stg_071.74448]
+Shinn
+(I'm sorry... I'm so sorry, Stellar...)
+
+[stg_071.74496]
+Kamille
+(Four... I...)
+
+[stg_071.74560]
+Gain
+"But still... why did the Federation invade the Chiram...?"
+
+[stg_071.74624]
+Roger
+"It is a puzzling strategy. I hear that the two were on friendly terms, if only on the surface."
+
+[stg_071.74720]
+Kei
+"...If it's the Chiram, then maybe it's got to do with Space-Time Repair after all...?"
+
+[stg_071.74800]
+Roger
+"I heard from Shaya about the advancing collapse of space-time. That certainly seems the most likely reason."
+
+[stg_071.74928]
+Lowen
+"According to General Edel, the Chiram's Space-Time Control Technology is far more advanced than the Federation's."
+
+[stg_071.75024]
+Gainer
+"Did they attack to get hold of that?"
+
+[stg_071.75104]
+Roger
+"I do not think so. From the way they fought, it looks less like taking something than like destroying it."
+
+[stg_071.75216]
+Roybea
+"But they ought to know too that space-time's going to collapse at this rate."
+
+[stg_071.75312]
+Kei
+"A way to stop Space-Time Collapse that isn't the Singularities or the Chiram's technology... Has the Federation got one...?"
+
+[stg_071.75408]
+Holland
+"......"
+
+[stg_071.75440]
+Jamil
+"Do you have an idea, Holland?"
+
+[stg_071.75488]
+Holland
+"It's not at a level where I can tell you about it yet, though..."
+
+[stg_071.75552]
+{HERO}
+"Don't put on airs. Let's hear it, for now."
+
+[stg_071.75616]
+Holland
+"Sorry, Repairman. This is one thing I can't just go and talk about."
+
+[stg_071.75712]
+Holland
+(The answer's probably the Ageha Plan... So Dewey's... finally startin' to move in earnest...)
+
+[stg_071.75824]
+Norman
+"So this is where you all are."
+
+[stg_071.75872]
+Roger
+"Has something happened, Norman?"
+
+[stg_071.75920]
+Norman
+"They say that Chairman Dullindal is about to send a message to the whole world through the UN."
+
+[stg_071.76032]
+Lowen
+"The Chairman of the PLANT Supreme Council, at a time like this...?"
+
+[stg_071.76096]
+Gainer
+"Is he going to protest against the New Federation's invasion of the Chiram?"
+
+[stg_071.76160]
+Gain
+"Maybe so... But to the whole world, that's a pretty grand gesture."
+
+[stg_071.76240]
+Jamil
+"Norman, please gather everyone on the Archangel. Let's listen to the Chairman's message together."
+
+[stg_071.76352]
+Norman
+"Certainly."
+
+[stg_071.76416]
+Garrod
+"Are you guys the crew of the Archangel?"
+
+[stg_071.76480]
+Neumann
+"Yes, that's right. Some of you helped us when we left Orb, too, but it's the first time we've met face-to-face like this."
+
+[stg_071.76592]
+Matthieu
+"So which one of you's the Desert Tiger? I've got to say hello to him, at least."
+
+[stg_071.76672]
+Miriallia
+"He had something to do, and went up into space."
+
+[stg_071.76736]
+Pala
+"Wow... If he broke through the Conflict Zone to go to space, it must be something really important."
+
+[stg_071.76816]
+Jamil
+"Where's Captain Ramius?"
+
+[stg_071.76864]
+Miriallia
+"I'm very sorry. The Captain has stepped out just now."
+
+[stg_071.76928]
+Neumann
+"The Captain... must have gone to that man..."
+
+[stg_071.76976]
+Chandra
+"That Federation soldier who The Storm, or whatever he's called, brought in..."
+
+[stg_071.77056]
+Murdoch
+"I can't blame her. I was surprised too, when I saw that man's face..."
+
+[stg_071.77152]
+Neumann
+"His ID tag said Neo Lorrnoke... But the face under the mask was somebody we know..."
+
+[stg_071.77264]
+Murdoch
+"Major Mu La Flaga... I thought that he'd been killed in action at Jachin Due, but he was alive..."
+
+[stg_071.77376]
+Kira
+"......"
+
+[stg_071.77392]
+Cagalli
+"I wonder what Chairman Dullindal's going to talk about..."
+
+[stg_071.77456]
+Kira
+"I don't know... But I'm sure that his words will move the world again..."
+
+[stg_071.77536]
+Ennil
+"Kira Yamato... You were the hero of the day today."
+
+[stg_071.77600]
+Kira
+"Ennil..."
+
+[stg_071.77632]
+Ennil
+"You're the one who beat the enemy's trump card. Shouldn't you be a bit prouder of it?"
+
+[stg_071.77712]
+Kira
+"...That was all I could do back then... Because the city would've been completely wiped out if I hadn't..."
+
+[stg_071.77808]
+Cagalli
+"Stop it, you! Kira's not fighting because he likes it!"
+
+[stg_071.77888]
+Ennil
+"Is that so? Then what did you kidnap the princess and break out of Orb for?"
+
+[stg_071.77984]
+Kira
+"That's..."
+
+[stg_071.78016]
+Ennil
+"For somebody who's started a fight against the whole world, you're awfully naive..."
+
+[stg_071.78096]
+Ennil
+"Or do you think that you can do something without getting your own hands dirty?"
+
+[stg_071.78176]
+Cagalli
+"I told you to stop it! I won't allow you to say anything more that misleads Kira!"
+
+[stg_071.78272]
+Ennil
+"I'm sorry, Princess. ...In our world, everybody fought desperately to live..."
+
+[stg_071.78384]
+Ennil
+"Even if it meant taking somebody's life..."
+
+[stg_071.78432]
+Ennil
+"Don't get me wrong. I don't mean to blame you one bit. Because there was nothing else you could do about that."
+
+[stg_071.78544]
+Ennil
+"But someday, you're going to die."
+
+[stg_071.78592]
+Ennil
+"With half-hearted resolve like that, you can't win against somebody who really comes at you with their life on the line."
+
+[stg_071.78704]
+Cagalli
+"You...!"
+
+[stg_071.78736]
+Ennil
+"Let's leave it at that. It's time for the Chairman's message to start."
+
+[stg_071.78848]
+Dullindal
+"...Everyone, I am Gilbert Dullindal, Chairman of the PLANT Supreme Council."
+
+[stg_071.78944]
+Dullindal
+"Please forgive me for sending you such a message so suddenly, while the state of war between us of PLANT and the people of the Earth is still unresolved."
+
+[stg_071.79088]
+Dullindal
+"But I beg of you. I would like you, please, to listen."
+
+[stg_071.79168]
+Dullindal
+"I want you all to know it, now of all times. The reason why the flames of war still have not died down..."
+
+[stg_071.79264]
+Dullindal
+"The true reason, to begin with, why we have once more fallen into such a state of war."
+
+[stg_071.79360]
+Dullindal
+"...I believe that there are many of you who do not know of it yet, depending on whether your country's policy lets you have the information..."
+
+[stg_071.79472]
+Dullindal
+"The other day, the New Earth Federation Forces suddenly began an invasion of the Chiram, which had been a friendly nation."
+
+[stg_071.79568]
+Dullindal
+"A great force of the New Federation, and its new weapon, wiped out the Chiram capital, together with its people, who had no time to flee."
+
+[stg_071.79680]
+Dullindal
+"We tried at once to stop them, but I am sorry to say that the result was a great many victims."
+
+[stg_071.79792]
+Dullindal
+"Why did it come to this...? ...Before thinking about the reason, I would first like you to recognize the facts."
+
+[stg_071.79904]
+Dullindal
+"The New Earth Federation, which speaks of keeping order in this Multiverse, and claims to be the highest organ that unifies the will of all humanity..."
+
+[stg_071.80016]
+Dullindal
+"It is they who burned these people down like this, together with their whole city. This is how they do things...!"
+
+[stg_071.80128]
+Dullindal
+"This world is a place where people of various standpoints live. Differences of opinion must surely arise there."
+
+[stg_071.80240]
+Dullindal
+"And yet the Earth Federation tried to silence them by force! Is this the unity of humanity that they speak of?!"
+
+[stg_071.80368]
+Dullindal
+"Why...?! Why do they do such things?! Why do they take up guns, instead of talking?!"
+
+[stg_071.80480]
+Dullindal
+"That peace is not to be allowed! That we must fight! Who is it that says so?! And why?!"
+
+[stg_071.80576]
+Dullindal
+"Why must we not join hands with each other?!"
+
+[stg_071.80656]
+Meer
+"...This war was surely born of the confusion that came with the birth of a new world, the Multiverse."
+
+[stg_071.80768]
+Meer
+"But we can't go on like this...! There is no peace of mind in a world where people do nothing but shoot at each other!"
+
+[stg_071.80880]
+Meer
+"We must already know more than enough of the endless chain of hatred, and of the pain!"
+
+[stg_071.80976]
+Meer
+"Please, once you've wiped away the tears that cover your eyes, look ahead!"
+
+[stg_071.81040]
+Meer
+"Once you've cried out that sorrow, listen this time to what the other person has to say!"
+
+[stg_071.81120]
+Meer
+"And so let us create a world that overflows with kindness and light!"
+
+[stg_071.81216]
+Meer
+"That must be the true wish of us all for this new world too!"
+
+[stg_071.81312]
+Dullindal
+"...And yet, there are those who will do anything to get in the way of that. In the darkness that has gathered from many worlds..."
+
+[stg_071.81424]
+Dullindal
+"They tell people to fight, to fight, for the sake of their own profit! They pass off their own egos as the order of the world, and bury the truth in the dark..."
+
+[stg_071.81536]
+Dullindal
+"They try to manipulate people at will...! It is clear that the Earth Federation's outrages too are due to them, pulling the strings from behind!"
+
+[stg_071.81664]
+Dullindal
+"Blue Cosmos, which loathes the Coordinators as a dangerous mistake, and the complex of the munitions industry behind it, the merchants of death, 《Logos》..."
+
+[stg_071.81808]
+Dullindal
+"Do you know that the Titans too, who oppress those who have emigrated to space as a dangerous element, act under their command?"
+
+[stg_071.81936]
+Dullindal
+"Those who rule the Earth Federation from the shadows..."
+
+[stg_071.81984]
+Dullindal
+"Their name is the Sage Council...! It is they who are the true enemy of us all, who wish for peace!"
+
+[stg_071.82096]
+ 
+    - New Earth Federation headquarters, Sage Council -
+
+[stg_071.82144]
+Jamitov
+"Damn that Dullindal...! He had already found out even about our existence!"
+
+[stg_071.82224]
+Kuzemi
+"This cannot be...! Does he mean to make public the names of those who cooperate with the Sage Council?!"
+
+[stg_071.82304]
+Djibril
+"Make him stop! Cut the UN lines right now! What is Edel Bernal doing?!"
+
+[stg_071.82416]
+Dullindal
+"Everyone... Humanity now faces a crisis without precedent."
+
+[stg_071.82496]
+Dullindal
+"In order for us to live on in this world of chaos, where we cannot even know what tomorrow will bring, humanity must become one!"
+
+[stg_071.82608]
+Dullindal
+"And so I hereby declare that we shall fight to destroy those who would obstruct it... the true enemy of the world, the Sage Council!"
+
+[stg_071.82736]
+Sara
+"The ones who control the world from the shadows, the Sage Council..."
+
+[stg_071.82784]
+Benkei
+"So they're the ringleaders behind all the bad things that the New Federation does!"
+
+[stg_071.82848]
+Renton
+"Amazing...! That Chairman Dullindal went and exposed it to the whole world!"
+
+[stg_071.82944]
+Gidget
+"The one next to him was the famous Lacus Clyne, wasn't it?"
+
+[stg_071.83024]
+Moondoggie
+"A joint show o' the songstress of peace an' the messenger of justice... It gives me the shivers!"
+
+[stg_071.83104]
+Miriallia
+(But that Lacus Clyne is a fake... A double that Chairman Dullindal set up for political effect...)
+
+[stg_071.83216]
+Neumann
+(The real Lacus Clyne went to space with Commander Waltfeld...)
+
+[stg_071.83296]
+Sara
+"This is going to be a disaster... The Sage Council's collaborators that he announced are all leading figures in politics, business and the military..."
+
+[stg_071.83408]
+Jamil
+"So the Titans, Blue Cosmos and the Seiran family of Orb were all part of it..."
+
+[stg_071.83504]
+Stoner
+"He's good... Putting it together with footage of the invasion of the Chiram, that's an incredible impact."
+
+[stg_071.83600]
+Hap
+"I guess this message will turn the whole world upside down."
+
+[stg_071.83680]
+Daisuke
+"But it is far too hasty..."
+
+[stg_071.83728]
+Daisuke
+"What he says is certainly right... But I doubt whether doing it this way is really for the good of the world..."
+
+[stg_071.83840]
+{HERO}
+"Ain't it something ya can't help, if ya wanna squeeze the pus out?"
+
+[stg_071.83904]
+Holland
+"Pus...? This isn't anythin' as sweet as that..."
+
+[stg_071.83984]
+{HERO}
+"What do ya mean by that?"
+
+[stg_071.84016]
+Holland
+"ZAFT's got its base in the southern hemisphere. If they'd wanted to stop the New Federation, there was more that they could've done...!"
+
+[stg_071.84144]
+Jamil
+"From Captain Ramius's report too, I hear there are signs that ZAFT was waiting to see how the Federation Forces' invasion went."
+
+[stg_071.84256]
+Gainer
+"No...!"
+
+[stg_071.84288]
+Jiron
+"Then they left the Federation alone on purpose, until it had pushed as far as the capital...?!"
+
+[stg_071.84368]
+Holland
+"Some champion of justice he is...! I bet he let the Chiram die, so that his speech'd have the most effect!"
+
+[stg_071.84480]
+Hikaru
+"But didn't the Minerva come because ZAFT wanted to protect the Chiram?"
+
+[stg_071.84576]
+Lowen
+"...That too may have been a demonstration, to show the world that PLANT is in the right..."
+
+[stg_071.84688]
+Lowen
+"I do not want to accept it, but..."
+
+[stg_071.84736]
+Garrod
+"So Shinn and Kappei and the others have been turned into his pawns...!"
+
+[stg_071.84800]
+Holland
+"And we went and helped him along with it, just like he wanted...!"
+
+[stg_071.84880]
+Cagalli
+"No... To think that the Seirans and other people of Orb were collaborators of the Sage Council, too..."
+
+[stg_071.84960]
+Cagalli
+"But that means that they had collaborators all over the world! What does the Chairman mean to do by exposing that?!"
+
+[stg_071.85072]
+Kira
+"Cagalli... If what the people of {SQUAD} think is right..."
+
+[stg_071.85136]
+Kira
+"then Chairman Dullindal may be a more dangerous man than we think..."
+
+[stg_071.85216]
+Daisuke
+"Kira Yamato... I looked into the war between the Naturals and the Coordinators..."
+
+[stg_071.85312]
+Daisuke
+"And as I did, I was able to hear something about you as well."
+
+[stg_071.85376]
+Kira
+"About me...?"
+
+[stg_071.85408]
+Roger
+"Some rumors have reached my ears, too."
+
+[stg_071.85456]
+Roger
+"Kira Yamato, the hero of the last war... He went beyond the barrier between Naturals and Coordinators, and contributed greatly to ending the war..."
+
+[stg_071.85584]
+Roger
+"But after the war, he is supposed to have led a secluded life in Orb."
+
+[stg_071.85664]
+Hap
+"But you people came back to the battlefield. And with a big performance like kidnapping the bride of Orb, at that."
+
+[stg_071.85776]
+Daisuke
+"You said just now that Chairman Dullindal is dangerous..."
+
+[stg_071.85840]
+Kira
+"Yes..."
+
+[stg_071.85856]
+Jamil
+"We have our doubts about Chairman Dullindal's actions as well."
+
+[stg_071.85920]
+Jamil
+"For what we're going to do from here on, too, Kira... let us hear what you think."
+
+[stg_071.86000]
+Kira
+"I'm very sorry... Please wait just a little longer..."
+
+[stg_071.86064]
+{HERO}
+"Ya tell us to wait, but...!"
+
+[stg_071.86096]
+Kira
+"It's true that I can't believe in Chairman Dullindal..."
+
+[stg_071.86160]
+Kira
+"But I don't know if what we're doing is really right, either."
+
+[stg_071.86240]
+Kira
+"So to drag you people into that is..."
+
+[stg_071.86304]
+Jamil
+"...Understood. Then we'll go along with you, and find the answer for ourselves."
+
+[stg_071.86400]
+Kira
+"...Thank you very much..."
+
+[stg_071.86448]
+Cagalli
+(Kira... What is it that you're not sure about...?)
+
+[stg_071.86496]
+Cagalli
+(Don't tell me that you... Because you beat that black machine...)
+
+[stg_071.86576]
+Dewey
+"...That's Chairman Gilbert Dullindal for you. It was a magnificent speech, one that'll go down in history."
+
+[stg_071.86672]
+Scirocco
+"The masses are fond of an exaggerated performance. And give the vulgar a concrete target, and they leap at it."
+
+[stg_071.86800]
+Dewey
+"Then let us, the reformers, overthrow that concrete enemy. In order to succeed to the throne as well."
+
+[stg_071.86896]
+Scirocco
+"The last preparations will soon be in place. The report of it is the signal for the feast to begin."
+
+[stg_071.86976]
+Dewey
+"Operation Crusade... Let us begin the battle to save the world."
+
+[stg_071.87072]
+Mimsy
+"...What's wrong, Kei?"
+
+[stg_071.87104]
+Kei
+"It's a strange thing..."
+
+[stg_071.87136]
+Kei
+"I thought that the Chiram had nothing to do with me, but when I see the city burned down like this, somehow my heart starts to ache..."
+
+[stg_071.87248]
+Mimsy
+"I'm an Emaan, but this sight makes me sad, too..."
+
+[stg_071.87328]
+Hikaru
+"I'm sure that everybody in {SQUAD} is fighting because they don't want to see sights like this."
+
+[stg_071.87408]
+Daisuke
+"That is right... ...But people who have been beaten down will not stay broken forever, either."
+
+[stg_071.87504]
+Daisuke
+"Look... Over there they have already opened a bazaar."
+
+[stg_071.87568]
+Mimsy
+"Look, Kei! That's... the Market of an Emaan caravan!"
+
+[stg_071.87632]
+Kei
+"I'm surprised... I thought that the Emaan and the Chiram were enemies, but their prices are a real bargain."
+
+[stg_071.87728]
+Shaya
+"Don't underestimate us, Kei. The soul of an Emaan merchant is far stronger than grudges and hatred."
+
+[stg_071.87824]
+Kei
+"This is great! I'm no match for the toughness of the Emaan today!"
+
+[stg_071.87904]
+Mimsy
+"Hey, Kei... You've come all the way to the Chiram, so why don't you look for something to remember it by?"
+
+[stg_071.88000]
+Kei
+"You're right... It's a fact that this used to be my home country..."
+
+[stg_071.88064]
+Kei
+"Maybe I'll sell the Emaan pennant I've got on me, and buy something..."
+
+[stg_071.88160]
+Leeg
+"Kei... What's this vehicle?"
+
+[stg_071.88208]
+Gorv
+"Oh...? It runs on wheels? That's a pretty primitive thing."
+
+[stg_071.88272]
+Kei
+"This is a bike made in Chiram. It's treated as an antique, though, and they say that it hardly runs."
+
+[stg_071.88368]
+Lieea
+"Why did you buy a thing like that?"
+
+[stg_071.88416]
+Maaie
+"That's right. The Chiram's machines are behind the Emaan's in technology."
+
+[stg_071.88496]
+Kei
+"That's what gives it its charm. ...The truth is, this bike's... the same type as the one I rode in my old world."
+
+[stg_071.88592]
+Gorv
+"So it's a thing full of memories."
+
+[stg_071.88624]
+Kei
+"You could say that... I had all sorts of girls on the tandem seat of this thing."
+
+[stg_071.88704]
+Kei
+"Francesca, Madame Lynn, Francoise..."
+
+[stg_071.88768]
+Mome
+"Master Kei, you're drooling!"
+
+[stg_071.88816]
+Mimsy
+"You're disgusting! When the whole world's in an uproar over Chairman Dullindal's speech!"
+
+[stg_071.88912]
+Kei
+"I'm sorry, Mimsy. For talking about other girls in front of you."
+
+[stg_071.88976]
+Mimsy
+"I-it's got nothing to do with me! I'm going on ahead!"
+
+[stg_071.89040]
+Mome
+"Mimsy gets angry so quickly, doesn't she, Master Kei?"
+
+[stg_071.89104]
+Kei
+"No... It was my fault just now. I meant to make her a bit jealous, and it looks like I overdid it."
+
+[stg_071.89216]
+Kei
+(I'm sorry, Mimsy...)
+
+[stg_071.89248]
+Kei
+(...But I've... got one other girl, apart from you, who I have to take good care of...)
+
+[stg_071.89344]
+Kei
+(She's from the Chiram, and she's cheeky, but she's Tina's and my daughter... I've got to do something about it...)
+

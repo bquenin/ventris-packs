@@ -1,0 +1,4224 @@
+[stg_098.111184]
+ZAFT Officer
+"All teams are in position. In addition, we have the Jule Team standing by as a reserve."
+
+[stg_098.111280]
+Dullindal
+"What movements are there in the various regions?"
+
+[stg_098.111328]
+ZAFT Officer
+"There is some confusion, but it appears that most nations are quietly watching what we do."
+
+[stg_098.111424]
+Dullindal
+"That is the reality of this world. Everyone is lost as to tomorrow, and waits for someone's words..."
+
+[stg_098.111520]
+Dullindal
+"What is the situation in the space nearby?"
+
+[stg_098.111568]
+ZAFT Officer
+"Axis and the AEUG are keeping us in check from around the area, and the Federation Forces seem to be watching for their chance."
+
+[stg_098.111664]
+Dullindal
+"So the ones who will move against us are {SQUAD} after all..."
+
+[stg_098.111728]
+ZAFT Officer
+"Every organization has probably judged that our forces are inferior in strength."
+
+[stg_098.111824]
+Dullindal
+"The Federation means to take advantage of the breach that {SQUAD} make, and throw in its units..."
+
+[stg_098.111904]
+Dullindal
+"But that suits us very well too. How are the preparations for the item in question?"
+
+[stg_098.111984]
+ZAFT Officer
+"It seems that it'll take some more time, but we'll have it ready for certain."
+
+[stg_098.112064]
+Dullindal
+"So it is a contest against time... Just in case, call Captain Gladys for me."
+
+[stg_098.112160]
+ZAFT Officer
+"Roger, sir."
+
+[stg_098.112192]
+Rey
+"......"
+
+[stg_098.112208]
+Dullindal
+"It is a troubling thing. I proposed reconciliation at the conference table, but no one would lend an ear."
+
+[stg_098.112304]
+Dullindal
+"At this rate, it truly will never end."
+
+[stg_098.112368]
+Rey
+"But it cannot be helped. They do not listen to words."
+
+[stg_098.112448]
+Rey
+"If by any chance we were to yield to them here and now, the world would go back again into the darkness of chaos."
+
+[stg_098.112560]
+Rey
+"The history of lamenting and yet fighting on and on will not end, and one day it will be called the Black History."
+
+[stg_098.112656]
+Rey
+"I do not ever want to let the world become such a thing. Even if I am not there to see it."
+
+[stg_098.112752]
+Dullindal
+"Rey..."
+
+[stg_098.112784]
+Rey
+"The Destiny Plan... It must be carried out, without fail."
+
+[stg_098.112864]
+Dullindal
+"You are right."
+
+[stg_098.112896]
+ZAFT Officer
+"Report! {SQUAD} are entering the battle area!"
+
+[stg_098.112960]
+Dullindal
+"The curtain rises. On mankind's last battle..."
+
+[stg_098.113024]
+Bright
+"So that's Messiah...!"
+
+[stg_098.113072]
+Waltfeld
+"They've got Gondwana-class ships out too... This really is all-out war."
+
+[stg_098.113152]
+Lunamaria
+"But..."
+
+[stg_098.113184]
+Shinn
+(The Minerva and Rey haven't sortied...?)
+
+[stg_098.113248]
+Athrun
+"There's nothing for it but to fight..."
+
+[stg_098.113280]
+Neo
+"Yeah, now that we've come this far."
+
+[stg_098.113312]
+Kira
+"In the end, we go on fighting... But we'll end it here...!"
+
+[stg_098.113392]
+Shinn
+"Right!"
+
+[stg_098.113408]
+Lacus
+"To dream dreams, to wish for a future... That is the strength to live which is given to all life."
+
+[stg_098.113504]
+Lacus
+"Whatever we may gain, if our dreams and our future are sealed away..."
+
+[stg_098.113568]
+Lacus
+"Then we can do no more than merely exist, as something that has already perished."
+
+[stg_098.113648]
+Apollo
+"Ya can't call that livin'!"
+
+[stg_098.113712]
+Garrod
+"Yeah! It's not that I sympathize with those guys, but I won't accept the Destiny Plan!"
+
+[stg_098.113808]
+Kamille
+"This is a battle so that the world and its people can live."
+
+[stg_098.113872]
+Loran
+"I have no hesitation! Let's go!"
+
+[stg_098.113936]
+Lacus
+"We must fight. As lives that are living now."
+
+[stg_098.114000]
+Lacus
+"Against those who mean to destroy us, and the world of death that the Chairman holds out."
+
+[stg_098.114064]
+Kira
+"Yeah...!"
+
+[stg_098.114096]
+Kei
+"A fight song from the songstress herself, huh? That gets a guy fired up!"
+
+[stg_098.114160]
+Roger
+"Let us go forward with our heads held high. This is our choice."
+
+[stg_098.114224]
+Quattro
+(That's right... For the sake of the future, we have to win the present.)
+
+[stg_098.114304]
+Murrue
+"All units, begin the attack! We'll strike the defense force, and bring down Chairman Dullindal in Messiah!"
+
+[stg_098.114400]
+Rey
+"Shinn...!"
+
+[stg_098.114432]
+Shinn
+"Rey...! This is the fight that I chose! I'm not going to waver anymore!!"
+
+[stg_098.114512]
+Emma
+"A fleet's approaching this area! It's the Federation Forces!"
+
+[stg_098.114560]
+Quattro
+"All units, spread out! Here they come!"
+
+[stg_098.114608]
+Fa
+"What a number of them!"
+
+[stg_098.114640]
+Katz
+"So when it comes to strength, the Federation Forces really are on top!"
+
+[stg_098.114704]
+Dullindal
+"Now is the moment...!"
+
+[stg_098.114752]
+ZAFT Officer
+"Neo-GENESIS, stand by! Target, the Federation fleet!"
+
+[stg_098.114832]
+Scirocco
+"!"
+
+[stg_098.114848]
+Amuro
+"All units, evade! Messiah's about to do something!"
+
+[stg_098.114912]
+Dullindal
+"I will have you all disappear...! Neo-GENESIS, fire!!"
+
+[stg_098.114992]
+Yazan
+"So he doesn't care if his own side's there! You've really done it, Gilbert Dullindal!"
+
+[stg_098.115088]
+Jerid
+"Damn ZAFT! So they still had this much power?!"
+
+[stg_098.115152]
+Haman
+"So this is the trump card of Messiah... of Dullindal...!"
+
+[stg_098.115216]
+Neo
+"The GENESIS of Jachin Due...! That's a small version of it!"
+
+[stg_098.115280]
+Kira
+"He's brought that fortress in so close to the Earth... That means..."
+
+[stg_098.115344]
+Waltfeld
+"The Chairman plans to attack the forces that oppose him on Earth with that thing!"
+
+[stg_098.115424]
+Athrun
+"Then he's the same as my father... as Patrick Zala!"
+
+[stg_098.115488]
+Scirocco
+"That they'd have prepared something is just as I expected!"
+
+[stg_098.115552]
+Scirocco
+"There is time before it can fire a second shot! We shall settle this by then!"
+
+[stg_098.115632]
+Jamil
+"The Federation Forces mean to strike both us and the Alliance here!"
+
+[stg_098.115696]
+Holland
+"Near half of 'em got shot down, but it's still a hell of a fleet! What do we do, Quattro?!"
+
+[stg_098.115808]
+Quattro
+"Our objective is to end this war. We take on both...!"
+
+[stg_098.115888]
+Scirocco
+"Char Aznable, will you misjudge the state of the battle for the sake of your petty pride?"
+
+[stg_098.115968]
+Kamille
+"Paptimus Scirocco...! You damn...!"
+
+[stg_098.116032]
+Banjo
+"If you say that our battle's a foolish one, then before that, this war itself is the height of folly."
+
+[stg_098.116128]
+Duke
+"But we're going to fight! Believing that there's a future at the end of the battle!"
+
+[stg_098.116208]
+Jiron
+"It doesn't matter who we're up against, or how bad the odds are! Like we'd lose!"
+
+[stg_098.116288]
+Shinn
+"ZAFT, the New Federation, and this war too, we'll beat them all!!"
+
+[stg_098.116368]
+Lunamaria
+"Shinn! Look at Messiah!"
+
+[stg_098.116416]
+Shinn
+"What's that?!"
+
+[stg_098.116448]
+Athrun
+"The Minerva!"
+
+[stg_098.116480]
+Shinn
+"The Legend...! So Rey's come too!"
+
+[stg_098.116528]
+Dullindal
+"Soldiers of the Aprilius Alliance! When we win this battle, mankind shall greet a new age!"
+
+[stg_098.116640]
+Lancerow
+"Chairman Dullindal...! Has he come out to the front line himself?!"
+
+[stg_098.116704]
+{HERO}
+"To settle everything...!"
+
+[stg_098.116752]
+Scirocco
+"Dullindal... Is this his last performance?"
+
+[stg_098.116816]
+{HERO}
+"Same as that Scirocco fella over there an' our boss Quattro, he's got some guts!"
+
+[stg_098.116912]
+Dullindal
+"The Destiny Plan is the only method by which to overcome human desire, which is the seed of conflict!"
+
+[stg_098.117008]
+Dullindal
+"It is the ultimate system of salvation, for the future of mankind!"
+
+[stg_098.117088]
+Talia
+"...A system for managing society by genes. So he's finally declared that he'll introduce it..."
+
+[stg_098.117168]
+Arthur
+"The Chairman is serious, isn't he...?"
+
+[stg_098.117216]
+Talia
+"War is a part of politics... You could even say that the Chairman's been fighting for the sake of that..."
+
+[stg_098.117312]
+Arthur
+"The Destiny Plan is the Aprilius Alliance's true purpose..."
+
+[stg_098.117392]
+Talia
+(Gilbert... You...)
+
+[stg_098.117440]
+Haman
+"It seems that the forces of the Alliance had been told the outline of the Destiny Plan."
+
+[stg_098.117536]
+Athrun
+"So are the soldiers of ZAFT and the Revolutionary Army in favor of introducing it...?!"
+
+[stg_098.117616]
+Julie
+"For Coordinators, it's enough to tinker with their genes to fit the plan, after all."
+
+[stg_098.117712]
+Toshiya
+"Then in practice that plan's a system to rule over the Naturals?!"
+
+[stg_098.117808]
+Waltfeld
+"Probably. But Coordinators or not, I can't believe that every one of them agrees with it."
+
+[stg_098.117920]
+Jamil
+"At heart they too must be shaken. But I think they're persuading themselves, because it's the future that the Chairman has shown them."
+
+[stg_098.118048]
+Kamille
+"You mean they've given up thinking for themselves, and judging for themselves...?!"
+
+[stg_098.118112]
+Sandman
+"...The unease that the Multiverse gave to people... Has its influence reached even to a place like this...?"
+
+[stg_098.118208]
+Tetsuya
+"Like we'd lose to guys like that...! We swore that we'd think for ourselves, and not let the world turn into that!"
+
+[stg_098.118304]
+Amuro
+"To strike down Chairman Dullindal, do we have to fight Captain Gladys...?"
+
+[stg_098.118400]
+Loran
+"No..."
+
+[stg_098.118432]
+Quattro
+"...But there's no other way."
+
+[stg_098.118480]
+Lacus
+"To accept the Destiny Plan means death as a human being..."
+
+[stg_098.118560]
+Lacus
+"But those who do not obey it will be given death by force."
+
+[stg_098.118624]
+Lacus
+"Either way, if things go on like this, it is the end of the world."
+
+[stg_098.118688]
+Dullindal
+(So you come, Lacus Clyne...! And Kira Yamato!)
+
+[stg_098.118768]
+Lacus
+"Soldiers of the Aprilius Alliance. The future that the Chairman leads you to is not one that people wish for."
+
+[stg_098.118864]
+Lacus
+"If you still have in you the pride of wielding your strength for the sake of peace, then clear the way!"
+
+[stg_098.118960]
+Dearka
+"...What are you going to do, Yzak?"
+
+[stg_098.119008]
+Yzak
+"......"
+
+[stg_098.119040]
+Dearka
+"I'm just about at my limit. A world with a thing like the Destiny Plan in it gives me the creeps."
+
+[stg_098.119152]
+Dearka
+"If it came to that, dating a Natural girl would be absolutely out of the question."
+
+[stg_098.119264]
+Yzak
+"Shut up! We're members of ZAFT!"
+
+[stg_098.119328]
+Yzak
+"All units of the Jule Team, hold up the Federation's reinforcements, outside Neo-GENESIS's range!"
+
+[stg_098.119424]
+Yzak
+"Dearka, you take command! I'm going to find out what Kira and the others really have in mind!"
+
+[stg_098.119504]
+Dearka
+"...Got it. I leave the rest to you, Captain."
+
+[stg_098.119568]
+Loran
+"Those people are pulling back..."
+
+[stg_098.119616]
+Sochie
+"It looks like that princess's words had at least a little effect."
+
+[stg_098.119680]
+Ryoma
+"But there are still some who mean to fight!"
+
+[stg_098.119728]
+Eiji
+"If anything goes so long as the Chairman says it, then we've just gotta open their eyes for 'em!"
+
+[stg_098.119824]
+Toga
+"Yes...! The world will not change unless each and every one of us thinks for himself!"
+
+[stg_098.119904]
+Shinn
+(Rey... Please, understand that too...!)
+
+[stg_098.119968]
+Rey
+"Chairman, I will eliminate the enemies that come near the Minerva."
+
+[stg_098.120032]
+Dullindal
+"I am counting on you, Rey. Our targets are Paptimus Scirocco and {SQUAD}."
+
+[stg_098.120112]
+Scirocco
+"So at the end he wants to settle it with his own hands... Dullindal... You do resemble me after all."
+
+[stg_098.120224]
+Scirocco
+"But the world does not need two geniuses! All units, begin the attack! Strike the ZAFT flagship and {SQUAD}!"
+
+[stg_098.120320]
+Amuro
+"Let's do it, Captain Quattro...!"
+
+[stg_098.120368]
+Quattro
+"......"
+
+[stg_098.120400]
+Haman
+"Char..."
+
+[stg_098.120432]
+Kamille
+"Captain, you..."
+
+[stg_098.120464]
+Quattro
+"If whoever wins this battle has the duty to lead mankind, then I'll do what I can do too...!"
+
+[stg_098.120576]
+Quattro
+"As one human being who lives in this world!"
+
+[stg_098.120640]
+Miriallia
+"The Federation and the Alliance both have no forces left. The fighting in the surrounding area seems to be over too."
+
+[stg_098.120736]
+Waltfeld
+"Messiah's fallen silent too. It looks like they've no strength left over there to resist."
+
+[stg_098.120832]
+Meyrin
+"So it's over now..."
+
+[stg_098.120880]
+Lacus
+"No, not yet."
+
+[stg_098.120912]
+Shinn
+"...I'm going."
+
+[stg_098.120944]
+Lunamaria
+"Going where?!"
+
+[stg_098.120992]
+Shinn
+"Rey's in Messiah. I'm... going to go and fetch him!"
+
+[stg_098.121056]
+Athrun
+"I'll go too, Shinn. I'm worried about Kira."
+
+[stg_098.121104]
+Lunamaria
+"Shinn, Athrun... Be careful..."
+
+[stg_098.121152]
+Yzak
+"That idiot...! Rushing off without a thought for what comes after, again!"
+
+[stg_098.121216]
+Waltfeld
+"Don't say that. He's got things on his mind too, in his own way."
+
+[stg_098.121296]
+Lacus
+"Captain Jule, I thank you for your cooperation too."
+
+[stg_098.121360]
+Yzak
+"...I only thought about it and judged in my own way too. For PLANT, and for this world..."
+
+[stg_098.121456]
+Kamille
+"...Machines approaching...? These are...!"
+
+[stg_098.121504]
+Kamille
+"Miss Reccoa and Sarah...?"
+
+[stg_098.121552]
+Sarah
+"......"
+
+[stg_098.121568]
+Reccoa
+"This is 2nd Lieutenant Reccoa Londe and Sergeant Major Sarah Zabiarov, of the Titans."
+
+[stg_098.121664]
+Reccoa
+"We surrender to {SQUAD}."
+
+[stg_098.121696]
+Quattro
+"Reccoa Londe..."
+
+[stg_098.121728]
+Pala
+"What?! There were still Federation Forces left?!"
+
+[stg_098.121792]
+Carris
+"No! That's a Satellite Cannon!"
+
+[stg_098.121856]
+Jamil
+"The Frost brothers!"
+
+[stg_098.121888]
+Shagia
+"Paptimus Scirocco, who treated us as pawns, is dead...!"
+
+[stg_098.121968]
+Shagia
+"Gilbert Dullindal! You shall be struck down by us!"
+
+[stg_098.122032]
+Olba
+"Take this! Our anger and our hatred!!"
+
+[stg_098.122096]
+Meyrin
+"Messiah's command room is...!"
+
+[stg_098.122144]
+Garrod
+"You guys! You still hadn't given up?!"
+
+[stg_098.122208]
+Shagia
+"This is a ritual of our own."
+
+[stg_098.122256]
+Olba
+"Either way, Messiah's finished."
+
+[stg_098.122320]
+Jamil
+"What?!"
+
+[stg_098.122352]
+Chandra
+"! Energy reading from behind the Earth! I'm picking up a gigantic mass!"
+
+[stg_098.122432]
+Murrue
+"What did you say?!"
+
+[stg_098.122464]
+Holland
+"Is that...?!"
+
+[stg_098.122496]
+Scirocco
+"So this is as far as the Dogosse Giar goes...!"
+
+[stg_098.122544]
+Katz
+"Did they do it...?!"
+
+[stg_098.122576]
+Kamille
+"No, not yet!"
+
+[stg_098.122608]
+Scirocco
+"To think that I would come to use The O. You are indeed opponents not to be made light of...!"
+
+[stg_098.122688]
+Quattro
+"So you've come out, Scirocco...!"
+
+[stg_098.122736]
+Amuro
+"This pressure that chills me to the bone...! Is it coming from that man?!"
+
+[stg_098.122816]
+Scirocco
+"You have power enough to feel me, and yet you cannot understand my thinking. You are humans beyond all saving."
+
+[stg_098.122928]
+Kamille
+"It's your arrogance that calls up war in space!"
+
+[stg_098.122992]
+Reccoa
+"{SQUAD}, I won't let you harm Scirocco...!"
+
+[stg_098.123040]
+Sarah
+"I'll protect Master Paptimus, even at the cost of this life...!"
+
+[stg_098.123104]
+Kamille
+"Miss Reccoa, Sarah...! Has Scirocco drawn you in?!"
+
+[stg_098.123184]
+Scirocco
+"You vulgar creatures, who cannot understand genius, and are ruled by worthless sentiment. Pay the price for it!"
+
+[stg_098.123280]
+Kamille
+"Paptimus Scirocco! You, who can't even see the reality before your eyes!"
+
+[stg_098.123360]
+Scirocco
+"What is a child who is merely clever saying?! In the flow that is history, your existence is of no importance!"
+
+[stg_098.123472]
+Scirocco
+"I myself shall teach you that!"
+
+[stg_098.123520]
+Kamille
+"Please listen, Miss Reccoa! Scirocco's a dangerous man!"
+
+[stg_098.123600]
+Reccoa
+"I know that perfectly well! But I need him!"
+
+[stg_098.123680]
+Reccoa
+"What I couldn't get aboard the Argama, Scirocco will give me!"
+
+[stg_098.123760]
+Emma
+"Can't you be satisfied with your own way of living unless somebody gives you something?!"
+
+[stg_098.123840]
+Reccoa
+"Lieutenant Emma! You'll never understand how I feel!"
+
+[stg_098.123904]
+Emma
+"You were too much of a woman!"
+
+[stg_098.123952]
+Reccoa
+"That's right, I'm a woman! That's why I'm here now!"
+
+[stg_098.124016]
+Fa
+"Men and women... I still don't understand it very well! But I don't want to fight you, Miss Reccoa!"
+
+[stg_098.124112]
+Reccoa
+"Fa... Those honest feelings of yours... I've already lost them..."
+
+[stg_098.124192]
+Kamille
+"Miss Reccoa...!"
+
+[stg_098.124224]
+Reccoa
+"It isn't a question of whether Scirocco's right or not!"
+
+[stg_098.124304]
+Reccoa
+"But I've made up my mind! To live with him!"
+
+[stg_098.124368]
+Quattro
+"Reccoa...!"
+
+[stg_098.124400]
+Kamille
+"Miss Reccoa...! If you won't open your eyes, then I'll cut off the root of it all!"
+
+[stg_098.124496]
+Kamille
+"Stop it, Sarah! Haven't you noticed how dangerous Scirocco is?!"
+
+[stg_098.124576]
+Sarah
+"To me, Master Paptimus is everything! Whatever you say to me, that won't be shaken!"
+
+[stg_098.124672]
+Katz
+"Why, Sarah?! Why does it have to be Scirocco?!"
+
+[stg_098.124736]
+Sarah
+"Katz... Your kindness made me happy..."
+
+[stg_098.124784]
+Sarah
+"But I met Master Paptimus before I met you or Kamille."
+
+[stg_098.124864]
+Kamille
+"So you're the same as Miss Reccoa! You can't find yourself unless somebody gives you something!"
+
+[stg_098.124960]
+Sarah
+"Say whatever you like! I've offered up my life to Master Paptimus!"
+
+[stg_098.125040]
+Katz
+"Sarah!"
+
+[stg_098.125056]
+Kamille
+"Katz! We'll take away Sarah's power to fight! If we let her go on fighting like this, it'll be too late to undo it!"
+
+[stg_098.125168]
+Fa
+"Lieutenant Reccoa!"
+
+[stg_098.125200]
+Emma
+"Eject, Reccoa!"
+
+[stg_098.125232]
+Reccoa
+"Fa, Lieutenant Emma... Don't forget... Men do nothing but fight, and all they can think of is to use women as tools..."
+
+[stg_098.125344]
+Reccoa
+"So I... to Scirocco..."
+
+[stg_098.125392]
+Kamille
+"Miss Reccoa..."
+
+[stg_098.125424]
+{HERO}
+"Miss Reccoa... You... were too much of a woman..."
+
+[stg_098.125488]
+Haman
+"So she fought to fill that emptiness... What a sad woman..."
+
+[stg_098.125552]
+Quattro
+(Forgive me, Reccoa... All that I can do... is apologize...)
+
+[stg_098.125632]
+Kamille
+"Miss Reccoa... Did it come to this for you because you were a woman...?"
+
+[stg_098.125728]
+Sarah
+"I-I can't go on any further...?!"
+
+[stg_098.125776]
+Scirocco
+"Withdraw, Sarah! I shall decide everything after this!"
+
+[stg_098.125840]
+Sarah
+"I'm so sorry, Master Paptimus...!"
+
+[stg_098.125888]
+Kamille
+"Scirocco! Stop using Sarah for your own ends!"
+
+[stg_098.125968]
+Scirocco
+"If that is what you think, then think so. I am only guiding Sarah."
+
+[stg_098.126048]
+Scirocco
+"Yes... Just like this world, Sarah needs me."
+
+[stg_098.126128]
+Kamille
+"What conceit! You should know that it's you who binds Sarah!!"
+
+[stg_098.126208]
+Jerid
+"This is bad...! At this rate they'll concentrate their fire on me!"
+
+[stg_098.126272]
+Kamille
+"It's over, Jerid!"
+
+[stg_098.126320]
+Mouar
+"Jerid!!"
+
+[stg_098.126352]
+Jerid
+"Mouar! You..."
+
+[stg_098.126384]
+Mouar
+"I told you I'd protect you, Jerid..."
+
+[stg_098.126448]
+Jerid
+"Mouar!!"
+
+[stg_098.126480]
+Kamille
+"That pilot... shielded Jerid..."
+
+[stg_098.126544]
+Jerid
+"Uoooooooooh!!"
+
+[stg_098.126592]
+Loran
+"Can that pilot still fight?!"
+
+[stg_098.126656]
+Harry
+"Be careful! There is no telling what he will do!"
+
+[stg_098.126720]
+Kamille
+"Jerid!"
+
+[stg_098.126752]
+Jerid
+"Kamille! I can fight! No, I'm going to fight! For Mouar, and for myself!!"
+
+[stg_098.126848]
+Jerid
+"Kamille! You're my..."
+
+[stg_098.126896]
+Kamille
+(Jerid... What were you thinking of in your last moments...?)
+
+[stg_098.126960]
+Kamille
+(What meaning was there in a fight just to beat me...?)
+
+[stg_098.127024]
+Mouar
+"Jerid... Don't lose..."
+
+[stg_098.127072]
+Jerid
+"Uoooooh! Mouaaar!!"
+
+[stg_098.127120]
+Jerid
+"I won't forgive this...! I won't forgive you, {SQUAD}!"
+
+[stg_098.127168]
+Jerid
+"You're taking everything I have away from me! I'll crush you with these hands!!"
+
+[stg_098.127248]
+Kamille
+"Jerid...! Even now that it's come to this, you're still fighting out of a personal grudge?!"
+
+[stg_098.127328]
+Yazan
+"Now you've done it, Zeta! You really do know how to entertain me!"
+
+[stg_098.127408]
+Kamille
+"You! Don't play games with war!!"
+
+[stg_098.127456]
+Quattro
+"Kamille...!"
+
+[stg_098.127488]
+Amuro
+"The Zeta... is turning Kamille's will into power...?!"
+
+[stg_098.127552]
+Kamille
+"Uaaaaaaah!!"
+
+[stg_098.127584]
+Yazan
+"What is this?! I'm being overpowered?!"
+
+[stg_098.127648]
+Kamille
+"Life... Life is power! It's the power that holds up the universe!"
+
+[stg_098.127712]
+Kamille
+"And anybody who toys with it out of his own ego iiiiis...!!"
+
+[stg_098.127760]
+Yazan
+"Gwooooh! I'm ejecting!!"
+
+[stg_098.127808]
+Kamille
+"Haah... haah..."
+
+[stg_098.127840]
+Fa
+"Kamille... You..."
+
+[stg_098.127872]
+Amuro
+"So this is the power of the Zeta... of Kamille's will..."
+
+[stg_098.127936]
+Kamille
+"A battle like this can't be allowed...! People who wish for battle mustn't exist in this world!"
+
+[stg_098.128032]
+Yazan
+"Tch! Damn you, {SQUAD}! How dare you!!"
+
+[stg_098.128080]
+Scirocco
+"Not yet! This The O shall not fall yet!"
+
+[stg_098.128144]
+Quattro
+"Paptimus Scirocco! I won't let you do as you like with this world!"
+
+[stg_098.128224]
+Scirocco
+"I am no more than a witness to history. I believe that I see the world more calmly than you do."
+
+[stg_098.128320]
+Quattro
+"You say that I'm not calm?"
+
+[stg_098.128368]
+Scirocco
+"That is right. Is it not you who wants to have the world in your hands?"
+
+[stg_098.128448]
+Quattro
+"I only don't want the world to be led in the wrong direction!"
+
+[stg_098.128528]
+Scirocco
+"A world led by a man without even a clear vision will do nothing but stray!"
+
+[stg_098.128608]
+Haman
+"Be silent, Scirocco! There is no need for you to think about what comes after the war!"
+
+[stg_098.128688]
+Scirocco
+"You vixen...! One who aims to profit while others fight has no power to lead the world!"
+
+[stg_098.128768]
+Kamille
+"Paptimus Scirocco! What has to be eliminated is a man like you, who doesn't understand other people's pain!"
+
+[stg_098.128864]
+Kamille
+"As long as there are humans like that, fighting will never disappear from this world!"
+
+[stg_098.128944]
+Scirocco
+"Kamille Bidan! Do you deny the world that I show you?!"
+
+[stg_098.129024]
+Kamille
+"You're always an onlooker, and all you do is toy with people!"
+
+[stg_098.129088]
+Scirocco
+"I have the right to do so!"
+
+[stg_098.129136]
+Kamille
+"That arrogance turns people into cattle! You make tools of people!"
+
+[stg_098.129216]
+Scirocco
+"So the child babbles!"
+
+[stg_098.129248]
+Kamille
+"And that's the one thing, above all, that a human being mustn't do to another human being!"
+
+[stg_098.129328]
+Scirocco
+"What has happened... to the Zeta?! Is it a new weapon that I do not know of?!"
+
+[stg_098.129408]
+Kamille
+"You'd never understand! To Scirocco, who makes war his means, the power coming out through me is...!"
+
+[stg_098.129504]
+Scirocco
+"Power, you say?!"
+
+[stg_098.129536]
+Amuro
+"The Zeta's a machine that can give form to that power!"
+
+[stg_098.129600]
+Kamille
+"Uooooooooh!!"
+
+[stg_098.129648]
+Scirocco
+"Ugwoooooooooh!!"
+
+[stg_098.129680]
+Kamille
+"It's over, Scirocco!!"
+
+[stg_098.129728]
+Scirocco
+"But... I shall take your mind along with me...! Kamille Bidan!!"
+
+[stg_098.129808]
+Kamille
+"!"
+
+[stg_098.129824]
+Scirocco
+"Ngh! Is The O going to fall?!"
+
+[stg_098.129888]
+Haman
+"Be silent, Scirocco! There is no need for you to give thought to what comes after the war!"
+
+[stg_098.129968]
+Scirocco
+"What is this pressure?! Is it sealing off my movements?!"
+
+[stg_098.130048]
+Kamille
+"The Zeta's a machine that can give form to that power!!"
+
+[stg_098.130112]
+Scirocco
+"Ugwooooooooh!!"
+
+[stg_098.130160]
+Four
+"Kamille!"
+
+[stg_098.130192]
+Fa
+"Answer me, Kamille! Kamille!!"
+
+[stg_098.130240]
+Kamille
+"...I'm all right..."
+
+[stg_098.130272]
+Fa
+"Kamille!"
+
+[stg_098.130304]
+Kamille
+"I felt as if countless souls lent me their strength to beat Scirocco..."
+
+[stg_098.130400]
+Kamille
+"And Scirocco... as his own body fell apart, he tried to take me there with him..."
+
+[stg_098.130496]
+Four
+"But you're alive, Kamille."
+
+[stg_098.130544]
+Kamille
+"Fa, Four, and everybody... You're not just an illusion, and you're not beings of mind alone..."
+
+[stg_098.130640]
+Kamille
+"I'm sure that there are still things I have to do, in this body."
+
+[stg_098.130720]
+Fa
+"Kamille..."
+
+[stg_098.130752]
+Amuro
+(That's right, Kamille... You still have a place that you can go home to. And a future to go forward to.)
+
+[stg_098.130848]
+Quattro
+(The possibility of Newtypes that you showed me... I'll try believing in it too...)
+
+[stg_098.130928]
+Kamille
+"...I met Four..."
+
+[stg_098.130960]
+Shinn
+"Kamille... You..."
+
+[stg_098.130992]
+Kamille
+"...And not only Four..."
+
+[stg_098.131040]
+Fa
+"But you're alive, Kamille! You're alive!"
+
+[stg_098.131104]
+Kamille
+"Fa and everybody... You're not just an illusion, and you're not beings of mind alone..."
+
+[stg_098.131184]
+Reccoa
+"......"
+
+[stg_098.131216]
+Reccoa
+"Scirocco's gone now... I..."
+
+[stg_098.131264]
+Emma
+"You mustn't go after her, Fa. Miss Reccoa has to find the answer by herself..."
+
+[stg_098.131360]
+Sarah
+"A world without Master Paptimus... What meaning is there in that...?"
+
+[stg_098.131424]
+Katz
+"Sarah!!"
+
+[stg_098.131456]
+Kamille
+"Sarah... By losing Scirocco, have you lost even yourself...?"
+
+[stg_098.131536]
+Chandra
+"The Minerva's heavily damaged! She probably can't go on fighting!"
+
+[stg_098.131600]
+Talia
+"Ngh!"
+
+[stg_098.131632]
+Murrue
+"Archangel, full speed ahead! We'll stop the Minerva's movements, and take Chairman Dullindal into custody!"
+
+[stg_098.131744]
+Dullindal
+"Talia...!"
+
+[stg_098.131776]
+Talia
+"I know! Tannhäuser, activate!"
+
+[stg_098.131840]
+Athrun
+"Oh no! It's a trap!"
+
+[stg_098.131872]
+Murrue
+"Lohengrin, activate! I don't care if we take each other down!"
+
+[stg_098.131936]
+Neo
+"I won't let you touch the Archangel!"
+
+[stg_098.131976]
+Neo
+"!"
+
+[stg_098.132000]
+Talia
+"Did that Mobile Suit block the Tannhäuser?!"
+
+[stg_098.132064]
+Murrue
+"Colonel Lorrnoke!"
+
+[stg_098.132096]
+Mu
+"I'm fine, Murrue! This time I really did make the impossible possible!"
+
+[stg_098.132176]
+Murrue
+"Huh...?"
+
+[stg_098.132208]
+Mu
+"I'm not going anywhere anymore!"
+
+[stg_098.132256]
+Kira
+"Mu... Your memory's come back!"
+
+[stg_098.132304]
+Mu
+"It'll all be over soon. Let's hurry home, and celebrate our reunion properly!"
+
+[stg_098.132384]
+Murrue
+"All right, Mu."
+
+[stg_098.132416]
+Stellar
+"Neo... Who's Mu?"
+
+[stg_098.132448]
+Mu
+"That's my real name. Stellar... Neo's not here anymore."
+
+[stg_098.132512]
+Stellar
+"Oh, I see! But it's all right! Shinn protects Stellar!"
+
+[stg_098.132592]
+Mu
+(That's a load off my mind. Shinn... I'm leaving it to you to take Neo Lorrnoke's place.)
+
+[stg_098.132688]
+Arthur
+"Captain! With that last Tannhäuser, the Minerva's at her limit!"
+
+[stg_098.132768]
+Talia
+"The Minerva is to leave the battle line! After delivering the Chairman to Messiah, all hands abandon ship!"
+
+[stg_098.132864]
+Arthur
+"Then, Captain, what about you...?"
+
+[stg_098.132896]
+Talia
+"I'm sorry to do this at a time like this, but look after everyone for me, Arthur."
+
+[stg_098.132976]
+Talia
+"I have to go."
+
+[stg_098.133008]
+Dullindal
+"Talia..."
+
+[stg_098.133040]
+Talia
+"You don't need to say anything."
+
+[stg_098.133088]
+Arthur
+"Roger. Please leave everything after this to me."
+
+[stg_098.133152]
+Athrun
+"The Minerva's withdrawn?!"
+
+[stg_098.133200]
+Kira
+"I'll go...!"
+
+[stg_098.133232]
+Shinn
+"Kira...!"
+
+[stg_098.133264]
+Toshiya
+"He's a hot one, that guy...!"
+
+[stg_098.133296]
+Koji
+"Maybe he's more of a hot-blooded type than you'd think."
+
+[stg_098.133328]
+Lacus
+"We leave the Chairman to Kira! Let us concentrate on ending this battle!"
+
+[stg_098.133424]
+Athrun
+(I'm counting on you, Kira...)
+
+[stg_098.133456]
+Shinn
+"Rey! Listen to what I have to say!"
+
+[stg_098.133504]
+Rey
+"You betrayed ZAFT! Now that you have become the Chairman's enemies, I will strike you down!"
+
+[stg_098.133600]
+Lunamaria
+"That's wrong, Rey! We haven't become enemies of PLANT and ZAFT!"
+
+[stg_098.133696]
+Lunamaria
+"It's just that we can't go along with the Chairman's way of doing things!"
+
+[stg_098.133760]
+Rey
+"In that case, you are my enemy...! I will not go easy on you!"
+
+[stg_098.133808]
+Shinn
+"Rey! Do you accept the Chairman's Destiny Plan?!"
+
+[stg_098.133888]
+Rey
+"That is the peaceful world without war that you wished for...!"
+
+[stg_098.133952]
+Rey
+"The Chairman tried to create such a world. But you did not believe in him! Even though he is the one who is right!"
+
+[stg_098.134064]
+Shinn
+"I..."
+
+[stg_098.134080]
+Shinn
+"I got so I didn't understand all kinds of things... So I tried to look for the answer by myself. Here in {SQUAD}."
+
+[stg_098.134176]
+Kamille
+"Shinn..."
+
+[stg_098.134208]
+Shinn
+"Even now, maybe I really still believe in the Chairman, somewhere inside..."
+
+[stg_098.134288]
+Shinn
+"And I bet it's the same with everybody in ZAFT! They're fighting, even though they have their doubts about the Chairman!"
+
+[stg_098.134384]
+Rey
+"But they are ZAFT! You betrayed us!"
+
+[stg_098.134448]
+Shinn
+"No! I want to look for it together with you! For what's really right!"
+
+[stg_098.134528]
+Shinn
+"So stop fighting! Let's talk, Rey!"
+
+[stg_098.134592]
+Rey
+"...I begrudge even the time for that."
+
+[stg_098.134640]
+Rey
+"My telomeres are short. They have been since I was born."
+
+[stg_098.134680]
+Shinn
+"Huh...?"
+
+[stg_098.134704]
+Rey
+"I am a clone. The same as Rau Le Creuset, who died 2 years ago."
+
+[stg_098.134784]
+Waltfeld
+"Rau Le Creuset... The man who despaired of his short life as a clone, and tried to destroy the world...!"
+
+[stg_098.134896]
+Rey
+"He cursed his fate, fought to destroy everything, and died. But who is to blame? Who was to blame?"
+
+[stg_098.134992]
+Shinn
+"Rey..."
+
+[stg_098.135008]
+Rey
+"Beings like us, and people like you who lost their families in war, were born from the flaws of this world."
+
+[stg_098.135104]
+Rey
+"So we will end everything now, and change it. So that children like us will never be born again...!"
+
+[stg_098.135216]
+Shinn
+"Like peace could come from somebody deciding other people's dreams and future!"
+
+[stg_098.135296]
+Shinn
+"I... had all kinds of sad things happen, but I was able to decide my own way of life! I thought for myself, and I decided for myself!"
+
+[stg_098.135408]
+Shinn
+"You mustn't live a life where somebody else decides for you what's right! Please understand, Rey!"
+
+[stg_098.135504]
+Rey
+"...Shinn, you have grown strong..."
+
+[stg_098.135536]
+Rey
+"If the Chairman and I could think as you do, we too might have walked a different road..."
+
+[stg_098.135616]
+Rey
+"But we chose this road! We will go forward, even if we have to strike down those who stand in our way!"
+
+[stg_098.135712]
+Shinn
+"Rey! I'll stop you! Because you're my friend!"
+
+[stg_098.135776]
+Shinn
+"And then I'll talk with you again! About what's been... and about what's to come!"
+
+[stg_098.135856]
+Rey
+"Gil... I...!"
+
+[stg_098.135888]
+Rey
+"Kuh! So I can't go on any further?!"
+
+[stg_098.135936]
+Rey
+"I am a clone. The same as 《Rau Le Creuset》, who died 2 years ago."
+
+[stg_098.136016]
+Waltfeld
+"《Rau Le Creuset》... The man who despaired of his short life as a clone, and tried to destroy the world...!"
+
+[stg_098.136128]
+Kamille
+"Shinn... Rey's still alive. Don't give up."
+
+[stg_098.136192]
+Lunamaria
+"Once the war's over, we can talk with Rey again too!"
+
+[stg_098.136272]
+Shinn
+"Yeah...! For that too, I'll end... this battle!"
+
+[stg_098.136352]
+Yzak
+"Ngh! So this is as far as I go!"
+
+[stg_098.136400]
+Athrun
+"Yzak!"
+
+[stg_098.136432]
+Yzak
+"Athrun! Kira! You'd better show me this fight that you believe in!"
+
+[stg_098.136512]
+Athrun
+"Yzak. Just like we did back then, we're fighting for the sake of all people."
+
+[stg_098.136592]
+Athrun
+"I believe that it'll get through to you too."
+
+[stg_098.136656]
+Athrun
+"Stop fighting, Yzak! Do you mean to follow the Chairman's way of doing things?!"
+
+[stg_098.136736]
+Yzak
+"Answer me this first! Why do you always go rushing off on your own like that?!"
+
+[stg_098.136832]
+Athrun
+"Oh..."
+
+[stg_098.136864]
+Yzak
+"Do you think it's enough if you just play the warrior?!"
+
+[stg_098.136944]
+Yzak
+"If you think you're right, then explain it properly!"
+
+[stg_098.137024]
+Yzak
+"Haven't you learned a thing since 2 years ago?! Answer me, Athrun!"
+
+[stg_098.137104]
+Athrun
+"...I'm sorry."
+
+[stg_098.137136]
+Yzak
+"Hmph... If you apologize that readily, it means you've got nothing to feel guilty about."
+
+[stg_098.137232]
+Yzak
+"Fine. I'll believe in this fight of yours."
+
+[stg_098.137296]
+Athrun
+"Yzak...!"
+
+[stg_098.137328]
+Yzak
+"I'm going to strike the Federation Forces around here, together with Dearka!"
+
+[stg_098.137392]
+Yzak
+"But don't take the Chairman's life. He has a duty to explain the situation."
+
+[stg_098.137488]
+Athrun
+"Got it. ...Don't die, Yzak."
+
+[stg_098.137536]
+Yzak
+"Who do you think you're talking to?"
+
+[stg_098.137584]
+Athrun
+(Thank you, Yzak... I was about to repeat the same mistake as before...)
+
+[stg_098.137680]
+Lowen
+"This is as far as I go...! Chaos Leo, falling back!"
+
+[stg_098.137744]
+Kappei
+"What the heck...? For Mister Blow-His-Top, he sure went home easy."
+
+[stg_098.137824]
+Koji
+"This is a big showdown with the Alliance for the Chimera too, so doesn't he feel like fightin'?"
+
+[stg_098.137904]
+{HERO}
+(Could it be that the Chimera are saving up their own strength...?)
+
+[stg_098.137968]
+Mel
+"Captain Lowen sure went home easily today."
+
+[stg_098.138032]
+{HERO}
+"Ya mean even he ain't goin' at it like crazy all year round?"
+
+[stg_098.138096]
+Gainer
+"What are you saying?! This battle's a big showdown for those people too, you know!"
+
+[stg_098.138192]
+Gain
+"But he was holding back on purpose. ...I smell something fishy."
+
+[stg_098.138288]
+Schlan
+"Unable to continue the battle. Chaos Anguis, falling back."
+
+[stg_098.138352]
+Toga
+"That machine... It could still fight, and yet it withdrew?"
+
+[stg_098.138400]
+Eiji
+"This is that sneaky four-eyes we're talkin' about...! It could be some kind of trap."
+
+[stg_098.138464]
+Olson
+"It looks like the Chimera aren't putting their all into this battle."
+
+[stg_098.138528]
+Athena
+"What in the world for...?"
+
+[stg_098.138560]
+Banjo
+"Edel Bernal... So that woman too is going ahead with her preparations for the last battle..."
+
+[stg_098.138656]
+Koji
+"Damn it! What's right about a way of doin' things that takes away people's hearts and freedom?!"
+
+[stg_098.138736]
+Koji
+"Like peace could come from doin' it that way! I'll never accept it!"
+
+[stg_098.138816]
+Tetsuya
+"Living means deciding for yourself how you're going to live!"
+
+[stg_098.138880]
+Tetsuya
+"Nobody who takes that away has the right to be a leader! That's why I fight!"
+
+[stg_098.138960]
+Duke
+"Don't think that you can move this world by the self-righteousness of one single human being!"
+
+[stg_098.139040]
+Duke
+"A leader and a ruler are different things! Learn that!"
+
+[stg_098.139104]
+Ryoma
+"We can't trust people who tried to ignore the Earth's crisis so that they could win a war!"
+
+[stg_098.139200]
+Ryoma
+"We won't forgive those who sacrifice people's lives for their own ambition!!"
+
+[stg_098.139280]
+Kappei
+"You just looked on at the showdown with the aliens, but you're happy to fight when it's humans against humans?!"
+
+[stg_098.139376]
+Kappei
+"Like we'd let guys with a twisted nature like that do what they want with our world!"
+
+[stg_098.139456]
+Banjo
+"A peace that's born from ruling over people is nothing but a lie!"
+
+[stg_098.139536]
+Banjo
+"I won't accept a future that a human like that leads us to! Whoever shuts the world up in darkness will have to deal with me!"
+
+[stg_098.139648]
+Toshiya
+"You're saying fine words, but what you guys are trying to do is the same as ruling the world!"
+
+[stg_098.139744]
+Toshiya
+"Like we'd hand over everybody's freedom! That's what we're fighting for!!"
+
+[stg_098.139824]
+Marin
+"For the people, for the world... I won't be fooled by pretty words like those!"
+
+[stg_098.139904]
+Marin
+"What people want is peace and freedom! Nobody wishes for a world that's managed by one single human being!"
+
+[stg_098.140016]
+Toga
+"What mankind wants is not a ruler! It is a leader!"
+
+[stg_098.140080]
+Toga
+"I will not accept you! With your way of doing things, unhappiness is sure to be born!"
+
+[stg_098.140176]
+Apollo
+"Ya can line up all the fancy arguments ya want, but ya can't fool my nose!"
+
+[stg_098.140256]
+Apollo
+"I smell a nasty smell from you lot! The smell of guys who make people unhappy!"
+
+[stg_098.140336]
+Roger
+"The outcome of the Copernicus Conference is regrettable. But in that place we said all that words could say."
+
+[stg_098.140432]
+Roger
+"Beyond this, though it be called a foolish choice, we can only hold to the law that we believe in!"
+
+[stg_098.140512]
+Kamille
+"Paptimus Scirocco! So you've come out to the battlefield yourself!"
+
+[stg_098.140576]
+Scirocco
+"If I did not do as much, you would be unable to understand my power."
+
+[stg_098.140640]
+Scirocco
+"If you feel me directly on the battlefield, then even your will to resist will surely vanish."
+
+[stg_098.140720]
+Kamille
+"Don't talk nonsense! How much do you have to look down on other people before you're satisfied?!"
+
+[stg_098.140800]
+Scirocco
+"That is the role that I was born with, Kamille Bidan!"
+
+[stg_098.140880]
+Scirocco
+"To defy me is the same as to go against the reason of the world!"
+
+[stg_098.140960]
+Kamille
+"Like I'd allow such arrogance! I'll strike down the root of the war!!"
+
+[stg_098.141040]
+Talia
+"Is Kamille coming...?!"
+
+[stg_098.141072]
+Kamille
+"Please withdraw, Captain Gladys! Are you telling me that even you accept the Destiny Plan?!"
+
+[stg_098.141184]
+Talia
+"......"
+
+[stg_098.141216]
+Dullindal
+"So he is Kamille Bidan... The young ace of the AEUG."
+
+[stg_098.141296]
+Kamille
+"Chairman Dullindal! With your ability, you might've been able to unite the Earth by peaceful means!"
+
+[stg_098.141408]
+Dullindal
+"You think too highly of me, Kamille. I have no such power."
+
+[stg_098.141488]
+Kamille
+"That's no reason to think up a thing like the Destiny Plan, that ignores people's hearts!"
+
+[stg_098.141600]
+Kamille
+"If you say that's what you really want, then I'll stop you, whatever means I have to use!!"
+
+[stg_098.141696]
+Jerid
+"Kamille! We'll settle our fight here too!"
+
+[stg_098.141760]
+Kamille
+"Do you accept Scirocco's way of doing things? Are you fighting for his sake?!"
+
+[stg_098.141840]
+Jerid
+"I'm a man who's going to stand at the top of the military! And for that, I'll get rid of him too, sooner or later!"
+
+[stg_098.141920]
+Jerid
+"But before that, I'll beat you with these hands! You've gotten in the way everywhere I've tried to go!"
+
+[stg_098.142016]
+Kamille
+"Even in a battle that'll show us mankind's tomorrow, you act out of a personal grudge?!"
+
+[stg_098.142096]
+Kamille
+"This is no time to be dealing with a man that small! Get that into your head!!"
+
+[stg_098.142192]
+Yazan
+"This is fun, Kamille! To think I can fight you on a battlefield as big as this!"
+
+[stg_098.142288]
+Kamille
+"So here's another one who fights because of his personal feelings!"
+
+[stg_098.142352]
+Yazan
+"What's wrong with that?! Whoever stands at the top, war's never going to disappear from the world!"
+
+[stg_098.142448]
+Yazan
+"Then I'll just help myself to the fun of it!"
+
+[stg_098.142512]
+Kamille
+"You...! We're not doing this for fun!!"
+
+[stg_098.142576]
+Kamille
+"Miss Reccoa! Are you telling me that you're going to fight, no matter what?!"
+
+[stg_098.142640]
+Reccoa
+"I told you that it's the way of life I chose, Kamille!"
+
+[stg_098.142720]
+Kamille
+"And so you say yes to the world that Scirocco's aiming for?!"
+
+[stg_098.142800]
+Reccoa
+"To me, I myself am more important than the world!"
+
+[stg_098.142864]
+Kamille
+"Reccoa Londe! I won't accept an ego like that!!"
+
+[stg_098.142944]
+Kamille
+"Sarah! If you won't stop fighting, then I've got ideas of my own too!"
+
+[stg_098.143024]
+Sarah
+"You and I are enemies! It's only natural for us to kill each other!"
+
+[stg_098.143088]
+Kamille
+"I don't mean to shoot at a human being who isn't fighting of her own will!"
+
+[stg_098.143160]
+Sarah
+"!"
+
+[stg_098.143184]
+Kamille
+"You're fighting for Scirocco, and that makes you no different from a puppet of his! I'm going to take away your power to fight!"
+
+[stg_098.143296]
+Quattro
+"Captain Gladys...! As long as the Chairman's aboard, I'll have to sink you!"
+
+[stg_098.143376]
+Talia
+"Captain Quattro...!"
+
+[stg_098.143408]
+Dullindal
+"You are no more than a single pilot, and as such you cannot stop me...!"
+
+[stg_098.143504]
+Dullindal
+"Char Aznable! For the sake of the ages to come too, it is you who should vanish here!"
+
+[stg_098.143600]
+Quattro
+"I'm only doing what I can do...! If I fall here, it means that I was a man who could go that far and no further!"
+
+[stg_098.143712]
+Quattro
+"Gilbert Dullindal! You've turned your own power in the wrong direction, and I'll strike you down!"
+
+[stg_098.143808]
+Quattro
+"Paptimus Scirocco! If you've come out to the battlefield yourself, then we'll settle it here!"
+
+[stg_098.143904]
+Scirocco
+"Do you think that the likes of you can defeat me, Char?!"
+
+[stg_098.143984]
+Scirocco
+"Let me teach a failed Newtype what is called a difference in power!"
+
+[stg_098.144064]
+Quattro
+"Know that your arrogance will destroy the world, Scirocco!"
+
+[stg_098.144128]
+Quattro
+"As if a man who can't beat even me alone could lead the world!"
+
+[stg_098.144208]
+Haman
+"Dullindal, I shall end everything for you with my own hands."
+
+[stg_098.144272]
+Dullindal
+"And Axis then reaps the profits. Is that it, Haman...?!"
+
+[stg_098.144368]
+Haman
+"It is after the existing system has collapsed that a new order is born."
+
+[stg_098.144448]
+Dullindal
+"Do you call yourself the one to bear it, Haman?!"
+
+[stg_098.144512]
+Haman
+"Everything comes after this battle is over...! Dullindal... I will not hand over the world to you!"
+
+[stg_098.144608]
+Scirocco
+"How disgraceful, Haman! Can you not oppose me unless you wag your tail at Char?!"
+
+[stg_098.144704]
+Haman
+"It means that, compared to a man with delusions of grandeur, a coward is still the better one."
+
+[stg_098.144784]
+Scirocco
+"So you mean to wind Char around your finger and become the ruler after the war, you vixen!"
+
+[stg_098.144864]
+Haman
+"If he falls so low as to be a man of that sort, then I shall do just that."
+
+[stg_098.144944]
+Haman
+"Not that it is any concern of yours, as you end here!"
+
+[stg_098.145008]
+Scirocco
+"A woman without charm...! It is you who shall die here!"
+
+[stg_098.145088]
+Amuro
+"Captain Gladys! If we go on with a battle like this, mankind will just sink into a war that's like a bottomless swamp!"
+
+[stg_098.145184]
+Talia
+"Captain Amuro..."
+
+[stg_098.145216]
+Dullindal
+"So he is Amuro Ray... Char Aznable's destined rival."
+
+[stg_098.145296]
+Amuro
+"Chairman Dullindal! If you can hear me too, then stop this fighting!"
+
+[stg_098.145392]
+Dullindal
+"I am afraid not, Captain. In order to stop the battle between you and the Red Comet too, I have to win."
+
+[stg_098.145504]
+Amuro
+"The battle between me and Char...?"
+
+[stg_098.145536]
+Dullindal
+"That is right. The two of you are beings who will destroy the world. Therefore I will have you disappear here."
+
+[stg_098.145632]
+Amuro
+"Who'd accept it when you force a one-sided reason like that on us...?!"
+
+[stg_098.145696]
+Amuro
+"Gilbert Dullindal! A human being like that could never lead the world!"
+
+[stg_098.145792]
+Scirocco
+"Amuro Ray. Your foolishness lies in not knowing the way to make use of your own power."
+
+[stg_098.145888]
+Amuro
+"What?!"
+
+[stg_098.145920]
+Scirocco
+"You waste your power for the sake of the ignorant masses, and will never be more than a mere soldier. You cannot move the world."
+
+[stg_098.146032]
+Scirocco
+"One who cannot understand the meaning of Newtypes is not needed in the world that I shall create!"
+
+[stg_098.146112]
+Amuro
+"Nonsense! Being a Newtype doesn't decide a person's worth!"
+
+[stg_098.146192]
+Amuro
+"A narcissist who's only drunk on his own abilities will just destroy the world! Disappear, Paptimus Scirocco!"
+
+[stg_098.146304]
+Loran
+"Captain Gladys! To think that you, who fought together with us, would fight a battle like this..."
+
+[stg_098.146400]
+Talia
+"Loran... I'm fulfilling my duty as a ZAFT soldier."
+
+[stg_098.146480]
+Talia
+"The same way that you fight for the Moonrace."
+
+[stg_098.146544]
+Loran
+"And the answer to that is the Destiny Plan?! That's a system that doesn't allow people to live as people!"
+
+[stg_098.146656]
+Loran
+"I won't accept a thing like that! I'm going to stop Chairman Dullindal, for the sake of all people!"
+
+[stg_098.146752]
+Loran
+"You...! Why won't you use the power you've gained for the sake of the world?!"
+
+[stg_098.146848]
+Scirocco
+"Be silent, boy! The likes of you has no right to speak about the world that I am about to create!"
+
+[stg_098.146944]
+Loran
+"I'm a human being who lives in this world too! I have the right to fight for the place where I live!"
+
+[stg_098.147056]
+Loran
+"I won't accept you! The world's future can't be entrusted to someone who can't understand people's pain!"
+
+[stg_098.147168]
+Shinn
+"Captain Gladys...! I...!"
+
+[stg_098.147216]
+Talia
+"Shinn... So you've come this far..."
+
+[stg_098.147264]
+Dullindal
+"It is a pity, Shinn Asuka. I had thought that you, together with Rey, would become my strength."
+
+[stg_098.147376]
+Shinn
+"I... chose what I believe in, over a life that somebody else wished for!"
+
+[stg_098.147456]
+Shinn
+"So! I won't accept the Destiny Plan, that takes away people's hearts and freedom!"
+
+[stg_098.147536]
+Dullindal
+"So that is the answer that you chose... In that case, you are not needed."
+
+[stg_098.147616]
+Shinn
+"...But I'm going to live! Whatever anybody says to me, I'm me!"
+
+[stg_098.147696]
+Shinn
+"Chairman Dullindal! If you won't accept that, then I'll fight you!!"
+
+[stg_098.147776]
+Shinn
+"So it's you! You're the one behind all this, spreading the war!"
+
+[stg_098.147824]
+Scirocco
+"The world is not of so simple a structure as you think. It is inevitable that war should come before reform."
+
+[stg_098.147920]
+Shinn
+"I've had enough of arguments...! Do you just brush it off as inevitable that people's lives are being lost, too?!"
+
+[stg_098.148016]
+Shinn
+"Like a human being like that could change the world! If you want a war, then I'll take you on!!"
+
+[stg_098.148112]
+Rey
+"Be quiet, Shinn! You betrayed the Chairman, and you are my enemy! I have no words to speak with an enemy!"
+
+[stg_098.148192]
+Shinn
+"It's true that I'm fighting ZAFT...! But I...! I don't want to fight you!!"
+
+[stg_098.148288]
+Shinn
+"Rey...!"
+
+[stg_098.148320]
+Rey
+"There is no need for useless words. You and I chose different roads. So we will fight, and that is all."
+
+[stg_098.148416]
+Shinn
+"Even if the places we're heading for are different, there has to be a road other than fighting!"
+
+[stg_098.148480]
+Shinn
+"Rey! I want to talk with you more! So I'm going to stop you!"
+
+[stg_098.148560]
+Shinn
+"That's my fight!!"
+
+[stg_098.148592]
+Dullindal
+"So you have come, Kira Yamato...!"
+
+[stg_098.148640]
+Kira
+"Chairman Dullindal...! I'm going to stop you!"
+
+[stg_098.148704]
+Kira
+"For the sake of all people!"
+
+[stg_098.148736]
+Dullindal
+"You too are in the end no more than a warrior. You may stop me, but you cannot change the world."
+
+[stg_098.148832]
+Dullindal
+"What you are doing will only plunge the world into a deeper chaos."
+
+[stg_098.148912]
+Kira
+"I won't be misled by words like that...! My mind's already made up!"
+
+[stg_098.148992]
+Scirocco
+"I know about you, Kira Yamato. That you are the one who is called the Ultimate Coordinator."
+
+[stg_098.149096]
+Kira
+"...!"
+
+[stg_098.149120]
+Scirocco
+"Though you have the greatest of powers, you are in the end but a soldier. You do not seem to have eyes that see the whole."
+
+[stg_098.149216]
+Kira
+"Even without that, I can tell that someone like you will make the world unhappy...!"
+
+[stg_098.149312]
+Kira
+"So I'm going to fight! In the way that I can!!"
+
+[stg_098.149376]
+Rey
+"Kira Yamato! I will be the one to strike you down!"
+
+[stg_098.149424]
+Kira
+"Who is it?! Who are you?!"
+
+[stg_098.149472]
+Rey
+"You should know who I am..."
+
+[stg_098.149520]
+Rey
+"I am... 《Rau Le Creuset》...!"
+
+[stg_098.149568]
+Kira
+"!"
+
+[stg_098.149584]
+Rey
+"The dream of man, the future of man... The wonderful result of those, Kira Yamato!"
+
+[stg_098.149664]
+Rey
+"Then this time you too have to disappear!"
+
+[stg_098.149728]
+Kira
+"《Rau Le Creuset》...!"
+
+[stg_098.149776]
+Rey
+"Together with us!"
+
+[stg_098.149808]
+Kira
+"No! Why are you... Why are you here again?!"
+
+[stg_098.149856]
+Rey
+"People cannot escape from themselves...! And what can never be taken back... that is the past!"
+
+[stg_098.149952]
+Rey
+"So end it now! All of it! And return to the right form, the way it ought to be! People! And the world!"
+
+[stg_098.150064]
+Kira
+"But... that's wrong!"
+
+[stg_098.150088]
+Rey
+"!"
+
+[stg_098.150112]
+Kira
+"For anything that lives, there's only one life!"
+
+[stg_098.150144]
+Kira
+"So that life is you! It's not him!"
+
+[stg_098.150192]
+Dullindal
+"Athrun... So you have come after all."
+
+[stg_098.150240]
+Athrun
+"I'm only fighting for what I believe in. It won't go the way that you want it to...!"
+
+[stg_098.150336]
+Dullindal
+"From the time that I appointed you to FAITH, I had a faint foreboding that it would come to this..."
+
+[stg_098.150432]
+Dullindal
+"I will have you disappear, Athrun. I eliminate whatever stands in my way, no matter what methods I must use."
+
+[stg_098.150544]
+Athrun
+"I won't hand the world over to a human being like that! I fought together with you once, and I'll be the one to stop you!"
+
+[stg_098.150640]
+Rey
+"Athrun...! You betrayed the Chairman's trust, and I will never forgive you!"
+
+[stg_098.150720]
+Athrun
+"Do you accept a life like that, being the Chairman's puppet?!"
+
+[stg_098.150800]
+Rey
+"The world that Gil leads us to is what I wish for too! Whoever gets in the way of it, I will strike down!!"
+
+[stg_098.150896]
+Yzak
+"Athrun...! You...! Damn you!!"
+
+[stg_098.150944]
+Athrun
+"Please understand, Yzak! What the Chairman's trying to do will only shut the world up in darkness!"
+
+[stg_098.151040]
+Yzak
+"If you think you're right, then why don't you say so in words?!"
+
+[stg_098.151120]
+Yzak
+"If you're telling me you'll push your will through by force, then I'll just meet you with force too!!"
+
+[stg_098.151200]
+Murrue
+(Captain Gladys...)
+
+[stg_098.151232]
+Talia
+(Captain Ramius... I'm going to fight for what I believe in too.)
+
+[stg_098.151296]
+Dullindal
+"Lacus Clyne. So you do stand in my way."
+
+[stg_098.151376]
+Lacus
+"It seems that Miss Meer's last song did not move your heart either."
+
+[stg_098.151456]
+Dullindal
+"It is you who made her unhappy. An unshakable being such as you made her dream a dream beyond her station."
+
+[stg_098.151568]
+Lacus
+"If you say that that is your reason for introducing the Destiny Plan, then I cannot forgive you."
+
+[stg_098.151680]
+Lacus
+"A world where people are not even allowed to dream is the same as one where they are not allowed to live!"
+
+[stg_098.151776]
+Garrod
+"Don't think that anything's allowed so long as you say it's for the world's sake!"
+
+[stg_098.151856]
+Garrod
+"Have you ever thought about how many people are going to cry in that world you guys want to make?!"
+
+[stg_098.151952]
+Jamil
+"If we go on fighting like this, mankind will repeat the Black History... and the same mistakes...!"
+
+[stg_098.152048]
+Jamil
+"I shall stop this battle, even at the cost of my life! That's my mission!!"
+
+[stg_098.152128]
+Holland
+"You get 'em everywhere, these guys who wanna run the world by whatever logic suits 'em!"
+
+[stg_098.152208]
+Holland
+"Dress it up in all the pretty words you like! I'm not lettin' a guy who tramples on freedom off the hook!!"
+
+[stg_098.152320]
+Renton
+"Please stop fighting! Can't you understand that this is no time to be doing something like this?!"
+
+[stg_098.152432]
+Eureka
+"It's no use, Renton... These people... only think about fighting."
+
+[stg_098.152512]
+Renton
+"Damn iiiiit! Our world might be coming to an end, so why won't you understand?!"
+
+[stg_098.152624]
+Jiron
+"Doing whatever you want by whatever logic suits you! Do you know the trouble you're causing for the people who get pushed around?!"
+
+[stg_098.152720]
+Jiron
+"What you people are doing isn't putting the world to rights! Count us out of your self-satisfaction!!"
+
+[stg_098.152816]
+Gainer
+"Can't you understand that we've already got one foot in the Black History?!"
+
+[stg_098.152896]
+Gainer
+"If we fight battles like this, mankind's going to end up perishing by its own hand!"
+
+[stg_098.152976]
+Gain
+"There's no need to go making waves. If only you people step back, the world'll get along well enough."
+
+[stg_098.153072]
+Gain
+"Fish don't live in a river that's too clean... Forcing your ideals on people just kills them."
+
+[stg_098.153152]
+Kei
+"Did a battle like this happen because I set off the Space/Time Oscillation Bomb...?"
+
+[stg_098.153232]
+Kei
+"Damn it...! Can the world afford to be doing something like this?!"
+
+[stg_098.153312]
+{HERO}
+"If you believe that forcing your own selfish ideals on others is for the sake of the world..."
+
+[stg_098.153392]
+{HERO}
+"Then we will face you! What you are trying to do will spread sorrow through the world!"
+
+[stg_098.153488]
+{HERO}
+"I've had plenty o' them fancy arguments! There's just one thing that an unschooled guy like me's figured out!"
+
+[stg_098.153568]
+{HERO}
+"An' that's that what you folks are doin' is just gonna make the world a cramped place! I'm against it with all I've got!!"
+
+[stg_098.153680]
+{HERO}
+"I can sense no will to kill in their attacks... Are the Chimera not fighting in earnest?"
+
+[stg_098.153760]
+Mel
+"It's strange, Darling! It looks like the Chimera people don't feel like fighting!"
+
+[stg_098.153840]
+{HERO}
+"What's goin' on...? Don't tell me they came here half for fun...!"
+
+[stg_098.153952]
+Athrun
+"...At the end, Meer sang her own song..."
+
+[stg_098.154016]
+Lacus
+"Yes..."
+
+[stg_098.154048]
+Athrun
+"I'm the one who made her unhappy... I shouldn't have gone along with it in the first place."
+
+[stg_098.154128]
+Athrun
+"There was no meaning in her pretending to be Lacus and singing..."
+
+[stg_098.154208]
+Kira
+"...You can't say that right away. There are a lot of things you don't understand until later..."
+
+[stg_098.154304]
+Kira
+"If Lacus and I hadn't been targeted, I think I would've believed in Chairman Dullindal. He's the one who said it's better not to fight..."
+
+[stg_098.154432]
+Kira
+"But he decided that Lacus was to be like this... He bent somebody's way of life to suit himself."
+
+[stg_098.154528]
+Kira
+"And a Lacus who's not like that isn't needed, he says."
+
+[stg_098.154592]
+Athrun
+"Yeah..."
+
+[stg_098.154624]
+Kira
+"A world like that is arrogant."
+
+[stg_098.154656]
+Lacus
+"And the Chairman is not the only human being who tries to decide where the world will go by his own judgment alone."
+
+[stg_098.154768]
+Waltfeld
+"Soon the conference that'll show us the world from here on starts in Copernicus City."
+
+[stg_098.154848]
+Murrue
+"Depending on those talks, we'll have to fight again..."
+
+[stg_098.154928]
+Kira
+"If there's no other way..."
+
+[stg_098.154976]
+Athrun
+"Kira..."
+
+[stg_098.155008]
+Kira
+"I..."
+
+[stg_098.155024]
+Loran
+"...The song of Chairman Dullindal's Lacus moved many people's hearts..."
+
+[stg_098.155120]
+Sochie
+"But it's all for nothing if you die."
+
+[stg_098.155184]
+Poe
+"Even so, she wished to sing... She staked what little life she had left on it."
+
+[stg_098.155264]
+Harry
+"People are born in order to accomplish something. She went on playing somebody else, but at the end she could sing her own song..."
+
+[stg_098.155376]
+Poe
+"Harry Ord. We too have remembered what it is that we must do."
+
+[stg_098.155456]
+Poe
+"All forces of Dianna Counter have gathered under Lady Dianna, and Major Phil has taken up the task of defending the Moon."
+
+[stg_098.155552]
+Sochie
+"You... Do you mean to fight together with us?"
+
+[stg_098.155616]
+Poe
+"I'm someone who's been permitted to board the Soleil as Lady Dianna's guard."
+
+[stg_098.155696]
+Poe
+"As long as Lady Dianna acts together with you, I intend to accompany her."
+
+[stg_098.155776]
+Sochie
+"You're... the person in the mechanical doll that came down on Vicinity first."
+
+[stg_098.155856]
+Sochie
+"Your attack burned down the town, and my father was..."
+
+[stg_098.155920]
+Kihel
+"Sochie... That is over and done with now."
+
+[stg_098.155968]
+Sochie
+"But...!"
+
+[stg_098.156000]
+Poe
+"...It was my duty, and I don't intend to make excuses for what I did then."
+
+[stg_098.156080]
+Poe
+"But it is an unshakable fact that I took your father's life. For that, I'd like to apologize as an individual."
+
+[stg_098.156192]
+Sochie
+"......"
+
+[stg_098.156224]
+Sochie
+"All right."
+
+[stg_098.156256]
+Loran
+"Miss Sochie..."
+
+[stg_098.156288]
+Sochie
+"You said so too, Loran. That we mustn't fight out of hatred."
+
+[stg_098.156368]
+Sochie
+"It's not this person who took Father's life. It's the war."
+
+[stg_098.156448]
+Sochie
+"So I'm not going to hate anybody either. I'll fight to end the war."
+
+[stg_098.156544]
+Poe
+"To end the war..."
+
+[stg_098.156592]
+Sochie
+"So that's how it is, Lieutenant Poe. If you share the same purpose as us, you're welcome here."
+
+[stg_098.156688]
+Sochie
+"Let's fight together."
+
+[stg_098.156720]
+Poe
+"Thank you. Lady Dianna's feelings, when she placed her hopes on {SQUAD}... Now I can understand them."
+
+[stg_098.156800]
+Kira
+"A fight to end the war..."
+
+[stg_098.156848]
+Harry
+"Both Miss Sochie and Poe are fighting beyond their personal feelings."
+
+[stg_098.156912]
+Harry
+"Kira Yamato. It seems that you too have made up your mind."
+
+[stg_098.156976]
+Kira
+"I took a lot of detours, and I may have done some things that were wrong, too..."
+
+[stg_098.157056]
+Kira
+"But I learned a lot of things from the people I've met in this world. It's they who made up my mind for me."
+
+[stg_098.157168]
+Loran
+"Kira... I'm sure it's the same for everybody in {SQUAD}."
+
+[stg_098.157232]
+Shinn
+"I don't think that fighting's right, either..."
+
+[stg_098.157296]
+Shinn
+"But there are things that you can't protect if you don't fight. So I'm... going to take that road, however much I get hurt."
+
+[stg_098.157408]
+Kira
+"It's the same for me, Shinn..."
+
+[stg_098.157440]
+Athrun
+"Shinn... Don't repeat the mistake that Kira and I made."
+
+[stg_098.157488]
+Kira
+"If you meet your friend on the battlefield, use every word you have, and tell him how you feel."
+
+[stg_098.157584]
+Shinn
+"I mean to. I... don't want to fight him."
+
+[stg_098.157648]
+Jamil
+"...So the Copernicus Conference will gather the representatives of each organization, to consider the way the world should be."
+
+[stg_098.157744]
+Matthieu
+"That Stoner's quite something, slipping in there to attend as the one who keeps the record."
+
+[stg_098.157840]
+Hap
+"He's come all this way chasing after the changing world. It must be the best thing that can happen to a reporter."
+
+[stg_098.157952]
+Hap
+"I guess the problem's the one who's chairing it..."
+
+[stg_098.158000]
+Kei
+"Still, that's quite a lineup they got together."
+
+[stg_098.158064]
+Olson
+"To refuse Her Excellency Dianna's call at that timing would turn public opinion against them. They had no choice but to agree to the talks."
+
+[stg_098.158208]
+Amuro
+"I think that's not the only reason."
+
+[stg_098.158256]
+Lancerow
+"What do you mean, Captain Amuro?"
+
+[stg_098.158304]
+Amuro
+"In this war... individual people have more meaning than the conflict of ideologies."
+
+[stg_098.158400]
+Daisuke
+"You mean that individuals are causing the war?"
+
+[stg_098.158464]
+Amuro
+"I'm not saying that it's the only factor, but if you get to the bottom of it, that's where you arrive."
+
+[stg_098.158560]
+Amuro
+"Put the other way around, by striking down those people, each organization will lose what holds it together."
+
+[stg_098.158640]
+Olson
+"If you beat the organization's leader, the war ends... It's a distorted structure."
+
+[stg_098.158720]
+Jamil
+"It is indeed... But people of that sort are what has gathered in that place."
+
+[stg_098.158800]
+Amuro
+"They feel it themselves too. That must be why they wished to meet in one hall, and face their enemies."
+
+[stg_098.158912]
+Kei
+"So I can see why Captain Quattro's there as the leader of {SQUAD}..."
+
+[stg_098.158992]
+Mimsy
+"I wonder if Shaya will be all right... She's attending as the representative of the Chiram and the Emaan..."
+
+[stg_098.159088]
+Talho
+"If you're going to say that, there's our good-for-nothing too."
+
+[stg_098.159136]
+Hap
+"Dewey Novac's going to be there. For Holland, it's a preliminary skirmish before they settle things."
+
+[stg_098.159248]
+Talho
+"Even so, talking things over... I wonder if he can do that."
+
+[stg_098.159328]
+Renton
+"He'll be fine, Talho. After all, Holland's the leader of Gekkostate."
+
+[stg_098.159424]
+Jamil
+"I agree with Renton. Just as I was able to change, he too must have shaken off the bonds of the past."
+
+[stg_098.159536]
+Talho
+"I hope so..."
+
+[stg_098.159568]
+Talho
+(Because to Holland, Dewey Novac is someone special...)
+
+[stg_098.159648]
+Kei
+"Now, now, Talho. If you brood over it too much, it's bad for the baby."
+
+[stg_098.159712]
+Mimsy
+"That's right. You're going to be a mama soon, so you have to relax."
+
+[stg_098.159792]
+Talho
+"About that, Mimsy... I want to talk to you about something later. Is that okay?"
+
+[stg_098.159872]
+Mimsy
+"Huh...? Ah... Yeah. All right..."
+
+[stg_098.159920]
+Marin
+"Fortress Algol, with the 300 million people of S-1 aboard, has taken refuge in subspace with what little energy it has left."
+
+[stg_098.160032]
+Toshiya
+"And Teral's there too, right?"
+
+[stg_098.160080]
+Jamie
+"Yes, it looks like he's assisting Aphrodia."
+
+[stg_098.160144]
+Marin
+"If it came to the Earth side launching an attack on S-1's noncombatants, I'd..."
+
+[stg_098.160240]
+Raita
+"Don't worry, Marin. We won't let anyone do a thing like that."
+
+[stg_098.160304]
+Julie
+"I appreciate the enthusiasm, but that's another problem that all of mankind ought to decide."
+
+[stg_098.160384]
+Julie
+"In short, which way the Copernicus Conference goes holds the key to everything."
+
+[stg_098.160464]
+Jamil
+"The place where the Earth's tomorrow is decided..."
+
+[stg_098.160512]
+Oliver
+"But as things stand, the New Earth Federation has an overwhelming advantage."
+
+[stg_098.160576]
+Marin
+"What do you mean?"
+
+[stg_098.160608]
+Oliver
+"Just look at the UN."
+
+[stg_098.160640]
+Oliver
+"It says the Earth Federation beat the Skullmoon Alliance, and the Alliance's forces just looked on... As for us, we got in the way of the operation."
+
+[stg_098.160768]
+Kei
+"The Chimera's favorite, manipulating information...! That's just too cheap a thing to do!"
+
+[stg_098.160848]
+Hap
+"But it works like a charm. To the citizens who were terrified of the aliens, the Federation Forces are nothing less than saviors."
+
+[stg_098.160960]
+Jamil
+"A system that controls even people's thoughts and will... The UN may well be called the New Earth Federation's greatest weapon."
+
+[stg_098.161088]
+Amuro
+"If we don't hurry, people's minds will be completely under their control..."
+
+[stg_098.161168]
+Lancerow
+"The New Federation, the Aprilius Alliance, and the third power... Which way will their designs move at the conference...?"
+
+[stg_098.161280]
+Daisuke
+"We can only wait. We've entrusted everything to Captain Quattro."
+
+[stg_098.161360]
+Amuro
+(We're counting on you, Captain... We've entrusted the future of the Earth to your decision...)
+
+[stg_098.161472]
+ 
+                   - \n~Copernicus Conference - Hall -
+
+[stg_098.161520]
+Roger
+"...I am Roger Smith, and I shall have the honor of moderating these proceedings."
+
+[stg_098.161600]
+Dianna
+"......"
+
+[stg_098.161632]
+Dullindal
+"......"
+
+[stg_098.161664]
+Roger
+"As you are aware, this conference is meant to find a way out of the critical situation in which the world has been placed."
+
+[stg_098.161760]
+Holland
+"......"
+
+[stg_098.161792]
+Dewey
+"......"
+
+[stg_098.161824]
+Roger
+"Now that the introductions have been completed, I would like to provide an opportunity to exchange opinions and questions freely."
+
+[stg_098.161936]
+Roger
+"For to understand one another's principles is surely the most important thing of all in solving a problem."
+
+[stg_098.162032]
+Scirocco
+"Then allow me to put a question to Her Excellency Dianna Soriel."
+
+[stg_098.162112]
+Dianna
+"What is it?"
+
+[stg_098.162144]
+Scirocco
+"You represent not only the Moon, as its queen, but also independent nations such as Orb, and self-governing cities such as Fort Severn."
+
+[stg_098.162288]
+Scirocco
+"But do you have the qualifications for that, when you cannot control your own country's Ghingnham Fleet?"
+
+[stg_098.162400]
+Dianna
+"Gym Ghingnham's faction is already an independent organization, which has no connection with the Moonrace."
+
+[stg_098.162496]
+Dianna
+"That man too was of course called upon to attend the conference. But unfortunately, his answer was a refusal."
+
+[stg_098.162592]
+Scirocco
+"So your prestige as an idol does not work on a god of battle who has stepped over the taboo?"
+
+[stg_098.162704]
+Scirocco
+"It seems that my eye was clouded when I thought to make you the queen of the next age."
+
+[stg_098.162784]
+Dianna
+"Even at this point, do you still speak nonsense from on high?"
+
+[stg_098.162848]
+Haman
+"Paptimus Scirocco. If you are going to say that, then let me point something out too."
+
+[stg_098.162944]
+Haman
+"The Federation is leaving Shagia Frost and Olba Frost to run wild. Should it not be held responsible for its management?"
+
+[stg_098.163072]
+Haman
+"Small though they are in scale, they are becoming something that cannot be ignored."
+
+[stg_098.163152]
+Scirocco
+"They are already being treated as a rebel element, the same as Gym Ghingnham."
+
+[stg_098.163232]
+Scirocco
+"They wish for needless battle, and one may say that they are enemies to the Federation as well."
+
+[stg_098.163312]
+Quattro
+"Then I'd like to follow with a question to the Federation side. Let me hear the reason for Brigadier General Edel Bernal's absence."
+
+[stg_098.163424]
+Quattro
+"She can be called one of the three giants of the New Federation Forces. Isn't it unnatural that she's not at this table?"
+
+[stg_098.163520]
+Dewey
+"She is on duty, maintaining public order on Earth. Given the situation, we have to keep the unrest of the citizens in check."
+
+[stg_098.163632]
+Quattro
+(Looked at the other way around, at this very moment, no one has an eye on her...)
+
+[stg_098.163728]
+Holland
+"More like manipulatin' information over the UN...! Foolin' the citizens is maintainin' public order? Don't make me laugh."
+
+[stg_098.163840]
+Roger
+"Representative of Gekkostate, kindly refrain from provocative speech and behavior."
+
+[stg_098.163904]
+Holland
+"Tch..."
+
+[stg_098.163936]
+Dewey
+"It is you who makes me laugh, Holland."
+
+[stg_098.164000]
+Dullindal
+"As the moderator also said earlier, we have gathered here to consider how the future of mankind should be."
+
+[stg_098.164128]
+Haman
+"Do not say that to us, when you had settled on merely looking on at the invasion of the Skullmoon Alliance."
+
+[stg_098.164224]
+Dullindal
+"...I admit that our response was late. But I too had no intention of watching in silence while aliens trampled on our mother planet."
+
+[stg_098.164368]
+Dullindal
+"The judgment of those on the spot was faster, but units would have been sent in before long."
+
+[stg_098.164464]
+Quattro
+"Then what is this way that mankind should be, that you propose?"
+
+[stg_098.164528]
+Dullindal
+"Now that the enemies from outside, the aliens and the Hyakki Empire, have fallen, can we not join hands with one another?"
+
+[stg_098.164640]
+Dianna
+"So you propose reconciliation?"
+
+[stg_098.164672]
+Dullindal
+"That is right, Your Excellency. That is what I have claimed from the beginning of the war, and it has not changed."
+
+[stg_098.164768]
+Quattro
+"And for that, you secretly joined hands with the Chimera, and gave that speech denouncing the Sage Council?"
+
+[stg_098.164864]
+Dullindal
+"I did so because it was necessary. In fact, by that I was able to sweep away one part of the darkness nesting in the New Earth Federation."
+
+[stg_098.164992]
+Dianna
+"But the war goes on. How do you explain that?"
+
+[stg_098.165072]
+Dullindal
+"The responsibility for that lies with Paptimus Scirocco, who has newly become the leader of the New Federation."
+
+[stg_098.165168]
+Scirocco
+"It is something that cannot be helped, Your Excellency."
+
+[stg_098.165216]
+Scirocco
+"The discord between Earthnoids and Spacenoids, and between Naturals and Coordinators, has deep roots..."
+
+[stg_098.165328]
+Scirocco
+"If they were told to join hands at this late hour, the citizens on neither side would accept it."
+
+[stg_098.165408]
+Dullindal
+"I have brought here one last proposal."
+
+[stg_098.165472]
+Dullindal
+"Instead of trying to destroy each other, we acknowledge each other's existence, and on that basis hold to noninterference. How would that be?"
+
+[stg_098.165600]
+Dewey
+"So we would have the same planet for our mother planet, and yet ignore each other's existence. That is far too unnatural."
+
+[stg_098.165712]
+Scirocco
+"For the history of mankind, that would be a great stagnation. Such a way of doing things should not be accepted."
+
+[stg_098.165808]
+Dianna
+"So the New Federation wishes for battle to the last...?"
+
+[stg_098.165856]
+Scirocco
+"Please do not misunderstand. We have no thought of rooting out the Spacenoids."
+
+[stg_098.165968]
+Scirocco
+"For Logos, who moved Blue Cosmos, is no more."
+
+[stg_098.166048]
+Scirocco
+"I merely think that order is necessary, so that mankind may walk a better road in this harsh world."
+
+[stg_098.166160]
+Quattro
+"And for that you'll carry out the control of mankind, in the name of the New Earth Federation?"
+
+[stg_098.166240]
+Scirocco
+"That is right. But I have no intention of putting up a fence between Earth and space in that."
+
+[stg_098.166320]
+Holland
+"Now that we've come this far, I wanna hear what you really think."
+
+[stg_098.166400]
+Holland
+"The Federation wants the Colonies and the Moon, right? 'Cause you're coverin' the Earth in scars with your Coralian extermination operation."
+
+[stg_098.166528]
+Dewey
+"It is all to let mankind survive. To get in the way of our plan means the collapse of the world."
+
+[stg_098.166624]
+Dullindal
+"That I will acknowledge. Therefore I for my part wish to end this war in the form of a permanent armistice."
+
+[stg_098.166736]
+Dullindal
+"As for the extermination of the Coralians, the Aprilius Alliance intends to cooperate too."
+
+[stg_098.166832]
+Haman
+"And with that done, you put the Destiny Plan into practice?"
+
+[stg_098.166896]
+Scirocco
+"There is no use hiding it now. Everyone who is in this place knows the truth about the Black History too."
+
+[stg_098.166992]
+Scirocco
+"And also what sort of ending the Destiny Plan brings about."
+
+[stg_098.167072]
+Dullindal
+"I too have heard the report about the people called Category F."
+
+[stg_098.167152]
+Dullindal
+"But they are an example of the Destiny Plan being used in a mistaken form."
+
+[stg_098.167232]
+Scirocco
+"Then if you take the helm, everything will go well?"
+
+[stg_098.167312]
+Dullindal
+"The reason why, in every world, war has never disappeared since the beginning of history, is that humans do not know themselves."
+
+[stg_098.167424]
+Dullindal
+"The Destiny Plan makes clear a person's possibilities, and by giving him the most suitable life, it controls the desire that lies at the root of war..."
+
+[stg_098.167552]
+Dullindal
+"It is, so to speak, a system for the ultimate salvation of mankind."
+
+[stg_098.167616]
+Quattro
+"I can't believe that every human being would accept having everything decided by genetic information."
+
+[stg_098.167696]
+Dullindal
+"I know full well that there will be confusion. But when that obstacle has been overcome, mankind will enter upon a new stage."
+
+[stg_098.167808]
+Dianna
+"If you use force to seal off opposing opinions, that is the same as robbing people of their dignity by violence."
+
+[stg_098.167920]
+Dianna
+"Still more, to take away freedom in the name of order is nothing other than domination."
+
+[stg_098.168000]
+Dullindal
+"Then you are opposed to the Destiny Plan?"
+
+[stg_098.168080]
+Shaya
+"I can't say it well, but I think that it's giving up on people living as people."
+
+[stg_098.168192]
+Shaya
+"Whether you make use of the possibilities inside you or leave them asleep, that's each person's own responsibility, and own way of life."
+
+[stg_098.168320]
+Dullindal
+"...Miss Shaya. But if this system is put into effect, there will be no more people who suffer as you have."
+
+[stg_098.168448]
+Shaya
+"Are you talking about me and Maneesha?"
+
+[stg_098.168512]
+Dullindal
+"Forgive my rudeness, but I have had your private affairs looked into."
+
+[stg_098.168608]
+Dullindal
+"The Destiny Plan decides even on the most suitable partner, and does away with unhappy meetings and partings."
+
+[stg_098.168720]
+Shaya
+"...I suppose you think that I stepped aside for my little sister's sake, Chairman..."
+
+[stg_098.168816]
+Shaya
+"But I've never once thought of that as unhappiness."
+
+[stg_098.168896]
+Shaya
+"Because it wasn't somebody else... it wasn't anything other than my own will that decided it. It was something that I decided myself."
+
+[stg_098.169008]
+Scirocco
+"It is your loss, Dullindal. If you cannot even persuade that one woman, you will not be able to calm the confusion of the world."
+
+[stg_098.169136]
+Scirocco
+"By any method other than the use of force, that is."
+
+[stg_098.169184]
+Dullindal
+"I do not intend to shrink even from that."
+
+[stg_098.169232]
+Quattro
+"Chairman..."
+
+[stg_098.169264]
+Dianna
+(Such a firm will... What is it that drives Chairman Dullindal on to this extent...?)
+
+[stg_098.169360]
+Scirocco
+"Very well, Gilbert Dullindal. Setting aside your way of doing things, you and I are surely the same at the root."
+
+[stg_098.169488]
+Dullindal
+"I am not as arrogant as you are."
+
+[stg_098.169536]
+Scirocco
+"We are the same in thinking that mankind has no tomorrow unless it is governed by someone."
+
+[stg_098.169632]
+Scirocco
+"The only difference is whether that is a new genius, or genes."
+
+[stg_098.169712]
+Dianna
+"Let me say that I am incompatible with either of those."
+
+[stg_098.169776]
+Quattro
+"The same goes for me. It can't be allowed that the way the world should be is decided by one human being's empty theory."
+
+[stg_098.169872]
+Scirocco
+"And that is the answer given by a failure who has the great Zeon Daikun for his father?"
+
+[stg_098.169952]
+Dewey
+"A great father, is it...?"
+
+[stg_098.169984]
+Holland
+"What's so funny?"
+
+[stg_098.170016]
+Dewey
+"The killing of the king, in order to become king... Unless he takes his father's life with his own hands, no one gains the right to be the next king."
+
+[stg_098.170128]
+Holland
+"Is that what you killed our old man for?"
+
+[stg_098.170176]
+Dewey
+"You killed our mother too."
+
+[stg_098.170208]
+Holland
+"...That wasn't my fault..."
+
+[stg_098.170256]
+Dewey
+"Then whose fault was it? Mother lost her life in order to give birth to you."
+
+[stg_098.170336]
+Dewey
+"And Father, because you were the 'mother-killer,' meant to make you the next king... the heir to the House of Novac."
+
+[stg_098.170448]
+Dewey
+"On the basis of a legend that remains on Earth... on our mother planet."
+
+[stg_098.170512]
+Holland
+"You're my big brother, so you didn't accept that, and to get the right to be king, you killed the 'king'... our old man?"
+
+[stg_098.170624]
+Dewey
+"That is right. For the one to become the head of the House of Novac, the founders of the settling of the Promised Land, is me."
+
+[stg_098.170720]
+Holland
+"Like that logic makes any sense. In the end, that crime got our house abolished, didn't it?"
+
+[stg_098.170816]
+Dewey
+"But I became king by my own power. In order to save this world."
+
+[stg_098.170896]
+Holland
+"The Ageha Plan... What Adrock wished for can't have been exterminatin' the Coralians."
+
+[stg_098.170992]
+Dewey
+"If the Coralians awaken, the Limit of Questions will be broken, and the Dimensional Boundary will collapse..."
+
+[stg_098.171088]
+Dewey
+"In other words, the Space-Time Collapse. To prevent it, there is no method other than exterminating them."
+
+[stg_098.171184]
+Holland
+"I won't accept doin' it that way!"
+
+[stg_098.171232]
+Scirocco
+"Then let me ask. In what way do you intend to protect the world from the threat of the Coralians?"
+
+[stg_098.171344]
+Scirocco
+"Surely... you are not going to say that they too will understand if we talk to them?"
+
+[stg_098.171424]
+Holland
+"What's so funny about that?"
+
+[stg_098.171472]
+Dullindal
+"Do you mean to entrust the fate of the world to so uncertain a method?"
+
+[stg_098.171552]
+Scirocco
+"It is just like the hippie movement of the old century. You criticize others by feeling alone, without any reason, and have not one concrete plan."
+
+[stg_098.171680]
+Shaya
+"That's not true! We've also thought about the case where the dialogue with the Coralians doesn't go well!"
+
+[stg_098.171792]
+Dullindal
+"Space-Time Repair by the Singularity... Is that not the most violent and self-righteous thing of all?"
+
+[stg_098.171888]
+Shaya
+"Huh...?"
+
+[stg_098.171920]
+Dullindal
+"I know that when the Singularity makes contact with the Great Singularity, control of space-time... that is, Space-Time Repair, becomes possible."
+
+[stg_098.172032]
+Dullindal
+"But for that, the will of the Singularity is the key. In other words, the Singularity decides the way that space-time is to be."
+
+[stg_098.172144]
+Scirocco
+"What do you say, Char? Is this not the prime example of deciding the way of the world on one's own authority?"
+
+[stg_098.172240]
+Shaya
+"Then let's develop a Space-Time Control Device, and decide how to do the Space-Time Repair by talking it over."
+
+[stg_098.172336]
+Dewey
+"Unfortunately, there is probably not that much time left."
+
+[stg_098.172416]
+Dullindal
+"Besides, that technology is more than mankind can handle. One need only look at the recent Second Break to see that."
+
+[stg_098.172528]
+Holland
+"I won't accept exterminatin' the Coralians! Like I'd accept such an arrogant way of doin' things!"
+
+[stg_098.172624]
+Dewey
+"This conference does not exist for listening to such green claims...!"
+
+[stg_098.172704]
+Dianna
+"But I hear that the Earth is suffering great damage for the sake of exterminating the Coralians."
+
+[stg_098.172800]
+Dianna
+"If there is even a little possibility, then dialogue with the Coralians should be tried until the very last moment."
+
+[stg_098.172912]
+Holland
+"The one who makes a pair with Eureka's already been found. All that's left is to bet on that."
+
+[stg_098.172992]
+Dewey
+"Eureka, is it...? That imitation of a human has already outlived her use."
+
+[stg_098.173056]
+Holland
+"You bastard...!!"
+
+[stg_098.173088]
+Roger
+"Silence, please! Hurling emotions at one another cannot be recognized as debate!"
+
+[stg_098.173168]
+Holland
+"Don't get in my way! Words don't reach this guy anymore!"
+
+[stg_098.173248]
+Dewey
+"That is a line that I should be saying."
+
+[stg_098.173296]
+Dullindal
+"Though I regret it, it appears that we will not find a point of compromise."
+
+[stg_098.173376]
+Scirocco
+"I shall regard those words as a declaration of war."
+
+[stg_098.173424]
+Scirocco
+"This world cannot be left to an armchair dreamer such as you."
+
+[stg_098.173504]
+Haman
+"Do not get above yourself, Scirocco. Do the likes of you have the makings of a leader of the world?"
+
+[stg_098.173584]
+Scirocco
+"I am not as conceited as that. After I have brought tranquility to the world, I intend to step aside."
+
+[stg_098.173680]
+Scirocco
+"The world ought to be governed by a woman. And I had thought that Her Excellency Dianna was the very one worthy of that role."
+
+[stg_098.173792]
+Dianna
+"To think that you have the right to decide that is your conceit."
+
+[stg_098.173872]
+Dullindal
+"Paptimus Scirocco... We will never understand each other, but I will admit that at the root we are the same."
+
+[stg_098.173984]
+Dullindal
+"At the very least, both you and I have a vision for what comes after the war."
+
+[stg_098.174064]
+Scirocco
+"That is right, Chairman. ...But what about you, Char Aznable?"
+
+[stg_098.174144]
+Scirocco
+"You are in the end but a pilot. You people of {SQUAD}, who have the means without any purpose, are the truly dangerous ones."
+
+[stg_098.174256]
+Dullindal
+"The future called the Black History... That may well be the endless ring of war made by you, who have no vision."
+
+[stg_098.174368]
+Quattro
+"...Even if that's so, I won't accept you."
+
+[stg_098.174432]
+Quattro
+"Even if the human being that I am can't create a new world, someone to follow after me is sure to appear."
+
+[stg_098.174528]
+Haman
+(Char... Do you mean to become a stepping-stone...?)
+
+[stg_098.174576]
+Scirocco
+"The parting shot of a beaten dog, is it? There is no use in talking with you any further."
+
+[stg_098.174656]
+Roger
+"...It seems that we may consider that all there is to say has been said."
+
+[stg_098.174720]
+Shaya
+"B-but... We're on completely parallel lines, and it doesn't look like there'll be a conclusion..."
+
+[stg_098.174800]
+Roger
+"It is a most regrettable result, but there is one fact alone that everyone acknowledges."
+
+[stg_098.174880]
+Roger
+"That is, that our existences are incompatible with one another."
+
+[stg_098.174944]
+Dianna
+"Yes..."
+
+[stg_098.174976]
+Roger
+"Now that it has come to this, we have no alternative but to make a foolish choice."
+
+[stg_098.175056]
+Roger
+"Though it be called folly, for the sake of the law in which each of us believes."
+
+[stg_098.175120]
+Dianna
+(Miss Meer... And Teteth Halleh. I swear on your souls that I will not retreat.)
+
+[stg_098.175216]
+Dianna
+(We will fight, for a world where people can live freely as people.)
+
+[stg_098.175328]
+{HERO}
+"...So battle cannot be avoided..."
+
+[stg_098.175376]
+Roger
+"Regrettably, the situation has already come to a point where it is difficult to resolve by talks."
+
+[stg_098.175472]
+Dorothy
+"Did you steer it that way?"
+
+[stg_098.175520]
+Roger
+"I merely fulfilled my duty as the moderator. There were no personal intentions in it."
+
+[stg_098.175600]
+Stoner
+"Well... from where I sat too, there couldn't have been any other conclusion."
+
+[stg_098.175680]
+{HERO}
+"Mankind had driven itself into a situation where there was nothing else to be done..."
+
+[stg_098.175760]
+Koji
+"It's our job to make that at least a little bit better."
+
+[stg_098.175824]
+Emma
+"Can you do it, {HERO}?"
+
+[stg_098.175856]
+{HERO}
+"Yes... My mind has been made up since that day."
+
+[stg_098.175920]
+Mel
+"So in the end, there's nothing for it but to fight..."
+
+[stg_098.175968]
+{HERO}
+"Well... It's the same as how a certain somebody's negotiations turn out."
+
+[stg_098.176032]
+Roger
+"How rude, {HERO}. Do you mean to insult my work?"
+
+[stg_098.176096]
+{HERO}
+"Nah... I figure the same as you, boss man. Us an' the world've come to where there's nothin' to be done about it."
+
+[stg_098.176192]
+Roger
+"Regrettably, you are right. Matters have already come to a point where they are difficult to resolve by talks."
+
+[stg_098.176304]
+Dorothy
+"Did you steer it that way?"
+
+[stg_098.176352]
+Gain
+"In other words, all of mankind brought this on itself."
+
+[stg_098.176432]
+Gainer
+"I don't want to admit it, though..."
+
+[stg_098.176480]
+Cynthia
+"There's no use making that face. All we can do is recover from here."
+
+[stg_098.176560]
+{HERO}
+"It's like the Queen says. It'll be a bit of a rough way to do it, but let's get to repairin' the world."
+
+[stg_098.176640]
+Dorothy
+"You are optimistic. As usual."
+
+[stg_098.176688]
+Mel
+"That's one of Darling's many good points!"
+
+[stg_098.176752]
+Dorothy
+"Thanks for the treat..."
+
+[stg_098.176784]
+Kamille
+"...The New Federation, the Aprilius Alliance, and us, {SQUAD}... So it's going to be a three-way showdown."
+
+[stg_098.176880]
+Quattro
+"In 3 hours, we'll start our assault on ZAFT's fortress, Messiah, which has come as far as the exosphere."
+
+[stg_098.176976]
+Athrun
+"To think the Chairman had even prepared something like that..."
+
+[stg_098.177040]
+Haman
+"That Messiah is Dullindal's trump card."
+
+[stg_098.177104]
+Haman
+"Its functions are unknown, but he has moved it to the vicinity of the Earth, so there must be some intention behind it."
+
+[stg_098.177216]
+Quattro
+"...As Roger says, we had no choice but to make a foolish choice."
+
+[stg_098.177296]
+Amuro
+"But we have things that we can't yield on, too."
+
+[stg_098.177344]
+Shinn
+"That's right, Captain Quattro. I'm going to fight for a world where everybody can live with a smile."
+
+[stg_098.177440]
+Kira
+"Even if it's called foolish, my mind's made up too."
+
+[stg_098.177504]
+Kamille
+"So, Captain... let's throw away our doubts for now."
+
+[stg_098.177568]
+Amuro
+"It's the same for you, isn't it, Captain? That's why you could cross swords head-on with the Chairman and Paptimus Scirocco."
+
+[stg_098.177680]
+Quattro
+"...I have a heart that believes, too. I'm a member of {SQUAD}, after all."
+
+[stg_098.177760]
+Quattro
+"And I'm also thinking of a method to save the world."
+
+[stg_098.177824]
+Amuro
+"Huh...?"
+
+[stg_098.177840]
+Quattro
+"Amuro... The key to that is you and the Nu Gundam."
+
+[stg_098.177904]
+Amuro
+"Me and the Nu Gundam are...?"
+
+[stg_098.177936]
+Beltorchika
+"Everybody, it's terrible! They say that Chairman Dullindal's going to give a speech to the whole world!"
+
+[stg_098.178032]
+Quattro
+"At a time like this...?!"
+
+[stg_098.178080]
+Amuro
+"So the Chairman's finally making his move...!"
+
+[stg_098.178160]
+Dullindal
+"...The Copernicus Conference, which was to show us the world's tomorrow, has unfortunately ended in a parting of the ways."
+
+[stg_098.178272]
+Dullindal
+"Now, in me too, there swirls the same sorrow that you all feel... and also anger."
+
+[stg_098.178368]
+Dullindal
+"Why did it come to this...? Though I know that there is no longer any meaning in thinking of it, my heart too wanders in search of that."
+
+[stg_098.178512]
+Dullindal
+"I experienced war in my former world too. And at that time... people made a vow. Never again to repeat such a thing."
+
+[stg_098.178656]
+Dullindal
+"And yet people did not join hands with their new neighbors. Once more hostilities broke out, and the flames of war spread, like it or not."
+
+[stg_098.178784]
+Dullindal
+"Once again we have come to know the same sorrow and suffering. Truly, what can this mean...?"
+
+[stg_098.178912]
+Dullindal
+"One reason for this repetition of tragedy, which can even be called foolish, is without a doubt, as I have told you before, the Sage Council."
+
+[stg_098.179040]
+Dullindal
+"Those who hid the truth, made enemies, stirred up fear and set people to fight, to protect their own position and satisfy their desires..."
+
+[stg_098.179152]
+Dullindal
+"I denounced them, who were the dark sides of the various worlds gathered into one, and that became a force."
+
+[stg_098.179248]
+Dullindal
+"But in the New Earth Federation, all that this meant was that the rulers had changed to other human beings."
+
+[stg_098.179360]
+Dullindal
+"That is exactly why I now wish to say this."
+
+[stg_098.179408]
+Dullindal
+"We must end this war as quickly as possible, and then go on to fight our greatest enemy... the desire within people."
+
+[stg_098.179536]
+Dullindal
+"And we must win against it, and be set free."
+
+[stg_098.179632]
+Dullindal
+"As the last measure of defense, on which the survival of mankind depends, I hereby declare the introduction and execution of the Destiny Plan..."
+
+[stg_098.179728]
+Dullindal
+"And that we will face whatever stands in its way with a firm attitude."
+
+[stg_098.179840]
+ 
+                     - \n~Messiah - Command Room -
+
+[stg_098.179888]
+Dullindal
+"...The fighting outside too will soon be over..."
+
+[stg_098.179952]
+Kira
+"You don't have any strength left to fight."
+
+[stg_098.180000]
+Dullindal
+"...To be honest, I did not think that you would come as far as this."
+
+[stg_098.180080]
+Kira
+"Please don't move."
+
+[stg_098.180112]
+Dullindal
+"Will you shoot me with that gun...? Is that really all right with you?"
+
+[stg_098.180192]
+Kira
+"......"
+
+[stg_098.180208]
+Dullindal
+"It is true that the forces of the Aprilius Alliance have been defeated. But the same must be so for the New Federation."
+
+[stg_098.180304]
+Dullindal
+"Paptimus Scirocco, whatever one may think of his ideas, was a capable human being."
+
+[stg_098.180400]
+Dullindal
+"Without him and me, the world will go on sinking into the darkness of confusion."
+
+[stg_098.180480]
+Dullindal
+"Even if the Coralians are exterminated and mankind survives in this Multiverse, what awaits it is a war of destroying one another."
+
+[stg_098.180608]
+Dullindal
+"In later ages, that will become what is called the Black History."
+
+[stg_098.180688]
+Kira
+"...Maybe that's so. But we can also choose a road where it doesn't come to that."
+
+[stg_098.180784]
+Kira
+"If it's a world where that's allowed!"
+
+[stg_098.180832]
+Dullindal
+"...But no one chooses it. No... perhaps I should say that they cannot choose it."
+
+[stg_098.180912]
+Dullindal
+"People forget... and then they repeat."
+
+[stg_098.180960]
+Dullindal
+"That they will never do such a thing again, that they will not let the world become like this. Who in the world can say so?"
+
+[stg_098.181072]
+Dullindal
+"No one can. Not you, of course... nor Lacus Clyne, nor Dianna Soriel, nor the Red Comet."
+
+[stg_098.181200]
+Kira
+"That's..."
+
+[stg_098.181232]
+Dullindal
+"...Once, there was someone whom I loved."
+
+[stg_098.181280]
+Kira
+"Huh...?"
+
+[stg_098.181296]
+Dullindal
+"But she and I could not, genetically, hope for children, and because of that we came to walk separate roads..."
+
+[stg_098.181408]
+Dullindal
+"I also had a friend. He cursed his own fate, and his hatred even tried to destroy the world."
+
+[stg_098.181520]
+Kira
+"Rau Le Creuset..."
+
+[stg_098.181552]
+Dullindal
+"And I thought. In order not to repeat the tragedies that we experienced, it is necessary to take hold of fate with these hands."
+
+[stg_098.181664]
+Kira
+"And that's the Destiny Plan..."
+
+[stg_098.181712]
+Dullindal
+"That is right. Only by truly knowing themselves can people advance to a new stage."
+
+[stg_098.181808]
+Dullindal
+"Because they are ignorant, desire makes sport of them, and society is ruled by chaos."
+
+[stg_098.181888]
+Kira
+"If you decide things like that, I'm sure that it'll only ever go that far..."
+
+[stg_098.181952]
+Kira
+"But if we don't give up... if we keep on trying, maybe we can do it! I learned that in the middle of the fighting!"
+
+[stg_098.182064]
+Kira
+"Now I can believe it too! That we can understand each other, and that we can go on changing!"
+
+[stg_098.182144]
+Dullindal
+"Kira Yamato..."
+
+[stg_098.182176]
+Kira
+"That's why I want tomorrow! No matter how hard it is, I don't want a world that doesn't change!"
+
+[stg_098.182272]
+Dullindal
+"How arrogant. Just what one would expect of the ultimate Coordinator."
+
+[stg_098.182336]
+Kira
+"The one who's arrogant is you! I'm just one human being... one human being who lives in this world!"
+
+[stg_098.182432]
+Kira
+"I'm no different from everybody else! And neither is Lacus!"
+
+[stg_098.182496]
+Kira
+"But... that's why I have to strike you down! Because I know that!"
+
+[stg_098.182592]
+Dullindal
+"But the world that you speak of, and the world that I hold out... Which do you think everyone wishes for?"
+
+[stg_098.182688]
+Dullindal
+"If you strike me down here and now, what will you do with a world that falls into confusion again?"
+
+[stg_098.182768]
+Kira
+"I'm prepared for that."
+
+[stg_098.182800]
+Kira
+"I've changed too, together with the world. I'm... going to fight!"
+
+[stg_098.182864]
+Rey
+"Gil...!"
+
+[stg_098.182896]
+Dullindal
+"Rey...! Strike down Kira Yamato! For the sake of the world that we wish for!"
+
+[stg_098.182976]
+Dullindal
+"What are you doing...?! That is your role!"
+
+[stg_098.183040]
+Rey
+"Gil... I..."
+
+[stg_098.183072]
+Shinn
+"Stop it, Rey!!"
+
+[stg_098.183104]
+Rey
+"Shinn..."
+
+[stg_098.183120]
+Shinn
+"You decide for yourself how you're going to live! You're not anybody else! You're you!"
+
+[stg_098.183216]
+Dullindal
+"Rey! Listen to my words!"
+
+[stg_098.183264]
+Dullindal
+"Ah..."
+
+[stg_098.183296]
+Kira
+"He shot... the Chairman..."
+
+[stg_098.183328]
+Rey
+"Gil... I am sorry... But his tomorrow is..."
+
+[stg_098.183392]
+Dullindal
+"I see..."
+
+[stg_098.183424]
+Talia
+"Gilbert!"
+
+[stg_098.183456]
+Athrun
+"Kira... What is this...?!"
+
+[stg_098.183488]
+Dullindal
+"...I told you to escape, Talia..."
+
+[stg_098.183552]
+Talia
+"The one who drove you into a corner... was me..."
+
+[stg_098.183600]
+Dullindal
+"You do not need to let it trouble you..."
+
+[stg_098.183648]
+Dullindal
+"But if there had been the Destiny Plan, such unhappiness as yours, and mine, and Rau's would not have been repeated..."
+
+[stg_098.183776]
+Dullindal
+"You... chose a different road from mine... I cannot make you keep me company any further."
+
+[stg_098.183872]
+Dullindal
+"And Rey too..."
+
+[stg_098.183920]
+Rey
+"Gil..."
+
+[stg_098.183936]
+Dullindal
+"Talia... And Athrun, Shinn... Take care of Rey..."
+
+[stg_098.184016]
+Rey
+"But I...!"
+
+[stg_098.184048]
+Dullindal
+"Live as best you can, Rey... You heard Kira Yamato's words, didn't you?"
+
+[stg_098.184144]
+Rey
+"Uh... uuh..."
+
+[stg_098.184176]
+Shinn
+"Let's go, Rey... You chose your own way of life."
+
+[stg_098.184240]
+Shinn
+"If you're still lost, I'll look for the answer together with you."
+
+[stg_098.184320]
+Shinn
+"The way Kamille and everybody in {SQUAD} did for me."
+
+[stg_098.184384]
+Rey
+"Yes..."
+
+[stg_098.184400]
+Dullindal
+"This time it truly is goodbye, Talia..."
+
+[stg_098.184464]
+Talia
+"Gilbert..."
+
+[stg_098.184496]
+Dullindal
+"Kira Yamato... Athrun, Shinn..."
+
+[stg_098.184560]
+Athrun
+"......"
+
+[stg_098.184592]
+Dullindal
+"If you believe that fate can be overturned, then show me that you can do it..."
+
+[stg_098.184688]
+Kira
+"Yes..."
+
+[stg_098.184704]
+Dullindal
+"But be careful... The Black Charisma is..."
+
+[stg_098.184768]
+Shinn
+"What just happened?!"
+
+[stg_098.184800]
+Athrun
+"This shock! Is it an attack from outside?!"
+
+[stg_098.184848]
+Dullindal
+"Paptimus Scirocco, whatever one may think of his ideas, was a capable human being."
+
+[stg_098.184944]
+Dullindal
+"Even if the Coralians are exterminated and mankind survives in this Multiverse, what awaits it is a war of destroying one another."
+
+[stg_098.185072]
+Dullindal
+"No one can. Not you, of course... nor Lacus Clyne, nor Dianna Soriel, nor the Red Comet."
+
+[stg_098.185200]
+Kira
+"But... that's why I have to strike you down! Because I know that!"
+
+[stg_098.185296]
+Dullindal
+"But the world that you speak of, and the world that I hold out... Which do you think everyone wishes for?"
+
+[stg_098.185392]
+Dullindal
+"But if there had been the Destiny Plan, such unhappiness as yours, and mine, and Rau's would not have been repeated..."
+
+[stg_098.185520]
+Athrun
+"Captain Gladys..."
+
+[stg_098.185552]
+Talia
+"You all go on. I'm taking this man's soul with me."
+
+[stg_098.185616]
+Talia
+"Tell Captain Ramius..."
+
+[stg_098.185664]
+Talia
+"I... have a child... A boy. Tell her to go and see him someday..."
+
+[stg_098.185744]
+Kira
+"I will..."
+
+[stg_098.185776]
+Rey
+"Shinn... I..."
+
+[stg_098.185808]
+Shinn
+"Rey! Let's go together! It's dangerous to stay here!"
+
+[stg_098.185872]
+Rey
+"This is goodbye, Shinn... I too... will go with Gil..."
+
+[stg_098.185936]
+Shinn
+"But!"
+
+[stg_098.185952]
+Rey
+"I... shot Gil... But... I am going with him..."
+
+[stg_098.186016]
+Dullindal
+"I am sorry, Talia... But I am glad..."
+
+[stg_098.186080]
+Talia
+"You're a hopeless man. But really... it can't be helped."
+
+[stg_098.186144]
+Talia
+"Maybe this is what our fate was. Yours and mine..."
+
+[stg_098.186224]
+Dullindal
+"Heh heh... Please, stop that..."
+
+[stg_098.186272]
+Talia
+"Rey... Come here."
+
+[stg_098.186304]
+Rey
+"Uuh..."
+
+[stg_098.186320]
+Talia
+"You too... You did so well... So it's all right now..."
+
+[stg_098.186384]
+Rey
+"Mo... ther..."
+
+[stg_098.186416]
+Shinn
+"Rey!"
+
+[stg_098.186432]
+Rey
+"Shinn... Change the world... all of you..."
+
+[stg_098.186512]
+ 
+                                 - Ginga-Go - Bridge -
+
+[stg_098.186560]
+Dominic
+"The microwave from Oratorio No. 8 has hit Messiah directly."
+
+[stg_098.186640]
+Dominic
+"In addition, the units that were fighting in the vicinity appear to have fallen back."
+
+[stg_098.186720]
+Dewey
+"Scirocco gained us some time. ...Though unfortunately, he did not last until Oratorio arrived."
+
+[stg_098.186832]
+Dewey
+"Recalculate Messiah's fall trajectory. Failure of this operation will not be tolerated."
+
+[stg_098.186912]
+Ageha Squad
+"The results are in. With one more shot, Messiah will fall on the Command Cluster for certain."
+
+[stg_098.187008]
+Ageha Squad
+"The impact should be enough to destroy the core of the Scub that has begun to appear in our world."
+
+[stg_098.187120]
+Dewey
+"If we succeed in destroying the Command Cluster, our operation may be called complete."
+
+[stg_098.187216]
+Dominic
+(When this battle is over, Anemone will be set free too... And then...)
+
+[stg_098.187296]
+Dewey
+"Now that the Aprilius Alliance has fallen apart, those who will stand in our way are most likely the ones we know of, and {SQUAD}."
+
+[stg_098.187408]
+Ageha Squad
+"The units defending this ship and Oratorio have already sortied."
+
+[stg_098.187488]
+Dewey
+"Eliminate everyone who gets in the way. Depending on the situation, this Ginga-Go will go out to the front line too."
+
+[stg_098.187568]
+Ageha Squad
+"Roger, sir."
+
+[stg_098.187600]
+Dewey
+"I now set in motion Operation Nenokatas, the final stage of the plan to exterminate the Coralians."
+
+[stg_098.187696]
+Dewey
+"With Oratorio No. 8 we will snipe Messiah once more, and make it fall on the Command Cluster, the core of the Scub Coral."
+
+[stg_098.187824]
+Dewey
+"The target point of the fall is the South Pole! There the core of the Scub Coral, which tries to eat into our world, will appear!"
+
+[stg_098.187936]
+Black Charisma
+"...It seems that Lowen and Schlan did it well."
+
+[stg_098.188016]
+Black Charisma
+"Dullindal and Scirocco have fallen, and only Dewey is left..."
+
+[stg_098.188096]
+Black Charisma
+"There are 2 or 3 uncertain elements... But that much should be looked upon as part of the charm."
+
+[stg_098.188176]
+Black Charisma
+"Heh heh... Heh heh heh..."
+
+[stg_098.188208]
+Black Charisma
+"Now then... I wonder which way things will roll from here..."
+

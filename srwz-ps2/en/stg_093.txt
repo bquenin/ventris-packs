@@ -1,0 +1,3260 @@
+[stg_093.069888]
+Renton
+"So that's Vodara Palace..."
+
+[stg_093.069936]
+Gainer
+"It doesn't look like anybody lives there..."
+
+[stg_093.070000]
+Holland
+"The way Norb tells it, after the Break the World..."
+
+[stg_093.070064]
+Holland
+"the believers of the Vodarac set out on journeys all over the world."
+
+[stg_093.070128]
+Kei
+"Isn't that the wrong way round? Normally believers head for the holy land, don't they?"
+
+[stg_093.070208]
+Holland
+"That much I don't know."
+
+[stg_093.070256]
+Roger
+"Ms. Tiptory, the believer of the Vodarac whom we met in Siberia, said this:"
+
+[stg_093.070336]
+Roger
+"that they merely accept the flow of nature, just as it is."
+
+[stg_093.070400]
+Adette
+"You mean they set out on journeys to be in touch with nature?"
+
+[stg_093.070464]
+Gain
+"I don't really get it, but it looks like they took quite a liking to this world, those Vodarac people."
+
+[stg_093.070560]
+Marin
+"......"
+
+[stg_093.070592]
+Julie
+"Hey, Marin..."
+
+[stg_093.070624]
+Marin
+"So you noticed it too, Julie."
+
+[stg_093.070672]
+Raita
+"Hm? Is somethin' up?"
+
+[stg_093.070720]
+Marin
+"There's a distortion of the Dimensional Boundary in the whole area around that Vodara Palace..."
+
+[stg_093.070800]
+Julie
+"That's what you'd expect of a place that's supposed to hold the hint for a dialogue with the Coralians."
+
+[stg_093.070880]
+Julie
+"It looks like there's something waiting there that won't be easy to deal with."
+
+[stg_093.070960]
+Norb
+"......"
+
+[stg_093.070992]
+Holland
+"So we've just got to take Renton and Eureka to that palace, right?"
+
+[stg_093.071088]
+Norb
+"...But it seems that some uninvited guests have come along too."
+
+[stg_093.071152]
+Renton
+"Huh...?!"
+
+[stg_093.071184]
+Gidget
+"Reaction on the radar! It's battleship class!"
+
+[stg_093.071248]
+Talho
+"Who the hell is it, in a place like this?!"
+
+[stg_093.071296]
+Renton
+"The black Nirvash...! It's that Anemone girl!"
+
+[stg_093.071360]
+Matthieu
+"We're only just back on the ground, and there's a pursuer already?!"
+
+[stg_093.071424]
+Holland
+"So Dewey ain't gonna let us go to where Sakuya is!"
+
+[stg_093.071504]
+Olson
+"But why is there a Chiram unit with them?"
+
+[stg_093.071568]
+Henry
+"You've got some nerve saying that, Olson D. Verne!"
+
+[stg_093.071648]
+Olson
+"Is that 1st Lieutenant Henry of the special unit?!"
+
+[stg_093.071696]
+Athena
+"The Chiram are supposed to be backing up {SQUAD}, together with the Emaan!"
+
+[stg_093.071776]
+Athena
+"Then why do you attack us, together with the New Federation?!"
+
+[stg_093.071840]
+Henry
+"Countries and organizations have nothing to do with it! We're here to take you down, to avenge our dead Captain Roberto!"
+
+[stg_093.071952]
+Kei
+"If you kill us Singularities, what are you going to do about the Space-Time Repair?!"
+
+[stg_093.072032]
+Henry
+"The New Federation's Ageha Plan will do that for us!"
+
+[stg_093.072096]
+Henry
+"Even if space-time does collapse, I won't stand for your existence!"
+
+[stg_093.072176]
+Olson
+"So he's fighting purely out of a personal grudge..."
+
+[stg_093.072224]
+Jurgens
+"Special Captain Dominic, are you sure we don't need to send out those machines?"
+
+[stg_093.072304]
+Dominic
+"......"
+
+[stg_093.072336]
+Jurgens
+"Special Captain...!"
+
+[stg_093.072368]
+Dominic
+"Assault Type Aquarions, launch!"
+
+[stg_093.072416]
+Tsugumi
+"Assault Type Aquarions! And three of them, too!!"
+
+[stg_093.072480]
+Glen
+"......"
+
+[stg_093.072512]
+Reika
+"Glen... So you're there too."
+
+[stg_093.072560]
+Holland
+"We're goin' out, you lot! Like we're gonna get beaten with Vodara Palace right before our eyes!"
+
+[stg_093.072640]
+Silvia
+"Oh, honestly! Why does Pierre get to ride in the Angel?!"
+
+[stg_093.072720]
+Pierre
+"This thing's based on the Mars in the first place. It's only natural for me or Jun to ride in it."
+
+[stg_093.072816]
+Silvia
+"I get that, but why can't I go out?!"
+
+[stg_093.072896]
+Apollo
+"Shut up! You stay there and watch! Let's do it, Pierre, Reika!"
+
+[stg_093.072976]
+Reika
+"Wait for us, Glen...! We'll stop you, you'll see!"
+
+[stg_093.073056]
+Jun
+"Pierre! How is that military Vector that we recovered on the moon?!"
+
+[stg_093.073136]
+Pierre
+"It'll do somehow in place of the Mars! Though the name Angel's a bit embarrassin'!"
+
+[stg_093.073232]
+Jurgens
+"...To think that we'd throw even things like that into the front line, for the sake of victory..."
+
+[stg_093.073328]
+Dominic
+"Don't say it, Captain...! ...All units, begin the attack! We'll take down {SQUAD} here!"
+
+[stg_093.073408]
+Anemone
+"He's got me, and yet Dewey goes relying on some feather people like that...!"
+
+[stg_093.073488]
+Anemone
+"I'll crush those guys, and prove that I'm the one he can rely on the most!"
+
+[stg_093.073568]
+Dominic
+(Anemone... If you go on fighting like this, one day your mind will pass its limit...)
+
+[stg_093.073664]
+Dominic
+(At this rate you'll...)
+
+[stg_093.073696]
+Renton
+"If we fight battles like this, the world will turn into the Black History...!"
+
+[stg_093.073776]
+Eureka
+"We're going to fight so that it won't... right?"
+
+[stg_093.073840]
+Renton
+"That's right...! So let's go, Eureka!"
+
+[stg_093.073904]
+Fatman
+"!"
+
+[stg_093.073936]
+Kotsett
+"Is something coming, Fatman?!"
+
+[stg_093.073984]
+Ryoma
+"The Hyakki Empire?!"
+
+[stg_093.074016]
+Hayato
+"Tch! Just like Rena foresaw, here come some guys that nobody invited!"
+
+[stg_093.074096]
+Hidler
+"{SQUAD}! At last the day has come to pay you back for all that you have done to us!"
+
+[stg_093.074176]
+Koji
+"You're mighty sure of yourself, Hidler!"
+
+[stg_093.074224]
+Boss
+"When a guy like that's sure of himself, you can bet it's just a bluff!"
+
+[stg_093.074288]
+Gura
+"Heh heh heh... It will be a sight to see how long that bravado of yours lasts."
+
+[stg_093.074352]
+Glen
+"!"
+
+[stg_093.074368]
+Reika
+"Glen is reacting to the Hyakki Empire..."
+
+[stg_093.074416]
+Apollo
+"What's goin' on?! Hey!"
+
+[stg_093.074464]
+???
+"The answer to that is the depth of human sin!"
+
+[stg_093.074512]
+Silvia
+"!"
+
+[stg_093.074544]
+Hidler
+"The Shadow Angels! So they have sniffed out our power!"
+
+[stg_093.074608]
+Sirius
+"You vulgar creatures...!"
+
+[stg_093.074640]
+Jun
+"Aquarion Mars?! No... It's not!"
+
+[stg_093.074704]
+Pierre
+"That Mars...! Its lower half's a Cherubim Soldier!"
+
+[stg_093.074768]
+Sirius
+"This is my new power, Cherubim Mars."
+
+[stg_093.074832]
+Silvia
+"Brother..."
+
+[stg_093.074864]
+Sirius
+"Silvia, it is time that you too admitted how hideous humans are."
+
+[stg_093.074944]
+Sirius
+"Though the world itself is facing its end, they still go on killing their own kind."
+
+[stg_093.075024]
+Sirius
+"And they even make a weapon of their own comrade, as they did with Glen there."
+
+[stg_093.075088]
+Tetsuya
+"Don't you go giving up on humans on your own, Sirius! What can you understand from looking at just one part of them?!"
+
+[stg_093.075168]
+Sirius
+"Do not speak my name so lightly. The one who is here is not the Sirius de Alisia whom you know."
+
+[stg_093.075264]
+Sirius
+"I am Sirius of the Wings, who has awakened to his Past Life of a hundred million and two thousand years ago."
+
+[stg_093.075344]
+Loran
+"A hundred million and two thousand years ago...? Not 12,000 years ago...?"
+
+[stg_093.075424]
+Sirius
+"One need only look at the soldiers of those demons to see how hideous and foolish human beings are."
+
+[stg_093.075504]
+Ryoma
+"What do you mean?!"
+
+[stg_093.075536]
+Hidler
+"If you want to know, I shall tell you!"
+
+[stg_093.075584]
+Hidler
+"Those that you see here are strengthened Hyakki Soldiers! And the technology for it was developed by humans!"
+
+[stg_093.075696]
+Eiji
+"What?!"
+
+[stg_093.075728]
+Kamille
+"Hyakki Soldiers strengthened with humanity's technology..."
+
+[stg_093.075776]
+Amuro
+"Strengthened Hyakki Soldiers, you might call them...!"
+
+[stg_093.075824]
+Gura
+"We have altered humans to use them as our fighting force, but the humans do things that are crueler still."
+
+[stg_093.075920]
+Gura
+"After all, they alter their own brethren and use them as weapons!"
+
+[stg_093.076000]
+Renton
+"A-altering humans into weapons...?"
+
+[stg_093.076048]
+Gura
+"Genetic modification, Cyber-Newtypes, Extended, Artificial Newtypes, mind control..."
+
+[stg_093.076144]
+Gura
+"And now humanity is even trying to use the power of the Shadow Angels as its own fighting force!"
+
+[stg_093.076224]
+Sirius
+"The soldiers of those demons and Glen, they were all born of human sin!"
+
+[stg_093.076304]
+Four
+"No..."
+
+[stg_093.076336]
+Four
+"Nooooooooo!!"
+
+[stg_093.076384]
+Kamille
+"Calm down, Four! Don't listen to what Sirius says!!"
+
+[stg_093.076464]
+Kira
+"But... maybe we can't deny it..."
+
+[stg_093.076512]
+Athrun
+"Kira..."
+
+[stg_093.076544]
+Hidler
+"Our agents have worked their way right into the inside of the New Federation."
+
+[stg_093.076608]
+Hidler
+"From the Shadow Angel data they diverted to us and various techniques of altering the human body, the Enhanced Hyakki Soldiers were born!"
+
+[stg_093.076720]
+Hidler
+"It is just as that Shadow Angel says, you will perish by the forbidden power into which you stepped!"
+
+[stg_093.076816]
+Gura
+"I leave the battle to you, Marshal Hidler. I shall analyze the distortion of the dimensions around that tower."
+
+[stg_093.076912]
+Gura
+"Once I have the data on that, my research will be all but complete."
+
+[stg_093.076992]
+Gura
+"We have altered humans to use them as our fighting force, but the humans do things that are crueler still."
+
+[stg_093.077088]
+Gura
+"After all, they alter their own brethren and use them as weapons!"
+
+[stg_093.077168]
+Kira
+"...That's..."
+
+[stg_093.077200]
+Athrun
+"Kira! Don't let what they say confuse you!"
+
+[stg_093.077264]
+Hidler
+"The Shadow Angel data they diverted to us and your techniques of altering the human body gave birth to the strengthened Hyakki Soldiers!"
+
+[stg_093.077376]
+Sirius
+"Now you must understand. That people have neither a meaning in living, nor the right to."
+
+[stg_093.077456]
+Apollo
+"Sirius!"
+
+[stg_093.077488]
+Sirius
+"Lord Moroha, first I shall strike down {SQUAD}."
+
+[stg_093.077536]
+Sirius
+"I believe that the Federation Forces and the Hyakki Empire may be left for later."
+
+[stg_093.077600]
+Moroha
+"Very well, Sirius. Let me see how you fight, now that you have been reborn as an Angel."
+
+[stg_093.077696]
+Hidler
+"We too aim for {SQUAD}! Pay no heed to the Shadow Angels and the others!"
+
+[stg_093.077760]
+Jurgens
+"What do we do, Special Captain?! At this rate it'll turn into a free-for-all!"
+
+[stg_093.077840]
+Dominic
+"We fall back, of course! If we do battle in a situation like this, we'll be in danger too!"
+
+[stg_093.077920]
+Anemone
+"What are you saying?! If we go home now, Dewey'll think I'm useless!"
+
+[stg_093.078016]
+Anemone
+"I'm doing it! I'll beat those guys, and show Dewey my power!"
+
+[stg_093.078128]
+Dominic
+"Anemone..."
+
+[stg_093.078160]
+Dominic
+"I withdraw the order to fall back! All units, cover theEND and attack {SQUAD}!"
+
+[stg_093.078240]
+Jurgens
+"But...!"
+
+[stg_093.078272]
+Dominic
+"Ignore the demons and the Shadow Angels! Annihilate {SQUAD}, quickly!"
+
+[stg_093.078352]
+Dominic
+(That's the only way to save Anemone...!)
+
+[stg_093.078416]
+Jurgens
+"...Roger!"
+
+[stg_093.078448]
+Toshiya
+"Damn it! So this time it ain't a three-way battle, it's everybody gangin' up on us?!"
+
+[stg_093.078528]
+Talho
+"At times like this, you crush the head! Everybody! Concentrate your attacks on the enemy commanders!"
+
+[stg_093.078624]
+Sirius
+"Struggle, {SQUAD}! In this quagmire of a battle, mankind will perish!"
+
+[stg_093.078704]
+Apollo
+"Shut up! You despaired on your own and betrayed us, like I'd listen to a word you say!"
+
+[stg_093.078800]
+Gainer
+"We're going to fight... Sirius...?"
+
+[stg_093.078848]
+Apollo
+"That's a Shadow Angel over there! He says so himself!"
+
+[stg_093.078928]
+Sirius
+"You hideous... and foolish creatures..."
+
+[stg_093.078976]
+Sirius
+"This is my last act of mercy, for having been with you as a comrade, if only for a while. I shall be your opponent."
+
+[stg_093.079056]
+Ryoma
+"To think that the Hyakki Empire was researching Space-Time Control Technology..."
+
+[stg_093.079120]
+Hayato
+"From the way Gura talks, it looks like the control device will be finished soon."
+
+[stg_093.079200]
+{HERO}
+"If the demons turn Dimensional Power into a weapon..."
+
+[stg_093.079264]
+Tetsuya
+"We have to defeat them before that, or it'll be too late to undo it."
+
+[stg_093.079344]
+{HERO}
+"It ain't a demon with an iron club, it's a demon with Dimensional Power... That's no joke."
+
+[stg_093.079424]
+Gain
+"If we don't strike them before they master Dimensional Power, it'll be too late to undo it..."
+
+[stg_093.079520]
+Talho
+"What's wrong, Gidget?!"
+
+[stg_093.079568]
+Gidget
+"A unit of unknown affiliation is coming! There are a lot of them!"
+
+[stg_093.079632]
+Hap
+"Give us a break! We're close to running on empty here!"
+
+[stg_093.079712]
+Roger
+"Archetypes of the Megadeuses?! Why are those here?!"
+
+[stg_093.079792]
+Holland
+"What are those things, Roger?!"
+
+[stg_093.079840]
+Roger
+"They are what was rotting away beneath Paradigm City..."
+
+[stg_093.079904]
+Eiji
+"Paradigm City's your hometown, right? What's the junk from there doin' here?!"
+
+[stg_093.080016]
+Roger
+"I do not know either...! But they are clearly showing hostility toward us!"
+
+[stg_093.080112]
+Toga
+"So we have no choice but to fight...!"
+
+[stg_093.080144]
+Luna
+"But there are an awful lot of them!"
+
+[stg_093.080192]
+Renton
+"At this rate, sooner or later we'll run out of strength...!"
+
+[stg_093.080256]
+Holland
+"......"
+
+[stg_093.080288]
+Holland
+"Renton! Take the Nirvash and head for Vodara Palace!"
+
+[stg_093.080368]
+Talho
+"We'll bring Norb there! Hurry!!"
+
+[stg_093.080432]
+Eureka
+"Let's go, Renton."
+
+[stg_093.080464]
+Renton
+"Yeah!"
+
+[stg_093.080496]
+Norb
+"Here we go, Renton, Eureka!"
+
+[stg_093.080544]
+Renton
+"Yes, sir!"
+
+[stg_093.080576]
+Tiffa
+"Eureka...! Don't be afraid of changing!"
+
+[stg_093.080640]
+Eureka
+"Oh..."
+
+[stg_093.080672]
+Tiffa
+"You and we and the world, we all change! That isn't a scary thing!"
+
+[stg_093.080752]
+Eureka
+"Okay...!"
+
+[stg_093.080784]
+Renton
+"Let's go, Eureka!"
+
+[stg_093.080816]
+Eureka
+"Yeah!"
+
+[stg_093.080848]
+Garrod
+"We're counting on you, Renton!"
+
+[stg_093.080880]
+Talho
+"Everybody! We're defending this place to the death until Renton and Eureka come back!"
+
+[stg_093.080960]
+{HERO}
+"Roger!"
+
+[stg_093.080992]
+{HERO}
+"You bet! Nobody's gonna get in the way of those two young ones!"
+
+[stg_093.081056]
+Holland
+"Ain't Renton and Eureka back yet?!"
+
+[stg_093.081104]
+Gidget
+"There's still no word from them!"
+
+[stg_093.081152]
+Roybea
+"Damn it! We get the Hyakki and the Federation Forces and Sirius, and now a mysterious great army on top!"
+
+[stg_093.081248]
+Toshiya
+"Don't whine! It's up to the grown-ups to hang in there till those two young ones get back!"
+
+[stg_093.081344]
+Garrod
+"Here they come! It's the Nirvash!!"
+
+[stg_093.081392]
+Renton
+"Let's go, Eureka! To where everyone is!"
+
+[stg_093.081456]
+Sakuya
+"Norb... I've been waiting... all this time, you know."
+
+[stg_093.081520]
+Norb
+"Sakuya..."
+
+[stg_093.081552]
+Sakuya
+"At last... you've called me... I've been waiting ever since that day..."
+
+[stg_093.081632]
+Sakuya
+"...Let's begin... for those two..."
+
+[stg_093.081680]
+Norb
+"And... for the two of us..."
+
+[stg_093.081728]
+Olson
+"Are these the signs of a Space-Time Shift...?!"
+
+[stg_093.081776]
+Athena
+"The enemies are being gathered into one point!"
+
+[stg_093.081824]
+Sakuya
+"You vanguard of the great power that sleeps in the miniature garden... Maybe you're pitiful prisoners too, just like the fallen Angels..."
+
+[stg_093.081936]
+Apollo
+"The enemies... they've all vanished..."
+
+[stg_093.081984]
+Renton
+"So Lady Sakuya did it for us..."
+
+[stg_093.082032]
+Alan
+"Magnificent! To think that I'd get to see a part of that power with my own eyes!"
+
+[stg_093.082112]
+Ken-Goh
+"An intruder?!"
+
+[stg_093.082144]
+Holland
+"Who's there?!"
+
+[stg_093.082176]
+Dorothy
+"!"
+
+[stg_093.082192]
+Reika
+"Run, Dorothy! It's you he's after!"
+
+[stg_093.082256]
+Alan
+"Don't get in my way!"
+
+[stg_093.082288]
+Roger
+"Dorothy!"
+
+[stg_093.082320]
+Alan
+"You dimwit of a Negotiator! I'll be taking this charmless mechanical doll!"
+
+[stg_093.082416]
+Beauty
+"Th-that guy! He jumped down from this height and he's alive!"
+
+[stg_093.082480]
+Norman
+"That form...! He is a boogie, a half-mechanical human!"
+
+[stg_093.082544]
+Roger
+"You, who are you...?! What is your aim in carrying off Dorothy?!"
+
+[stg_093.082624]
+Alan
+"By way of a greeting, I'll answer that question!"
+
+[stg_093.082688]
+Alan
+"My name is Alan Gabriel. I came here on an errand for my master."
+
+[stg_093.082768]
+Roger
+"As for the rest, I shall take my time in hearing it, once you have given Dorothy back!"
+
+[stg_093.082864]
+Alan
+"Are you sure about that? It looks like there are other guests coming besides me."
+
+[stg_093.082928]
+Sara
+"Th-this voice...?!"
+
+[stg_093.082960]
+Gainer
+"It's Overdevil's!!"
+
+[stg_093.083008]
+Kamille
+"So that's the legacy of the Black History, Overdevil!!"
+
+[stg_093.083072]
+Jiron
+"It's bigger than the one we fought!"
+
+[stg_093.083120]
+Gain
+"If it's like Kizz Munt said, then that's its complete form?!"
+
+[stg_093.083184]
+Alan
+"You monster of the Black History! So you've been drawn here by the great power too?!"
+
+[stg_093.083264]
+Cynthia
+"......"
+
+[stg_093.083296]
+Gainer
+"Cynthia!"
+
+[stg_093.083328]
+Sara
+"Gainer, that's crazy!"
+
+[stg_093.083360]
+Gainer
+"I'm doing it, even if it's crazy! I'm... I'm Cynthia's friend, and I'm the one who'll save her!"
+
+[stg_093.083456]
+Gainer
+"Cynthia! It's me, Gainer!"
+
+[stg_093.083504]
+Gainer
+"Let's hurry up and make an Exodus from a place like this!!"
+
+[stg_093.083568]
+Cynthia
+"...Gainer...?"
+
+[stg_093.083600]
+Gainer
+"Wake up, Cynthia! Not all of you has lost to the devil of ice yet!"
+
+[stg_093.083696]
+Cynthia
+"Gainer... I'm cold..."
+
+[stg_093.083728]
+Overdevil
+"......"
+
+[stg_093.083760]
+Gainer
+"U-uwaaaaaah!"
+
+[stg_093.083808]
+Adette
+"Gainer's been eaten by Overdevil?!"
+
+[stg_093.083872]
+Gain
+"It didn't eat him! He's got a stronger Oversense, so it's absorbed him!"
+
+[stg_093.083968]
+Sara
+"Gainer!!"
+
+[stg_093.084000]
+Alan
+"Hahahahahaha! It looks like you've been swallowed up by the whirlpool of the great power without knowing it."
+
+[stg_093.084096]
+Alan
+"If you want to escape from it, then keep quiet in some corner of the world!"
+
+[stg_093.084176]
+{HERO}
+"It cannot be... Both Dorothy and Gainer have been carried off..."
+
+[stg_093.084256]
+Elchi
+"Everybody, come back for now! We're going after them, hurry!"
+
+[stg_093.084320]
+Rag
+"Going after them? After which one?!"
+
+[stg_093.084368]
+Elchi
+"Th-that's..."
+
+[stg_093.084400]
+Roger
+"Alan Gabriel... This master of yours... could it be..."
+
+[stg_093.084480]
+{HERO}
+"Damn it! Dorothy an' Gainer... Two of 'em carried off at once!"
+
+[stg_093.084560]
+Hidler
+"Nuohhhhh! Dr. Gura, make your escape at once!"
+
+[stg_093.084624]
+Gura
+"B-but!"
+
+[stg_093.084656]
+Hidler
+"Doctor, you still have the great task of completing the Space-Time Control Device!"
+
+[stg_093.084736]
+Olson
+"What?!"
+
+[stg_093.084768]
+Julie
+"The Hyakki Empire has Space-Time Control Technology too?!"
+
+[stg_093.084832]
+Hidler
+"Go, Dr. Gura! Leave this place to me, and make your escape!!"
+
+[stg_093.084896]
+Gura
+"...Forgive me!"
+
+[stg_093.084928]
+Tekkoki
+"So Dr. Gura is aboard that fighter!"
+
+[stg_093.084992]
+Koji
+"We'll catch him, and make him spill it about the Space-Time Control Device!"
+
+[stg_093.085056]
+Gura
+"Nuuuh!"
+
+[stg_093.085088]
+Hidler
+"I will not let you!!"
+
+[stg_093.085120]
+Sayaka
+"It looks like Dr. Gura's aboard that fighter!"
+
+[stg_093.085184]
+Gura
+"Hidler!"
+
+[stg_093.085216]
+Talho
+"Dodge, Doggie! They mean to ram us!"
+
+[stg_093.085280]
+Moondoggie
+"R-right!"
+
+[stg_093.085312]
+Hidler
+"Dr. Gura! Be sure to finish the Space-Time Control Device!!"
+
+[stg_093.085376]
+Hidler
+"Glory to the Hyakki Empiiiiire!!"
+
+[stg_093.085424]
+Holland
+"Are you okay, Talho?!"
+
+[stg_093.085472]
+Talho
+"I-I'm managing, somehow..."
+
+[stg_093.085504]
+Benkei
+"Damn it! Hidler got us at the very, very end!"
+
+[stg_093.085568]
+Elchi
+"There's no time to be down in the dumps! There are still the Federation Forces and the Shadow Angels!"
+
+[stg_093.085648]
+Sirius
+"Commander of the Hyakki... So you staked your life, and fulfilled your mission."
+
+[stg_093.085712]
+Sirius
+"You are beings with whom we can never be reconciled, but I shall honor your death. Leave them to my hand."
+
+[stg_093.085808]
+Apollo
+"Tch! You sayin' you think more of the demons than of us?!"
+
+[stg_093.085872]
+Sirius
+"Demons and humans alike are to perish. I shall teach you that."
+
+[stg_093.085952]
+Moroha
+"You Wingless! Do not underestimate the power of the War Wing that I am!"
+
+[stg_093.086016]
+Sirius
+"Do you think that you have beaten me with this?"
+
+[stg_093.086064]
+Apollo
+"What?!"
+
+[stg_093.086096]
+Sirius
+"The power that is mine, now that I have awakened as an Angel, is far more than this!"
+
+[stg_093.086160]
+Pierre
+"Whoa... He's powered up even more than when we fought him on the moon!"
+
+[stg_093.086240]
+Reika
+"But...! If you use a power like this...!"
+
+[stg_093.086288]
+Sirius
+"You still struggle, {SQUAD}?! Do not turn your eyes from the hideousness of men!"
+
+[stg_093.086352]
+Apollo
+"Sirius, you bastard!!"
+
+[stg_093.086384]
+Sirius
+"Glen... You are a pitiful victim. At least I shall kill you without pain."
+
+[stg_093.086464]
+Reika
+"Stop it, Sirius, Glen! Why must the two of you fight each other?!"
+
+[stg_093.086560]
+Sirius
+"Reika..."
+
+[stg_093.086576]
+Reika
+"Sirius...! If you became a Shadow Angel because of me, I'll make up for it in any way you like!"
+
+[stg_093.086672]
+Reika
+"So please...! Please stop it!!"
+
+[stg_093.086720]
+Sirius
+"It is not you alone who are deep in sin! It is all of mankind!"
+
+[stg_093.086784]
+Sirius
+"Look at what has become of Glen! Creatures who can do such a thing have no right to be welcomed into the New World!"
+
+[stg_093.086880]
+Reika
+"That's not true! It's not true!!"
+
+[stg_093.086944]
+Reika
+"Glen! Hear my voice!!"
+
+[stg_093.086992]
+Reika
+"Glen!!"
+
+[stg_093.087024]
+Rena
+"Reika's cry... has reached him..."
+
+[stg_093.087056]
+Silvia
+"Oh..."
+
+[stg_093.087088]
+Glen
+"Rei...ka... Reika...!"
+
+[stg_093.087120]
+Reika
+"Glen! Are you conscious again?!"
+
+[stg_093.087168]
+Glen
+"...I think I was having a bad dream. I'm sorry to have worried you."
+
+[stg_093.087248]
+Reika
+"Oh, Glen!"
+
+[stg_093.087280]
+Moroha
+"You Wingless! Such insolenceeeee!!"
+
+[stg_093.087344]
+Glen
+"Aah!"
+
+[stg_093.087376]
+Reika
+"Glen!"
+
+[stg_093.087408]
+Glen
+"Reika...! I'll fight to protect you! Even if I have to throw away this life!!"
+
+[stg_093.087488]
+Moroha
+"L-let go of me, Wingless!"
+
+[stg_093.087536]
+Glen
+"Unfortunately, my machine has no strength left to fight...! But there's something it can do!"
+
+[stg_093.087632]
+Sirius
+"Do you mean to blow yourself up?!"
+
+[stg_093.087664]
+Reika
+"Stop it, Glen! If you do that, you'll die too!"
+
+[stg_093.087728]
+Glen
+"Reika... I leave the future of the world... to you and your friends!"
+
+[stg_093.087792]
+Moroha
+"Guh! By the likes of you! Nuohhh!!"
+
+[stg_093.087856]
+Glen
+"Uooooooooh!!"
+
+[stg_093.087888]
+Reika
+"Gleeeen!!"
+
+[stg_093.087920]
+Sirius
+"Glen... You gave your own life, to protect Reika..."
+
+[stg_093.087984]
+Silvia
+"Stop it, Brother!"
+
+[stg_093.088032]
+Pierre
+"Silvia! You got off the ship?!"
+
+[stg_093.088080]
+Sirius
+"My sister... I have come for you."
+
+[stg_093.088128]
+Sirius
+"Come, Silvia... Come to my side."
+
+[stg_093.088192]
+Silvia
+"......"
+
+[stg_093.088224]
+Apollo
+"Don't go, Silvia!"
+
+[stg_093.088256]
+Silvia
+"Apollo...!"
+
+[stg_093.088288]
+Reika
+"Sirius! Why do you make Silvia suffer?! It's you who should come back!"
+
+[stg_093.088384]
+Sirius
+"Do you tell me to fall into that herd of hideous creatures?!"
+
+[stg_093.088432]
+Reika
+"Sirius... You...!"
+
+[stg_093.088464]
+Sirius
+"Silvia... You and I are the only two in this world who share the same blood, brother and sister..."
+
+[stg_093.088544]
+Sirius
+"If your single wing and my single wing are joined, there is nothing we cannot do."
+
+[stg_093.088608]
+Jun
+"S-so Silvia had a wing too, after all!"
+
+[stg_093.088688]
+Apollo
+"Is that such a big deal?! Bein' born a human, or bein' born a Shadow Angel, does it matter that much?!"
+
+[stg_093.088784]
+Sirius
+"Apollo...!"
+
+[stg_093.088816]
+Apollo
+"That old man Fudo said it!"
+
+[stg_093.088864]
+Apollo
+"'If birth decided what a man is, there'd be no need for dreams! By seizin' a dream, he rises above his birth! That's a man, and that's a dream!'"
+
+[stg_093.089008]
+Kira
+"How a person lives isn't decided by their birth...!"
+
+[stg_093.089056]
+Renton
+"It's like Apollo says! We're bound to be able to get along with the Coralians and with people from other planets too!"
+
+[stg_093.089168]
+Marin
+"Sirius! You must know that too!"
+
+[stg_093.089232]
+Silvia
+"Everyone..."
+
+[stg_093.089264]
+Sirius
+"Do not listen to that one's nonsense! Come, take my hand, Silvia."
+
+[stg_093.089344]
+Sirius
+"And let us fly. To the heights of the far-off sky!"
+
+[stg_093.089408]
+Apollo
+"Is it that much fun, flyin' in the sky and lookin' down on people?! Is that all you wanna do?!"
+
+[stg_093.089504]
+Sirius
+"Is that all, you say... What can you do? You, a mere Wingless who cannot even fly!"
+
+[stg_093.089616]
+Apollo
+"I can! I can seize my dream of protectin' this world!"
+
+[stg_093.089696]
+Sirius
+"Hahahahahaha! I did not think that you were that foolish, Apollo!"
+
+[stg_093.089776]
+Sirius
+"A beast like you, seize a dream? What a joke."
+
+[stg_093.089840]
+Sirius
+"Come, Silvia... To my side..."
+
+[stg_093.089888]
+Silvia
+"...Now I understand..."
+
+[stg_093.089920]
+Silvia
+"This hand of mine isn't there to be held by you, Brother..."
+
+[stg_093.089992]
+Apollo
+"!"
+
+[stg_093.090016]
+Silvia
+"It's there to join with people... with the people who matter to me!!"
+
+[stg_093.090080]
+Pierre
+"Get on, Silvia!"
+
+[stg_093.090112]
+Silvia
+"Yeah!"
+
+[stg_093.090144]
+Sirius
+"...Do you not mind? Even if you cannot fly?"
+
+[stg_093.090192]
+Silvia
+"Even if I have to crawl on the ground!"
+
+[stg_093.090240]
+Sirius
+"...This pain in my heart... The pain of not being understood by my dearest sister... The one who is the cause of it..."
+
+[stg_093.090336]
+Reika
+"Sirius!"
+
+[stg_093.090368]
+Sirius
+"I shall sever with this hand!"
+
+[stg_093.090400]
+Silvia
+"Everybody, lend me your strength! So that my brother and I can understand each other once more!!"
+
+[stg_093.090496]
+Sirius
+"Here I come, Silvia!"
+
+[stg_093.090528]
+Sirius
+"Heh... Silvia... A fine technique."
+
+[stg_093.090576]
+Sirius
+"Out of respect for the death of one who was my friend and of one of my brethren, I shall leave this place."
+
+[stg_093.090656]
+Sirius
+"But I will not forget this pain. I will defeat {SQUAD}, and welcome you to Atlandia."
+
+[stg_093.090752]
+Sirius
+"Farewell until then."
+
+[stg_093.090784]
+Dominic
+"Now that the Aquarions have been beaten, it's dangerous to fight on! All units, fall back!"
+
+[stg_093.090880]
+Emma
+"The Federation Forces are falling back..."
+
+[stg_093.090912]
+Amuro
+"So they decided that this was as far as they could go, with the leader of the Assault Type Aquarions lost."
+
+[stg_093.090992]
+Apollo
+"Are you okay, Silvia...?!"
+
+[stg_093.091040]
+Silvia
+"Thank you, Apollo... But I'm all right..."
+
+[stg_093.091104]
+Silvia
+"I'm... a member of {SQUAD} too, after all..."
+
+[stg_093.091168]
+Apollo
+"...Yeah? Then today you stay there and watch me fight."
+
+[stg_093.091232]
+Apollo
+"I'll beat those demons, and show that bastard Sirius what human power is!"
+
+[stg_093.091328]
+Henry
+"I won't forget this, you Singularities! I won't accept your existence!"
+
+[stg_093.091408]
+Henry
+"I don't care what becomes of the world! I'll finish you off with my own hands!"
+
+[stg_093.091488]
+Athena
+"1st Lieutenant Henry...! To fight out of a personal grudge, even in a situation like this!"
+
+[stg_093.091552]
+Olson
+"His own feelings over the future of the world... As long as there are people like that man, the Space-Time Repair is going to be a hard road..."
+
+[stg_093.091664]
+Anemone
+"You! How dare youuuu!!"
+
+[stg_093.091712]
+Dominic
+"That's enough, Anemone! Fall back!!"
+
+[stg_093.091776]
+Anemone
+"What are you saying?! If I pull out here, then there's no point in me being here at all!"
+
+[stg_093.091872]
+Dominic
+"The Colonel won't abandon you! You're an important person to the Colonel! He said so!"
+
+[stg_093.091968]
+Anemone
+"Dewey did...!"
+
+[stg_093.092000]
+Dominic
+"So fall back. You mustn't make the Colonel sad."
+
+[stg_093.092080]
+Anemone
+"Okay! Then I'll go home first!"
+
+[stg_093.092144]
+Jurgens
+"It may be none of my business, but there's no way that girl can go on fighting..."
+
+[stg_093.092240]
+Dominic
+"I know that!"
+
+[stg_093.092288]
+Dominic
+(Anemone... You'll go on fighting even so...? As the Colonel's doll...)
+
+[stg_093.092368]
+Renton
+"Dominic... You..."
+
+[stg_093.092400]
+Gainer
+"The person on that ship... Do you know him, Renton?"
+
+[stg_093.092480]
+Renton
+"I met them once before. That man, and the girl called Anemone..."
+
+[stg_093.092560]
+Renton
+(Is this all right with you, Dominic...?! This might be no time for us to be doing things like this!)
+
+[stg_093.092672]
+Anemone
+"It hurts...! My head hurts!"
+
+[stg_093.092720]
+Anemone
+"Where are you, Dominic?! My medicine... Give me my medicine, quick! I can't fight like this!!"
+
+[stg_093.092816]
+Jurgens
+"This is as far as we go! We'll trust our comrades to put up a good fight, and this ship will fall back!"
+
+[stg_093.092896]
+Jurgens
+"I won't hear any objections, Captain!"
+
+[stg_093.092944]
+Dominic
+"No... Your judgment is sound, Captain. Have the ship fall back..."
+
+[stg_093.093008]
+Dominic
+(That's right... If we keep on fighting battles like this...)
+
+[stg_093.093072]
+Renton
+"So Dominic was on that ship too..."
+
+[stg_093.093120]
+Gainer
+"Do you know him, Renton?"
+
+[stg_093.093168]
+Hidler
+"How shameful, Koji Kabuto! The humans that you try to protect are after all the same as demons!"
+
+[stg_093.093280]
+Koji
+"...Sure, there must be some rotten villains among them...!"
+
+[stg_093.093360]
+Koji
+"But I believe that not all humans are like that! That's why I fight!!"
+
+[stg_093.093456]
+Tetsuya
+"If you make use of humans' evil deeds, that's all the more reason why we can't let you get away!"
+
+[stg_093.093552]
+Hidler
+"Heh heh heh... So you admit that humans are evil."
+
+[stg_093.093616]
+Tetsuya
+"So what?"
+
+[stg_093.093648]
+Tetsuya
+"Demon or human, if they're villains I bring them down, that's all! And that goes for your Hyakki Empire too!"
+
+[stg_093.093744]
+Duke
+"Marshal Hidler! We won't let you use humanity's evil technology any further!"
+
+[stg_093.093840]
+Hidler
+"Do not make me laugh, Duke Fleed! In battle it is enough to win! No matter what you use!"
+
+[stg_093.093936]
+Duke
+"That warped way of thinking is what's making the fighting fiercer!"
+
+[stg_093.094000]
+Duke
+"We'll put an end to the fighting, before it's too late to undo it!"
+
+[stg_093.094080]
+Hidler
+"Getter Robo! Now that we have our hands on a new power, the victory of the Hyakki Empire is at hand!"
+
+[stg_093.094160]
+Hayato
+"It's too early to celebrate when you haven't beaten us, Hidler!"
+
+[stg_093.094224]
+Benkei
+"The Hyakki Empire's ambitions and the evil power, we'll smash them all!"
+
+[stg_093.094304]
+Hidler
+"What sharp tongues you have! Faced with this power, do you still not give up?!"
+
+[stg_093.094384]
+Ryoma
+"Just as you believe in the victory of the Hyakki, we believe in mankind and its future!"
+
+[stg_093.094464]
+Ryoma
+"As long as we have that in our hearts, we won't lose to any enemy!!"
+
+[stg_093.094528]
+Gura
+"Tekkoki! The human heart that drew you to it is after all no different from a demon's!"
+
+[stg_093.094608]
+Tekkoki
+"......"
+
+[stg_093.094640]
+Gura
+"Return to the Hyakki Empire, Tekkoki! And serve Emperor Burai once more, as my assistant!"
+
+[stg_093.094736]
+Tekkoki
+"Dr. Gura... To be sure, it must be as you say, there's a demon's heart inside humans too."
+
+[stg_093.094832]
+Tekkoki
+"But that's exactly why... I want to fight believing in the human heart that's inside me!"
+
+[stg_093.094912]
+Gura
+"Tekkoki!"
+
+[stg_093.094944]
+Tekkoki
+"Not a power for battles that hate someone, but a power for the future...! It's for that that I'll use my science!"
+
+[stg_093.095056]
+Apollo
+"Sirius! You bastard, you're seriously gonna fight us?!"
+
+[stg_093.095120]
+Sirius
+"You are not the only enemies that I must strike down. It is all the foolish Wingless who fill the earth!"
+
+[stg_093.095216]
+Silvia
+"Brother...! Do you mean to destroy this world?!"
+
+[stg_093.095280]
+Sirius
+"You need not worry, Silvia. The world will not be destroyed. It will be reborn."
+
+[stg_093.095376]
+Sirius
+"Yes...! With the pollination of the Tree of Life, a beautiful New World will be born!"
+
+[stg_093.095456]
+Apollo
+"New World, my ass! Like I'm gonna forgive bastards who take humans' lives for that!!"
+
+[stg_093.095552]
+Apollo
+"Get ready, Sirius! If you've turned into a Shadow Angel, I ain't gonna go easy on you!!"
+
+[stg_093.095648]
+Sirius
+"You whom I once called friends... If you cannot understand your own foolishness, you have no right to live in the New World."
+
+[stg_093.095760]
+Sirius
+"This much mercy I shall show you... I shall send you to your end with this sword of mine!"
+
+[stg_093.095840]
+Moroha
+"The pollination of the Tree of Life is near..."
+
+[stg_093.095872]
+Moroha
+"You Wingless, offer up your lives to us! That is the only worth you have!"
+
+[stg_093.095968]
+ 
+                                         - Atlandia -
+
+[stg_093.096016]
+Sirius
+"Atlandia... The splendid capital..."
+
+[stg_093.096064]
+Toma
+"The breeze that blows is fragrant, and sets the treetops swaying..."
+
+[stg_093.096112]
+Sirius
+"The fairies laugh, clear as bells..."
+
+[stg_093.096144]
+Toma
+"And flowers in wild profusion bury the capital..."
+
+[stg_093.096176]
+Sirius
+"The peal of bells, into which human lives were melted, echoes from the walls where history is carved..."
+
+[stg_093.096256]
+Toma
+"And then the tomb of the king shall be opened, and a vivid ruin shall cover this world."
+
+[stg_093.096336]
+Sirius
+"......"
+
+[stg_093.096352]
+Toma
+"It seems that you too have grown used to life here."
+
+[stg_093.096400]
+Sirius
+"Yes... It is as if I had been here ever since I was born."
+
+[stg_093.096464]
+Toma
+"...You were born here. In this place... in the far distant past, and now."
+
+[stg_093.096528]
+Sirius
+"As the Solar Wing...?"
+
+[stg_093.096560]
+Toma
+"......"
+
+[stg_093.096576]
+Otoha
+"......"
+
+[stg_093.096592]
+Moroha
+"Is it bitter to you that Toma was taken from you by that one, Otoha?"
+
+[stg_093.096640]
+Otoha
+"That one is an ill wind... He has no place in this Atlandia..."
+
+[stg_093.096720]
+Johannes
+"...You may leave that one to Toma. The door of the infinite prison that holds us captive will soon be opened."
+
+[stg_093.096816]
+Otoha
+"But will the awakening of those who nest in the wall of dimensions not lead the world itself to ruin?"
+
+[stg_093.096912]
+Johannes
+"The collapse of the mythic balance in these days must be the proof that their awakening is near."
+
+[stg_093.096992]
+Johannes
+"Then the great power will descend once more. The one that brought about the fall of paradise, a hundred million and two thousand years ago..."
+
+[stg_093.097104]
+Moroha
+"The fall of paradise, which bound us Shadow Angels with the chains of cause and effect, and shut us up in the infinite prison..."
+
+[stg_093.097184]
+Johannes
+"After that, we passed through ages upon ages, watching from the side as the world of men changed time and again..."
+
+[stg_093.097280]
+Johannes
+"The abominable curse that binds us does not even let us decay, and makes us sleep and wake over and over again..."
+
+[stg_093.097376]
+Johannes
+"And over and over we fight the Wingless. Like clowns who perform the same play night after night..."
+
+[stg_093.097472]
+Shiruha
+"And in the battle 99,990,000 years after the fall of paradise, the fall of paradise came to pass once more."
+
+[stg_093.097568]
+Otoha
+"At that time, Lord Toma had surely met the Solar Wing again, and yet..."
+
+[stg_093.097648]
+Otoha
+"The abominable power appeared once more, chained us in the prison, and even robbed us of the memory of it..."
+
+[stg_093.097744]
+Johannes
+"But 12,000 years have passed since then, and at last a change is about to come. For that Space/Time Oscillation has cracked the chain."
+
+[stg_093.097872]
+Moroha
+"The Break the World... To think that one other than the great power should cause a Space/Time Oscillation..."
+
+[stg_093.097968]
+Shiruha
+"But it was that very thing which became the signpost to Genesis for us."
+
+[stg_093.098048]
+Johannes
+"All that is left is to give the Tree of Life its holy pollination before its blossoms fall, and have it bear the Fruit of Genesis."
+
+[stg_093.098144]
+Johannes
+"And that day is close at hand..."
+
+[stg_093.098192]
+Toma
+"Sirius... You have seen the world of the Wingless, and so you must have learned of their folly."
+
+[stg_093.098272]
+Sirius
+"They go on hating each other and killing each other, though they are of the same kind... And they are not even choosy about their means..."
+
+[stg_093.098368]
+Sirius
+"Such hideous creatures must not even be allowed to exist...!"
+
+[stg_093.098448]
+Toma
+"...When the Fruit of Genesis is borne, Atlandia will be set free from cause and effect, and a New World will be born."
+
+[stg_093.098544]
+Sirius
+"Genesis... The birth of a New World... How sweet that sounds..."
+
+[stg_093.098608]
+Toma
+"Only beautiful souls are to be welcomed into that New World..."
+
+[stg_093.098672]
+Sirius
+"It is the destiny of those without that right to perish... No, I shall destroy them with my own hands."
+
+[stg_093.098800]
+Teral
+"...So {SQUAD} has come back to the Earth?"
+
+[stg_093.098848]
+Tsukikage
+"According to the message that came in a while ago, they will join the Iron Gear and the Freeden, and head straight for their next destination."
+
+[stg_093.098960]
+Quinstein
+"Toshiya and the others said to give you their regards."
+
+[stg_093.099040]
+Kozuki
+"Toshiya and Kappei are so cold. They finally come back to the Earth, and then they go off without even saying hello to us."
+
+[stg_093.099152]
+Arthur
+"I hear that they learned the truth of the Black History, at D.O.M.E. on the moon."
+
+[stg_093.099232]
+Arthur
+"I suppose that through it they found a new purpose for their fight."
+
+[stg_093.099296]
+Jane
+"And to think that Dr. Kazami, of all people, has betrayed the Earth..."
+
+[stg_093.099360]
+Quinstein
+"Having forgotten ethics, and possessed by the power called science, he is no longer the Dr. Kazami we knew."
+
+[stg_093.099472]
+Quinstein
+"He is an enemy of the Earth."
+
+[stg_093.099520]
+Kozuki
+"But it's a funny thing. Here we are, getting along with Mr. Teral like this..."
+
+[stg_093.099616]
+Kozuki
+"and Eldar and Dr. Kazami are joining hands."
+
+[stg_093.099680]
+Teral
+"Now that Gagan has gained that man, he is sure to take even harsher measures than before."
+
+[stg_093.099760]
+Kozuki
+"Do you mean, like an all-out attack on the Earth?!"
+
+[stg_093.099824]
+Teral
+"That is very likely..."
+
+[stg_093.099856]
+Aphrodia
+"......"
+
+[stg_093.099888]
+Michi
+(Mr. Teral and Miss Aphrodia have such complicated looks on their faces...)
+
+[stg_093.099968]
+Jane
+(It's no wonder. If the all-out attack begins, there will be many victims on both sides...)
+
+[stg_093.100064]
+Tsukikage
+"Commander Teral... {SQUAD} says that they will fight a battle to create the future of the Earth."
+
+[stg_093.100144]
+Teral
+"To create the future..."
+
+[stg_093.100176]
+Arthur
+"I don't know the details, but I suppose that that's their new fight, now that they know the truth of the Black History."
+
+[stg_093.100272]
+Tsukikage
+"And I believe that their fight will avert the world of which you speak, where the galaxy is wrapped in the flames of war."
+
+[stg_093.100384]
+Teral
+"You mean that it will branch off into a Parallel World?"
+
+[stg_093.100432]
+Quinstein
+"That is right."
+
+[stg_093.100480]
+Quinstein
+"By stopping Operation Earth Flood, one can say that our world has avoided the road that leads to the planet S-1."
+
+[stg_093.100592]
+Aphrodia
+"To think that our S-1 was what this planet will look like in the distant future..."
+
+[stg_093.100672]
+Aphrodia
+"I was about to make S-1's history, full of tragedy, with my own hands..."
+
+[stg_093.100768]
+Michi
+"But, Miss Aphrodia. Thanks to how hard {SQUAD} fought, that future won't happen anymore."
+
+[stg_093.100864]
+Quinstein
+"In the same way, it should be possible to avert the future where the Earth begins to invade other planets with the power of Trinity Energy."
+
+[stg_093.100976]
+Teral
+"When I look at their noble souls, I can believe those words too."
+
+[stg_093.101040]
+Teral
+"That is why I wish to stop the war between the Earth and Eldar with my own hands."
+
+[stg_093.101136]
+Aphrodia
+"Commander Teral..."
+
+[stg_093.101168]
+Teral
+"Aphrodia... What of you? A war between S-1 and the Earth is even more meaningless than ours with Eldar."
+
+[stg_093.101280]
+Aphrodia
+"...But we have to give the people of S-1 a land where they can live in peace..."
+
+[stg_093.101376]
+Teral
+"Aphrodia..."
+
+[stg_093.101408]
+Tsukikage
+"There is no need to hurry your answer. ...First of all, I would like the Skullmoon Alliance to know of these facts too."
+
+[stg_093.101536]
+Tsukikage
+"Commander Teral, Commander Aphrodia... I ask the two of you to take on the task of telling them."
+
+[stg_093.101632]
+Aphrodia
+"Are you saying that you will set us free?"
+
+[stg_093.101680]
+Quinstein
+"You are people of reason. I trust that you have understood how empty this war is."
+
+[stg_093.101808]
+Aphrodia
+"But..."
+
+[stg_093.101840]
+Quinstein
+"You were taught by Marin. That a battle out of hatred brings forth nothing."
+
+[stg_093.101952]
+Quinstein
+"And you must have learned that he is fighting for something greater."
+
+[stg_093.102048]
+Teral
+"We have lost, Aphrodia. We were beaten not by force, but by heart."
+
+[stg_093.102112]
+Teral
+"And you ought to be more honest with your own feelings."
+
+[stg_093.102192]
+Aphrodia
+"My feelings...?"
+
+[stg_093.102224]
+Teral
+"Yes... Do not lose sight of what I can never hold in my hands again."
+
+[stg_093.102320]
+Quinstein
+"We will provide the means for you to go to the moon."
+
+[stg_093.102400]
+Teral
+"Thank you very much. For the sake of peace on the Earth... and in space, I shall fulfill this role, no matter what."
+
+[stg_093.102544]
+ 
+                                 - Ginga-Go - Bridge -
+
+[stg_093.102592]
+Dominic
+"The Limit of Questions...?"
+
+[stg_093.102624]
+Dewey
+"That is right. The awakening of the Coralians... that is, the Space-Time Collapse, means just that."
+
+[stg_093.102720]
+Dominic
+"A thing like that is no more than a conjecture of information quantum theory!"
+
+[stg_093.102784]
+Dewey
+"According to the analysis of the Ageha, it seems that it isn't a hypothesis."
+
+[stg_093.102864]
+Dewey
+"And from what Scirocco says, if our world goes on like this, it will certainly happen."
+
+[stg_093.102960]
+Dominic
+"The Black History data, sir...?"
+
+[stg_093.103008]
+Dewey
+"We ought to take the end of that as the story of a Parallel World that's very close to where we are now."
+
+[stg_093.103104]
+Dewey
+"We can't be too optimistic, but before we grow pessimistic, we have to act."
+
+[stg_093.103184]
+Dewey
+"How things will turn out from here... Whether the world will end or not... It all hangs on what we do now, you see."
+
+[stg_093.103296]
+Dewey
+"By copying everything that exists on this planet and turning it into information, the Scub Coral..."
+
+[stg_093.103392]
+Dewey
+"will set out for the far side of the event horizon, once physical space has collapsed."
+
+[stg_093.103472]
+Dominic
+"The final chapter of the Ageha Plan... sir?"
+
+[stg_093.103520]
+Dewey
+"Adrock had read as far as that, you see."
+
+[stg_093.103584]
+Dewey
+"Even as far as the thoughts of the Scub Coral, which will make its choice when the Limit of Questions is passed."
+
+[stg_093.103680]
+Dewey
+"...But how absurd it is. If the Scub Coral had never come, there would have been no Limit of Questions in the first place."
+
+[stg_093.103792]
+Dominic
+"In the distant past... our ancestors set out from their mother planet, which had been ruined by a great disaster, and reached the Promised Land."
+
+[stg_093.103904]
+Dominic
+"But then the parent body of the Scub Coral came flying there from another heavenly body, and the history of humanity and that thing began..."
+
+[stg_093.104016]
+Dewey
+"That no longer matters now. Not in the face of the fact that they are invaders."
+
+[stg_093.104112]
+Dominic
+"Is it impossible to live together with it...?"
+
+[stg_093.104176]
+Dewey
+"Why must we board the ark together with invaders who do not even apologize?"
+
+[stg_093.104256]
+Dewey
+"I choose to live on this land, even if I have to smash the ark."
+
+[stg_093.104320]
+Dominic
+"...Do you mean, sir, that you will annihilate the Coralians knowing that it will do terrible damage to this planet and its people?"
+
+[stg_093.104448]
+Dewey
+"That is right. And I shall have 'that thing' work for it too."
+
+[stg_093.104512]
+Dominic
+"With all respect, sir, please stop calling Anemone 'that thing.' She too has a personality of her own..."
+
+[stg_093.104624]
+Dewey
+"Heh... heh heh..."
+
+[stg_093.104656]
+Dewey
+"Heh... Hahahahahahahahahaha!"
+
+[stg_093.104704]
+Dominic
+"Colonel..."
+
+[stg_093.104736]
+Dewey
+"True. It is as you say, she too has a personality of her own. I had almost forgotten."
+
+[stg_093.104832]
+Dewey
+"I hear that {SQUAD} has come down to the ground."
+
+[stg_093.104880]
+Dewey
+"Obstacles to the plan must be removed in advance. I'll put you in charge of the forces sent by the Chimera. Dispose of that lot."
+
+[stg_093.104992]
+Dominic
+"Roger that."
+
+[stg_093.105024]
+Dewey
+"By the time this Ginga-Go is finished, their core will have been found too... And that will be the final chapter of the battle to save the world."
+
+[stg_093.105152]
+Toniya
+"...So that's what happened in space."
+
+[stg_093.105200]
+Witz
+"The Archangel bunch joined us, and we got to hear the truth from D.O.M.E., but it left us with scars that won't go away..."
+
+[stg_093.105328]
+Techs
+"Dr. Kazami's defection... And Sirius awakening as a Shadow Angel..."
+
+[stg_093.105408]
+Reika
+"......"
+
+[stg_093.105424]
+Tsugumi
+"Reika..."
+
+[stg_093.105456]
+Reika
+"...I keep thinking... If I'd accepted his feathers then, maybe Sirius wouldn't have gone..."
+
+[stg_093.105552]
+Michiru
+"Oh, no... Anyone would be startled, seeing that all of a sudden."
+
+[stg_093.105616]
+Reika
+"But that brought about something that can't be undone..."
+
+[stg_093.105696]
+Apollo
+"It ain't you that's in the wrong. It's Sirius."
+
+[stg_093.105752]
+Reika
+"Oh..."
+
+[stg_093.105776]
+Apollo
+"That bastard... So he was worryin' about somethin' stupid after all."
+
+[stg_093.105856]
+Reika
+"Don't tell me that you... knew about Sirius's secret?"
+
+[stg_093.105920]
+Apollo
+"Yeah, I did..."
+
+[stg_093.105952]
+Ryoma
+"H-hey... Apollo...?!"
+
+[stg_093.105984]
+Koji
+"You... How could you act so normal?!"
+
+[stg_093.106032]
+Apollo
+"Huh? Was I supposed to do somethin'?"
+
+[stg_093.106096]
+Ryoma
+"No... Not exactly, but..."
+
+[stg_093.106144]
+Eureka
+"That's strange... Worrying about a thing like that, now of all times..."
+
+[stg_093.106208]
+Jiron
+"This one goes to Apollo. After coming this far, it's dumb to worry about who's what."
+
+[stg_093.106320]
+Renton
+"I think so too. After all, the world we're in now lies beyond that sort of thing."
+
+[stg_093.106432]
+Reika
+"Yeah..."
+
+[stg_093.106448]
+Apollo
+"So there you have it. Don't let it get to you too much, Reika."
+
+[stg_093.106512]
+Reika
+"Thank you, Apollo..."
+
+[stg_093.106544]
+Reika
+"...People who end up unhappy make themselves unhappy..."
+
+[stg_093.106608]
+Reika
+"I... chose unhappiness for myself..."
+
+[stg_093.106656]
+Apollo
+"H-hey... Like I said...!"
+
+[stg_093.106704]
+Reika
+"I know. That's why I'll cut off this unhappiness with my own strength."
+
+[stg_093.106784]
+Reika
+"And I want to apologize to Sirius for what I did then."
+
+[stg_093.106848]
+Apollo
+"That's the spirit. I've got a mountain of things to say to that bastard too, when I see him."
+
+[stg_093.106928]
+Norb
+"...Hmm... That business with the young man called Sirius, it looks like they'll manage to get over it."
+
+[stg_093.107024]
+Norb
+"It seems that that D.O.M.E. fellow's sermon had a fair effect."
+
+[stg_093.107104]
+Hilda
+"I'm amazed at you. You act as if the truth of the Black History was somebody else's problem, too."
+
+[stg_093.107168]
+Norb
+"That's not so. I was pretty moved by his story myself."
+
+[stg_093.107264]
+Norb
+"And that's just why I've made up my mind."
+
+[stg_093.107312]
+Holland
+"About goin' to Vodara Palace, huh...?"
+
+[stg_093.107360]
+Matthieu
+"You're... a monk, right? So instead of just stuffing yourself with pizza, why don't you give the Aquarion bunch some counseling?"
+
+[stg_093.107488]
+Norb
+"Young folks get over their troubles by themselves, and that's how they grow. It's not my turn to step in."
+
+[stg_093.107584]
+Gainer
+"...Is it too much bother for you?"
+
+[stg_093.107632]
+Norb
+"Well, to be honest, yes."
+
+[stg_093.107664]
+Sara
+"I can't believe it...! Is this person really a great monk of the Vodarac?"
+
+[stg_093.107744]
+Holland
+"Leavin' aside whether he's great or not, he's a monk, that much is certain."
+
+[stg_093.107824]
+Renton
+"Holland... This Vodara Palace that we're going to, what kind of place is it?"
+
+[stg_093.107904]
+Holland
+"It's the head temple of the Vodarac, like the name says. But in this world it's pretty much an empty shell."
+
+[stg_093.108032]
+Hap
+"For you it'd be quicker to say that it's where the Great Wall used to be."
+
+[stg_093.108112]
+Renton
+"The Great Wall...! So Vodara Palace is near that!"
+
+[stg_093.108192]
+Kei
+"What's that?"
+
+[stg_093.108224]
+Renton
+"It's a special zone that was in the Promised Land, where we lived. It was covered by something like a giant cloud, and they said that nobody could get in."
+
+[stg_093.108368]
+Holland
+"Though the Great Wall itself vanished in the Break the World."
+
+[stg_093.108464]
+Holland
+"I guess I'll let Norb tell the rest."
+
+[stg_093.108528]
+Norb
+"Huh? Me?"
+
+[stg_093.108560]
+Renton
+"Please tell us. If we go there, will we find a way to talk with the Coralians?"
+
+[stg_093.108656]
+Norb
+"Hm... Well... I guess you'll be able to find a clue to it, at least."
+
+[stg_093.108736]
+Kei
+"Hold on a minute! It's not as if we've got time on our hands!"
+
+[stg_093.108800]
+Mome
+"That's right! We can't accept that unless you explain it properly!"
+
+[stg_093.108880]
+Norb
+"Now, now, don't be so hasty. ...What comes of it there depends on Renton and Eureka."
+
+[stg_093.108976]
+Renton
+"On me and Eureka...?"
+
+[stg_093.109008]
+Norb
+"That's right. And so there's somebody that I'll have you two meet there."
+
+[stg_093.109072]
+Eureka
+"Who is it?"
+
+[stg_093.109104]
+Norb
+"Her name's Sakuya. She was my first love."
+
+[stg_093.109152]
+Renton
+"Huh?"
+
+[stg_093.109184]
+Kei
+"Now that's... romantic, I must say..."
+
+[stg_093.109232]
+Sara
+"Please explain it properly. We don't understand a thing from just that!"
+
+[stg_093.109312]
+Norb
+"No... That's all I'm saying."
+
+[stg_093.109344]
+Gainer
+"Could it be... that you're embarrassed?"
+
+[stg_093.109392]
+Norb
+"Well... if you go and stock up on nothing but advance information, you won't be as moved when you see it with your own eyes."
+
+[stg_093.109488]
+Norb
+"With this kind of thing, you've got to treasure the impact of the first meeting. That's how it is, Renton."
+
+[stg_093.109600]
+Renton
+"Yes, sir..."
+
+[stg_093.109632]
+Ryoma
+"......"
+
+[stg_093.109648]
+Hayato
+"What's wrong, Ryo? Is something bothering you?"
+
+[stg_093.109712]
+Ryoma
+"I know too that talking with the Coralians is urgent, but..."
+
+[stg_093.109792]
+Ryoma
+"now that we're back on the ground, I think that we should follow the movements of the Hyakki Empire and Overdevil too, as far as we can."
+
+[stg_093.109888]
+Koji
+"I'm with you there. If they come at us now with a large-scale operation, we can't deal with it."
+
+[stg_093.109984]
+Rag
+"From what Kotsett says, he was gathering information on them too, while we were out in space..."
+
+[stg_093.110096]
+Rag
+"But it looks like there's nothing worth mentioning."
+
+[stg_093.110144]
+Jiron
+"Maybe they're saving up their strength too, to settle it all in one go."
+
+[stg_093.110224]
+Benkei
+"Hmm... It's hard when you can only wait."
+
+[stg_093.110288]
+Rena
+"There's no need to worry about that."
+
+[stg_093.110320]
+Ryoma
+"Did you foresee something, Rena?"
+
+[stg_093.110368]
+Rena
+"Foresee... Yes, perhaps one could call it that."
+
+[stg_093.110432]
+Apollo
+"What? Quit puttin' on airs and spit it out."
+
+[stg_093.110480]
+Pierre
+"If there's no need to wait, d'you mean that the enemy'll show up in front of us all by themselves?"
+
+[stg_093.110576]
+Rena
+"That's right. Because {SQUAD} is a Singularity."
+
+[stg_093.110624]
+Koji
+"You mean, in the sense that we're the key to the Space-Time Repair?"
+
+[stg_093.110688]
+Rena
+"It isn't only that."
+
+[stg_093.110720]
+Rena
+"As you saw in the pictures of D.O.M.E., {SQUAD} is at the center of the Black History..."
+
+[stg_093.110800]
+Rena
+"To put it another way, it means that battles occur with us at the center."
+
+[stg_093.110880]
+Hayato
+"That's true enough. Our force is something pretty out of the ordinary, both in quality and in what it means."
+
+[stg_093.110960]
+Hayato
+"The Hyakki Empire, the Shadow Angels... Overdevil and the aliens... For their own goals, every one of them will move to get rid of us."
+
+[stg_093.111088]
+Rena
+"{SQUAD} is the Singularity of this world... They are sure to appear in the direction in which we go."
+
+[stg_093.111168]
+Pierre
+"That's just what I want. Then we'll take on whoever comes to us, one after the other."
+
+[stg_093.111264]
+Ryoma
+"If they've noticed that we've come back to the ground, something will probably happen at Vodara Palace too."
+
+[stg_093.111360]
+Jiron
+"We're ready for it. Let them come, be it demons or snakes!"
+
+[stg_093.111440]
+Rena
+"Apollo..."
+
+[stg_093.111472]
+Apollo
+"What is it, Rena? There's more?"
+
+[stg_093.111536]
+Rena
+"In the next battle... Sirius will come."
+
+[stg_093.111584]
+Apollo
+"What?!"
+
+[stg_093.111616]
+ 
+                    - Vodara Palace - Innermost Part -
+
+[stg_093.111664]
+Norb
+"Can you see it, Renton, Eureka...?"
+
+[stg_093.111712]
+Renton
+"Do you mean that bud...?"
+
+[stg_093.111760]
+Norb
+"That's right... Deep inside Vodara Palace... This is where Lady Sakuya sleeps."
+
+[stg_093.111840]
+Renton
+"Then Miss Sakuya's in here...?"
+
+[stg_093.111888]
+Norb
+"That is Lady Sakuya."
+
+[stg_093.111920]
+Renton
+"Oh...!"
+
+[stg_093.111952]
+Norb
+"I'm home, Lady Sakuya..."
+
+[stg_093.111984]
+Renton
+"Um... But I mean... that's... a flower bud... isn't it?"
+
+[stg_093.112048]
+Eureka
+"Ah..."
+
+[stg_093.112080]
+Norb
+"Can you feel it?"
+
+[stg_093.112112]
+Eureka
+"Yeah..."
+
+[stg_093.112144]
+Norb
+"I see... Lady Sakuya seems to have been waiting for you too."
+
+[stg_093.112208]
+Renton
+"......"
+
+[stg_093.112240]
+Norb
+"It's been a long time, Lady Sakuya... I've brought Eureka and Renton... and the Nirvash."
+
+[stg_093.112352]
+Norb
+"Renton... How much do you know about the Great Wall?"
+
+[stg_093.112432]
+Renton
+"Only the rumors, and what I heard from Holland..."
+
+[stg_093.112480]
+Renton
+"But when the worlds merged in the Break the World, the Great Wall disappeared, didn't it?"
+
+[stg_093.112608]
+Norb
+"Then what do you think was waiting there beyond the Great Wall?"
+
+[stg_093.112704]
+Renton
+"I don't know..."
+
+[stg_093.112736]
+Norb
+"...More than forty years ago, the Scub Coral, asleep as the very ground of the Promised Land, brought forth someone to mediate its talks with humanity..."
+
+[stg_093.112864]
+Norb
+"And that is Lady Sakuya."
+
+[stg_093.112896]
+Renton
+"Then..."
+
+[stg_093.112928]
+Norb
+"That's right. Lady Sakuya's role was the same as Eureka's is now."
+
+[stg_093.113008]
+Norb
+"And the one chosen to be her counterpart was me."
+
+[stg_093.113072]
+Norb
+"Yes... Lady Sakuya and I were to each other what you and Eureka are now."
+
+[stg_093.113152]
+Renton
+"You, Mister Norb...?"
+
+[stg_093.113184]
+Eureka
+"......"
+
+[stg_093.113216]
+Norb
+"Eureka... You should hear the rest of the story straight from Lady Sakuya."
+
+[stg_093.113296]
+Renton
+"Straight from her...? But how...?"
+
+[stg_093.113344]
+Eureka
+"It's okay, Renton... I... know... I just have to go in here..."
+
+[stg_093.113424]
+Eureka
+"Well... I'll be going."
+
+[stg_093.113472]
+Renton
+"Eureka...!"
+
+[stg_093.113504]
+Norb
+"There's no need to worry. We can leave the rest to Lady Sakuya."
+
+[stg_093.113568]
+Renton
+"But..."
+
+[stg_093.113600]
+Norb
+"The story has it that our ancestors, who had lost their mother planet in a disaster, found a new land, and named it the Promised Land..."
+
+[stg_093.113712]
+Norb
+"But that's a mistaken tradition. All our ancestors did was come back to their mother planet."
+
+[stg_093.113792]
+Renton
+"Oh..."
+
+[stg_093.113824]
+Norb
+"They stopped calling that land, covered and transformed by the Scub Coral, by its old name, and gave it the new name of 'Promised Land.'"
+
+[stg_093.113952]
+Norb
+"It was a name they had settled on when they set out from there, for the place to which they would return again."
+
+[stg_093.114032]
+Renton
+"They abandoned their planet after the disaster and set out, and 'Promised Land' was the name of the place they'd decided to come back to..."
+
+[stg_093.114144]
+Renton
+"That story, you don't mean...?!"
+
+[stg_093.114192]
+Norb
+"That's right. When I heard what Arthur Rank and D.O.M.E. said, I became sure of it too."
+
+[stg_093.114288]
+Norb
+"We are humans of the Earth, from an age long, long after the age that was called the Black History..."
+
+[stg_093.114368]
+Norb
+"and the 'Promised Land' where we lived is the Earth of another world, one born from the Dimension Crash at the end of the Black History."
+
+[stg_093.114496]
+Renton
+"So the world we were in is one of the futures that branched off after the Black History too, like Garrod's, Apollo's and Marin's worlds..."
+
+[stg_093.114624]
+Sakuya
+"Hello, Eureka!"
+
+[stg_093.114672]
+Eureka
+"...Hello, Sakuya."
+
+[stg_093.114720]
+Sakuya
+"I've... wanted to meet you for so long, you know. And you're only the second one ever to visit my heart!"
+
+[stg_093.114832]
+Sakuya
+"My first guest in forty years!"
+
+[stg_093.114864]
+Eureka
+"I... wanted to meet you too."
+
+[stg_093.114896]
+Sakuya
+"Hey, will you listen to me? I've... wanted somebody to listen for ever and ever so long!"
+
+[stg_093.114976]
+Sakuya
+"To the story of me and Norb!"
+
+[stg_093.115008]
+Norb
+"While we wait for Eureka, let's go on with that story."
+
+[stg_093.115072]
+Norb
+"To go beyond the Great Wall... That was the mission laid on Lady Sakuya and me in those days."
+
+[stg_093.115168]
+Renton
+"Your mission..."
+
+[stg_093.115200]
+Norb
+"The high monk who pushed that role onto me said... cross over to the everlasting world, convey our hearts' prayer, and undo the chain of misfortune with the land."
+
+[stg_093.115328]
+Renton
+"The land... You mean the Scub Coral?"
+
+[stg_093.115392]
+Norb
+"Yeah... And they said that what waited beyond the Great Wall was the 'true Promised Land.'"
+
+[stg_093.115488]
+Renton
+"But the Great Wall vanished in the Break the World!"
+
+[stg_093.115584]
+Renton
+"If it was my and Eureka's mission to go beyond it, then what are we supposed to do?!"
+
+[stg_093.115680]
+Norb
+"You don't have to do anything special."
+
+[stg_093.115728]
+Norb
+"Live in this world with all your might. Because you've already arrived at the true Promised Land."
+
+[stg_093.115824]
+Renton
+"The true Promised Land...?"
+
+[stg_093.115856]
+Sakuya
+"...And so, you see... Norb, who'd been chosen to look after me, really wasn't allowed to make a sound in front of me."
+
+[stg_093.115968]
+Sakuya
+"But, you know... One day, because of some little thing, he let his voice slip out without thinking."
+
+[stg_093.116048]
+Sakuya
+"And that's when..."
+
+[stg_093.116080]
+Eureka
+"You fell in love?"
+
+[stg_093.116112]
+Sakuya
+"Oh, stop it...! Don't say it so straight out!"
+
+[stg_093.116176]
+Eureka
+"That's what Tiffa and Rena said to me too."
+
+[stg_093.116240]
+Sakuya
+"Hmm... I envy you... You've got not only Renton, but friends as well."
+
+[stg_093.116320]
+Sakuya
+"Heehee... But I was happy too, you know. That day we both fell in love with each other in an instant."
+
+[stg_093.116432]
+Sakuya
+"But I couldn't help it, could I? The monks who'd looked after me until then were all so stiff!"
+
+[stg_093.116560]
+Sakuya
+"...You see, Norb's the one who taught me to smile."
+
+[stg_093.116624]
+Eureka
+"I understand that feeling..."
+
+[stg_093.116672]
+Sakuya
+"But, you know... we couldn't go beyond the Great Wall."
+
+[stg_093.116752]
+Eureka
+"So that was when you turned into a bud, and the Compac Drive was buried in Norb's chest..."
+
+[stg_093.116864]
+Norb
+"That time, Lady Sakuya and I couldn't go beyond the Great Wall."
+
+[stg_093.116944]
+Norb
+"But now I know... What lay beyond it must have been another world, spread out beneath the land that had turned into Scub..."
+
+[stg_093.117056]
+Norb
+"The land which that planet had to begin with... our 'Earth,' with a rich nature like this planet's."
+
+[stg_093.117168]
+Renton
+"And we're in the place beyond the Great Wall, the true Promised Land..."
+
+[stg_093.117248]
+Norb
+"That's right. And to arrive there was the hope of both humanity and the Scub..."
+
+[stg_093.117328]
+Norb
+"So, Renton... Live together with Eureka. In this world you're sure to find the answer."
+
+[stg_093.117424]
+Renton
+"So our living is itself the dialogue with the Coralians..."
+
+[stg_093.117504]
+Norb
+"By now Lady Sakuya must have entrusted her feelings to Eureka too."
+
+[stg_093.117584]
+Sakuya
+"Really... that time was a total failure! But listen... After that, I... found out something!"
+
+[stg_093.117680]
+Eureka
+"?"
+
+[stg_093.117696]
+Sakuya
+"That you were going to be born!"
+
+[stg_093.117744]
+Sakuya
+"Don't make that face. I... don't regret that I failed."
+
+[stg_093.117824]
+Sakuya
+"The day the two of us tried to go beyond the Great Wall, he... called me Sakuya for the first time."
+
+[stg_093.117936]
+Sakuya
+"In that moment we became one... And that made me so very happy."
+
+[stg_093.118016]
+Sakuya
+"What about you, Eureka? How do you feel about Renton...?"
+
+[stg_093.118064]
+Sakuya
+"But I'm just a tiny bit jealous."
+
+[stg_093.118112]
+Eureka
+"Jealous?"
+
+[stg_093.118144]
+Sakuya
+"I mean, you've got so many things, Eureka."
+
+[stg_093.118208]
+Sakuya
+"You've got Renton, and friends, and the Nirvash too..."
+
+[stg_093.118288]
+Eureka
+"But..."
+
+[stg_093.118320]
+Sakuya
+"Are you... afraid of humans?"
+
+[stg_093.118352]
+Eureka
+"The battle today... was scary and sad..."
+
+[stg_093.118400]
+Sakuya
+"I know too that not all humans are kind..."
+
+[stg_093.118464]
+Sakuya
+"Then what about Renton?"
+
+[stg_093.118512]
+Eureka
+"That's..."
+
+[stg_093.118544]
+Sakuya
+"And your friends? And everybody in {SQUAD}?"
+
+[stg_093.118592]
+Eureka
+"I... like all of them."
+
+[stg_093.118624]
+Sakuya
+"Then you'll be fine! After all, you're already in the true Promised Land!"
+
+[stg_093.118704]
+Sakuya
+"Becoming one isn't scary, okay?"
+
+[stg_093.118752]
+Sakuya
+"That boy's head over heels for you, Eureka."
+
+[stg_093.118800]
+Eureka
+"Yeah."
+
+[stg_093.118832]
+Sakuya
+"He'll be gentle with you, for sure."
+
+[stg_093.118880]
+Sakuya
+"Be happy, Eureka."
+
+[stg_093.118928]
+Eureka
+"You too, Sakuya."
+
+[stg_093.118960]
+Sakuya
+"Eureka... Shall I make the scars on your face... go away?"
+
+[stg_093.119024]
+Eureka
+"No... They're the proof that I've lived up to now."
+
+[stg_093.119088]
+Sakuya
+"You're strong, Eureka."
+
+[stg_093.119120]
+Eureka
+"Tiffa... accepted herself just as she is, too. So..."
+
+[stg_093.119200]
+Sakuya
+"But let me help just a little..."
+
+[stg_093.119248]
+Sakuya
+"Do your best, with Renton..."
+
+[stg_093.119296]
+Eureka
+"I'll be fine... You don't need to worry."
+
+[stg_093.119344]
+Norb
+"What did Lady Sakuya say?"
+
+[stg_093.119392]
+Eureka
+"She told me to be happy..."
+
+[stg_093.119424]
+Norb
+"I see... So Lady Sakuya... I see..."
+
+[stg_093.119472]
+Renton
+"Your hair... has grown."
+
+[stg_093.119504]
+Eureka
+"I think Sakuya did it for me."
+
+[stg_093.119552]
+Renton
+"The battle outside... seems to be pretty fierce."
+
+[stg_093.119600]
+Eureka
+"It's okay. She said that Sakuya will do something about that too."
+
+[stg_093.119664]
+Norb
+"Up to now Lady Sakuya's power has been diverted to set up a barrier around this tower itself."
+
+[stg_093.119744]
+Norb
+"But now that we can hear the ground rumble from the attacks like this..."
+
+[stg_093.119824]
+Norb
+"it's proof that Lady Sakuya has decided to use the power that was protecting this tower for something else..."
+
+[stg_093.119920]
+Renton
+"For something else..."
+
+[stg_093.119952]
+Norb
+"Now go. I'm glad that I got to meet you two..."
+
+[stg_093.120016]
+Renton
+"Don't! Please don't talk as if we'll never see each other again!"
+
+[stg_093.120096]
+Norb
+"People meet each other all of a sudden... But by meeting, people change and move forward. And so it is with partings..."
+
+[stg_093.120208]
+Norb
+"But you mustn't let that suddenness bewilder you."
+
+[stg_093.120256]
+Renton
+"Mister Norb..."
+
+[stg_093.120288]
+Norb
+"Go, Renton, Eureka... Even if darkness spreads out before you, where you two have passed there will be a road."
+
+[stg_093.120400]
+Renton
+"Yes...!"
+
+[stg_093.120448]
+ 
+                 - Hyakki Empire, Hall of the Emperor -
+
+[stg_093.120496]
+Burai
+"I see... So Hidler died saving you..."
+
+[stg_093.120560]
+Gura
+"Yes... He fulfilled his duty splendidly to the last, as a warrior of the Hyakki Empire."
+
+[stg_093.120640]
+Gura
+"Emperor Burai... Next it is my turn."
+
+[stg_093.120688]
+Burai
+"Then..."
+
+[stg_093.120720]
+Gura
+"Soon the research on which I have staked my life... the Space-Time Control Device, a system that draws out Dimensional Power at will, will be complete."
+
+[stg_093.120832]
+Gura
+"As the first stage of it, I will show you this Science Fortress Island remade into an invincible fortress in the sky."
+
+[stg_093.120928]
+Burai
+"So this island will float in the air... Heh heh heh... The power of Dimensional Power is a tremendous thing."
+
+[stg_093.121008]
+Gura
+"Even that is only an elementary application... no more than Dimensional Power diverted as energy."
+
+[stg_093.121088]
+Gura
+"For the Hyakki Empire to rule the world, we must set foot still further into the depths of Dimensional Power."
+
+[stg_093.121184]
+Burai
+"Is there a way to do so?"
+
+[stg_093.121232]
+Gura
+"Yes... There is a machine in which, as with the appearance of the Shadow Angels, the invocation of Dimensional Power has been observed."
+
+[stg_093.121328]
+Burai
+"What?!"
+
+[stg_093.121360]
+Gura
+"I believe that this machine uses Dimensional Power as some kind of motive power."
+
+[stg_093.121440]
+Gura
+"I was able to confirm that in today's battle too."
+
+[stg_093.121488]
+Burai
+"And that machine is...?"
+
+[stg_093.121520]
+Gura
+"Yes... It belongs to {SQUAD}."
+
+[stg_093.121568]
+Burai
+"{SQUAD}... So we cannot rule the world after all, unless we settle things with them..."
+
+[stg_093.121648]
+Burai
+"Give all forces the order to sortie! As soon as the Science Fortress Island is fortified, the Hyakki Empire will strike {SQUAD}!"
+
+[stg_093.121744]
+Gura
+"Hyakki, Buraaai!!"
+
+[stg_093.121792]
+Tsugumi
+"Reika... In the end Glen got his human heart back, and fought."
+
+[stg_093.121872]
+Reika
+"Tsugumi..."
+
+[stg_093.121904]
+Tsugumi
+"Sirius despaired of the ugly side of humans, but..."
+
+[stg_093.121984]
+Tsugumi
+"The painful things, the sad things, taking it all together, I... love human beings."
+
+[stg_093.122064]
+Tsugumi
+"And I love you too, Reika, so straightforward, never giving in however painful things get."
+
+[stg_093.122144]
+Reika
+"...Thank you..."
+
+[stg_093.122176]
+Jun
+"T-Tsugumi... When you say 'love,' what do you mean by...?"
+
+[stg_093.122256]
+Rena
+"It is bad manners to stare."
+
+[stg_093.122304]
+Jun
+"Y-yes, miss...!"
+
+[stg_093.122336]
+Pierre
+"Anyway, today's battle showed that the Angel's usable, one way or another."
+
+[stg_093.122416]
+Silvia
+"Astonaige and Kotsett say that in that battle just now they recovered a few other Vectors too."
+
+[stg_093.122528]
+Jun
+"Apart from the ones that unite with the Vector Sol and Luna, it seems that we can use one more Omega and one Delta."
+
+[stg_093.122640]
+Pierre
+"No Alpha?"
+
+[stg_093.122688]
+Jun
+"I'm sorry to say..."
+
+[stg_093.122720]
+Tsugumi
+"There's no point unless we have all three..."
+
+[stg_093.122768]
+Rena
+"It may be that somebody other than {SQUAD} has recovered a Vector."
+
+[stg_093.122848]
+Silvia
+"Somebody other than us...?"
+
+[stg_093.122896]
+Apollo
+"The bazaar...! It's a long shot, but it might just be!"
+
+[stg_093.123008]
+Astonaige
+"...And so that Vector Alpha was being sold at the bazaar?"
+
+[stg_093.123088]
+Jun
+"Only Elements can pilot a Vector, after all. We got it at an outrageously low price."
+
+[stg_093.123184]
+Pierre
+"The Alpha of the other Aquarion... I'm leaving that to you, Reika."
+
+[stg_093.123264]
+Reika
+"All right. I've had training in piloting the Sol too, so I'm the best suited for it."
+
+[stg_093.123344]
+Rena
+"As each of you suits some Vectors better than others, we should decide on the crew of the original Aquarion..."
+
+[stg_093.123440]
+Rena
+"and then choose the crew of the Assault Type from the members who are left."
+
+[stg_093.123520]
+Silvia
+"So depending on who's piloting Aquarion, there may be times when we can't get the crew together for the Assault Type."
+
+[stg_093.123632]
+Reika
+"Jun, Tsugumi... When I ride in the Alpha, I'll leave the Omega and the Delta to you two."
+
+[stg_093.123728]
+Tsugumi
+"Yes, Reika. Jun and I will do our best too."
+
+[stg_093.123792]
+Apollo
+"And in that case Silvia gets to ride in the Luna, huh?"
+
+[stg_093.123856]
+Silvia
+"I... won't waver anymore. I'll fight, even if my brother's the one I'm up against."
+
+[stg_093.123936]
+Apollo
+"Silvia..."
+
+[stg_093.123968]
+Silvia
+"You don't have to worry, Apollo. I'm a member of {SQUAD} too, after all."
+
+[stg_093.124048]
+Apollo
+"Who's worryin'?! Let's see that brute strength of yours!"
+
+[stg_093.124128]
+Silvia
+"Oh, honestly! If this was the Getter Team, they'd be encouraging each other at a time like this!"
+
+[stg_093.124224]
+Pierre
+(Good grief... You're a clumsy guy, Apollo...)
+
+[stg_093.124272]
+Reika
+(But now Silvia can go on fighting too. And so can I...)
+
+[stg_093.124352]
+Reika
+(Even if he's not the Solar Wing, Apollo's light has saved us...)
+

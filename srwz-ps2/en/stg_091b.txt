@@ -1,0 +1,1812 @@
+[stg_091b.51968]
+{HERO}
+"So we will not join hands with Axis, and will go our own way."
+
+[stg_091b.52032]
+Emma
+"It's meant to counter the Aprilius Alliance, but even so, it looks like the Captain wouldn't accept Haman."
+
+[stg_091b.52128]
+Quattro
+"......"
+
+[stg_091b.52160]
+Amuro
+"It's your choice. Everybody accepts it."
+
+[stg_091b.52208]
+Quattro
+"It calms me down a little to hear you say that."
+
+[stg_091b.52272]
+Amuro
+"But I'm going to have you take responsibility for it. As Quattro Bajeena, that is."
+
+[stg_091b.52368]
+Quattro
+"Not as Char Aznable, but as Quattro Bajeena...?"
+
+[stg_091b.52448]
+Amuro
+"That's right. Because this world has no need for the orphan of Zeon Zum Deikun."
+
+[stg_091b.52544]
+Mel
+"So in the end, Captain Quattro... turned down that Haman person's offer..."
+
+[stg_091b.52624]
+{HERO}
+"It's a man's choice. Ain't for us to say this or that about it."
+
+[stg_091b.52688]
+Gainer
+"A man's...? I don't think the situation's about that sort of thing, though..."
+
+[stg_091b.52768]
+Gain
+"That's a perfectly fair opinion. But it's only human not to be able to put things so simply."
+
+[stg_091b.52864]
+Gain
+"Isn't that right, Jamil?"
+
+[stg_091b.52896]
+Jamil
+"...I, at least, have no objection to the Captain's decision."
+
+[stg_091b.52960]
+Quattro
+"Not as Char Aznable, but as Quattro Bajeena...?"
+
+[stg_091b.53040]
+Henken
+"Still, I was surprised that Haman let the Captain and you others go, even if she'd promised."
+
+[stg_091b.53136]
+Wong
+"I can't read what that woman's thinking. As she had nobody from the Space Revolutionary Army there, I don't think it was some kind of joke, but..."
+
+[stg_091b.53248]
+Wong
+"From now on, I suppose she'll come to crush us in earnest, since we rejected her."
+
+[stg_091b.53312]
+Bright
+"All ships are to leave this area. We'll pull back, and think over what to do from here."
+
+[stg_091b.53392]
+Torres
+"Please wait, Captain! There's movement on the Axis side!"
+
+[stg_091b.53472]
+Bright
+"What?!"
+
+[stg_091b.53504]
+Wong
+"That Haman! So she's going to attack here!"
+
+[stg_091b.53568]
+Henken
+"The Space Revolutionary Army's coming too! All hands, prepare to intercept!!"
+
+[stg_091b.53632]
+Lancerow
+"Haman Karn...! She holds talks with {SQUAD} on her own authority, and on top of that she starts a battle!"
+
+[stg_091b.53728]
+Haman
+"Forgive me, Colonel Lancerow. It has come to this because I did not have the power to prevent it."
+
+[stg_091b.53824]
+Haman
+"Now that it has, Axis shall bury {SQUAD}, as you will see."
+
+[stg_091b.53888]
+Jamil
+"The commander of the Revolutionary Army is Lancerow Dawell?!"
+
+[stg_091b.53952]
+Roybea
+"Someone you know, Jamil?"
+
+[stg_091b.54000]
+Jamil
+"He's a man I fought many times, in the war fifteen years ago."
+
+[stg_091b.54064]
+Witz
+"What they call an old rival, huh?"
+
+[stg_091b.54112]
+Holland
+"That woman...! She lets us go home from the talks, but she's not lettin' us go home from here?!"
+
+[stg_091b.54208]
+Renton
+"No way...! This isn't some trick riddle!"
+
+[stg_091b.54272]
+Bright
+"All units, launch! Now that it's come to this, we have no choice but to fight!"
+
+[stg_091b.54336]
+Pala
+"Garrod!"
+
+[stg_091b.54368]
+Garrod
+"Yeah, I know!"
+
+[stg_091b.54400]
+Fa
+"Kamille, how are the Zeta's new parts?"
+
+[stg_091b.54464]
+Kamille
+"They told me it was an improvement to bring up its tracking, but there's no problem."
+
+[stg_091b.54544]
+Amuro
+"So we have to take on not only Axis, but the Revolutionary Army that's guarding the Colony Laser too?"
+
+[stg_091b.54656]
+Apollo
+"Heh... That's a good chance! Let's knock those guys flat, an' smash up that Colony while we're at it!"
+
+[stg_091b.54752]
+Jun
+"B-but there are an awful lot of enemies!"
+
+[stg_091b.54800]
+Athrun
+"That Colony Laser's the trump card of the Aprilius Alliance's forces. So the defending unit's of a size to match?"
+
+[stg_091b.54912]
+Bright
+"First concentrate on intercepting the enemy units! Destroying the Colony Laser can wait!"
+
+[stg_091b.55008]
+Luna
+"What a waste. And here we are, this close to the Colony."
+
+[stg_091b.55088]
+Mizuki
+"Normally we'd have a hard time just getting near it, with that garrison intercepting us."
+
+[stg_091b.55168]
+Waltfeld
+"Kira, Athrun! The METEORs are fully serviced too!"
+
+[stg_091b.55248]
+Waltfeld
+"If the Freedom and the Justice are next to the Eternal, they can use the METEORs!"
+
+[stg_091b.55360]
+Athrun
+"The armament unit for Mobile Suits that we used in the last war too!"
+
+[stg_091b.55440]
+Kira
+"That power... I'll master it...! For the sake of what we believe in!"
+
+[stg_091b.55520]
+Quattro
+(Haman... If you meant to attack us here, why did you set us free there...?)
+
+[stg_091b.55600]
+Haman
+"Now then, {SQUAD}... Let me see what you can do."
+
+[stg_091b.55664]
+Lancerow
+"They are good, as one would expect...! It is no wonder that Chairman Dullindal regards them as dangerous!"
+
+[stg_091b.55760]
+Lancerow
+"But it is not over yet!"
+
+[stg_091b.55792]
+Adette
+"What a tough machine that thing is!"
+
+[stg_091b.55840]
+Gauli
+"The pilot's formidable too...! That's Captain Jamil's old foe for you!"
+
+[stg_091b.55920]
+Meyrin
+"A mobile unit is approaching this area! It's the New Federation Forces!"
+
+[stg_091b.55984]
+{HERO}
+"The Chaos Anguis...! It is Captain Schlan of the Chimera!"
+
+[stg_091b.56048]
+Schlan
+"So you remembered my name."
+
+[stg_091b.56096]
+Banjo
+"So the Federation Forces mean to take advantage of this battle, and destroy the Colony Laser...!"
+
+[stg_091b.56176]
+Schlan
+"Though our original mission is to strike you down."
+
+[stg_091b.56240]
+Gain
+"You put us ahead of that big gun? You think too highly of us, pal."
+
+[stg_091b.56320]
+Schlan
+"Your existence is even more dangerous than the Colony Laser. Therefore, I shall dispose of you here."
+
+[stg_091b.56416]
+Mel
+"It's the Chimera's snake mech!"
+
+[stg_091b.56464]
+{HERO}
+"So the guy with the glasses has shown up!"
+
+[stg_091b.56496]
+Schlan
+"Though our original mission is to strike you down."
+
+[stg_091b.56560]
+Yazan
+"That's how it is, {SQUAD}! You'd better give us a good time!"
+
+[stg_091b.56640]
+Reccoa
+"......"
+
+[stg_091b.56672]
+Ramsus
+"Reccoa Londe. If you make any strange moves, I won't hesitate to shoot you."
+
+[stg_091b.56768]
+Reccoa
+"I volunteered for this battle myself. I'd like you to stop judging me by your own low standards."
+
+[stg_091b.56848]
+Ramsus
+"Is that something for a woman to say, who wormed her way into Scirocco's favor and got a new model out of it?"
+
+[stg_091b.56928]
+Reccoa
+"I'll prove myself by fighting. That's what this Pallas Athene is for."
+
+[stg_091b.57008]
+Kamille
+"Ngh..."
+
+[stg_091b.57040]
+Toga
+"Is something wrong, Kamille?"
+
+[stg_091b.57088]
+Kamille
+"I'm all right... My head just hurt a little."
+
+[stg_091b.57152]
+Quattro
+(So Kamille felt it too...)
+
+[stg_091b.57200]
+Quattro
+(This feeling... Is she in there...?)
+
+[stg_091b.57264]
+Pala
+"At this rate we're gonna be caught in a pincer attack by the New Federation and the Alliance!"
+
+[stg_091b.57344]
+Garrod
+"Before that, I'll crush the enemy's head!"
+
+[stg_091b.57392]
+Jamil
+"Garrod, don't be reckless!"
+
+[stg_091b.57440]
+Lancerow
+"Careless! Have you come to be shot down of your own accord?!"
+
+[stg_091b.57504]
+Garrod
+"Uwaaaaaah! It's no gooooooood!!"
+
+[stg_091b.57568]
+Renton
+"Garrod!!"
+
+[stg_091b.57600]
+Holland
+"Don't go after 'em, Renton!"
+
+[stg_091b.57632]
+Renton
+"But Garrod and Pala are...!!"
+
+[stg_091b.57680]
+Gain
+"Those two will manage somehow on their own! We can't afford to worry about other people!"
+
+[stg_091b.57776]
+{HERO}
+"Garrod, Pala...! Please be safe!"
+
+[stg_091b.57840]
+Mel
+"But...!"
+
+[stg_091b.57872]
+{HERO}
+"Don't cry, Mel! We've gotta fight on, even if it's over his dead body!"
+
+[stg_091b.57968]
+Yazan
+"It's his own fault for getting carried away on the battlefield! That's what they call just deserts!"
+
+[stg_091b.58048]
+Kamille
+"Youuu! Who are you to talk, when you fight like it's a game?!"
+
+[stg_091b.58112]
+Jerid
+"{SQUAD}! I'm going to finish you here! You'd better be ready for it!!"
+
+[stg_091b.58192]
+Torres
+"More enemy reinforcements approaching! It's the Space Revolutionary Army!"
+
+[stg_091b.58256]
+Michiru
+"There are so many of them!"
+
+[stg_091b.58288]
+Hayato
+"So this Colony Laser's that important to them, huh?!"
+
+[stg_091b.58352]
+Jamil
+"Captain Bright, order all units to fall back!"
+
+[stg_091b.58416]
+Bright
+"But we can't just leave the Colony Laser alone..."
+
+[stg_091b.58480]
+Gain
+"No need to worry. He'll do it for us."
+
+[stg_091b.58544]
+Bright
+"He...?"
+
+[stg_091b.58576]
+Carris
+"The moon is up."
+
+[stg_091b.58608]
+Bright
+"All right...! All units, fall back! Break away from this area at full speed!"
+
+[stg_091b.58688]
+Haman
+"I see...! Well done, {SQUAD}!"
+
+[stg_091b.58736]
+Haman
+"Axis units, fall back! Hurry!!"
+
+[stg_091b.58784]
+Schlan
+"All units, fall back. They are up to something...!"
+
+[stg_091b.58848]
+Yazan
+"Tch...! We're falling back too! Something's going to happen here!"
+
+[stg_091b.58928]
+Jerid
+"We're going after {SQUAD}! All units, follow me!!"
+
+[stg_091b.58976]
+Mouar
+"It's dangerous to fight any longer! All units, fall back!"
+
+[stg_091b.59040]
+Reccoa
+"It's dangerous to stay here...?! All units, fall back!"
+
+[stg_091b.59104]
+Lancerow
+"It is strange... Why does {SQUAD} fall back so readily...?"
+
+[stg_091b.59184]
+Lancerow
+"It cannot be!"
+
+[stg_091b.59216]
+SRA Soldier
+"Damn that {SQUAD}! They tuck their tails and run, they're all talk!"
+
+[stg_091b.59280]
+SRA Soldier
+"Nobody can stop us, who will build a new order!"
+
+[stg_091b.59360]
+Pala
+"Garrod! {SQUAD}'s all fallen back!"
+
+[stg_091b.59424]
+Garrod
+"Heheh... Looks like they caught on to what we were thinking!"
+
+[stg_091b.59488]
+Pala
+"Now we've just got to smash that Colony Laser!"
+
+[stg_091b.59552]
+Garrod
+"All right...! I can see the moon!!"
+
+[stg_091b.59600]
+Lancerow
+"All units, fall back! Hurry!!"
+
+[stg_091b.59648]
+SRA Soldier
+"High-energy reaction?! This is...!"
+
+[stg_091b.59696]
+Haman
+"I cannot afford to lose the Gwadan here...!"
+
+[stg_091b.59760]
+Haman
+"All units, fall back! We leave the rest to the Space Revolutionary Army!"
+
+[stg_091b.59824]
+Haman
+(Do your very best, {SQUAD}. If you do not, there will have been no point in calling you here.)
+
+[stg_091b.59920]
+Haman
+"Let me say that it is just what I would expect of {SQUAD}."
+
+[stg_091b.59968]
+Ennil
+"The Axis units are falling back..."
+
+[stg_091b.60016]
+Witz
+"They backed down pretty easily, seeing as they're the ones who picked the fight."
+
+[stg_091b.60096]
+Quattro
+(Haman... So you really are...)
+
+[stg_091b.60144]
+Kamille
+"Miss Reccoa...! That's you in that Mobile Suit, isn't it?!"
+
+[stg_091b.60240]
+Reccoa
+"Kamille... So you did notice me after all."
+
+[stg_091b.60320]
+Fa
+"Miss Reccoa...!"
+
+[stg_091b.60352]
+Emma
+"You were supposed to have died in battle at Gibraltar! Why are you with the Titans?!"
+
+[stg_091b.60432]
+Reccoa
+"I don't mean to talk about that here."
+
+[stg_091b.60480]
+Reccoa
+"But this much I can tell you...! There was no place for me in {SQUAD}!"
+
+[stg_091b.60560]
+Kamille
+"Then are you saying that there's one with the Titans?!"
+
+[stg_091b.60640]
+Reccoa
+"Not with the Titans! At that man's side!"
+
+[stg_091b.60704]
+Kamille
+"That man... Do you mean Paptimus Scirocco?!"
+
+[stg_091b.60768]
+Quattro
+"Stop it, Kamille...! She's our enemy now!"
+
+[stg_091b.60832]
+Reccoa
+"!"
+
+[stg_091b.60848]
+Kamille
+"Captain Quattro! It's because you're like that, that Miss Reccoa...!"
+
+[stg_091b.60928]
+Reccoa
+"Stop it, Kamille! It's just as Captain Quattro says, I'm your enemy now!"
+
+[stg_091b.61024]
+Reccoa
+"I just fight for the person who needs me!"
+
+[stg_091b.61088]
+Kamille
+"That's...! I can't accept a thing like that!"
+
+[stg_091b.61152]
+Kamille
+"Please stop it, Miss Reccoa! Why do we have to fight each other?!"
+
+[stg_091b.61248]
+Reccoa
+"You wouldn't understand... Because you're a man!"
+
+[stg_091b.61328]
+Kamille
+"Are you telling me to accept it for a reason like that?!"
+
+[stg_091b.61392]
+Reccoa
+"There's no need for you to understand! Because I'm your enemy!"
+
+[stg_091b.61456]
+Kamille
+"Reccoa Londe! Are you saying that you've been taken in by Paptimus Scirocco?!"
+
+[stg_091b.61552]
+Fa
+"Miss Reccoa! Why did it have to come to this?!"
+
+[stg_091b.61616]
+Reccoa
+"You've gotten strong, Fa. I can understand why you fight, now."
+
+[stg_091b.61696]
+Fa
+"Is there someone in the Titans who matters to you, Miss Reccoa?!"
+
+[stg_091b.61776]
+Reccoa
+"That man... Scirocco needed me..."
+
+[stg_091b.61840]
+Reccoa
+"That man filled the gap that I always felt when I was on the Argama! He made a place for me!"
+
+[stg_091b.61952]
+Reccoa
+"Understand, Fa! I'm a woman too!"
+
+[stg_091b.62016]
+Fa
+"Miss Reccoa..."
+
+[stg_091b.62048]
+Yazan
+"Now you've done it, Zeta! You really do know how to entertain me!"
+
+[stg_091b.62128]
+Kamille
+"You! Don't play games with war!!"
+
+[stg_091b.62176]
+Quattro
+"Kamille...!"
+
+[stg_091b.62208]
+Amuro
+"The Zeta... is turning Kamille's will into power...?!"
+
+[stg_091b.62272]
+Kamille
+"Uaaaaaaah!!"
+
+[stg_091b.62304]
+Yazan
+"What is this?! I'm being overpowered?!"
+
+[stg_091b.62368]
+Kamille
+"Life... Life is power! It's the power that holds up the universe!"
+
+[stg_091b.62432]
+Kamille
+"And anybody who toys with it out of his own ego iiiiis...!!"
+
+[stg_091b.62480]
+Yazan
+"Kuohhhhh! I'm ejecting!!"
+
+[stg_091b.62528]
+Kamille
+"Haah... haah..."
+
+[stg_091b.62560]
+Fa
+"Kamille... You..."
+
+[stg_091b.62592]
+Amuro
+"So this is the power of the Zeta... of Kamille's will..."
+
+[stg_091b.62656]
+Kamille
+"Why...?! Why won't they try to understand?!"
+
+[stg_091b.62720]
+Kamille
+"At this rate mankind will just destroy itself, before the world collapses!"
+
+[stg_091b.62800]
+Yazan
+"Good, {SQUAD}! You really are the finest prey!"
+
+[stg_091b.62864]
+Kamille
+"You! Don't turn war into a game!"
+
+[stg_091b.62912]
+Yazan
+"Hahahaha! I'm looking forward to seeing you again!"
+
+[stg_091b.62976]
+Kamille
+"How can you enjoy war... enjoy taking each other's lives...?!"
+
+[stg_091b.63040]
+Kamille
+"If people like that are allowed to go on, mankind will just destroy itself, before the world collapses...!"
+
+[stg_091b.63136]
+Jerid
+"Why?! Why can't I win?! Not against Kamille, and not against {SQUAD}!"
+
+[stg_091b.63216]
+Jerid
+"Damn iiiiiit!! Next time for sure!"
+
+[stg_091b.63264]
+Mouar
+"Ngh... So this is the limit! I'm abandoning my machine!"
+
+[stg_091b.63328]
+Kamille
+"Miss Reccoa! You can't go on fighting! Please follow our instructions!"
+
+[stg_091b.63424]
+Reccoa
+"I have a place to go home to... And it isn't with you."
+
+[stg_091b.63504]
+Quattro
+"Reccoa Londe..."
+
+[stg_091b.63536]
+Kamille
+"Why...?! Why do we have to fight each other?!"
+
+[stg_091b.63616]
+Reccoa
+"Ngh! So I can't go any further!"
+
+[stg_091b.63664]
+Kamille
+"Then are you saying that there's one with the Titans?!"
+
+[stg_091b.63744]
+Schlan
+"You people are interesting to watch. You show more power than I had assumed."
+
+[stg_091b.63824]
+Kappei
+"Don't be a sore loser, you snake bastard!"
+
+[stg_091b.63888]
+Schlan
+"To me, curses like that are words of praise."
+
+[stg_091b.63952]
+{HERO}
+"Captain Schlan! You are going to tell me what Brigadier General Edel is after!"
+
+[stg_091b.64032]
+Schlan
+"As a ruler, she is concerned for the tomorrow of this world. That is no lie."
+
+[stg_091b.64128]
+Banjo
+"And for that she lures us into a trap, uses the UN, and controls all the people as it suits her?!"
+
+[stg_091b.64240]
+Schlan
+"Let us meet again, {SQUAD}. I can enjoy myself with you."
+
+[stg_091b.64304]
+{HERO}
+"Hold it, Glasses Man! You're gonna spill everythin' about what Edel's after!"
+
+[stg_091b.64384]
+Quattro
+"So the Chimera have finally begun to act in the open."
+
+[stg_091b.64448]
+Jamil
+"Paptimus Scirocco and Dewey Novac, and Edel Bernal..."
+
+[stg_091b.64544]
+Jamil
+"Unless we defeat those three who lead the New Federation, the fighting won't end..."
+
+[stg_091b.64624]
+Reccoa
+"Get out of the way, Kamille! If you stand in my way, I won't forgive even you!"
+
+[stg_091b.64720]
+Kamille
+"Miss Reccoa's pressure is pushing me back...?!"
+
+[stg_091b.64784]
+Kamille
+"This power...! Does it come from her feelings for Paptimus Scirocco?!"
+
+[stg_091b.64864]
+Reccoa
+"Captain Quattro! If I bring you down, the AEUG will lose its core!"
+
+[stg_091b.64944]
+Quattro
+"Is that your own wish? Or is it the wish of the one who binds you?"
+
+[stg_091b.65024]
+Reccoa
+"Are you saying that it's wrong to fight for someone's sake?!"
+
+[stg_091b.65088]
+Quattro
+"A fight like that will bring you to ruin."
+
+[stg_091b.65152]
+Reccoa
+"I won't be told what to do by you, who only ever saw people as warriors! Char Aznable!!"
+
+[stg_091b.65264]
+Emma
+"2nd Lieutenant Reccoa! How could you?!"
+
+[stg_091b.65312]
+Reccoa
+"You came to the AEUG from the Titans, and you tried to be a warrior..."
+
+[stg_091b.65392]
+Reccoa
+"But that only makes you a woman who's convenient for men!"
+
+[stg_091b.65472]
+Emma
+"I decided to fight by my own will! Not for anyone else, but for myself!"
+
+[stg_091b.65552]
+Reccoa
+"1st Lieutenant Emma...! You're a strong person!"
+
+[stg_091b.65600]
+Reccoa
+"But you see! I'm a woman!"
+
+[stg_091b.65648]
+Reccoa
+"You've gotten stronger again, {HERO}."
+
+[stg_091b.65696]
+{HERO}
+"2nd Lieutenant Reccoa! Why did it have to come to this?!"
+
+[stg_091b.65744]
+Reccoa
+"Because I too have found what the pride of Glory Star is to you."
+
+[stg_091b.65824]
+Reccoa
+"I'm fulfilled as a woman now...! And that gives me the strength to fight!"
+
+[stg_091b.65904]
+{HERO}
+"I do not know about women or men! But I do not want to fight a battle like this!"
+
+[stg_091b.66000]
+Reccoa
+"Captain Amuro, are you satisfied with Captain Quattro as he is now...?!"
+
+[stg_091b.66096]
+Amuro
+"2nd Lieutenant Reccoa..."
+
+[stg_091b.66128]
+Reccoa
+"Without Brigadier General Blex's last wish, he would surely never have stood up as the representative of the AEUG."
+
+[stg_091b.66240]
+Reccoa
+"A man who seems to be ashamed of his own existence has no appeal to me whatsoever!"
+
+[stg_091b.66320]
+Loran
+"Please stop it, Miss Reccoa! Why do we have to fight each other?!"
+
+[stg_091b.66416]
+Reccoa
+"Loran... You're a kind boy. But a grown-up can't live on kindness alone."
+
+[stg_091b.66512]
+Loran
+"If you want to leave {SQUAD}, please do as you like! But why the Titans?!"
+
+[stg_091b.66608]
+Reccoa
+"Because I found the answer! A person who's worth as much to me as Dianna Soriel is to you!"
+
+[stg_091b.66704]
+Yazan
+"I got the name from Jerid! So you're Kamille Bidan!"
+
+[stg_091b.66784]
+Kamille
+"This guy...! Is he the man we fought around Gibraltar?!"
+
+[stg_091b.66848]
+Yazan
+"You're prey of the very best sort! I can't let the likes of Jerid have you!"
+
+[stg_091b.66944]
+Kamille
+"This man's waging war out of personal feelings too!"
+
+[stg_091b.67008]
+Kamille
+"Are the Titans nothing but a band of warmongers, with no convictions and no cause?!"
+
+[stg_091b.67088]
+Jerid
+"I've found you, Kamille!"
+
+[stg_091b.67136]
+Kamille
+"Jerid! Is it the way of the Titans to use a weapon of slaughter like this?!"
+
+[stg_091b.67216]
+Jerid
+"I leave the war to Scirocco! First I beat you, and then I go forward!"
+
+[stg_091b.67312]
+Kamille
+"Don't you see the situation?! As if I'd be the stepping-stone of such a small man!!"
+
+[stg_091b.67408]
+Yazan
+"A mere pilot becoming the representative of the AEUG! You've really come up in the world!"
+
+[stg_091b.67488]
+Yazan
+"But I'm more interested in you as a pilot than as a politician!"
+
+[stg_091b.67584]
+Yazan
+"Go down, Quattro Bajeena!"
+
+[stg_091b.67632]
+Quattro
+"I can't afford to be beaten in a place like this...! As a man, too!"
+
+[stg_091b.67712]
+Yazan
+"Amuro Ray! Looks like you came up to space and shook off all your rust!"
+
+[stg_091b.67808]
+Yazan
+"That's what makes you worth beating! Get ready, ex-White Meteor of the Federation!"
+
+[stg_091b.67888]
+Amuro
+"This guy...! Is he playing around, against me?!"
+
+[stg_091b.67952]
+Yazan
+"I've heard the rumors about you! They say you've been running wild all over the place!"
+
+[stg_091b.68032]
+Yazan
+"I've always wanted to play with you once! Don't disappoint me, Wings!"
+
+[stg_091b.68128]
+Kira
+"This person... is enjoying the fight..."
+
+[stg_091b.68176]
+Kira
+"If we let people like this go on, the world will really get to a point where it can't be put right...!"
+
+[stg_091b.68256]
+Jerid
+"Damn you, Glory Star! So you're still alive!"
+
+[stg_091b.68320]
+{HERO}
+"I am the one who protects the pride of Chief and Toby! I cannot afford to die!"
+
+[stg_091b.68400]
+{HERO}
+"And I will not forgive the Titans, who go on with a battle like this!"
+
+[stg_091b.68480]
+Quattro
+"Haman, what are you after?! What are you plotting, weighing us against the Alliance?!"
+
+[stg_091b.68576]
+Haman
+"I am already thinking of what comes after the war. I am only making preparations for that."
+
+[stg_091b.68656]
+Haman
+"Come back to me, Char. When that time comes, I shall need your power as well."
+
+[stg_091b.68736]
+Quattro
+"So you mean to win over me personally...!"
+
+[stg_091b.68784]
+Haman
+"You and I together would be able to guide this world."
+
+[stg_091b.68848]
+Quattro
+"The future drawn by someone who can't understand the crisis before their eyes is nothing but a pipe dream!"
+
+[stg_091b.68928]
+Quattro
+"Wake up, Haman! This is no time for us to be fighting each other!"
+
+[stg_091b.69008]
+Haman
+"A convenient excuse...! Is that the answer that you have found in this world?!"
+
+[stg_091b.69088]
+Haman
+"You have been tainted by those vulgar people, and I was a fool to try to rely on you!"
+
+[stg_091b.69168]
+Quattro
+"I can't hand the world over to you, when that's the only conclusion you can reach! Stand back, Haman Karn!"
+
+[stg_091b.69280]
+Kamille
+"This pressure I feel from that ship...! Is it Haman Karn?!"
+
+[stg_091b.69360]
+Haman
+"So you can sense me, boy? You seem to have good potential."
+
+[stg_091b.69440]
+Kamille
+"What are you thinking?! What meaning do you think there is in going on with a fight like this?!"
+
+[stg_091b.69536]
+Haman
+"To give mankind a future, the vulgar have to be removed first. This battle is for that."
+
+[stg_091b.69632]
+Kamille
+"How many lives do you think will be taken by doing that...?! Don't you understand that?!"
+
+[stg_091b.69744]
+Haman
+"What a pity... You have the potential, and yet you have been influenced by worthless people."
+
+[stg_091b.69824]
+Haman
+"Then I shall put an end to you here. Think of it as my kindness!"
+
+[stg_091b.69904]
+Haman
+"Amuro Ray...! Is it your existence that led Char astray?"
+
+[stg_091b.69968]
+Amuro
+"It's his own decision. It's not a matter for others to meddle in!"
+
+[stg_091b.70032]
+Amuro
+"And don't you think that you can keep him tied down forever!"
+
+[stg_091b.70096]
+Haman
+"You step into a person's heart?! That power of yours is hard to forgive!"
+
+[stg_091b.70160]
+Amuro
+"Don't mistake what a Newtype's power is for! Don't talk about hoping for the reform of man and changing society as if they were one!"
+
+[stg_091b.70256]
+Garrod
+"I'm not going to flinch, even if I'm up against Jamil's rival!"
+
+[stg_091b.70336]
+Lancerow
+"This boy's way of fighting resembles that of Jamil Neate..."
+
+[stg_091b.70416]
+Garrod
+"Jamil's drilled me like crazy, after all! I'll show you what came of it!"
+
+[stg_091b.70496]
+Lancerow
+"So you are a pilot whom he has raised...! Then let me see what you can do!"
+
+[stg_091b.70592]
+Jamil
+"Lancerow Dawell! Is it you?!"
+
+[stg_091b.70656]
+Lancerow
+"What I sensed at Orb... So it was you after all, Jamil Neate!"
+
+[stg_091b.70736]
+Jamil
+"You saw time together with me, so why do you try to make the same mistake again?!"
+
+[stg_091b.70816]
+Jamil
+"If the fighting goes on like this, the nightmare of fifteen years ago will only be repeated once more!"
+
+[stg_091b.70912]
+Lancerow
+"To win against the New Federation, there is no way around using the Colony Laser...!"
+
+[stg_091b.71008]
+Jamil
+"Realize that it'll bring about something that can never be undone, Lancerow!"
+
+[stg_091b.71120]
+Garrod
+"And we're... back!"
+
+[stg_091b.71152]
+Renton
+"You did it, Garrod!"
+
+[stg_091b.71200]
+Witz
+"You play dead and run for it. And then you blast away with the Satellite Cannon from outside the combat area!"
+
+[stg_091b.71312]
+Tetsuya
+"So you were after this from the moment you sortied. I'm impressed."
+
+[stg_091b.71376]
+Pala
+"Eheheh... If you want to smash up a huge thing like that, it's got to be the Satellite Cannon."
+
+[stg_091b.71472]
+Koji
+"And you used us as decoys to buy time for the charge! You're quite the actor!"
+
+[stg_091b.71552]
+Renton
+"You said it! And here I was... sure that you two'd been done for."
+
+[stg_091b.71648]
+Garrod
+"But you all fell back when you should, so some of you must've noticed what I was after, right?"
+
+[stg_091b.71744]
+Holland
+"That's how it is. You're still green, Renton."
+
+[stg_091b.71808]
+Gain
+"Well... I've known you for a long time now. I figured that you were taking a gamble."
+
+[stg_091b.71888]
+Ennil
+"And on top of that, you even put on some bad acting, pretending that you'd been shot down."
+
+[stg_091b.71968]
+Garrod
+"Heheh... Maybe I overdid it a little?"
+
+[stg_091b.72016]
+Jamil
+"But well done. Thanks to your work, the Colony Laser has been destroyed."
+
+[stg_091b.72112]
+{HERO}
+"...But it was an unnatural battle, was it not?"
+
+[stg_091b.72160]
+Renton
+"What do you mean?"
+
+[stg_091b.72192]
+Athrun
+"If that Haman Karn saw us as a nuisance, she could've taken steps like assassinating us during the talks."
+
+[stg_091b.72320]
+Pala
+"Maybe even she thought that'd be dirty?"
+
+[stg_091b.72384]
+Kira
+"No... She's not the kind of person who'd be choosy about her methods, if it's for her goal."
+
+[stg_091b.72480]
+Kira
+"And the Axis units... They clearly weren't fighting seriously."
+
+[stg_091b.72560]
+Renton
+"That's weird. I mean, it was Axis that attacked us, you know?"
+
+[stg_091b.72656]
+Renton
+"If they've got no heart for it, why'd they go out of their way to attack us?"
+
+[stg_091b.72736]
+Roybea
+"The ones who got burned were the Space Revolutionary Army."
+
+[stg_091b.72800]
+Roybea
+"They had a battle started right by the Colony Laser, and ended up with their pride and joy destroyed, after all."
+
+[stg_091b.72912]
+Jamil
+"...So is that what Haman Karn was after?"
+
+[stg_091b.72960]
+Kira
+"That's the only way I can see it."
+
+[stg_091b.72992]
+{HERO}
+"Did Haman attack us on purpose, so as to have us destroy the Colony Laser?"
+
+[stg_091b.73088]
+Jamil
+"There were signs that that woman was weighing us against the Aprilius Alliance."
+
+[stg_091b.73168]
+Jamil
+"As Captain Quattro turned down fighting side by side with her, Haman ended up choosing the Alliance, but..."
+
+[stg_091b.73264]
+Jamil
+"the existence of the Colony Laser, the property of the Space Revolutionary Army, must have been a nuisance to her."
+
+[stg_091b.73360]
+{HERO}
+"So it was not because of the danger of that weapon that she decided to have it destroyed..."
+
+[stg_091b.73440]
+Kamille
+"As far as I can tell from what Captain Quattro told us, she doesn't seem to be that kind of person."
+
+[stg_091b.73520]
+Kamille
+"I felt it on the battlefield too. The air she gives off is cold. She's someone who can even use people's lives for her own goal."
+
+[stg_091b.73632]
+Koji
+"To think that there's somebody like that with the Alliance..."
+
+[stg_091b.73680]
+Tetsuya
+"The same goes for Logos, who used Requiem, and the New Federation, who are waking up the Antibody Coralians by force."
+
+[stg_091b.73792]
+Athrun
+"But we did strike the Alliance's trump card. It may've been just what Haman Karn wanted, but we've been able to take the wind out of their sails."
+
+[stg_091b.73920]
+Kira
+"But the other side of that is that it's a chance for Logos."
+
+[stg_091b.73984]
+{HERO}
+"About that, it seems that the Federation Forces that we fought today were under a different command from Logos."
+
+[stg_091b.74064]
+Kamille
+"That Captain Schlan of the Chimera was there makes that clear too."
+
+[stg_091b.74144]
+Holland
+"Tch... Those Federation guys, if they've got time to mess with us, they oughta go and crush Logos."
+
+[stg_091b.74256]
+Kira
+"...It could be that for the Federation, Logos isn't an enemy anymore."
+
+[stg_091b.74336]
+Garrod
+"What's that supposed to mean? You're saying those guys made up?!"
+
+[stg_091b.74416]
+Kira
+"We've been watching the movements of Logos ever since that coup, and it looks like the Federation chose not to strike them."
+
+[stg_091b.74544]
+Witz
+"What the hell? You mean they let their own enemies off?"
+
+[stg_091b.74624]
+Jamil
+(Can it be that what the New Federation is after is...)
+
+[stg_091b.74672]
+Harry
+"Everyone, it seems that our next destination has been decided."
+
+[stg_091b.74736]
+Harry
+"{SQUAD} will resupply at a Colony that cooperates with the AEUG, and then head for the moon, to stop Logos."
+
+[stg_091b.74832]
+Tetsuya
+"So we strike them before Requiem's fired again?"
+
+[stg_091b.74896]
+Renton
+"Garrod..."
+
+[stg_091b.74928]
+Garrod
+"Yeah, I know... I'm not going to let them use Tiffa as a tool of war any longer."
+
+[stg_091b.75024]
+Garrod
+(Wait for me, Tiffa... I'll... I'll save you, no matter what...)
+
+[stg_091b.75104]
+Mel
+"Welcome back, Garrod, Pala!"
+
+[stg_091b.75152]
+Garrod
+"But you all fell back when you should, so some of you must've noticed what I was after, right?"
+
+[stg_091b.75248]
+{HERO}
+"An' on top of that ya went an' put on that bad actin'. I had a hard time holdin' back my laughter."
+
+[stg_091b.75328]
+Holland
+"What are you talkin' about? You were puttin' on an act that was way hammier than that."
+
+[stg_091b.75424]
+Garrod
+"Heheh... Well, I'm just glad it went all right."
+
+[stg_091b.75488]
+Jamil
+"Well done, Garrod. Thanks to your work, the Colony Laser has been destroyed."
+
+[stg_091b.75584]
+{HERO}
+"But ya know... Come to think of it, that was a weird battle."
+
+[stg_091b.75648]
+Renton
+"What do you mean?"
+
+[stg_091b.75680]
+Kira
+"No... She's not the kind of person who'd be choosy about her methods, if it's for her goal."
+
+[stg_091b.75776]
+Mel
+"Then Axis attacked in that place to have us destroy the Colony Laser?!"
+
+[stg_091b.75888]
+{HERO}
+"So in the end, we got turned into that Haman woman's pawns, huh?"
+
+[stg_091b.75968]
+{HERO}
+"We've been used plenty of times, but gettin' played this neatly, I'm more impressed than I am mad."
+
+[stg_091b.76064]
+Kamille
+"I asked Captain Quattro about it, and he says that that's just where the danger of Haman Karn lies."
+
+[stg_091b.76160]
+Mel
+"But you know, weren't the Federation Forces we fought today under a different command from Logos?"
+
+[stg_091b.76240]
+Kamille
+"That Captain Schlan of the Chimera was there makes that clear too, I suppose."
+
+[stg_091b.76320]
+Renton
+"That's sharp of you, Mel...!"
+
+[stg_091b.76368]
+Mel
+"That's 'cause I keep my memory notebook. My memories and records of that stuff are perfect!"
+
+[stg_091b.76448]
+{HERO}
+"The moment ya've been waitin' for's here. Don't blow it, Garrod."
+
+[stg_091b.76544]
+ 
+                          - Requiem - Control Room -
+
+[stg_091b.76592]
+Scirocco
+"It has been a while, Lord Djibril."
+
+[stg_091b.76640]
+Djibril
+"Scirocco... You! How dare you show your face before me, as if nothing had happened?!"
+
+[stg_091b.76704]
+Scirocco
+"Do you mean to strike me? If you do, you had better think again."
+
+[stg_091b.76768]
+Shagia
+"For the moment that you make a suspicious move, that body of yours will be riddled with bullets."
+
+[stg_091b.76864]
+Djibril
+"The Frost brothers...! So you were spies for the rebel army!"
+
+[stg_091b.76944]
+Olba
+"Please don't disgrace yourself. You're the representative of Logos, after all."
+
+[stg_091b.77024]
+Scirocco
+"You have both done very well. You exhausted Orb, and dealt a heavy blow to PLANT."
+
+[stg_091b.77136]
+Bask
+"You...! Did you let us run loose on purpose, to make use of our forces?!"
+
+[stg_091b.77216]
+Shagia
+"Exactly. And to control that, Olba and I were sent to you."
+
+[stg_091b.77312]
+Scirocco
+"You are the remnants of the Sage Council, which deceived the people. You will have to make amends at least to that extent."
+
+[stg_091b.77408]
+Scirocco
+"But you may set your minds at rest. I have not come here to purge you."
+
+[stg_091b.77504]
+Scirocco
+"Depending on how you work from now on, I am even thinking of preparing a fitting position for you."
+
+[stg_091b.77600]
+Bask
+"What...?!"
+
+[stg_091b.77632]
+Scirocco
+"I would like you to go on leading your units, and put down the Aprilius Alliance."
+
+[stg_091b.77728]
+Djibril
+"......"
+
+[stg_091b.77760]
+Scirocco
+"It is predicted that Dewey's Ageha Plan will do grave damage to the Earth itself as well."
+
+[stg_091b.77856]
+Scirocco
+"If things go badly, humans will no longer be able to live on that planet."
+
+[stg_091b.77936]
+Bask
+"So the Ageha Plan is something that demands sacrifices as great as that...!"
+
+[stg_091b.78016]
+Scirocco
+"Looked at another way, one could call it a good opportunity to free the humans whose souls are bound by gravity."
+
+[stg_091b.78112]
+Djibril
+"And for that, the space colonies have to be secured, you say?"
+
+[stg_091b.78192]
+Scirocco
+"You are quick to understand, as one would expect."
+
+[stg_091b.78224]
+Scirocco
+"With that chance in mind, we must get our hands on the Colonies and the moon."
+
+[stg_091b.78320]
+Djibril
+"...Very well."
+
+[stg_091b.78352]
+Djibril
+"If I can strike down the Coordinators and Dullindal, I can bear even the shame of surrendering to you."
+
+[stg_091b.78464]
+Scirocco
+"A wise decision."
+
+[stg_091b.78496]
+Scirocco
+"Now that he has lost the Colony Laser, it seems that Dullindal means to take command himself, and advance his forces to the moon."
+
+[stg_091b.78608]
+Scirocco
+"I shall ask you and Colonel Bask to intercept him."
+
+[stg_091b.78672]
+Bask
+"Just what I want. Crushing them is our goal too, after all."
+
+[stg_091b.78752]
+Djibril
+"Once Dullindal is beaten, it's settled. Before the power of Requiem, what's left of their forces will have no choice but to submit."
+
+[stg_091b.78880]
+Scirocco
+"There is still some time before ZAFT arrives. ...Sarah, please show these two to another room."
+
+[stg_091b.78976]
+Sarah
+"As you wish. ...This way, please."
+
+[stg_091b.79040]
+Bask
+(You just watch, Scirocco... Once we've crushed PLANT and Axis, you're next...)
+
+[stg_091b.79136]
+Djibril
+(Don't think that you can tame me the way you did Bloodman...!)
+
+[stg_091b.79216]
+Scirocco
+"...Vulgar men. You have no future."
+
+[stg_091b.79264]
+Shagia
+"Splendidly handled, Colonel."
+
+[stg_091b.79312]
+Scirocco
+"Good work, Shagia Frost. How is the control of the generating facility coming along?"
+
+[stg_091b.79408]
+Shagia
+"Now that the first stage of access has succeeded by means of Tiffa Adill..."
+
+[stg_091b.79488]
+Shagia
+"the day when we can control it completely should not be far off."
+
+[stg_091b.79552]
+Scirocco
+"Once that is done, Requiem can be fired in succession too. Make haste."
+
+[stg_091b.79632]
+Shagia
+"Roger, sir."
+
+[stg_091b.79664]
+Scirocco
+"And how is your other mission going, bringing the Black History to light?"
+
+[stg_091b.79744]
+Olba
+"With that, it looks like Tiffa Adill's senses alone won't be enough to break the seal."
+
+[stg_091b.79840]
+Scirocco
+"So it does need a person of the Soriel family, the descendants of those who built D.O.M.E...."
+
+[stg_091b.79952]
+Olba
+"Then...?"
+
+[stg_091b.79984]
+Scirocco
+"I believe that women ought to govern the society that is to come."
+
+[stg_091b.80064]
+Scirocco
+"And now that the Earth is to be lost, the woman called Dianna Soriel must be the person most suited to that role."
+
+[stg_091b.80176]
+Shagia
+"......"
+
+[stg_091b.80208]
+Scirocco
+"To break the seal of D.O.M.E. as well, I intend to invite her to this place."
+
+[stg_091b.80304]
+Scirocco
+"Hurry with the control of the generating facility. That is your mission."
+
+[stg_091b.80368]
+Olba
+(The arrogance of that man, calling himself a Newtype... I can't forgive it...)
+
+[stg_091b.80432]
+Shagia
+(Kill your feelings, Olba. Our revenge will soon begin...)
+
+[stg_091b.80512]
+Shagia
+(On the one who twisted our fate, on those who scorn us as failures... And on everything in the world...)
+
+[stg_091b.80656]
+ 
+                         - Genganam - White Palace -
+
+[stg_091b.80704]
+Agrippa
+"...You say that you will accept Paptimus Scirocco's invitation?"
+
+[stg_091b.80768]
+Dianna
+"That man wishes to break the seal of D.O.M.E."
+
+[stg_091b.80848]
+Dianna
+"Though what we are aiming for is different, I too agree with bringing the truth of the Black History to light."
+
+[stg_091b.80944]
+Agrippa
+"You must not...! Does Your Excellency wish to wrap the world in the flames of war any further?"
+
+[stg_091b.81040]
+Agrippa
+"To stir up the fighting instinct is nothing other than to awaken that nature of men which longs for battle."
+
+[stg_091b.81136]
+Agrippa
+"As with that Gym Ghingnham, who got his hands on the Turn X...!"
+
+[stg_091b.81216]
+Dianna
+"People are not as foolish as that. That is the very thing that I learned on the Earth."
+
+[stg_091b.81312]
+Dianna
+"By bringing the Black History to light, I intend to sound a warning to all mankind, and call forth its reason."
+
+[stg_091b.81424]
+Agrippa
+(What I feared has happened... I had thought that descending to the Earth would only awaken the sleeping nature of men, but...)
+
+[stg_091b.81536]
+Agrippa
+(To think that the fighting instinct of Dianna Soriel herself should be stirred up...)
+
+[stg_091b.81616]
+Dianna
+"After I have contacted {SQUAD}, I shall head for D.O.M.E."
+
+[stg_091b.81696]
+Dianna
+"Make your preparations, Agrippa Maintainer. You manage the cold sleep facility of the Moon, and you too shall accompany me."
+
+[stg_091b.81808]
+Agrippa
+(I sold Dianna to Paptimus Scirocco to protect the peace of the Moonrace, and yet...)
+
+[stg_091b.81920]
+Agrippa
+(Curse that man... That he of all people should try to break the seal of D.O.M.E....)
+
+[stg_091b.82016]
+Agrippa
+(Should the worst come to the worst, I have no choice but to take emergency measures... For the eternal peace of the Moonrace...)
+
+[stg_091b.82128]
+Roybea
+"Huh... So they hold a Market in Colonies too."
+
+[stg_091b.82208]
+Pala
+"Sure they do. People live here, the same as on the Earth."
+
+[stg_091b.82288]
+Ennil
+"By the way, Garrod... What are you going to do with those preserved flowers you brought to a place like this?"
+
+[stg_091b.82384]
+Garrod
+"I'll be able to see Tiffa soon, you see. I thought I'd add a few more flowers for when that time comes."
+
+[stg_091b.82480]
+Pala
+"That's impossible. In Colonies, flowers are precious things that you can't normally get hold of."
+
+[stg_091b.82576]
+Garrod
+"Is that right?!"
+
+[stg_091b.82608]
+Pala
+"In space, water and air are limited. The nature inside a Colony is managed, and people can't make it their own property."
+
+[stg_091b.82736]
+Garrod
+"I didn't know that..."
+
+[stg_091b.82768]
+Ennil
+"That bouquet's plenty. I think that she'll be happy with it, I'm sure."
+
+[stg_091b.82832]
+Witz
+"Never mind that, do it properly this time. You've bought her presents before, but one thing or another always kept you from giving them."
+
+[stg_091b.82960]
+Garrod
+"That's easy for you to say...! When it comes to it, it makes you nervous!"
+
+[stg_091b.83040]
+Roybea
+"Well... A certain somebody was stiff as a board too, when he gave Toniya a ring before going up to space."
+
+[stg_091b.83136]
+Witz
+"R-Roybea! You bastard, you were spying on us?!"
+
+[stg_091b.83200]
+Ennil
+"He's not the only one who saw it."
+
+[stg_091b.83248]
+Pala
+"Let's see... There's me, and Sochie, and Captain Gavane, and Adette, and then Koji and Sayaka and Maria and Boss..."
+
+[stg_091b.83392]
+Witz
+"Sh-shut up! This topic ends here!!"
+
+[stg_091b.83456]
+Roybea
+"How nice, to be young... I'm on the verge of a broken heart myself, so I envy you."
+
+[stg_091b.83552]
+Ennil
+"You have a harder time than I'd have thought."
+
+[stg_091b.83600]
+Roybea
+"Don't I? Well... Being pitied isn't my style either, though."
+
+[stg_091b.83664]
+Girl
+"Um..."
+
+[stg_091b.83680]
+Garrod
+"Hm? Do you want something from me?"
+
+[stg_091b.83728]
+Girl
+"Please... let me see the flowers."
+
+[stg_091b.83760]
+Garrod
+"Sure, go ahead."
+
+[stg_091b.83792]
+Girl
+"They're pretty... I've never seen flowers from so close up..."
+
+[stg_091b.83856]
+Garrod
+"All right...! Little lady, take these flowers with you."
+
+[stg_091b.83920]
+Girl
+"Can I?!"
+
+[stg_091b.83952]
+Garrod
+"Yeah... But take good care of them."
+
+[stg_091b.84000]
+Girl
+"I will! Thank you, mister!"
+
+[stg_091b.84048]
+Garrod
+"When somebody's that happy about it, it makes giving them away worth it."
+
+[stg_091b.84128]
+Pala
+"But is it really okay? They were a present for Tiffa..."
+
+[stg_091b.84192]
+Garrod
+"There'll be plenty of chances to give her presents from now on too."
+
+[stg_091b.84272]
+Garrod
+"Because Tiffa and I'll always be together from now on."
+
+[stg_091b.84336]
+Henken
+"That's the way, boy! Let me cheer you on too!"
+
+[stg_091b.84400]
+Garrod
+"Captain Henken..."
+
+[stg_091b.84432]
+Henken
+"With that positive attitude of yours, I'm sure that you can rescue Tiffa Adill."
+
+[stg_091b.84528]
+Garrod
+"Heheh... It makes me happy too to hear you say that."
+
+[stg_091b.84592]
+Henken
+"My Radish has a mission to find out what the Alliance is up to, so this is where we part, but..."
+
+[stg_091b.84688]
+Henken
+"I've supplied you with some very special parts. By all means, use them."
+
+[stg_091b.84768]
+Garrod
+"Thanks. We'll do our best for your share too, Captain."
+
+[stg_091b.84832]
+Pala
+"So, Captain Henken, what did you come to the Market for?"
+
+[stg_091b.84912]
+Henken
+"Well... er... shopping."
+
+[stg_091b.84944]
+Witz
+"Well, obviously. So we're asking what you came to buy."
+
+[stg_091b.85008]
+Henken
+"Er... That's... well..."
+
+[stg_091b.85056]
+Roybea
+"We know all about it. If it's a present for your beloved Lieutenant Emma, we'll help you look for it too."
+
+[stg_091b.85168]
+Henken
+(How come even these guys have found out about Lieutenant Emma...?)
+
