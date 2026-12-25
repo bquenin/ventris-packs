@@ -1,0 +1,981 @@
+[map-squads.000]
+AEUG
+
+[map-squads.001]
+Glory Star 1
+
+[map-squads.002]
+Glory Star 2
+
+[map-squads.003]
+Glory Star 3
+
+[map-squads.004]
+ZAFT
+
+[map-squads.005]
+Phantom Pain
+
+[map-squads.006]
+Alex
+
+[map-squads.007]
+Shinn
+
+[map-squads.008]
+Titans
+
+[map-squads.009]
+Vega Alliance
+
+[map-squads.010]
+???
+
+[map-squads.011]
+Alliance Forces
+
+[map-squads.012]
+Grendizer
+
+[map-squads.013]
+D. Spazer
+
+[map-squads.014]
+M. Spazer
+
+[map-squads.015]
+Drill Spazer
+
+[map-squads.016]
+Gaizok
+
+[map-squads.017]
+Jin Family
+
+[map-squads.018]
+Spazer Team
+
+[map-squads.019]
+Zeravire
+
+[map-squads.020]
+Earthgertz
+
+[map-squads.021]
+Gran Knights
+
+[map-squads.022]
+Zambase
+
+[map-squads.023]
+Zambull
+
+[map-squads.024]
+Vega
+
+[map-squads.025]
+Kuraioh
+
+[map-squads.026]
+King Beal
+
+[map-squads.027]
+AEUG 2
+
+[map-squads.028]
+Mixed Team
+
+[map-squads.029]
+AEUG 1
+
+[map-squads.030]
+Terrorists
+
+[map-squads.031]
+Argama
+
+[map-squads.032]
+Minerva
+
+[map-squads.033]
+Kamille
+
+[map-squads.034]
+Zambot 3
+
+[map-squads.035]
+Gran Kaiser
+
+[map-squads.036]
+Unknown
+
+[map-squads.037]
+Bronco II
+
+[map-squads.038]
+Star 1
+
+[map-squads.039]
+Star 2
+
+[map-squads.040]
+Star 3
+
+[map-squads.041]
+Breaker
+
+[map-squads.042]
+Geraba
+
+[map-squads.043]
+Gunleon
+
+[map-squads.044]
+Garrod
+
+[map-squads.045]
+Gachiko
+
+[map-squads.046]
+The Heat
+
+[map-squads.047]
+Flaming MS Rider
+
+[map-squads.048]
+B. Southern Cross
+
+[map-squads.049]
+Railway Guard
+
+[map-squads.050]
+Wulgusk
+
+[map-squads.051]
+King Gainer
+
+[map-squads.052]
+Gauli Squad
+
+[map-squads.053]
+Sib. Railway
+
+[map-squads.054]
+Daiku
+
+[map-squads.055]
+Iron Gear
+
+[map-squads.056]
+Jiron
+
+[map-squads.057]
+Rag
+
+[map-squads.058]
+Blume
+
+[map-squads.059]
+Sand Rat
+
+[map-squads.060]
+Exodus Contractor
+
+[map-squads.061]
+WM Squad
+
+[map-squads.062]
+United Fed. Army
+
+[map-squads.063]
+Gekkostate
+
+[map-squads.064]
+Beater Service
+
+[map-squads.065]
+Dianna Counter
+
+[map-squads.066]
+New Federation Army
+
+[map-squads.067]
+White Doll
+
+[map-squads.068]
+Frost Brothers
+
+[map-squads.069]
+Ennil
+
+[map-squads.070]
+Militia
+
+[map-squads.071]
+MS Squad
+
+[map-squads.072]
+Suicide Squad
+
+[map-squads.073]
+Shadow Angel
+
+[map-squads.074]
+DEAVA
+
+[map-squads.075]
+Royal Guard
+
+[map-squads.076]
+Aquarion
+
+[map-squads.077]
+Vector
+
+[map-squads.078]
+Mythical Beast
+
+[map-squads.079]
+Kei
+
+[map-squads.080]
+Olson
+
+[map-squads.081]
+Glory Star
+
+[map-squads.082]
+Chiram
+
+[map-squads.083]
+The Factory
+
+[map-squads.084]
+Beck
+
+[map-squads.085]
+Schwarzwald
+
+[map-squads.086]
+The Big
+
+[map-squads.087]
+Negotiator
+
+[map-squads.088]
+Federation Forces
+
+[map-squads.089]
+Pulsar Burn
+
+[map-squads.090]
+Blue Fixer
+
+[map-squads.091]
+Eldar
+
+[map-squads.092]
+Space Emperor
+
+[map-squads.093]
+Mercenaries
+
+[map-squads.094]
+Freeden
+
+[map-squads.095]
+Freeden Squad
+
+[map-squads.096]
+Vigilantes
+
+[map-squads.097]
+Gain's Squad
+
+[map-squads.098]
+Chimera
+
+[map-squads.099]
+Glomar Squad
+
+[map-squads.100]
+Gekko-Go
+
+[map-squads.101]
+God Sigma
+
+[map-squads.102]
+Exodus Team
+
+[map-squads.103]
+Orb
+
+[map-squads.104]
+Aldebaran
+
+[map-squads.105]
+Baldios
+
+[map-squads.106]
+Orb Army
+
+[map-squads.107]
+Freedom
+
+[map-squads.108]
+Archangel
+
+[map-squads.109]
+Desert Tiger
+
+[map-squads.110]
+FAITH
+
+[map-squads.111]
+King Beal Squad
+
+[map-squads.112]
+Gallia Force
+
+[map-squads.113]
+Glomar
+
+[map-squads.114]
+Yapan Ceiling
+
+[map-squads.115]
+Adette Squad
+
+[map-squads.116]
+Bachclon
+
+[map-squads.117]
+Saint Regan
+
+[map-squads.118]
+Prairie Dog
+
+[map-squads.119]
+Big O
+
+[map-squads.120]
+Zambird
+
+[map-squads.121]
+Soleil
+
+[map-squads.122]
+Beck's Gang
+
+[map-squads.123]
+Roger
+
+[map-squads.124]
+Loran
+
+[map-squads.125]
+Pacific Force
+
+[map-squads.126]
+Skyfish
+
+[map-squads.127]
+Orguss
+
+[map-squads.128]
+Iron Gear Squad
+
+[map-squads.129]
+Asakim
+
+[map-squads.130]
+Shurouga
+
+[map-squads.131]
+Dynamic Team
+
+[map-squads.132]
+Exodus
+
+[map-squads.133]
+Siberian Railway
+
+[map-squads.134]
+Timp
+
+[map-squads.135]
+Getter Robo
+
+[map-squads.136]
+Govt. Army
+
+[map-squads.137]
+Hyakki Empire
+
+[map-squads.138]
+Big Duo
+
+[map-squads.139]
+Boss Borot
+
+[map-squads.140]
+Lady Command
+
+[map-squads.141]
+King Beal
+
+[map-squads.142]
+Double Spazer
+
+[map-squads.143]
+Getter Team
+
+[map-squads.144]
+Mazinger Team
+
+[map-squads.145]
+Mecha Tekkoki
+
+[map-squads.146]
+TFO
+
+[map-squads.147]
+Great Mazinger
+
+[map-squads.148]
+Venus A
+
+[map-squads.149]
+Diana A
+
+[map-squads.150]
+Solar Aquarion
+
+[map-squads.151]
+Gran Diva
+
+[map-squads.152]
+Core Splendor
+
+[map-squads.153]
+Flyers
+
+[map-squads.154]
+Silhouette
+
+[map-squads.155]
+Gravion
+
+[map-squads.156]
+Ghingnham Army
+
+[map-squads.157]
+Cagalli
+
+[map-squads.158]
+Heine
+
+[map-squads.159]
+Psycho Gundam
+
+[map-squads.160]
+Toby
+
+[map-squads.161]
+Radish
+
+[map-squads.162]
+Fa
+
+[map-squads.163]
+Reccoa
+
+[map-squads.164]
+Meer
+
+[map-squads.165]
+Ghingnham Force
+
+[map-squads.166]
+Shuttle
+
+[map-squads.167]
+Raven
+
+[map-squads.168]
+Zieg
+
+[map-squads.169]
+G-Soldier
+
+[map-squads.170]
+Emaan
+
+[map-squads.171]
+Daitarn 3
+
+[map-squads.172]
+Detached Force
+
+[map-squads.173]
+Four
+
+[map-squads.174]
+Coralian
+
+[map-squads.175]
+Ageha Squad
+
+[map-squads.176]
+Invincible Robo Team
+
+[map-squads.177]
+Eliphas
+
+[map-squads.178]
+theEND
+
+[map-squads.179]
+Nirvash
+
+[map-squads.180]
+Leopard Squad
+
+[map-squads.181]
+G-Bits
+
+[map-squads.182]
+GX
+
+[map-squads.183]
+DX
+
+[map-squads.184]
+Garuda-class
+
+[map-squads.185]
+Gekko-Go
+
+[map-squads.186]
+Sol
+
+[map-squads.187]
+Mars
+
+[map-squads.188]
+Luna
+
+[map-squads.189]
+Slay
+
+[map-squads.190]
+Archangel Squad
+
+[map-squads.191]
+Repairman
+
+[map-squads.192]
+Rand
+
+[map-squads.193]
+G-Falcon
+
+[map-squads.194]
+The Beamses
+
+[map-squads.195]
+Hakucho-Go
+
+[map-squads.196]
+Overdevil
+
+[map-squads.197]
+Cynthia
+
+[map-squads.198]
+Kashmir
+
+[map-squads.199]
+Jolar
+
+[map-squads.200]
+Marine Spazer
+
+[map-squads.201]
+Satelicon
+
+[map-squads.202]
+Event
+
+[map-squads.203]
+Mazinger Z
+
+[map-squads.204]
+Singularity
+
+[map-squads.205]
+Pursuit Squad
+
+[map-squads.206]
+Karaba
+
+[map-squads.207]
+Emaan Ship
+
+[map-squads.208]
+Athena
+
+[map-squads.209]
+G-Attacker
+
+[map-squads.210]
+G-Striker
+
+[map-squads.211]
+G-Shadow
+
+[map-squads.212]
+G-Driller
+
+[map-squads.213]
+Moon & Sun
+
+[map-squads.214]
+G. Trooper
+
+[map-squads.215]
+Athrun
+
+[map-squads.216]
+Rey
+
+[map-squads.217]
+Strike
+
+[map-squads.218]
+Midgard
+
+[map-squads.219]
+Eternal
+
+[map-squads.220]
+Ghingnham
+
+[map-squads.221]
+Artificial Sun
+
+[map-squads.222]
+Princess Rubina
+
+[map-squads.223]
+Gran Fortress
+
+[map-squads.224]
+Sol Sigma Gravion
+
+[map-squads.225]
+Gran Diva
+
+[map-squads.226]
+Gran Sigma
+
+[map-squads.227]
+Sol Gran Diva
+
+[map-squads.228]
+Futaba
+
+[map-squads.229]
+Fixer-1
+
+[map-squads.230]
+Sage Council
+
+[map-squads.231]
+Iron Gear Team
+
+[map-squads.232]
+Arthur's Guard
+
+[map-squads.233]
+Akatsuki
+
+[map-squads.234]
+Yuna
+
+[map-squads.235]
+Djibril
+
+[map-squads.236]
+Turn X
+
+[map-squads.237]
+Space Revol. Army
+
+[map-squads.238]
+Axis
+
+[map-squads.239]
+S-Freedom
+
+[map-squads.240]
+Infinite Justice Gundam
+
+[map-squads.241]
+Yassaba's Squad
+
+[map-squads.242]
+Toma
+
+[map-squads.243]
+Solar
+
+[map-squads.244]
+Paradigm
+
+[map-squads.245]
+Logos
+
+[map-squads.246]
+Justice
+
+[map-squads.247]
+Dobeck
+
+[map-squads.248]
+Walker Gallia
+
+[map-squads.249]
+Gundam DX
+
+[map-squads.250]
+Getter Dragon
+
+[map-squads.251]
+Destiny Gundam
+
+[map-squads.252]
+Chernobog
+
+[map-squads.253]
+Gainer Rescue Team
+
+[map-squads.254]
+Railway President
+
+[map-squads.255]
+Jinba
+
+[map-squads.256]
+Rasveht
+
+[map-squads.257]
+Bloodman
+
+[map-squads.258]
+Abel
+
+[map-squads.259]
+Ghingnham Squad
+
+[map-squads.260]
+Agrippa
+
+[map-squads.261]
+New Federation
+
+[map-squads.262]
+Black Charisma
+
+[map-squads.263]
+Archetype
+
+[map-squads.264]
+NPC
+
+[map-squads.265]
+Sarah
+
+[map-squads.266]
+Teral
+
+[map-squads.267]
+Sol Gravion P
+
+[map-squads.268]
+God Sigma Piece
+
+[map-squads.269]
+Gattler
+
+[map-squads.270]
+Baldios Piece
+
+[map-squads.271]
+God Sigma Gravion
+
+[map-squads.272]
+Goma
+
+[map-squads.273]
+Zambo Ace
+
+[map-squads.274]
+Rescue Force
+
+[map-squads.275]
+Revolutionary Army
+
+[map-squads.276]
+Kira
+
+[map-squads.277]
+Yzak
+
+[map-squads.278]
+Ghingnham Fleet
+
+[map-squads.279]
+Ginga-Go
+
+[map-squads.280]
+Holland
+
+[map-squads.281]
+Olba
+
+[map-squads.282]
+Shagia
+
+[map-squads.283]
+Anemone
+
+[map-squads.284]
+Jurgens
+
+[map-squads.285]
+Dominic
+
+[map-squads.286]
+Otoha
+
+[map-squads.288]
+Destiny
+
+[map-squads.289]
+Nu Gundam
+
+[map-squads.290]
+Zeta Gundam
+
+[map-squads.291]
+Soleil (Ally)
+
+[map-squads.292]
+Stellar
+
+[map-squads.293]
+Big Fau
+
+[map-squads.294]
+Edel
+
+[map-squads.295]
+Izumo Squad
+
+[map-squads.296]
+Asuham
+
+[map-squads.297]
+Antibody Coralian
+
+[map-squads.298]
+Lemures
+
+[map-squads.299]
+Chaos Lemures
+
+[map-squads.300]
+Orb of Light
+
+[map-squads.301]
+Fudo
+
+[map-squads.302]
+Hyaku-Shiki
+
+[map-squads.303]
+Turn A Gundam
+
+[map-squads.304]
+Strike Freedom
+
+[map-squads.305]
+Sol Gravion
+
+[map-squads.306]
+Getter
+
+[map-squads.307]
+Orguss II
+
+[map-squads.308]
+Virgola
+
+[map-squads.309]
+Ziene
+
+[map-squads.310]
+For Center
+
+[map-squads.311]
+For Wide
+
+[map-squads.312]
+For Tri
+
+[map-squads.313]
+For All
+
+[map-squads.314]
+Enemy Force 1
+
+[map-squads.315]
+Enemy Force 2
+
+[map-squads.316]
+Enemy Force 3
+
+[map-squads.317]
+Guidance 1
+
+[map-squads.318]
+Guidance 2
+
+[map-squads.319]
+Squad 1
+
+[map-squads.320]
+Squad 2
+
+[map-squads.321]
+Squad 3
+
+[map-squads.322]
+Squad 4
+
+[map-squads.323]
+Squad 5
+
+[map-squads.324]
+Squad 6
+
+[map-squads.325]
+Squad 7
+
+[map-squads.326]
+Squad 8
+
+[map-squads.327]
+Squad 9
+

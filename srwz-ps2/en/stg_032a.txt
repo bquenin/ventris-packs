@@ -1,0 +1,2672 @@
+[stg_032a.053120]
+DC Soldier
+"The materials are gone?!"
+
+[stg_032a.053168]
+DC Soldier
+"Y-yes, sir! We took our eyes off them for just a moment, and..."
+
+[stg_032a.053216]
+DC Captain
+"Major Phil, there have been similar incidents in every section since yesterday."
+
+[stg_032a.053296]
+Phil
+"Damn those People of Katez...! Not content with demanding an outrageous sum, they even steal from us!"
+
+[stg_032a.053392]
+Poe
+"It's terrible, Major! The residents are about to begin a large-scale protest against us!"
+
+[stg_032a.053488]
+Poe
+"The way it looks, it could develop into a riot at any moment!"
+
+[stg_032a.053552]
+Phil
+"What?!"
+
+[stg_032a.053584]
+Miran
+"Lady Dianna, at this rate the residents of Katez will come pouring into the Soleil as well."
+
+[stg_032a.053696]
+Dianna
+"But..."
+
+[stg_032a.053728]
+Phil
+"I can bear it no longer...! Not only do they steal from us, they even mean to attack us...!"
+
+[stg_032a.053824]
+Phil
+"Whatever Your Excellency may say, I will move Dianna Counter in self-defense!"
+
+[stg_032a.053920]
+Dianna
+"......"
+
+[stg_032a.053952]
+Phil
+"Launch all squads! Have Lieutenant Harry of the Royal Guard defend the Soleil as well!"
+
+[stg_032a.054048]
+DC Captain
+"Roger!"
+
+[stg_032a.054080]
+Roger
+"That Major Phil...! So he moved his troops to strike first!"
+
+[stg_032a.054144]
+Dorothy
+"The negotiation failed again, Roger."
+
+[stg_032a.054192]
+Roger
+"No... The request that I accepted was to avoid a clash between the People of the Dome and the Moonrace."
+
+[stg_032a.054288]
+Roger
+"My negotiation has not failed yet."
+
+[stg_032a.054352]
+Norman
+"Master Roger, everything is ready."
+
+[stg_032a.054416]
+Roger
+"Then I shall go. Norman, Dorothy, I leave it to you to smoke out the rats."
+
+[stg_032a.054496]
+Norman
+"Certainly."
+
+[stg_032a.054528]
+Poe
+"All units, keep the damage to the Domepolis to a minimum! It's to become our base!"
+
+[stg_032a.054624]
+Harry
+(Lady Dianna, do you tacitly approve of Dianna Counter's actions...?)
+
+[stg_032a.054704]
+Harry
+(But I suppose it is appropriate. If she puts the good of the Moonrace first, as their queen, it can be understood.)
+
+[stg_032a.054816]
+DC Soldier
+"Lieutenant Poe! There's someone in front of the Dome!"
+
+[stg_032a.054880]
+Poe
+"What?!"
+
+[stg_032a.054912]
+Roger
+"Big O, it's showtime!!"
+
+[stg_032a.054960]
+Poe
+"What is that mechanical giant?! It's bigger than a WaDom!"
+
+[stg_032a.055024]
+Roger
+"To Dianna Counter. As the negotiations have not been concluded, the use of force is not fair."
+
+[stg_032a.055136]
+Roger
+"I therefore advise you to withdraw quietly."
+
+[stg_032a.055200]
+Poe
+"What a thing to say, when you were the ones who broke the law first! The very picture of a brazen thief!"
+
+[stg_032a.055296]
+Roger
+"My law shows no mercy to unfair people...! Let me declare that to you!"
+
+[stg_032a.055392]
+Poe
+"All units, begin the attack! The target is that black mechanical giant!"
+
+[stg_032a.055456]
+Harry
+"It is to protect Lady Dianna. The Royal Guard will move too."
+
+[stg_032a.055520]
+Roger
+"If that is how you want it, I shall take you on! Big O, action!"
+
+[stg_032a.055600]
+Roger
+"The Mobile Suit with the mustache...! Is it you, Loran?!"
+
+[stg_032a.055664]
+Loran
+"Please stop fighting, everyone! The trouble over the thefts was set up by somebody!"
+
+[stg_032a.055776]
+Harry
+"Laura Rolla...! No, Loran Cehack!"
+
+[stg_032a.055840]
+Dianna
+(Loran...!)
+
+[stg_032a.055872]
+Phil
+"Lies, at this late hour?! You don't even hand over the culprit, and we're supposed to believe such words?!"
+
+[stg_032a.055968]
+Roger
+"Loran... Then who is that culprit?"
+
+[stg_032a.056032]
+Loran
+"It must be people who are trying to stop the Exodus!"
+
+[stg_032a.056096]
+Roger
+"I see... It is true that it would profit them to stir up the Moonrace and cause trouble."
+
+[stg_032a.056192]
+Roger
+"But the blood has gone to their heads, and words will not stop them. First we take away their power to fight."
+
+[stg_032a.056288]
+Loran
+"...There's no other way...! I'll fight too... for the sake of both the Earth and the Moon...!"
+
+[stg_032a.056368]
+Roger
+"I like black, but white does suit a person like you after all."
+
+[stg_032a.056448]
+Loran
+"Huh...?"
+
+[stg_032a.056480]
+Roger
+"Very well. Today, let black and white perform together!"
+
+[stg_032a.056544]
+Loran
+"Lady Dianna... I'll try to get to the Soleil somehow in the middle of this battle."
+
+[stg_032a.056624]
+Kihel
+"But, Loran Cehack, please think first of stopping this battle."
+
+[stg_032a.056720]
+Loran
+"I understand...!"
+
+[stg_032a.056752]
+Kihel
+"Do so, if you please..."
+
+[stg_032a.056784]
+Loran
+"Mr. Roger! Everyone's come for us!"
+
+[stg_032a.056848]
+Sochie
+"Don't you 'come for us' me! You went and took my sister out on your own again, you indecent thing!"
+
+[stg_032a.056944]
+Loran
+"I-it's not like that...!"
+
+[stg_032a.056992]
+Gainer
+"Loran, you even took the White Doll out...!"
+
+[stg_032a.057072]
+Gain
+"So, Gainer... How did your date go?"
+
+[stg_032a.057136]
+Gainer
+"How do you know about that, Gain?!"
+
+[stg_032a.057184]
+Kei
+"Well, you see... It was a big problem, so I asked Gain for advice."
+
+[stg_032a.057264]
+Gainer
+"K-Kei! I asked you to keep it a secret!"
+
+[stg_032a.057328]
+Sara
+"But it's thanks to Captain Gauli coming along that you were saved, isn't it, Gainer?!"
+
+[stg_032a.057424]
+Gainer
+"That's a different matter... Um..."
+
+[stg_032a.057472]
+Sara
+"It's a mistake for a member of the Gauli Team to have secrets in the first place! For one thing, Gainer, you..."
+
+[stg_032a.057568]
+Kappei
+"Hey, you two! I don't care about that, but the Moonrace are right in front of us!"
+
+[stg_032a.057664]
+Gavane
+"That's right! First we stop them and protect Katez!"
+
+[stg_032a.057744]
+Guin
+"Everyone! There is what comes after to think of, too! Do not attack the Soleil, which has Dianna Soriel aboard!"
+
+[stg_032a.057856]
+Elchi
+"Understood, Lord Guin!"
+
+[stg_032a.057904]
+???
+"(They've come out, just as expected... Perhaps I'll play with them a little...)"
+
+[stg_032a.057984]
+Loran
+"Whoa!"
+
+[stg_032a.058016]
+Kihel
+"What happened, Loran?!"
+
+[stg_032a.058064]
+Loran
+"I-I don't really know! Something hit me all of a sudden..."
+
+[stg_032a.058144]
+Loran
+"What?! The White Doll's weapons are gone?!"
+
+[stg_032a.058224]
+Miashei
+"It's true! There's no shield either!"
+
+[stg_032a.058272]
+Kei
+"What's going on?! Did whatever hit it just now steal them?!"
+
+[stg_032a.058352]
+Loran
+"I-I don't know! I have no idea what's going on..."
+
+[stg_032a.058416]
+Koji
+"Could it be...?! The work of the thief who showed up in the town of Katez?!"
+
+[stg_032a.058480]
+Gain
+"A thief?"
+
+[stg_032a.058512]
+{HERO}
+"There were no witnesses, but there've been incidents of all sorts of things being stolen in the town!"
+
+[stg_032a.058608]
+Gainer
+"Gain! Could it be...?!"
+
+[stg_032a.058656]
+Gain
+"...It's possible. But first we have to deal with the Moonrace in front of us...!"
+
+[stg_032a.058752]
+???
+(Heh heh heh... Go on, be confused. And crush each other, you and the Moon bunch, Gain Bijou...)
+
+[stg_032a.058848]
+Gain
+"A thief?"
+
+[stg_032a.058880]
+{HERO}
+"There've been incidents in town too, bikes and cars and all sorts of stuff getting stolen!"
+
+[stg_032a.058960]
+Mel
+"They got stolen when people took their eyes off them for just a second, and nobody's seen the culprit!"
+
+[stg_032a.059056]
+Shaya
+"Wh-what's happening?!"
+
+[stg_032a.059104]
+Mimsy
+"It's terrible, Shaya! It looks like the machines hit by the invisible enemy are having the ammo stolen from their weapons!"
+
+[stg_032a.059216]
+Maaie
+"Whaaat?! What's going on?!"
+
+[stg_032a.059264]
+Lieea
+"We can't fight if they steal our bullets and missiles!"
+
+[stg_032a.059328]
+Mimsy
+"It takes some nerve to steal in front of the people of Emaan!"
+
+[stg_032a.059408]
+Mome
+"That's right! Let's find them no matter what, and make them pay the bill!"
+
+[stg_032a.059488]
+Kei
+"That's the least of our worries right now..."
+
+[stg_032a.059552]
+Gauli
+"Tch... So it's not just the Moonrace, there's an enemy like that here too...!"
+
+[stg_032a.059632]
+Gain
+"Hurry, everybody! If we don't stop the Moonrace quickly, we'll be in a slow slide all the way down!"
+
+[stg_032a.059728]
+Loran
+"An unseen phantom thief... So that's who made the Moonrace and us fight...!"
+
+[stg_032a.059808]
+Phil
+"So they got both Lieutenant Poe and the Royal Guard! If that's how it is, we'll attack the Dome directly!"
+
+[stg_032a.059904]
+Dianna
+"Stop, Major Phil...!"
+
+[stg_032a.059952]
+Phil
+"At this rate it will be a battle of attrition! To break the deadlock, we'll attack the Dome directly!"
+
+[stg_032a.060048]
+Dianna
+"...All you people who share in life. Lay your weapons on the ground and listen to my words."
+
+[stg_032a.060144]
+Dianna
+"I am Dianna Soriel of the Moon. I do not wish for battle."
+
+[stg_032a.060224]
+Keith
+"Lady Dianna..."
+
+[stg_032a.060256]
+Citizen
+"So that's the queen of the Moon...!"
+
+[stg_032a.060288]
+Citizen
+"Then she's Dianna Counter's big boss!"
+
+[stg_032a.060368]
+Dianna
+"...Once, this Earth, the mother of us all, became a planet so ravaged that people were not even permitted to live on it."
+
+[stg_032a.060480]
+Dianna
+"In this frozen land of Siberia, too, the scars of that age... of the Black History, must remain."
+
+[stg_032a.060576]
+Jiron
+"The Black History..."
+
+[stg_032a.060608]
+Gainer
+"Does she mean the age of the Great Cataclysm...?"
+
+[stg_032a.060656]
+Dianna
+"And yet all of you on the Earth have forgotten it. Why might that be?"
+
+[stg_032a.060752]
+Dianna
+"Human beings have a sorrowful nature. We try to forget our hardest experiences and memories."
+
+[stg_032a.060848]
+Dianna
+"We, the Moonrace, lived on the Moon until the Earth could be lived on once more."
+
+[stg_032a.060944]
+Dianna
+"And the Earth was reborn, and though many worlds are mingled in it, humanity is about to reach prosperity."
+
+[stg_032a.061056]
+Dianna
+"If so, the Moonrace too wish to return to the Earth, and to help create a new world and not repeat our mistakes."
+
+[stg_032a.061168]
+Citizen
+"Does that mean the queen wants to get along with us...?"
+
+[stg_032a.061232]
+Fran
+"This is a scoop...! Lady Dianna is declaring coexistence with the people of the Earth, in public...!"
+
+[stg_032a.061328]
+Kihel
+"...Loran. Miss Kihel Heim is speaking my heart better than I could myself."
+
+[stg_032a.061408]
+Loran
+"Yes, I think so too...! That's just like Miss Kihel."
+
+[stg_032a.061488]
+Dianna
+"...By sealing the past away in legends and in the Black History, people gained the power to be reborn."
+
+[stg_032a.061584]
+Dianna
+"For with nothing but wretched and cruel memories, people can neither be reborn nor rise again."
+
+[stg_032a.061664]
+Dianna
+"That is why they change how they read the facts of history, and in some cases rewrite history itself."
+
+[stg_032a.061776]
+Roger
+(Perhaps Paradigm City lost its Memories in order to cover up a wretched past, too...)
+
+[stg_032a.061872]
+Dianna
+"We have the same eyes, the same noses, the same lips. In our bodies too, there is no difference between Earthlings and Moonrace."
+
+[stg_032a.061984]
+Dianna
+"For we are the same humanity."
+
+[stg_032a.062016]
+Aki
+"The same humanity..."
+
+[stg_032a.062048]
+Michi
+"So she's saying that we can get along together...?"
+
+[stg_032a.062112]
+Dianna
+"I came to Siberia to build a nation of the Moonrace here."
+
+[stg_032a.062208]
+Dianna
+"But I believe that it must be done with the consent of the people of the Earth."
+
+[stg_032a.062288]
+Dianna
+"Therefore we shall leave Katez. But I would have you know this much."
+
+[stg_032a.062384]
+Dianna
+"We too are human beings, as you are, and we wish to return to the Earth as your brothers and sisters."
+
+[stg_032a.062480]
+Guin
+"So this is Dianna Soriel's will..."
+
+[stg_032a.062528]
+Loran
+"Lady Dianna, now's our chance to get to the Soleil...!"
+
+[stg_032a.062576]
+Kihel
+"No... I can leave the Moonrace to Kihel Heim."
+
+[stg_032a.062656]
+Kihel
+"In the meantime, I wish to learn about this land and its people with my own eyes."
+
+[stg_032a.062736]
+Loran
+"...I understand. You and Miss Kihel are both studying, aren't you, Lady Dianna?"
+
+[stg_032a.062816]
+Miran
+"Dianna Soriel...!"
+
+[stg_032a.062848]
+Dianna
+"Say nothing. Have every squad withdraw."
+
+[stg_032a.062912]
+Phil
+"But this will only make the Earth Federation more arrogant...!"
+
+[stg_032a.062976]
+Dianna
+"Protect us by the height of your ideals."
+
+[stg_032a.063024]
+Phil
+"......"
+
+[stg_032a.063056]
+Dianna
+"The Soleil will fall back. Each unit is to follow it."
+
+[stg_032a.063120]
+Dove
+"Sh-she's so cool, that queen of the Moon!"
+
+[stg_032a.063184]
+T-Bone
+"Uh-oh... I think I'm turning into a fan..."
+
+[stg_032a.063232]
+Beck
+"Don't talk crap! Thanks to that woman, our operation's gone up in smoke!"
+
+[stg_032a.063344]
+Dorothy
+"...I found you."
+
+[stg_032a.063376]
+Beck
+"You're that crow bastard's doll!"
+
+[stg_032a.063424]
+Norman
+"Allow me to ask you in detail about that so-called operation you just spoke of."
+
+[stg_032a.063504]
+Dove
+"Th-this old geezer's got a machine gun!"
+
+[stg_032a.063568]
+Beck
+"We're getting out of here, you two!"
+
+[stg_032a.063600]
+Norman
+"Dear me... I shall not allow that."
+
+[stg_032a.063648]
+Kappei
+"What's that explosion?!"
+
+[stg_032a.063680]
+Roger
+"Norman and Dorothy seem to have found the rats."
+
+[stg_032a.063728]
+???
+(Tch! So those men let themselves be caught by the tail...!)
+
+[stg_032a.063792]
+Gain
+"Now's the time! Everybody, shoot at the point I tell you to!"
+
+[stg_032a.063872]
+Gainer
+"Roger!"
+
+[stg_032a.063904]
+Jiron
+"I don't really get it, but here we gooo!!"
+
+[stg_032a.063968]
+???
+"This is bad! My invisibility Overcoat...!"
+
+[stg_032a.064032]
+Gain
+"Hmph... Trying to save your friends was your downfall."
+
+[stg_032a.064096]
+Gainer
+"I knew it! The unseen phantom thief was the power of an Overskill!"
+
+[stg_032a.064176]
+Kei
+"Turning invisible, stealing... So Overmen can do things like that too...!"
+
+[stg_032a.064272]
+Asuham
+"Tch! Did I take too much damage...?! I can't use my 'Theft' Overskill either!"
+
+[stg_032a.064368]
+Gain
+"Asuham! Hiding yourself to go stealing, and waiting to profit while others fight. You've sunk low!"
+
+[stg_032a.064464]
+Asuham
+"Silence, Gain! If that's how it is, I'll crush you head-on! Come, Zakki!"
+
+[stg_032a.064560]
+Jiron
+"So you've come out, Horla! I won't forgive you for using the Moonrace like that!"
+
+[stg_032a.064640]
+Horla
+"Shut up, Jiron! This is what you call strategy!"
+
+[stg_032a.064704]
+Roger
+"But thanks to you people, my negotiation came close to failing. I shall have you take the consequences."
+
+[stg_032a.064816]
+Asuham
+"Oh no, you don't, Man in Black! I've prepared a fitting opponent for you!"
+
+[stg_032a.064912]
+Norman
+"...My apologies, Master Roger. I have let the villains escape."
+
+[stg_032a.064992]
+Roger
+"I do not mind, Norman. It is better that I crush him myself."
+
+[stg_032a.065072]
+Beck
+"It's that way you talk that ticks me off, crow bastard!"
+
+[stg_032a.065136]
+Elchi
+"What's that gold-plated thing?!"
+
+[stg_032a.065168]
+Rag
+"Three tacky nouveaux riches have come out all in a row!"
+
+[stg_032a.065232]
+Beck
+"Nwa ha ha! Surprised, crow bastard?! With his astonishing technology, the great Beck has finally mass-produced giant robots!"
+
+[stg_032a.065344]
+Roger
+"Beck...! So you were chased by the police and ran away from Paradigm City!"
+
+[stg_032a.065440]
+Beck
+"Sh-shut up! But this is where your luck runs out! I'll pay you back for what you did to me in the City!"
+
+[stg_032a.065552]
+Beck
+"Hey, Mr. Asuham! Leave that crow bastard over there to us!"
+
+[stg_032a.065648]
+Asuham
+"That was the promise from the start. But if I'm leaving him to you, I'll have you make sure that you bury him."
+
+[stg_032a.065744]
+Beck
+"You don't have to tell me that! Let's go, T-Bone, Dove!"
+
+[stg_032a.065808]
+T-Bone
+"Roger, Bro!"
+
+[stg_032a.065840]
+Dove
+"I'm gonna do my best too!"
+
+[stg_032a.065888]
+Roger
+"Come on, hoodlum. Today, in keeping with the law of Gallia, I shall stop you by force."
+
+[stg_032a.065984]
+Adette
+"Looks like this is where we'll have our decisive battle with them...!"
+
+[stg_032a.066064]
+Gain
+"Asuham...! We've hardly had time to enjoy our reunion, but I'll have you leave the stage!"
+
+[stg_032a.066160]
+Cona
+"Loran! The White Doll's spare equipment is ready!"
+
+[stg_032a.066240]
+Loran
+"Thank you, Cona!"
+
+[stg_032a.066288]
+Gengoro
+"All units, aim for the enemy captain's machine! We're worn down too, so we'll settle this quickly!"
+
+[stg_032a.066384]
+Kappei
+"Roger! We just have to beat the thief guy and the gold-plated hoodlum!"
+
+[stg_032a.066464]
+Asuham
+"You child! You dare to call me a thief?!"
+
+[stg_032a.066512]
+Gain
+"Kappei only said what he saw! A thief, hoodlums and drifters, that's some team you've got!"
+
+[stg_032a.066608]
+Asuham
+"I-I'll never forgive you, Gain! For Karin's sake too, I'll settle things with you here!!"
+
+[stg_032a.066704]
+Chill
+"Yaaay! The Railway and Horla's bunch have all run away!"
+
+[stg_032a.066768]
+Jiron
+"We beat 'em to a pulp. I guess they'll behave themselves for a while."
+
+[stg_032a.066848]
+Gainer
+"...By the way, Gain..."
+
+[stg_032a.066896]
+Gain
+"What?"
+
+[stg_032a.066928]
+Gainer
+"That Asuham... Why is he after you?"
+
+[stg_032a.067008]
+{HERO}
+"He seemed to be saying something about somebody called Karin..."
+
+[stg_032a.067072]
+Gain
+"Karin is the name of his sister."
+
+[stg_032a.067120]
+Toby
+"An old flame, maybe?"
+
+[stg_032a.067168]
+Gain
+"It's not that we were going out together..."
+
+[stg_032a.067216]
+Kei
+"Wow... So the Black Southern Cross is a crack sniper at night too."
+
+[stg_032a.067296]
+Gain
+"...That's true. It seems that Karin had my child..."
+
+[stg_032a.067360]
+Gainer
+"Wh... Whaaat?!"
+
+[stg_032a.067392]
+Gain
+"From here on, it's a matter for me and her... and Asuham. So that's the end of the story."
+
+[stg_032a.067488]
+Gain
+"For my part, I'd rather hear about young Gainer's date, which is still going on."
+
+[stg_032a.067584]
+Bello
+"So, who were you waiting for after all?"
+
+[stg_032a.067648]
+Gainer
+"Th-that's..."
+
+[stg_032a.067680]
+Sara
+"We'll take our time hearing about that when we get back, Gainer."
+
+[stg_032a.067760]
+Gainer
+(Sara's angry...? Could it be that I've got a chance...?)
+
+[stg_032a.067824]
+Gainer
+(But in the end, I stood Cynthia up... I'll have to apologize to her later...)
+
+[stg_032a.067936]
+???
+"...Not bad at all, King. I'm getting more and more interested in you."
+
+[stg_032a.068032]
+???
+"Our date fell through today, but next time we meet, let's have a battle..."
+
+[stg_032a.068112]
+Angel
+"...An Early Overman, a Turn Type, Shadow Angels, and the Megadeus, 'The Big'..."
+
+[stg_032a.068224]
+Angel
+"Did they gather in this white land by chance? Or is it fate, I wonder?"
+
+[stg_032a.068304]
+Angel
+"Heh heh... Let's meet again, Roger..."
+
+[stg_032a.068368]
+{HERO}
+"I'd like to hear about it too. He seemed to be saying something about some girl called Karin..."
+
+[stg_032a.068464]
+{HERO}
+"Could it be an old flame?"
+
+[stg_032a.068496]
+Harry
+"Ngh...! Did my doubts hold me back...?!"
+
+[stg_032a.068560]
+Harry
+(But if she is driven into a corner, it may become clear whether that Lady Dianna is the real one or not...)
+
+[stg_032a.068672]
+Harry
+(Lady Dianna... It is with your safety in mind that I choose to withdraw here.)
+
+[stg_032a.068752]
+Poe
+"Major Phil is trying to fight for the Moonrace, and look at me...!"
+
+[stg_032a.068848]
+Poe
+"Major... My apologies. I'm falling back..."
+
+[stg_032a.068912]
+Asuham
+"Tch! So the Jinba was no good in a head-on fight after all!"
+
+[stg_032a.068992]
+Gain
+"Thinking that you can win if your Overman is strong is a bad pilot's excuse, Asuham!"
+
+[stg_032a.069088]
+Asuham
+"Silence, Gain! Today I'll admit defeat with good grace!"
+
+[stg_032a.069152]
+Asuham
+"But I'll be back without fail! With even greater power than now! All units, retreat!!"
+
+[stg_032a.069248]
+Daiku
+"Even sour grapes suit him, that guy."
+
+[stg_032a.069312]
+Blume
+"But, you know... When you've failed twice, don't you usually get fired?"
+
+[stg_032a.069392]
+Rag
+"Who cares? It's not like we want to see him again."
+
+[stg_032a.069472]
+Gain
+"That's right. ...He's not a bad guy, but I could do without that persistence."
+
+[stg_032a.069568]
+Zakki
+"If it was going to end like this, we should have struck down the People before the Black Southern Cross came back!"
+
+[stg_032a.069680]
+Zakki
+"Damn it! I drew the short straw, all because I went along with the captain's personal grudge!"
+
+[stg_032a.069760]
+Horla
+"Damn iiit! Why can't I beat Jiron?! In looks, I'm the one who wins!"
+
+[stg_032a.069856]
+Jiron
+"Give it up, Horla! Elchi says she hates droopy eyes!"
+
+[stg_032a.069920]
+Horla
+"N-no way! It's a lieeeeee!!"
+
+[stg_032a.069984]
+Sochie
+"...It looks like it was Jiron's words that finished him off."
+
+[stg_032a.070048]
+Gavane
+"It seems he managed to escape, but the wound to his heart looks pretty big..."
+
+[stg_032a.070128]
+Geraba
+"Damn iiit! If it was gonna be like this, I'd have been better off with petty stuff in Zora!"
+
+[stg_032a.070224]
+Keiko
+"He... ran away crying..."
+
+[stg_032a.070272]
+Uchuta
+"Oh dear, oh dear... Poor guy. If he doesn't hurry, even his tears will freeze."
+
+[stg_032a.070352]
+Kejinan
+"Damn iiit! So much for Saint Regan's elite!"
+
+[stg_032a.070432]
+Kejinan
+"After working us to the bone, he goes and fails! I'm sick of this! I'm going home!!"
+
+[stg_032a.070528]
+Enge
+"I thought that if we stuck to Saint Regan, we'd get some crumbs, but nothing changes in the end...!"
+
+[stg_032a.070640]
+Enge
+"In that case, I'm looking after my own life! I'm falling back!"
+
+[stg_032a.070704]
+Jaboli
+"L-Lord Asuham, I'm so sorry!"
+
+[stg_032a.070768]
+Jaboli
+"I pray that you won't lose your position, Lord Asuham! Farewell...!"
+
+[stg_032a.070848]
+Beck
+"Nwaaah! The great Beck, beaten a second time?!"
+
+[stg_032a.070912]
+Roger
+"It appears that you cannot even count, Beck. Reckoning from the first time you were arrested, this is your third defeat."
+
+[stg_032a.071024]
+Beck
+"Shut up, crow bastard! There's no pesky Military Police out here! I'll make a comeback, you'll see!"
+
+[stg_032a.071120]
+Beck
+"And when that day comes, you'll be the first one I pay a visit to! Remember thiiis!"
+
+[stg_032a.071216]
+Roger
+"He would be so much safer if he escaped before making such a long speech..."
+
+[stg_032a.071296]
+Roger
+"But a parting threat must be a hoodlum's own sense of beauty. I shall pay it a certain respect."
+
+[stg_032a.071408]
+T-Bone
+"I-I'm finally enjoying my freedom, I don't wanna die! I'm escaping, Bro!!"
+
+[stg_032a.071504]
+Dove
+"N-no! If I get thrown out in a place like this, I'll freeze solid!"
+
+[stg_032a.071584]
+Dove
+"I'm sorry, Bro! I'm escaping!"
+
+[stg_032a.071632]
+Roger
+"I am disappointed in you, Moonrace. I had thought that under Her Excellency Dianna, you would act with reason and intelligence."
+
+[stg_032a.071744]
+Roger
+"There is room for sympathy, but you broke off the negotiations and acted unfairly, and I shall take you on!"
+
+[stg_032a.071872]
+Roger
+"Not in negotiation, but with this Big O!"
+
+[stg_032a.071936]
+Loran
+"Why won't you listen to what we have to say?!"
+
+[stg_032a.072000]
+Kihel
+"It is sad, but this is the state that Dianna Counter is in at present..."
+
+[stg_032a.072080]
+Loran
+"Lady Dianna..."
+
+[stg_032a.072112]
+Kihel
+"Kihel must have reached her limit as well. Before that happens, we must change places at any cost."
+
+[stg_032a.072192]
+Loran
+"I understand, Lady Dianna...!"
+
+[stg_032a.072240]
+Harry
+"The White Doll! Is the pilot Loran?!"
+
+[stg_032a.072304]
+Loran
+"Please stop fighting, Lieutenant Harry! Over here, we have..."
+
+[stg_032a.072368]
+Kihel
+"You must not, Loran...! If we act rashly, the one on the Soleil will be put in danger!"
+
+[stg_032a.072464]
+Loran
+"Y-yes, ma'am!"
+
+[stg_032a.072496]
+Loran
+(To protect Lady Dianna, I have no choice but to fight Lieutenant Harry...! But can I do it...?!)
+
+[stg_032a.072608]
+Loran
+(Miss Kihel has filled Lady Dianna's place splendidly...!)
+
+[stg_032a.072688]
+Loran
+(Then my duty is to protect the real Lady Dianna...! I have to manage it...!)
+
+[stg_032a.072784]
+Kappei
+"I won't let you lay a finger on the Domepolis!"
+
+[stg_032a.072848]
+Kappei
+"Aki and Kozuki and the others are going to be living there!"
+
+[stg_032a.072912]
+Gain
+"Strategy or not, turning thief, of all things! Your noble family's name would weep!"
+
+[stg_032a.072992]
+Asuham
+"Silence, Gain! Isn't it you who's the thief?!"
+
+[stg_032a.073056]
+Gain
+"Stealing hearts is between the two people involved. If you're too overprotective, Karin will come to hate you, big brother."
+
+[stg_032a.073152]
+Asuham
+"You have no right to call me brooother!!"
+
+[stg_032a.073216]
+Asuham
+"Pilot of the silver Overman! If you quietly surrender your machine, I may let you go!"
+
+[stg_032a.073328]
+Gainer
+"The King Gainer is mine! I don't mean to hand it over to anybody!"
+
+[stg_032a.073408]
+Gainer
+"That Overman is just right for someone who uses underhanded tricks like you!"
+
+[stg_032a.073488]
+Jiron
+"That's enough, Horla! Instead of jumping on the bandwagon of somebody who's going downhill, go find a job for yourself!"
+
+[stg_032a.073584]
+Horla
+"Shut up! I'm not going to be told that by a guy who's marrying into money like you!"
+
+[stg_032a.073648]
+Jiron
+"The one I fell for isn't Captain Elchi! It's a woman called Elchi Cargo!"
+
+[stg_032a.073728]
+Elchi
+"Honestly! Jirooon! You're making me blush!"
+
+[stg_032a.073792]
+Horla
+"D-damn iiit! Quit showing offfff!!"
+
+[stg_032a.073856]
+Jiron
+"Geraba! Your greatest misfortune is that you had no eye for people!"
+
+[stg_032a.073936]
+Geraba
+"Shut up! I bet on Bro, on Horla! When a long shot comes in, it's huge!"
+
+[stg_032a.074032]
+Jiron
+"Oh, I see! So you knew that Horla was going downhill too!"
+
+[stg_032a.074112]
+Jiron
+"Then you've brought it on yourself! No hard feelings if you get beaten!!"
+
+[stg_032a.074176]
+Geraba
+"Here I come, Crusher!"
+
+[stg_032a.074216]
+{HERO}
+"......"
+
+[stg_032a.074240]
+Geraba
+"Wh-what's the matter?! Get angry like you always do, come on!"
+
+[stg_032a.074304]
+{HERO}
+"Sorry... I feel so bad for you by now that I can't work up the mood..."
+
+[stg_032a.074384]
+Geraba
+"Y-you... You're a pretty nice guy, aren't you...?"
+
+[stg_032a.074448]
+{HERO}
+"I guess so... So today I'll tear you down quickly, so that it doesn't hurt."
+
+[stg_032a.074528]
+Geraba
+"So that's what it comes down to! You're the Crusher after all!"
+
+[stg_032a.074608]
+{HERO}
+"You said it twice, you bastard! Two strikes and you're out! Get ready!"
+
+[stg_032a.074688]
+Mel
+"Darling... You mustn't go and tear down proverbs too..."
+
+[stg_032a.074768]
+Adette
+"Get ready, Kejinan! I'm cutting my ties with you lot for good, right here!"
+
+[stg_032a.074848]
+Kejinan
+"No way, Sis! What about the way I feel?!"
+
+[stg_032a.074912]
+Adette
+"I don't know what you're talking about, but if you want something from me, show me a strong man!!"
+
+[stg_032a.075008]
+Mel
+"Roger! We just have to beat the thief and the hood-plated goldlum!"
+
+[stg_032a.075088]
+{HERO}
+"If that's what you mean, it's the gold-plated hoodlum!"
+
+[stg_032a.075136]
+Asuham
+"You slip of a girl! You dare to call me a thief?!"
+
+[stg_032a.075184]
+Gain
+"Mel only said what she saw! A thief, hoodlums and drifters, that's some team you've got!"
+
+[stg_032a.075680]
+Gainer
+"...It's been a long time, Cynthia. I'm happy that I could have an Overman Battle with you again."
+
+[stg_032a.075792]
+Cynthia
+"So am I, King. The world's become a mess, but at least the UN is still there."
+
+[stg_032a.075904]
+Gainer
+"Yes... The picture isn't working too well, so I can't see your face, though..."
+
+[stg_032a.076000]
+Gainer
+"With this, I can play games with you wherever I am in the world."
+
+[stg_032a.076080]
+Cynthia
+"You're exaggerating, King."
+
+[stg_032a.076112]
+Gainer
+"I'm not, you know. I'm traveling, so I can't always connect from the same place."
+
+[stg_032a.076224]
+Cynthia
+"Traveling? Then where are you now?"
+
+[stg_032a.076272]
+Gainer
+"Near Katez, the Domepolis."
+
+[stg_032a.076320]
+Cynthia
+"Katez...? ...That might be just right..."
+
+[stg_032a.076368]
+Gainer
+"Just right?"
+
+[stg_032a.076400]
+Cynthia
+"Shall we go on a date, King?"
+
+[stg_032a.076448]
+Gainer
+"A d-date...?!"
+
+[stg_032a.076512]
+Zakki
+"Captain... The Overman that we commandeered from Domepolis Polichev has arrived."
+
+[stg_032a.076608]
+Asuham
+"Good work, Zakki. See to its maintenance too."
+
+[stg_032a.076672]
+Zakki
+"Yes, sir... It's already been arranged."
+
+[stg_032a.076720]
+Kejinan
+"Captain Asuham, sir, the 《Overcoat》 for that thing to wear is ready too."
+
+[stg_032a.076816]
+Enge
+"Those three have already slipped into Katez too."
+
+[stg_032a.076880]
+Asuham
+"That Overman and its Overcoat, the hired helpers, and the Moonrace... Everything is ready."
+
+[stg_032a.076992]
+Kejinan
+"But are they all right? Those new helpers... They seem a bit off in the head."
+
+[stg_032a.077088]
+Asuham
+"But with the machines he brought, we can fight those people's big one on an equal footing."
+
+[stg_032a.077168]
+Asuham
+"Above all, he bears a deep grudge against that Negotiator. I'm sure that he'll work hard."
+
+[stg_032a.077280]
+Zakki
+(So he acts out of a personal grudge, the same as the captain...)
+
+[stg_032a.077344]
+Asuham
+"It's all to bring down Gain Bijou and stop the Yapan Ceiling's Exodus."
+
+[stg_032a.077440]
+Asuham
+"For that, I'll use every means there is."
+
+[stg_032a.077504]
+Jaboli
+"Lord Asuham... Please, give us your orders. We'll put our lives on the line to carry them out."
+
+[stg_032a.077584]
+Asuham
+"Thank you, Jaboli Mariela. I'm grateful for the cooperation of the lovely wildflower that blooms in Siberia's frozen soil."
+
+[stg_032a.077696]
+Kejinan
+(Cooperation, my foot! When you went and made us your henchmen by force!)
+
+[stg_032a.077792]
+Kejinan
+(If it's like this, maybe we were better off when Captain Yassaba was around...!)
+
+[stg_032a.077872]
+Enge
+(What do we do, Kejinan? Do we wag our tails more, like Jaboli?)
+
+[stg_032a.077952]
+Kejinan
+(Don't talk crap! If I wag it any more than this, even mine'll come off...!)
+
+[stg_032a.078048]
+Asuham
+"You there...! What have you been whispering about all this time?!"
+
+[stg_032a.078112]
+Kejinan
+"N-no, sir! It's nothing! We too shall humbly cooperate with you, Captain Asuham, sir!"
+
+[stg_032a.078224]
+Enge
+(Looks like in the end, there's no way for us to live but this...)
+
+[stg_032a.078288]
+Asuham
+"Just watch, Gain Bijou. I won't let you become the hero of an Exodus."
+
+[stg_032a.078384]
+Asuham
+"By my new plan you'll be captured, and you'll get the punishment you deserve...!"
+
+[stg_032a.078480]
+Zakki
+(Good grief... I'll admit that he's skilled and that he's sharp, but this time his personal feelings show too much...)
+
+[stg_032a.078592]
+Zakki
+(Does he know that it's all over if he fails again, that captain...?)
+
+[stg_032a.078672]
+Asuham
+"We begin the operation as soon as the Jinba's maintenance is finished. Have everyone take up their positions."
+
+[stg_032a.078784]
+Miashei
+"Hey, did you hear that news?!"
+
+[stg_032a.078832]
+Maria
+"You mean the kidnapping in Orb! That was amazing!"
+
+[stg_032a.078896]
+Jiron
+"What's that?"
+
+[stg_032a.078928]
+Koji
+"It's news that's been flying around on the UN since yesterday."
+
+[stg_032a.078976]
+Koji
+"There's a country called Orb in the Pacific. It was an independent state, not part of the Earth Federation..."
+
+[stg_032a.079088]
+Koji
+"And out of the blue, it announced that it's forming an alliance with the New Federation."
+
+[stg_032a.079152]
+Sochie
+"Hmmm... I bet the New Federation swallowed that country up by force."
+
+[stg_032a.079232]
+Koji
+"We can't rule that out. If anything, Orb was thought of as a country on PLANT's side..."
+
+[stg_032a.079344]
+Koji
+"It does smell fishy that that Orb has sided with the New Federation."
+
+[stg_032a.079424]
+Jiron
+"And what's this kidnapping?"
+
+[stg_032a.079472]
+Maria
+"There's a princess in Orb, called Representative Athha."
+
+[stg_032a.079536]
+Maria
+"She was about to marry the son of some bigwig, from Orb as well, but she got carried off from the ceremony."
+
+[stg_032a.079648]
+Rag
+"Wow! To carry off a bride on the day of her wedding, there are some real scoundrels around!"
+
+[stg_032a.079744]
+Koji
+"And I... tried gathering information on the Glomar's UN, and it looks like the culprit was using a Gundam."
+
+[stg_032a.079856]
+Loran
+"Is that true?!"
+
+[stg_032a.079888]
+Sochie
+"...Come to think of it, the Minerva people had gone to the Pacific..."
+
+[stg_032a.079968]
+Blume
+"Never mind the Gundam pilots of the Minerva and the Argama, but Garrod's pretty suspicious."
+
+[stg_032a.080064]
+Loran
+"Please stop it. That's not funny...!"
+
+[stg_032a.080128]
+Koji
+"Rumor has it that the Gundam that guy was riding had wings."
+
+[stg_032a.080208]
+Loran
+"A Gundam with wings..."
+
+[stg_032a.080240]
+Miashei
+"There's one more piece of news. That Mr. Roger failed in his negotiation to have the refugees taken in, they say."
+
+[stg_032a.080368]
+Sochie
+"That's pretty pathetic, after he talked so big."
+
+[stg_032a.080416]
+Jiron
+"But maybe it can't be helped. Things being what they are for Katez, too."
+
+[stg_032a.080496]
+Blume
+"The Moonrace are right on their doorstep, it seems. They've got no time for refugees."
+
+[stg_032a.080608]
+Rag
+"So, do those Moonrace say that they want to live in Katez too?"
+
+[stg_032a.080688]
+Joseph
+"For now, it seems they're demanding to be allowed to use Katez as a base for their advance into Gallia."
+
+[stg_032a.080784]
+Joseph
+"In effect, it's the same as telling them to hand over the Domepolis."
+
+[stg_032a.080864]
+Loran
+"...That's the same as an invasion, isn't it...?"
+
+[stg_032a.080912]
+Jiron
+"Don't make such a gloomy face, Loran. That pretty queen would never do anything as rough as that."
+
+[stg_032a.081008]
+Rag
+"I'm not so sure. Going by that robbery at the Market the other day, they're at the end of their rope."
+
+[stg_032a.081136]
+Loran
+(At this rate, Dianna Counter may really start plundering with all its forces...)
+
+[stg_032a.081248]
+Loran
+(Before that happens, whatever it takes, I have to get Miss Kihel on the Soleil and the real Lady Dianna to change places...)
+
+[stg_032a.081360]
+Sochie
+"It won't do any good for you to make a hard face, Loran."
+
+[stg_032a.081424]
+Sochie
+"More to the point, we've got to think about what to do if Dianna Counter tries to take Katez by force."
+
+[stg_032a.081536]
+Miashei
+"To keep that from happening, Katez has asked Mr. Roger and Lord Guin to negotiate with the Moonrace, they say."
+
+[stg_032a.081648]
+Daiku
+"He's something, that Roger... He's what you call a man who never falls down without picking something up."
+
+[stg_032a.081728]
+Rag
+"...I just hope that he doesn't say something wrong and make them angry instead."
+
+[stg_032a.081792]
+Bello
+"Well... Let's leave it to Mr. Roger for now, and play games in Gainer's room or something."
+
+[stg_032a.081888]
+Gainer
+"Huh...?"
+
+[stg_032a.081920]
+Koji
+"You got a UN line put into your room, right? Let us have a go at that famous Overman Battle."
+
+[stg_032a.082016]
+Gainer
+"Th-that's, um... It isn't working right... We can't really play against each other..."
+
+[stg_032a.082112]
+Maria
+"What's the matter? Is it bad if we come to your home?"
+
+[stg_032a.082176]
+Koji
+"If it's about you living with Miss Adette, we don't mind. ...Well, except for Sara."
+
+[stg_032a.082288]
+Sara
+"What's that supposed to mean, Koji?!"
+
+[stg_032a.082336]
+Koji
+"Now, now... Didn't Gainer keep quiet about Miss Adette because he didn't want you to find out?"
+
+[stg_032a.082448]
+Sara
+"That's got nothing to do with me! Whoever Gainer lives with!"
+
+[stg_032a.082512]
+Gainer
+"A-anyway! I've got something to do today, so see you tomorrow!"
+
+[stg_032a.082576]
+Sochie
+"What was that...? He's acting way too unnatural."
+
+[stg_032a.082624]
+Bello
+"With that, he's as good as advertising that he's hiding something."
+
+[stg_032a.082704]
+Koji
+"Going by how flustered he was, I'd say there's a girl involved...!"
+
+[stg_032a.082768]
+Maria
+"Then, a date with somebody?"
+
+[stg_032a.082816]
+Sara
+"Not Gainer, of all people!"
+
+[stg_032a.082880]
+Chill
+"......"
+
+[stg_032a.082896]
+Jiron
+"What's the matter, Chill?"
+
+[stg_032a.082928]
+Chill
+"I... saw it last night... I saw Gainer go into Kei's room..."
+
+[stg_032a.083008]
+Loran
+"Then is it Kei that Gainer's going on a date with?"
+
+[stg_032a.083088]
+Bello
+"Of course it isn't! That Gainer... He went to ask a battle-hardened love hunter about a woman's heart!"
+
+[stg_032a.083200]
+Koji
+"He's not half bad either! Could it be that he finally means to confess his love?!"
+
+[stg_032a.083280]
+Sara
+"C-confess...?"
+
+[stg_032a.083312]
+Chill
+"Your face is red, Sara."
+
+[stg_032a.083360]
+Sara
+"I-it is not! It's because it's a little hot today!"
+
+[stg_032a.083424]
+Jiron
+"When there's a blizzard outside?"
+
+[stg_032a.083472]
+Sara
+"Anyway! It's a problem if a member of the Gauli Team has secrets!"
+
+[stg_032a.083552]
+Sara
+"Let's talk to Captain Gauli and correct Gainer's morals!"
+
+[stg_032a.083616]
+Sochie
+"This is all kind of strange..."
+
+[stg_032a.083696]
+Miran
+"...Roger... and Lord Guin. We cannot consent to the demands of the People of Katez."
+
+[stg_032a.083808]
+Guin
+"Why might that be, Minister Miran? I think that what they say is a perfectly reasonable line."
+
+[stg_032a.083904]
+Miran
+"What we are saying is that we wish to use Katez as a base."
+
+[stg_032a.083984]
+Roger
+"And therefore they say that this is the sum required, for the use of the facilities, the tax on trade in goods, and other trouble taken."
+
+[stg_032a.084128]
+Miran
+"We cannot accept a demand for such an outrageous sum. Or is that how things are done on the Earth?"
+
+[stg_032a.084240]
+Roger
+"That is right."
+
+[stg_032a.084272]
+Roger
+"...Or rather, the way you come here suddenly, and only push your demands on them without asking if it suits them..."
+
+[stg_032a.084400]
+Roger
+"I would have you understand that it is an outrage worthy of just such a sum."
+
+[stg_032a.084480]
+Phil
+"What an insolent man! You are in the presence of Her Excellency Dianna!"
+
+[stg_032a.084544]
+Guin
+(Roger, are you not being a little too forceful?)
+
+[stg_032a.084608]
+Roger
+(Please do not worry, young lord. This is a technique for drawing out what the other party really thinks.)
+
+[stg_032a.084704]
+Roger
+(Please look. The only ones growing heated at our attack are the soldiers and the Minister.)
+
+[stg_032a.084800]
+Guin
+(...In other words, the seizure of Katez is the intention of Minister Miran and Major Phil?)
+
+[stg_032a.084896]
+Roger
+(Well read, young lord. It appears that Her Excellency Dianna is not keen on this matter.)
+
+[stg_032a.085008]
+Roger
+(There, as I see it, lies the key to this negotiation.)
+
+[stg_032a.085072]
+Miran
+"Roger Smith, the negotiations have broken down for today. This is getting us nowhere."
+
+[stg_032a.085152]
+Roger
+"Very well, Minister. We were able to do the least that had to be done, which was to present you with the price."
+
+[stg_032a.085248]
+Roger
+"I hope that at our next negotiation we can have a realistic discussion, with a view to an agreement."
+
+[stg_032a.085344]
+Miran
+"...And if we were to submit once more what you call our outrageous demand, what would you do?"
+
+[stg_032a.085440]
+Roger
+"I shall say only that the People of Katez have ideas of their own to match."
+
+[stg_032a.085520]
+Phil
+"Hmph... Are you going to go crying to the New Earth Federation? How pathetic...!"
+
+[stg_032a.085584]
+Roger
+"There is no need for the power of the military. They will fight with their own strength, to protect their lives."
+
+[stg_032a.085696]
+Roger
+"Even if they have no chance of winning..."
+
+[stg_032a.085744]
+Dianna
+"That is..."
+
+[stg_032a.085776]
+Roger
+"In the end, even lawlessness yields to the law... You may gain a momentary victory by force, but the people of the Earth will not forgive you."
+
+[stg_032a.085904]
+Roger
+"I do not think that Her Excellency Dianna of the Moon, wise as she is, wishes for such an endless mire of a war."
+
+[stg_032a.086000]
+Angel
+"Excuse me, Major Phil. I've finished the list of materials that we're to ask the lord of Katez to provide."
+
+[stg_032a.086112]
+Phil
+"Good work, Angel. Give the list to that man there."
+
+[stg_032a.086192]
+Roger
+"You are..."
+
+[stg_032a.086224]
+Angel
+"What a coincidence, Roger. At the moment I'm a local coordinator, hired by the Moonrace."
+
+[stg_032a.086320]
+Roger
+"To think that you had left Paradigm City as well..."
+
+[stg_032a.086384]
+Angel
+"Just to make it clear, it's not that I... came after you."
+
+[stg_032a.086480]
+Roger
+"I am not as conceited as that. ...But is it a coincidence that we meet again here?"
+
+[stg_032a.086576]
+Angel
+"Now, I wonder..."
+
+[stg_032a.086656]
+Gainer
+(...She's late, Cynthia...)
+
+[stg_032a.086704]
+Sochie
+"What's that outfit on Gainer?! That's so funny!"
+
+[stg_032a.086768]
+Maaie
+"Don't talk so loud, Sochie."
+
+[stg_032a.086832]
+Lieea
+"That's right. Gainer will notice us."
+
+[stg_032a.086896]
+Sochie
+"But just look at that outfit. You can't tell me not to laugh!"
+
+[stg_032a.086960]
+Gainer
+(Cynthia, who's been my rival at Overman Battle all this time...)
+
+[stg_032a.087040]
+Gainer
+(I've never seen her face, but from the way she talks, I imagine an older, intelligent beauty... What kind of person is she, I wonder...?)
+
+[stg_032a.087152]
+Bello
+"But it's amazing that Gainer had a suit at all."
+
+[stg_032a.087232]
+Kei
+"I lent it to him. By the way, the hairstyle was my advice too."
+
+[stg_032a.087312]
+Toby
+"Kei, buddy... You knew it'd turn out like this when you dressed him, didn't you?"
+
+[stg_032a.087408]
+Kei
+"No, no... Gainer asked for something with a grown-up feel to it."
+
+[stg_032a.087488]
+Kei
+"I only lent him clothes to go with that."
+
+[stg_032a.087552]
+Koji
+"That Gainer... He should've worn something more like himself, instead of overdoing it."
+
+[stg_032a.087648]
+{HERO}
+"But isn't it cute? Trying to act grown-up for a date."
+
+[stg_032a.087728]
+Maria
+"But it looks like there's somebody who doesn't find that very amusing."
+
+[stg_032a.087776]
+Sara
+"What's that, Maria?! Do you mean me?!"
+
+[stg_032a.087840]
+Koji
+"Don't talk so loud. Gainer will notice us."
+
+[stg_032a.087904]
+Sara
+"Let's go home already. It's in bad taste to spy on somebody else's date...!"
+
+[stg_032a.087984]
+Maria
+"...When you were the very first one who said we should follow him..."
+
+[stg_032a.088048]
+Sara
+"Did you say something, Maria...?!"
+
+[stg_032a.088096]
+Miashei
+"Ah! Wait! Gainer's going up to a woman!"
+
+[stg_032a.088160]
+Sara
+"What?!"
+
+[stg_032a.088176]
+Gainer
+"...Um... Could it be that you're Cynthia?"
+
+[stg_032a.088240]
+???
+"Oh..."
+
+[stg_032a.088256]
+Gainer
+"I knew it. You're just like I imagined, so I could tell right away."
+
+[stg_032a.088352]
+???
+"Well... Um..."
+
+[stg_032a.088384]
+Kihel
+"Is something the matter, Laura?"
+
+[stg_032a.088432]
+Gainer
+"Miss Kihel?! And did you say Laura...?!"
+
+[stg_032a.088496]
+Laura
+"...It's me, Gainer..."
+
+[stg_032a.088528]
+Gainer
+"L-Loran! To think that you're dressed up as a woman again! So you've got a taste for that sort of thing?!"
+
+[stg_032a.088624]
+Laura
+"...I-it's something like... a mission..."
+
+[stg_032a.088672]
+Kihel
+"I said that I wished to see Katez, so Loran came to be my guide."
+
+[stg_032a.088768]
+Gainer
+"I-I see that... But why is Loran dressed like that...?"
+
+[stg_032a.088848]
+Laura
+(...I thought that I'd look less suspicious as a woman when I got close to Dianna Counter...)
+
+[stg_032a.088960]
+Kihel
+"And why are you dressed like that today, Gainer?"
+
+[stg_032a.089024]
+Gainer
+"U-um... I had my reasons..."
+
+[stg_032a.089072]
+Kihel
+"It is the same with us. ...In this case, I suppose it is best for both of us not to pry."
+
+[stg_032a.089168]
+Gainer
+"...Understood."
+
+[stg_032a.089200]
+Sochie
+"G-Gainer! He's talking to Loran!"
+
+[stg_032a.089264]
+Kei
+"I like it, I like him! That innocence, that he's not used to girls, is really good!"
+
+[stg_032a.089344]
+Toby
+"...But, you know... If it's that Loran, I'm okay with it..."
+
+[stg_032a.089408]
+Bello
+"M-me too..."
+
+[stg_032a.089440]
+Koji
+"W-well, yeah..."
+
+[stg_032a.089472]
+Kei
+"W-wait! Don't do anything hasty, you guys!"
+
+[stg_032a.089520]
+Toby
+"...Maybe I should buy Loran some clothes one of these days..."
+
+[stg_032a.089584]
+{HERO}
+"T-Toby... You're..."
+
+[stg_032a.089616]
+Toby
+"Don't worry, {HERO}. I'm perfectly normal."
+
+[stg_032a.089680]
+Toby
+"...More to the point, isn't it noisy over there?"
+
+[stg_032a.089744]
+Citizen
+"What's going on?! My motorbike's gone! I'd parked it out front!"
+
+[stg_032a.089824]
+Citizen
+"My car too!"
+
+[stg_032a.089856]
+T-Bone
+"I bet it's the work of the Moonrace!"
+
+[stg_032a.089904]
+Citizen
+"The Moonrace?!"
+
+[stg_032a.089936]
+T-Bone
+"I've heard about it! They say that the Moonrace steal things with some mysterious power!"
+
+[stg_032a.090032]
+Dove
+"They got driven out of Ameria, and they're poor, so they've started stealing! That's got to be it!"
+
+[stg_032a.090144]
+Keith
+"Wait a minute! What are you people saying?!"
+
+[stg_032a.090208]
+T-Bone
+"Shut up! Keep quiet!"
+
+[stg_032a.090256]
+Geraba
+"Uoooh! What a sneaky bunch those Moonrace are!"
+
+[stg_032a.090320]
+Geraba
+"If we leave them alone, this town of Katez'll be a wreck!"
+
+[stg_032a.090400]
+Citizen
+"He may well be right...! They're nothing but a source of confusion and strife!"
+
+[stg_032a.090480]
+Citizen
+"That's right! Let's all unite and drive the Moonrace out of Katez!"
+
+[stg_032a.090560]
+Keith
+"W-wait, everybody!"
+
+[stg_032a.090608]
+Geraba
+(Looks like it went well.)
+
+[stg_032a.090640]
+T-Bone
+(If there's a fight between the Moon and the Domepolis, that crow bastard and the Yapan Ceiling'll get dragged into it.)
+
+[stg_032a.090752]
+Geraba
+(And that's when we attack... Hee hee hee...)
+
+[stg_032a.090800]
+Keith
+"Who on earth are you people?! What are you after, speaking ill of the Moonrace?!"
+
+[stg_032a.090912]
+Geraba
+"Huhhh? Who the hell are you?"
+
+[stg_032a.090960]
+Keith
+"I'm a baker here in Katez!"
+
+[stg_032a.091008]
+T-Bone
+"Shut your trap, baker. If you keep on squawking, I'll make you regret it."
+
+[stg_032a.091104]
+Kihel
+"Stop that, you ruffians!"
+
+[stg_032a.091152]
+Dove
+"Wh-who are you?!"
+
+[stg_032a.091184]
+Kihel
+"Before that, answer my question! Do you want to make the Moonrace and the Domepolis fight?!"
+
+[stg_032a.091296]
+Dove
+"Y-yes, ma'am...! That's right!"
+
+[stg_032a.091344]
+Geraba
+"H-hey! What are you confessing for?!"
+
+[stg_032a.091392]
+Dove
+"Because she's... got such presence...!"
+
+[stg_032a.091440]
+Geraba
+"Damn it! If that's how it is, we'll have to shut you up! No hard feelings, miss!"
+
+[stg_032a.091520]
+Laura
+"I won't let you lay a finger on her!"
+
+[stg_032a.091568]
+T-Bone
+"Another pretty lady's come out!"
+
+[stg_032a.091616]
+Geraba
+"Damn it! Hitting the women comes later! I'll take care of the guy first! Get ready, four-eyes!"
+
+[stg_032a.091712]
+Gainer
+"What?! Me?!"
+
+[stg_032a.091760]
+Geraba
+"Die, pretty boy!!"
+
+[stg_032a.091792]
+Geraba
+"Gwah! Wh-what's this?! This weird knife?!"
+
+[stg_032a.091856]
+???
+"...That is an eight-way shuriken... The next one will slit your throat...!"
+
+[stg_032a.091936]
+Gainer
+"Who are you?!"
+
+[stg_032a.091984]
+Gauli
+"It's me, Gainer."
+
+[stg_032a.092016]
+Gainer
+"Captain Gauli?! C-could it be that that outfit is...?"
+
+[stg_032a.092080]
+Gauli
+"I was following you, but I can't let you be killed. I'll protect you with my Yapan ninpo!"
+
+[stg_032a.092208]
+Gainer
+(So it's true that Captain Gauli is a fan of the ninpo that's been handed down from Yapan!)
+
+[stg_032a.092288]
+T-Bone
+"Ninpo, my foot! Like that stuff could ever beat bullets! Take this!!"
+
+[stg_032a.092368]
+Gauli
+"Yapan ninpo, jitte reversal!"
+
+[stg_032a.092416]
+T-Bone
+"No way! He knocked the bullets back with his sword!"
+
+[stg_032a.092464]
+Gauli
+"Next I'll treat you to the secret art, Wheel of Flame...!"
+
+[stg_032a.092512]
+Dove
+"I can't deal with a guy like this! Let's get out of here!"
+
+[stg_032a.092576]
+Geraba
+"We've done what we came for! We'll leave the rest to Mr. Asuham!"
+
+[stg_032a.092656]
+Laura
+"W-we're saved..."
+
+[stg_032a.092688]
+Keith
+"Could it be... that you're Loran?"
+
+[stg_032a.092736]
+Laura
+"Y-yeah... Don't ask about this outfit, Keith."
+
+[stg_032a.092816]
+Keith
+"...You've had a hard time of it too, since you were driven out of Inglessa."
+
+[stg_032a.092896]
+Gainer
+"Thank you very much, Captain Gauli."
+
+[stg_032a.092944]
+Gauli
+"...I owe you, after all..."
+
+[stg_032a.092992]
+Gainer
+"Owe me...?"
+
+[stg_032a.093024]
+Sochie
+"You're all right, aren't you, Sister?!"
+
+[stg_032a.093056]
+Kihel
+"Thank you, Sochie. Captain Gauli drove the villains off for us."
+
+[stg_032a.093136]
+{HERO}
+(All the same...)
+
+[stg_032a.093168]
+Gauli
+"......"
+
+[stg_032a.093200]
+Laura
+"......"
+
+[stg_032a.093232]
+Gainer
+"......"
+
+[stg_032a.093264]
+{HERO}
+(This place... It's like a costume party...)
+
+[stg_032a.093312]
+Mel
+"But it doesn't suit him at all...! Kei... Were you being mean to him?"
+
+[stg_032a.093392]
+{HERO}
+"Gainer's being a stranger, too. If he'd told me, I'd have taught him all about the charms of a grown-up man."
+
+[stg_032a.093488]
+Maaie
+"In your case, {HERO}, it's less grown-up and more..."
+
+[stg_032a.093536]
+Lieea
+"Like an old man, you know."
+
+[stg_032a.093568]
+{HERO}
+"H-hey now..."
+
+[stg_032a.093600]
+{HERO}
+"What's wrong with it? Trying to act grown-up is a boy's privilege. I remember doing it myself."
+
+[stg_032a.093680]
+Maaie
+"I can't imagine it... You as a boy, {HERO}..."
+
+[stg_032a.093744]
+Lieea
+"I'm sure that you were a roughneck, at any rate..."
+
+[stg_032a.093808]
+{HERO}
+"...When you two attack me one after the other in surround sound, it's hard even on me..."
+
+[stg_032a.093888]
+Maria
+"But it looks like there's somebody who doesn't find Gainer's acting grown-up very amusing."
+
+[stg_032a.093952]
+Sara
+"What's that, Maria?! Do you mean me?!"
+
+[stg_032a.094016]
+Gainer
+"I knew it. You're just like I imagined, so I could tell right away."
+
+[stg_032a.094112]
+Kihel
+"I said that I wished to see Katez, so Loran came to be my guide."
+
+[stg_032a.094208]
+{HERO}
+"Nah... If it's that Loran, most guys'd fall for it."
+
+[stg_032a.094288]
+Bello
+"A-agreed..."
+
+[stg_032a.094320]
+{HERO}
+"Mel, how about you go and learn how to be ladylike from Loran too?"
+
+[stg_032a.094400]
+Mel
+"Eeek! It's maddening, but I can't talk back!"
+
+[stg_032a.094464]
+{HERO}
+"By the way... isn't it noisy over there?"
+
+[stg_032a.094512]
+T-Bone
+(If there's a fight between the Moon and the Domepolis, that crow bastard and the Yapan Ceiling'll get dragged into it.)
+
+[stg_032a.094624]
+Dove
+"Because she's... got such presence..."
+
+[stg_032a.094672]
+T-Bone
+"Ninpo, my foot! Like that stuff could ever beat bullets! Take this!!"
+
+[stg_032a.094752]
+{HERO}
+"But man..."
+
+[stg_032a.094784]
+{HERO}
+"...Is this where they're holding the costume party?"
+
+[stg_032a.094832]
+Mel
+"Anyway, I'll take a picture! Okay, say cheese!"
+
+[stg_032a.094896]
+Dianna
+"...Miran and Phil?"
+
+[stg_032a.094944]
+Harry
+"They are in another room, considering what is to be done from here on."
+
+[stg_032a.094992]
+Harry
+"Because of what you said today, Lady Dianna, we will most likely leave Siberia and go south."
+
+[stg_032a.095104]
+Dianna
+"I am also in favor of heading for Zora."
+
+[stg_032a.095152]
+Harry
+"I hear that it is a harsh land, in a different sense from Siberia."
+
+[stg_032a.095232]
+Dianna
+"That is the very reason why it is a fitting land for us to return to."
+
+[stg_032a.095312]
+Dianna
+"The generations to come will make it into a land of plenty."
+
+[stg_032a.095392]
+Harry
+"Ideals alone will not hold the military in check, Kihel Heim."
+
+[stg_032a.095472]
+Harry
+"Even Miss Kihel Heim, an ordinary citizen, secretary to Guin Rhineford..."
+
+[stg_032a.095568]
+Harry
+"would not hold views as naive as yours today, Lady Dianna. That is what I wish to say."
+
+[stg_032a.095664]
+Dianna
+"Do not think that I, who govern the Moonrace, am the same as such a common woman. You men need only obey me, your queen."
+
+[stg_032a.095792]
+Harry
+"......"
+
+[stg_032a.095824]
+DC Captain
+"Excuse me, Lady Dianna. There's a transmission for you, Lady Dianna of the Soleil."
+
+[stg_032a.095920]
+Dianna
+"Directly to the Soleil...? Who is it from?"
+
+[stg_032a.095984]
+DC Captain
+"He gives his name as PLANT Supreme Council Chairman Gilbert Dullindal."
+
+[stg_032a.096080]
+Dianna
+"The leader of PLANT...?"
+
+[stg_032a.096160]
+Loran
+(I heard that Keith has opened a bakery in Katez, and that Fran follows the Moonrace's movements and puts articles on the UN...)
+
+[stg_032a.096288]
+Loran
+(Everyone's living in their own way... I'm sure that the Moonrace too can find a place to go home to on this Earth...)
+
+[stg_032a.096400]
+Loran
+(I'm sure of it...)
+
+[stg_032a.096432]
+Keiko
+"...Kappei. It looks like the people of the refugee caravan have been taken in at Katez, for now."
+
+[stg_032a.096528]
+Kappei
+"I see... We've got to thank Roger."
+
+[stg_032a.096592]
+Kei
+"Well... To tell you the truth, it seems to be because the Moonrace left, so they had no excuse to refuse anymore."
+
+[stg_032a.096688]
+Kappei
+"Oh, is that all...?! Then it's not thanks to him at all."
+
+[stg_032a.096768]
+Roger
+"That is rude of you, Kappei. It is true that there was some help, but this result came about because of my negotiation."
+
+[stg_032a.096880]
+Kappei
+"I am grateful, I am! Mr. Super Negotiator, sir!"
+
+[stg_032a.096944]
+Roger
+"The way you put it bothers me a little, but it would be a shame to part on a misunderstanding."
+
+[stg_032a.097040]
+Uchuta
+"Roger... Are you leaving?"
+
+[stg_032a.097088]
+Gainer
+"Weren't you hired as the Yapan Ceiling's exclusive Negotiator?"
+
+[stg_032a.097200]
+Roger
+"It appears that my negotiation is needed only as far as here."
+
+[stg_032a.097296]
+Roger
+"After today's battle even Saint Regan will back down, and you only have to go straight on to your destination."
+
+[stg_032a.097408]
+Sara
+"But we'll need the power of your Big O when aliens or Shadow Angels attack again."
+
+[stg_032a.097504]
+Roger
+"Please do not misunderstand, miss. Fighting with the likes of them is not, by rights, the work of a Negotiator."
+
+[stg_032a.097616]
+Roger
+"I would have you think of that as self-defense, and a little extra service."
+
+[stg_032a.097696]
+Kei
+"Is that how it is...? I think you could do well enough as a bodyguard too..."
+
+[stg_032a.097792]
+Roger
+"That is not what I want. ...Besides, I hear that people better suited to such a role are coming."
+
+[stg_032a.097904]
+Gainer
+"Who's that?"
+
+[stg_032a.097936]
+Roger
+"I am told that a transmission came in a little while ago. Acquaintances of yours from the Pacific are going to join up with you."
+
+[stg_032a.098048]
+Sara
+"The Pacific... Then it's Garrod and the others!"
+
+[stg_032a.098096]
+Kei
+"It's true, if the Pacific bunch comes, our strength'll shoot right up."
+
+[stg_032a.098176]
+Roger
+"Precisely. And so I shall allow myself to go back to my true profession."
+
+[stg_032a.098256]
+Roger
+"It is not in exchange, but I hear that Ms. Tiptory will be traveling aboard the Iron Gear."
+
+[stg_032a.098368]
+Sara
+"Ms. Tiptory... You mean the one who was the refugees' leader?"
+
+[stg_032a.098432]
+Roger
+"Yes, that is right. The caravan has settled down, but she says that she will continue her own journey."
+
+[stg_032a.098528]
+Kappei
+"She finally found a place to live, and now this. What a weird lady..."
+
+[stg_032a.098608]
+Roger
+"It seems that followers of Vodarac are like that."
+
+[stg_032a.098672]
+Roger
+"They say that they accept even this blizzard, as nature's own form."
+
+[stg_032a.098768]
+Mome
+"So this is goodbye, Miss Dorothy."
+
+[stg_032a.098816]
+Dorothy
+"That's right, Mome."
+
+[stg_032a.098848]
+Mome
+"You're a maid, Miss Dorothy, so please do your best at cleaning and washing."
+
+[stg_032a.098944]
+Dorothy
+"I am not a maid. But you went to the trouble of teaching me, so I'll try."
+
+[stg_032a.099040]
+Mome
+"And please don't forget to smile. If you go on like that, your master, Master Roger, will come to dislike you."
+
+[stg_032a.099152]
+Dorothy
+"There's no need to worry about that. He doesn't like me to begin with."
+
+[stg_032a.099216]
+Roger
+"I thought that Dorothy had made a friend, too... It is a shame."
+
+[stg_032a.099296]
+{HERO}
+"But in this wide, unstable world, you and I were able to meet again, Mr. Roger."
+
+[stg_032a.099392]
+{HERO}
+"So I'm sure that we'll meet again."
+
+[stg_032a.099456]
+Roger
+"That is right, {HERO_FULL}."
+
+[stg_032a.099488]
+Roger
+"The guidance of fate will surely bring you and me together once more. Then, until we meet again."
+
+[stg_032a.099584]
+{HERO}
+"...Mr. Roger, I'll pray for your safe journey."
+
+[stg_032a.099648]
+Toby
+"{HERO}... You said that the place where you met that man was Paradigm City, didn't you...?"
+
+[stg_032a.099728]
+{HERO}
+"Yes... Is something the matter, Toby?"
+
+[stg_032a.099776]
+Toby
+"...When I was after Asakim, I heard that name from his lips."
+
+[stg_032a.099856]
+{HERO}
+"Oh..."
+
+[stg_032a.099872]
+Toby
+"I don't know the details, but... it seems that that place means something to him too."
+
+[stg_032a.099968]
+{HERO}
+"Paradigm City, and the enemy who's after us... What connection could there be...?"
+
+[stg_032a.100048]
+{HERO}
+"If there's a tie between us, we'll meet again. Just like you and me, boss man."
+
+[stg_032a.100112]
+Roger
+"That is right, The Heat. After all, we managed to meet again in this vast, unstable world."
+
+[stg_032a.100224]
+{HERO}
+"It's what I promised back then. Before you leave, me and Norman'll get Big O all nice and shiny."
+
+[stg_032a.100320]
+Roger
+"I am in your debt. Then I shall go on ahead to the Prairie Dog."
+
+[stg_032a.100400]
+Mel
+"......"
+
+[stg_032a.100432]
+{HERO}
+"What's the matter, Mel? You're a member of Beater Service too, so you're gonna help with the maintenance."
+
+[stg_032a.100528]
+Mel
+"...Hey, Darling. You said that the place where you met Roger was called Paradigm City, right...?"
+
+[stg_032a.100624]
+{HERO}
+"What about it?"
+
+[stg_032a.100656]
+Mel
+"Yeah... I've heard... the name of that city from Asakim's lips."
+
+[stg_032a.100736]
+{HERO}
+"Oh yeah...? Now that's a surprise. He... knows that place, huh?"
+
+[stg_032a.100800]
+Mel
+"Yeah... At first I thought it was Paradise City, but..."
+
+[stg_032a.100880]
+Mel
+"Now that I think back, I get the feeling it was Paradigm."
+
+[stg_032a.100944]
+{HERO}
+"...Good grief, so you'd made the same mistake as me..."
+
+[stg_032a.101008]
+{HERO}
+"Maybe me and Roger and that guy are tied together by that city..."
+
+[stg_032a.101104]
+Mel
+"Huh...? What about me?"
+
+[stg_032a.101136]
+{HERO}
+"A green little girl shouldn't try to butt into a friendship between grown men. Now... Let's go and work on Big O!"
+
+[stg_032a.101264]
+ 
+                                  - King Beal, bridge -
+
+[stg_032a.101312]
+Bright
+"...And that is the situation in the Pacific."
+
+[stg_032a.101360]
+Heizaemon
+"I see... So Orb has finally surrendered to the New Federation."
+
+[stg_032a.101424]
+Bright
+"Mr. Heizaemon. We've been instructed by Chairman Dullindal of PLANT to head for Japan."
+
+[stg_032a.101536]
+Bright
+"We'd like to consider what to do from here on as well, so we hope to join up with you in Gallia."
+
+[stg_032a.101648]
+Gengoro
+"ZAFT is going to Japan too?"
+
+[stg_032a.101680]
+Bright
+"Japan is a third country with a position all its own, on a par with Orb."
+
+[stg_032a.101760]
+Bright
+"I expect that Chairman Dullindal too wants to ask it to cooperate with ZAFT."
+
+[stg_032a.101840]
+Heizaemon
+"As our destination is the same, we have no objection."
+
+[stg_032a.101920]
+Heizaemon
+"Ichitaro, send Captain Bright the data on the meeting point."
+
+[stg_032a.102000]
+Ichitaro
+"Yes, Grandfather."
+
+[stg_032a.102048]
+Bright
+"Then please give our regards to the Iron Gear and the Glomar. We'll see you at the meeting point."
+
+[stg_032a.102160]
+Heizaemon
+"Now that Orb has sided with the New Federation too, the world will be split even further into two poles."
+
+[stg_032a.102240]
+Gengoro
+"Being human, we all have our principles, so conflict can't be helped, but this strife is as good as giving the aliens an opening."
+
+[stg_032a.102368]
+Heizaemon
+"As long as the gravity of the matter isn't understood, maybe there's nothing for it but for those who belong to neither side to fight..."
+
+[stg_032a.102480]
+Ichitaro
+"Grandfather, there's a transmission for us from Gekkostate."
+
+[stg_032a.102544]
+Heizaemon
+"What do those wanted men want with us?"
+
+[stg_032a.102592]
+Ichitaro
+"They say that they have business with the Glomar and the Iron Gear's Market, and would like to make contact with us."
+
+[stg_032a.102704]
+Gengoro
+"Captain Gladys and the others will be surprised. That the people they've been chasing all this time are asking to make contact themselves..."
+
+[stg_032a.102816]
+Heizaemon
+"To think that we'd all come together again in the land of Siberia... Maybe this too is some sort of tie between us..."
+

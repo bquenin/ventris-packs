@@ -1,0 +1,3308 @@
+[stg_021.060672]
+Renton
+"What is this LFO...? I've never seen one like this..."
+
+[stg_021.060752]
+Axel
+"...It's the Nirvash typeZERO."
+
+[stg_021.060800]
+Renton
+"You know it?!"
+
+[stg_021.060832]
+Axel
+"Yeah... This is the oldest LFO in history. To think that I'd end up seeing the real thing..."
+
+[stg_021.060928]
+Renton
+"So this is the Nirvash..."
+
+[stg_021.060976]
+Eureka
+"......"
+
+[stg_021.061008]
+Renton
+"You're..."
+
+[stg_021.061040]
+Eureka
+"Hey..."
+
+[stg_021.061072]
+Eureka
+"She doesn't seem to be feeling well. So... could you take a look at her?"
+
+[stg_021.061152]
+Renton
+(...Sh-she's cute...!)
+
+[stg_021.061184]
+Holland
+"...Looks like Eureka's made contact with the target."
+
+[stg_021.061264]
+Matthieu
+"I mean, like..."
+
+[stg_021.061296]
+Holland
+"Hm?"
+
+[stg_021.061328]
+Matthieu
+"Why're we going about this in such a roundabout way?"
+
+[stg_021.061376]
+Matthieu
+"We could just go up to that old geezer's face and say the Nirvash isn't feeling well, so please fix it."
+
+[stg_021.061488]
+Matthieu
+"He's a friend of yours, isn't he, Leader?"
+
+[stg_021.061536]
+Stoner
+"Well, I don't mind one way or the other. It's just that there's a certain gentleman here who doesn't want to meet him in person..."
+
+[stg_021.061648]
+Holland
+"...What of it?"
+
+[stg_021.061680]
+Matthieu
+"What's that? The Leader's weak spot? A weak spot?!"
+
+[stg_021.061744]
+Holland
+"Shut up. Never mind that, tell Talho to keep an eye out around us."
+
+[stg_021.061824]
+Holland
+"Seems there's some other rats besides the Federation Forces sniffing around us, Gekkostate."
+
+[stg_021.061936]
+Renton
+"U-uwaaaah!"
+
+[stg_021.061968]
+Eureka
+"Those guys have to come now, of all times!"
+
+[stg_021.062016]
+Dominic
+"Why did you fire missiles?!"
+
+[stg_021.062064]
+Jurgens
+"There is no why about it. We have not been ordered to protect the typeZERO."
+
+[stg_021.062160]
+Dominic
+"But...! As a member of Intelligence, I cannot condone this act!"
+
+[stg_021.062240]
+Jurgens
+"They have made us swallow one bitter pill after another up to now."
+
+[stg_021.062320]
+Jurgens
+"If we let them escape here, it will only allow the Titans to gain still more ground!"
+
+[stg_021.062416]
+Dominic
+"However...!"
+
+[stg_021.062448]
+Jurgens
+"Watch your mouth, Intelligence Officer Dominic!"
+
+[stg_021.062496]
+Dominic
+"...!"
+
+[stg_021.062528]
+Jurgens
+"On the battlefield, the command of the unit in action takes precedence. Did they not teach you that at the officers' academy?"
+
+[stg_021.062624]
+Dominic
+(...This petty little man...!)
+
+[stg_021.062656]
+Axel
+"Is that you, Miss {HERO}...?!"
+
+[stg_021.062688]
+{HERO}
+"Mr. Axel, Renton, please run! The army is after that LFO!"
+
+[stg_021.062784]
+Jurgens
+"What is that machine?"
+
+[stg_021.062832]
+Federation Soldier
+"We have identified it through the database provided by the Titans, sir."
+
+[stg_021.062896]
+Federation Soldier
+"That machine and its pilot are registered as traitors."
+
+[stg_021.062976]
+Jurgens
+"Hmph... So it seems to be an enemy of theirs from their own world."
+
+[stg_021.063056]
+Jurgens
+"But it wouldn't be bad to put one over on that lot with their elitist faces! That machine will be a target too!"
+
+[stg_021.063168]
+{HERO}
+(Thanks to Mr. Axel's maintenance, the data of Unit 3 could be fed back into Unit 1.)
+
+[stg_021.063264]
+{HERO}
+(Now I can use the Jack Carver with Unit 1 as well...!)
+
+[stg_021.063328]
+Eureka
+"...!"
+
+[stg_021.063360]
+Renton
+"That girl... Is she going to fight?!"
+
+[stg_021.063408]
+{HERO}
+"This is {HERO_FULL} of the Virgola."
+
+[stg_021.063440]
+{HERO}
+"It seems that you are being chased by the army too."
+
+[stg_021.063504]
+{HERO}
+"I don't know your circumstances, but I can't let them capture me. I propose that we cooperate here."
+
+[stg_021.063616]
+Eureka
+"I'll do it alone. That's how I've always done it."
+
+[stg_021.063680]
+{HERO}
+"...I understand. Then let us wish each other good luck."
+
+[stg_021.063744]
+Renton
+"N-no way... Is this place going to be a battlefield...?!"
+
+[stg_021.063808]
+Eureka
+"Nirvash... Let's go."
+
+[stg_021.063856]
+{HERO}
+"Run, Mr. Axel, Renton! The army's after that LFO!"
+
+[stg_021.063936]
+Federation Soldier
+"According to the database of the former Central Government, that machine and its pilot are registered as criminals."
+
+[stg_021.064048]
+Jurgens
+"If that lot call him a criminal... does that mean he is one of those Exodus people?"
+
+[stg_021.064144]
+Jurgens
+"But now they and we alike are members of the same Federation government... Very well! He will be a target too!"
+
+[stg_021.064256]
+{HERO}
+"Can you hear me, little lady?! It's {HERO_FULL}. Remember me?"
+
+[stg_021.064320]
+Eureka
+"The one I met that time we got thrown..."
+
+[stg_021.064368]
+{HERO}
+"As friendly as ever, I see. Well... looks like we're in the same boat. The army's after both of us."
+
+[stg_021.064464]
+{HERO}
+"Anyway, relax. Till that boss man of yours gets here, you can leave it to me."
+
+[stg_021.064544]
+{HERO}
+"Don't be shy. For now, let's make it a united front!"
+
+[stg_021.064608]
+Holland
+"Are you okay, Eureka?!"
+
+[stg_021.064640]
+Eureka
+"Holland...!"
+
+[stg_021.064672]
+Holland
+"Don't push yourself, Eureka! The Nirvash isn't in top form!"
+
+[stg_021.064752]
+Eureka
+"But..."
+
+[stg_021.064784]
+{HERO}
+"Could that be the Gekkostate that Renton was talking about...?!"
+
+[stg_021.064864]
+Holland
+"Stay back, Eureka! We'll do the rest!"
+
+[stg_021.064928]
+Matthieu
+"L-Leader! That... Look at that!"
+
+[stg_021.064992]
+Holland
+"What?! We're in the middle of a battle!"
+
+[stg_021.065040]
+Hilda
+"Is that... a kid?!"
+
+[stg_021.065072]
+Eureka
+"!"
+
+[stg_021.065088]
+{HERO}
+"Long time no see, boss man of 'Gecko's Great'!"
+
+[stg_021.065152]
+Holland
+"You're... that repairman, The Heat!"
+
+[stg_021.065200]
+Matthieu
+"Whoa! What a crazy coincidence, meeting in a place like this!"
+
+[stg_021.065264]
+Stoner
+"Holland, look at that!"
+
+[stg_021.065312]
+Renton
+(I'm not doing something this crazy because Gramps told me to or anything, Sis!)
+
+[stg_021.065424]
+Renton
+(I just thought I had to tell that girl what I couldn't say to her before, that's all!)
+
+[stg_021.065536]
+Renton
+(What you said back then, Sis... That if you can believe, the power of believing becomes real...)
+
+[stg_021.065648]
+Renton
+(And... what it is that I believe in now... So...)
+
+[stg_021.065712]
+Renton
+"Go, Renton! Go, me! I'm gonna fly to where she is!!"
+
+[stg_021.065792]
+Holland
+"That shrimp... No way!"
+
+[stg_021.065824]
+Eureka
+"Hurry, Nirvash...!"
+
+[stg_021.065872]
+Renton
+"Don't beg for it, win it! Then it shall be given!!"
+
+[stg_021.065936]
+Renton
+"I can flyyyyyyyyyyy!!"
+
+[stg_021.066000]
+Holland
+"A Cutback Drop Turn! That guy...!"
+
+[stg_021.066064]
+Eureka
+"You..."
+
+[stg_021.066096]
+Renton
+"I did it... I really did it! I did a Cutback Drop Turn too!"
+
+[stg_021.066192]
+Eureka
+"Oh..."
+
+[stg_021.066224]
+Renton
+"It's thanks to you... I could do it because you were there! You're the greatest!"
+
+[stg_021.066304]
+Renton
+"I like you!"
+
+[stg_021.066352]
+Eureka
+"Huh?"
+
+[stg_021.066384]
+Renton
+"I could do it because it was you! It's gotta be you! I... I love youuu!!"
+
+[stg_021.066480]
+Matthieu
+"Who the heck confesses his love in the middle of a mess like this?!"
+
+[stg_021.066544]
+Hilda
+"But look, Eureka's smiling. That Eureka..."
+
+[stg_021.066592]
+Holland
+"That guy... Don't tell me he's Diane's..."
+
+[stg_021.066640]
+Talho
+"What're we gonna do, Holland?!"
+
+[stg_021.066688]
+Holland
+"Give Eureka cover! We're gonna send those army guys packing!"
+
+[stg_021.066752]
+Hap
+"Roger that!"
+
+[stg_021.066784]
+Holland
+"You okay with that too, Eureka?"
+
+[stg_021.066816]
+Eureka
+"All right, Holland."
+
+[stg_021.066864]
+Renton
+"Eureka...?! And did she say Holland...? No way!"
+
+[stg_021.066928]
+Eureka
+"He's Holland. I'm Eureka."
+
+[stg_021.066976]
+Renton
+"Eureka...! You're Eureka! You were a member of Gekkostate!!"
+
+[stg_021.067072]
+Renton
+"I'm Renton! Renton Thurston!!"
+
+[stg_021.067136]
+Eureka
+"Let's go, Renton!"
+
+[stg_021.067168]
+Renton
+"Y-yeah!"
+
+[stg_021.067200]
+Eureka
+"It's all right! Nirvash is happy that you came too!"
+
+[stg_021.067264]
+Renton
+"The LFO's happy...?"
+
+[stg_021.067312]
+Eureka
+"Come on, let's go!"
+
+[stg_021.067344]
+Renton
+"H-hey! W-w-wait! Uwaaaaaah!!"
+
+[stg_021.067424]
+Eureka
+"Let's dance! Nirvash!"
+
+[stg_021.067472]
+Gidget
+"Something on the radar! A Federation Forces unit's coming!"
+
+[stg_021.067536]
+Ken-Goh
+"Enemy reinforcements!"
+
+[stg_021.067568]
+Jurgens
+"That unit... The Titans!"
+
+[stg_021.067616]
+Dominic
+"So the troublesome ones have come..."
+
+[stg_021.067664]
+Jerid
+"This is Lieutenant Jerid Messa of the Titans. Leave this to us and fall back."
+
+[stg_021.067760]
+Jurgens
+"I refuse! The pursuit of Gekkostate is the mission of our Izumo unit."
+
+[stg_021.067840]
+Jerid
+"So common soldiers mean to defy an order of the Titans...!"
+
+[stg_021.067904]
+Kacricon
+"Captain, it's all well and good to be devoted to your duties... but can you go on fighting with the forces you've got there?"
+
+[stg_021.067984]
+Jurgens
+"Kgh... You private army of Jamitov Hymem! Who do you think you are?!"
+
+[stg_021.068064]
+Dominic
+"Captain, it isn't wise to clash with them. We ought to fall back here."
+
+[stg_021.068160]
+Jurgens
+"What are you saying, Officer Dominic?!"
+
+[stg_021.068208]
+Dominic
+"Our mission from the start has been to investigate Gekkostate and the typeZERO."
+
+[stg_021.068304]
+Dominic
+"That much we should be able to do from the rear as well."
+
+[stg_021.068368]
+Jurgens
+"Damn it! Fall back! Let us watch how the high and mighty Titans do things!"
+
+[stg_021.068464]
+Kacricon
+"Now then, with the nuisance off the stage, shall we go hunting?"
+
+[stg_021.068528]
+Jerid
+"Yeah. Looks like this'll be more fun than the ZAFT lot."
+
+[stg_021.068592]
+Jerid
+"All units, let's go! Knock down anybody who defies the Federation Forces!"
+
+[stg_021.068672]
+Talho
+"What're we gonna do, Holland?! We're way outnumbered!"
+
+[stg_021.068736]
+Holland
+"Eureka... You run. I'll hold off the army guys...!"
+
+[stg_021.068816]
+Eureka
+"Holland..."
+
+[stg_021.068848]
+Holland
+"You hear me, you guys?! Whatever happens, we get Eureka out of here!"
+
+[stg_021.068912]
+Talho
+"Holland... You..."
+
+[stg_021.068944]
+Gidget
+"Wait a minute! Another unit's coming!"
+
+[stg_021.069008]
+{HERO}
+"The AEUG and ZAFT...!"
+
+[stg_021.069040]
+Arthur
+"Captain, I've confirmed Gekkostate."
+
+[stg_021.069104]
+Talia
+"We will now take Gekkostate under our protection. Is that all right with you, Argama?"
+
+[stg_021.069200]
+Bright
+"Roger, Captain Gladys."
+
+[stg_021.069248]
+Bright
+"As long as the unit they're fighting is the Titans, we could wish for nothing better ourselves."
+
+[stg_021.069344]
+Quattro
+"All units, deploy. We strike the Titans, and quickly."
+
+[stg_021.069408]
+Rey
+"Roger, Captain Quattro."
+
+[stg_021.069440]
+Lunamaria
+"But isn't that Gekkostate basically a bunch of drifters who do nothing but lift?"
+
+[stg_021.069552]
+Lunamaria
+"Why does a special mission unit like us have to go and protect them?"
+
+[stg_021.069616]
+Rey
+"This is one of Chairman Dullindal's special orders. It's not a mission that we can neglect."
+
+[stg_021.069696]
+Meyrin
+"Captain, besides Gekkostate, I've confirmed Virgola Unit 1."
+
+[stg_021.069776]
+Arthur
+"Is it Captain Denzel Hammer of Glory Star?!"
+
+[stg_021.069840]
+{HERO}
+"Minerva and Argama, please respond."
+
+[stg_021.069904]
+{HERO}
+"This is {HERO_FULL} of Glory Star. I have no intention of fighting with you."
+
+[stg_021.070000]
+Arthur
+"It isn't Captain Denzel?!"
+
+[stg_021.070048]
+Talia
+"I don't know what the circumstances are, but for now, she seems to be cooperating with Gekkostate."
+
+[stg_021.070160]
+Arthur
+"Then I'll set her as a friendly too."
+
+[stg_021.070224]
+{HERO}
+"The AEUG and ZAFT... So the two are working together even after Break the World..."
+
+[stg_021.070320]
+Kacricon
+"So the ones we really want came to us. Just right... We'll crush you together with those wanted men."
+
+[stg_021.070416]
+Jerid
+"The Gundam Mk-II... Kamille...! I'm going to avenge Lila!"
+
+[stg_021.070496]
+Kamille
+"...Ngh!"
+
+[stg_021.070528]
+Shinn
+"What is it, Kamille?"
+
+[stg_021.070560]
+Kamille
+"...I sense something nasty..."
+
+[stg_021.070608]
+Shinn
+"Don't worry about every little thing like that. If you let premonitions get to you, you can't fight...!"
+
+[stg_021.070704]
+Kamille
+"I know. But, Shinn... You be careful too."
+
+[stg_021.070768]
+Shinn
+"Yeah. The same goes for you."
+
+[stg_021.070800]
+Quattro
+(Kamille senses pressure? From that unit...?)
+
+[stg_021.070880]
+Matthieu
+"Leader! Looks like those guys are gonna help us!"
+
+[stg_021.070960]
+Holland
+"Don't let your guard down! They've been chasing us around too, separately from the Izumo unit!"
+
+[stg_021.071056]
+Hap
+"Meaning it's too soon to call them friends."
+
+[stg_021.071120]
+Holland
+"You got that? We use them to hit the army guys, and then we get out of here fast!"
+
+[stg_021.071216]
+Eureka
+"Roger..."
+
+[stg_021.071248]
+Renton
+"Gekkostate and the army and ZAFT...! What on earth's gonna happen...?!"
+
+[stg_021.071328]
+{HERO}
+"Tch! They're crawling out of the woodwork again!"
+
+[stg_021.071392]
+Meyrin
+"Captain, there is an unidentified machine besides Gekkostate's."
+
+[stg_021.071472]
+Arthur
+"As it isn't in the database, it doesn't seem to be a standard model of any world's army, but..."
+
+[stg_021.071568]
+Talia
+"I don't know what the circumstances are, but that machine seems to be cooperating with Gekkostate too."
+
+[stg_021.071664]
+Arthur
+"Then I'll set it as a friendly for now."
+
+[stg_021.071728]
+{HERO}
+"Uhh... I saw that on the UN. That's... a ZAFT ship, if I'm right."
+
+[stg_021.071792]
+{HERO}
+"So that makes it an enemy of the Federation Forces over there."
+
+[stg_021.071856]
+Shinn
+"Don't worry about every little thing like that. If you let premonitions get to you, you can't fight...!"
+
+[stg_021.071952]
+Holland
+"You okay with that too, {HERO}? We use them to hit the army guys, and then we get out of here fast!"
+
+[stg_021.072048]
+{HERO}
+"Roger that, Holland!"
+
+[stg_021.072080]
+Kamille
+"It's coming...!"
+
+[stg_021.072112]
+Reccoa
+"Kamille...?!"
+
+[stg_021.072144]
+Shinn
+"A Mobile Armor?!"
+
+[stg_021.072176]
+Rey
+"Be careful. From that form... I take it to be a transformable type."
+
+[stg_021.072240]
+Scirocco
+"...With this Messala, which can shake off even the gravity of Jupiter, there is no problem whatever inside the atmosphere, but..."
+
+[stg_021.072336]
+Scirocco
+"This sensation that clings to the skin... The stickiness of the Earth's gravity can only be called unpleasant..."
+
+[stg_021.072448]
+Kamille
+"So that nasty feeling comes from him...!"
+
+[stg_021.072496]
+Quattro
+"To give off so much pressure... Who is he...?"
+
+[stg_021.072560]
+Scirocco
+"...Still, there seem to be some interesting opponents. As I have come all the way down to the Earth, let me have some amusement."
+
+[stg_021.072672]
+Quattro
+"All units, be on guard. That Mobile Armor's strength is an unknown quantity."
+
+[stg_021.072752]
+Reccoa
+"......"
+
+[stg_021.072784]
+Emma
+"What's the matter, Lieutenant Reccoa?"
+
+[stg_021.072832]
+Reccoa
+"N-no... It's nothing."
+
+[stg_021.072880]
+Scirocco
+"Someone is watching me... A woman...? It seems that this will be more and more amusing."
+
+[stg_021.072960]
+Gidget
+"M-more of them are coming! It's an army KLF unit!"
+
+[stg_021.073024]
+Talho
+"This time they're enemies for sure, huh?!"
+
+[stg_021.073072]
+Holland
+"The Izumo unit! So they've come back?!"
+
+[stg_021.073136]
+Dominic
+"What do you say, Captain? By fighting the Titans, they have been worn down too."
+
+[stg_021.073232]
+Jurgens
+"Quite so. And with ZAFT approaching as well, it would have become a mudslinging match if we had gone on as we were."
+
+[stg_021.073328]
+Dominic
+"Now that we have joined up with reinforcements like this, our mission will surely succeed. Therefore..."
+
+[stg_021.073424]
+Jurgens
+"Very well. But first, we stop it in its tracks! All units, charge!"
+
+[stg_021.073504]
+Hap
+"This is bad! They're after the Nirvash!"
+
+[stg_021.073568]
+Holland
+"Eureka, run!!"
+
+[stg_021.073616]
+Stoner
+"There's way too many of 'em! Even Eureka can't shake them all off!"
+
+[stg_021.073696]
+Renton
+"U-uwaaah! L-like this, we're...!"
+
+[stg_021.073760]
+Eureka
+"Nirvash... I'm sorry..."
+
+[stg_021.073808]
+Renton
+"Th-that's right...! This is it... The Amita Drive!!"
+
+[stg_021.073872]
+Eureka
+"That's..."
+
+[stg_021.073904]
+Renton
+"I'm... gonna protect you! I'll protect this machine and you! With this Amita Drive!"
+
+[stg_021.074000]
+Holland
+"What?! That brat... He's got that thing?!"
+
+[stg_021.074048]
+Renton
+"Gramps told me. If I put this on, the Satori will be opened..."
+
+[stg_021.074128]
+Renton
+"And then this LFO... the Nirvash typeZERO, will truly awaken! So...!"
+
+[stg_021.074240]
+Renton
+"Amita Driiive! Seeeet... on!!"
+
+[stg_021.074304]
+Matthieu
+"The Nirvash just stopped!"
+
+[stg_021.074352]
+Holland
+"Oh, crap!!"
+
+[stg_021.074384]
+Jurgens
+"Now! Strike the typeZERO!!"
+
+[stg_021.074448]
+Renton
+"H-hey, wait a minute! Why won't it move?! Why?! How come?! Is my life gonna end here?!"
+
+[stg_021.074560]
+Renton
+"Is it gonna be over after 14 years?! H-hey, wait a minute! Uwaaaaaah!!"
+
+[stg_021.074656]
+Eureka
+"It's all right..."
+
+[stg_021.074688]
+Renton
+"!"
+
+[stg_021.074704]
+Eureka
+"Believe in me."
+
+[stg_021.074736]
+Holland
+"Everybody, get back!"
+
+[stg_021.074768]
+Matthieu
+"What for?!"
+
+[stg_021.074800]
+Holland
+"Never mind, just run! If you value your lives, hurry!!"
+
+[stg_021.074864]
+Meyrin
+"Captain! Unidentified particles detected from the spot where that LFO crashed!"
+
+[stg_021.074944]
+Talia
+"What did you say?!"
+
+[stg_021.074976]
+Quattro
+"All units, fall back! Something is going to happen!"
+
+[stg_021.075024]
+Federation Soldier
+"The Trapar field is expanding rapidly!"
+
+[stg_021.075072]
+Dominic
+"This can't be...?!"
+
+[stg_021.075104]
+Holland
+"It's that shrimp from before! That little shrimp delivered the Amita Drive to the Nirvash!"
+
+[stg_021.075200]
+Holland
+"Here it comes! The Seven Swell!!"
+
+[stg_021.075248]
+Renton
+"Uwaaaaaaah!!"
+
+[stg_021.075296]
+Federation Soldier
+"The KLF unit is wiped out! Machines that were wrapped in that light are being disabled!"
+
+[stg_021.075376]
+Jurgens
+"What a thing to happen..."
+
+[stg_021.075408]
+Dominic
+"So this is the Seven Swell..."
+
+[stg_021.075456]
+Dominic
+(But with this, it will be proved... That his theory is correct...)
+
+[stg_021.075536]
+Axel
+"Honestly..."
+
+[stg_021.075568]
+Axel
+"To go and leave behind something that causes this... You were a bad son..."
+
+[stg_021.075648]
+Axel
+"And on top of that, you drag your own boy into it. This is the light that ruined us, the light that leads to death..."
+
+[stg_021.075760]
+Axel
+"And yet... how beautiful it is..."
+
+[stg_021.075808]
+Jerid
+"Damn it! Why?! Why can't I beat those guys?!"
+
+[stg_021.075872]
+Jerid
+"I'll wipe out this humiliation... without fail! For Lila... for my pride!"
+
+[stg_021.075968]
+Kacricon
+"Damn you, AEUG! So you've teamed up with the Coordinators to strengthen your forces!"
+
+[stg_021.076048]
+Kacricon
+"I have no choice but to fall back here!"
+
+[stg_021.076096]
+Scirocco
+"...It seems that I have amused myself too much. This will delay my arrival at Lord Jamitov's..."
+
+[stg_021.076192]
+Scirocco
+"Well, no matter... I can shoot down the likes of them whenever I please. This will do for today."
+
+[stg_021.076288]
+Kamille
+"He's withdrawn..."
+
+[stg_021.076320]
+Shinn
+"Who was that guy...? It looked like he was from a different chain of command from the Titans."
+
+[stg_021.076400]
+Rey
+"But it's a fact that he was a tough enemy."
+
+[stg_021.076448]
+Quattro
+"...That man, who on earth is he...?"
+
+[stg_021.076496]
+Kamille
+"So this is where the pressure comes from!"
+
+[stg_021.076544]
+Scirocco
+"This pilot... He feels my pressure, and yet he tries to push it back?"
+
+[stg_021.076640]
+Scirocco
+"What a pity...! To have the makings, and to die without ever making use of them!"
+
+[stg_021.076720]
+Kamille
+"As if I'd let you have your way like that!"
+
+[stg_021.076768]
+Eureka
+"Nirvash... Is something still wrong with you?"
+
+[stg_021.076832]
+Eureka
+"But it's all right. I'll protect you."
+
+[stg_021.076896]
+{HERO}
+"I'm going to complete the Virgola together with Lieutenant Toby...!"
+
+[stg_021.076960]
+{HERO}
+"Until I've achieved that, I can't afford to die...! I'm going to survive!!"
+
+[stg_021.077056]
+{HERO}
+"No clue about Mel, but I get dragged into trouble. Same as ever, huh...?!"
+
+[stg_021.077168]
+{HERO}
+"If that's how it is, I'll shake off my bad luck by shaking those guys out of the sky! Sorry, but you'd better be ready!"
+
+[stg_021.077264]
+Eureka
+"It's all right. I'll protect Nirvash and you too..."
+
+[stg_021.077328]
+Renton
+(S-Sis... I'm pathetic. Being protected by the girl I like... I'm a disgrace to men...)
+
+[stg_021.077424]
+Renton
+(But this shaking, these shocks... I think I'm about to reach my limit... Goodbye.........)
+
+[stg_021.077536]
+Holland
+"That brat from before... Around the eyes, he looks a hell of a lot like her..."
+
+[stg_021.077616]
+Holland
+"So he's her brother..."
+
+[stg_021.077648]
+Matthieu
+"Hm? You say something, Leader?"
+
+[stg_021.077696]
+Holland
+"It's nothing! First we beat these guys and protect Eureka!"
+
+[stg_021.077776]
+Jerid
+"Kamille! I finally get to meet you!"
+
+[stg_021.077840]
+Kamille
+"Lieutenant Jerid!"
+
+[stg_021.077872]
+Jerid
+"Whatever happens to the world, you're still my enemy!"
+
+[stg_021.077952]
+Jerid
+"This is for Lila! I'll knock you down right here!"
+
+[stg_021.078016]
+Kamille
+"This guy... Even in a situation like this, he's fighting out of a personal grudge?!"
+
+[stg_021.078080]
+Quattro
+"To think that even with the Hyaku-Shiki's mobility, I can't easily catch up with him...!"
+
+[stg_021.078144]
+Scirocco
+"You seem to have skill enough to ride such a conspicuous machine... But this is as far as you go...!"
+
+[stg_021.078240]
+Quattro
+"This man's pressure... It's not like Amuro's either...! It's something darker, of a fathomless depth...!"
+
+[stg_021.078336]
+Scirocco
+"ZAFT's latest model? Heh... Worlds may differ, but people's taste does not change."
+
+[stg_021.078432]
+Shinn
+"This guy...! Is he toying with me?!"
+
+[stg_021.078496]
+Scirocco
+"Though it may be a Gundam from another world, it is no match for me!"
+
+[stg_021.078560]
+Scirocco
+"In speed, my Messala, and in mobility, your LFO... Now, which will win?"
+
+[stg_021.078656]
+Holland
+"This guy... He ain't your average pilot...! He's keeping up with my lifting?!"
+
+[stg_021.078736]
+Jerid
+"The cheerleader of Glory Star! I'm amazed that you're alive!"
+
+[stg_021.078816]
+{HERO}
+"Lieutenant Jerid...!"
+
+[stg_021.078848]
+Jerid
+"It's no use acting like an old friend now and begging for your life! You're a traitor!"
+
+[stg_021.078944]
+{HERO}
+"I have no intention of doing that! I'm fighting for what I live for!"
+
+[stg_021.079040]
+{HERO}
+"For that, even if it's the Titans I'm up against, I don't mean to back down!"
+
+[stg_021.083184]
+ 
+                                 - Gekko-Go, bridge -
+
+[stg_021.083232]
+Holland
+"...I don't wanna go."
+
+[stg_021.083264]
+Talho
+"Whaaat?! What're you talking about?!"
+
+[stg_021.083312]
+Matthieu
+"There it is, the Leader being selfish again..."
+
+[stg_021.083360]
+Hilda
+"But this time it's a bit much."
+
+[stg_021.083408]
+Talho
+"Hilda's right!"
+
+[stg_021.083440]
+Talho
+"We all came along because you suddenly said we were going to Bellforest!"
+
+[stg_021.083536]
+Holland
+"......"
+
+[stg_021.083568]
+Ken-Goh
+"So the cause is that matter..."
+
+[stg_021.083600]
+Hap
+"I know how you feel. But now that we've come this far, changing course will only put us deeper in the red."
+
+[stg_021.083696]
+Talho
+"Holland!"
+
+[stg_021.083728]
+Holland
+"All right, all right, I'm going...! I'm going already!"
+
+[stg_021.083792]
+Holland
+"Sheesh... If the world got all messed up, that thing could've gone and disappeared too, for all I care..."
+
+[stg_021.083920]
+ 
+                         - Great Tower of Bellforest -
+
+[stg_021.083968]
+Renton
+(It's the worst, Diane...)
+
+[stg_021.084016]
+Renton
+(As you know, Sis, it's been 14 years since I was born... 14 years already...)
+
+[stg_021.084112]
+Renton
+(And even though it's been 14 years since I was born, today again nothing happens around me...)
+
+[stg_021.084192]
+Renton
+(And I can't even feel a sign that anything's going to happen... That's the worst kind of life there is...)
+
+[stg_021.084288]
+Renton
+(The world's changed so much in this half year, but around me, it's as if we'd been left behind. Nothing's changed at all...)
+
+[stg_021.084400]
+Renton
+(And as long as I'm in this town, I guess it'll go on like that forever...)
+
+[stg_021.084480]
+Renton
+(That's why you left, isn't it, Sis...? To change the worst life there is...)
+
+[stg_021.084592]
+ 
+                                 - Garage Thurston -
+
+[stg_021.084640]
+Renton
+"...I'm home, Gramps."
+
+[stg_021.084688]
+Axel
+"Oh... You're back, Renton. Just in time. There's something I want to ask of you."
+
+[stg_021.084768]
+Renton
+"If it's helping in the workshop, no way. I'm... going lifting now."
+
+[stg_021.084848]
+Axel
+"That's not it. Show this person around town."
+
+[stg_021.084912]
+{HERO}
+"Hello. You must be Mr. Axel's grandson."
+
+[stg_021.084976]
+Renton
+(Diane... She's beautiful...! A beautiful woman has come to our house...!)
+
+[stg_021.085056]
+{HERO}
+"Is something wrong?"
+
+[stg_021.085088]
+Renton
+"N-no... Nothing...!"
+
+[stg_021.085120]
+Renton
+(And that air about her... I'm sure she's from outside the town...)
+
+[stg_021.085184]
+Axel
+"This is Miss {HERO}. She's on a journey, and has dropped in to have her machine serviced."
+
+[stg_021.085280]
+Axel
+"It seems she's looking for something. You take her to the 《UN》 terminal in town."
+
+[stg_021.085392]
+{HERO}
+"May I ask you to do that?"
+
+[stg_021.085424]
+Renton
+"O-of course!"
+
+[stg_021.085456]
+Renton
+(A beautiful lady from outside... Maybe my life... has started to move at last...!)
+
+[stg_021.085552]
+ 
+                                - Town of Bellforest -
+
+[stg_021.085600]
+{HERO}
+"I'm sorry... You've only just come home from school, and I'm making you go back to town with me."
+
+[stg_021.085696]
+Renton
+"N-no! It's not like that at all!"
+
+[stg_021.085760]
+{HERO}
+"Around here, the 《UN》 terminals haven't come to every home yet, so there's nothing for it but to go to the center in town..."
+
+[stg_021.085872]
+Renton
+"It's the middle of nowhere, after all. It gets you down."
+
+[stg_021.085936]
+{HERO}
+"But as long as you have the UN, you can find out what's happening in this world in real time."
+
+[stg_021.086048]
+Renton
+"Which just makes the place where you are seem even more miserable, though..."
+
+[stg_021.086128]
+{HERO}
+"Were you born in this town, Renton?"
+
+[stg_021.086176]
+Renton
+"Yeah... I've been living in this worst of all towns for all of my 14 years."
+
+[stg_021.086256]
+{HERO}
+"The worst of all towns?"
+
+[stg_021.086288]
+Renton
+"The world got all messed up in Break the World, but around me nothing changed at all."
+
+[stg_021.086400]
+Renton
+"Nothing happens here and nothing changes. It's a boring town..."
+
+[stg_021.086464]
+{HERO}
+"I hear that the area around here is a part of the 'Promised Land' that was thrown here."
+
+[stg_021.086528]
+Renton
+"Yeah... It's the world we lived in."
+
+[stg_021.086576]
+{HERO}
+"I heard that the Promised Land is a different planet from the Earth..."
+
+[stg_021.086640]
+Renton
+"That's what I learned at school too. That the planet we lived on was a planet of settlers from the Earth."
+
+[stg_021.086736]
+Renton
+"Thinking about it now, it was a weird planet. The Scub would suddenly heave up and wreck buildings, and everybody had a hard time..."
+
+[stg_021.086864]
+{HERO}
+"The Scub Coral... That's the ground of the Promised Land."
+
+[stg_021.086928]
+Renton
+"And then, because of Break the World, it became one with the Earth... I sure was surprised."
+
+[stg_021.087040]
+{HERO}
+"So in the face of the Dimension Crash, neither time nor distance means anything..."
+
+[stg_021.087104]
+Renton
+"Thanks to that, the Scub that troubled us so much exists only in some parts of this Multiverse, they say."
+
+[stg_021.087216]
+Renton
+"But even though something that big happened, around me it's the same old thing every day."
+
+[stg_021.087312]
+{HERO}
+"Isn't that a good thing? In other areas, the New Federation Forces are at war with ZAFT and the AEUG."
+
+[stg_021.087408]
+Renton
+"But still...! I'm already 14, and I still haven't done anything!"
+
+[stg_021.087504]
+{HERO}
+"...Fourteen..."
+
+[stg_021.087536]
+Renton
+"I bet that compared to you at that age, Miss {HERO}, I'm just a kid who can't do anything..."
+
+[stg_021.087632]
+{HERO}
+"That's not true. I was much the same as you."
+
+[stg_021.087696]
+{HERO}
+"I think that around 14 is the age when you worry about such things."
+
+[stg_021.087760]
+Renton
+(Sis... Miss {HERO} is wonderful... There's just something different about people from outside...)
+
+[stg_021.087856]
+{HERO}
+"...Is something wrong, Renton?"
+
+[stg_021.087904]
+Renton
+"I-it's nothing!"
+
+[stg_021.087952]
+Renton
+"...Miss {HERO}, you're traveling around all sorts of places in this world, aren't you?"
+
+[stg_021.088040]
+{HERO}
+"Yes..."
+
+[stg_021.088064]
+Renton
+"Wow... If you don't mind, please tell me about it."
+
+[stg_021.088128]
+{HERO}
+"It's not all fun, you know. As I said, there is a war going on in many places."
+
+[stg_021.088224]
+Renton
+"They say the Earth and space are at war, but because of the 《Conflict Zone》, it's only some areas that are battlefields, right?"
+
+[stg_021.088352]
+{HERO}
+"But ZAFT has built a base on this continent, where the 《Conflict Zone》 is thin, and is moving its units from there."
+
+[stg_021.088464]
+Renton
+"That's because the 《Trapar》 is dense around here."
+
+[stg_021.088528]
+{HERO}
+"It's a strange thing, that the Conflict Zone is thin in areas where the Trapar is dense... I wonder if there's some connection between them..."
+
+[stg_021.088640]
+Renton
+"But in this town, I've never seen any fighting at all."
+
+[stg_021.088720]
+Renton
+"I bet ZAFT doesn't care about a backwater like this either."
+
+[stg_021.088800]
+{HERO}
+"That may be so... But I think that's a very fortunate thing..."
+
+[stg_021.088880]
+Renton
+"But I... don't like ZAFT, or rather, I don't like Coordinators."
+
+[stg_021.088960]
+Renton
+"I saw it on the UN. It was the energy released when they tried to drop a meteor on the Earth..."
+
+[stg_021.089072]
+Renton
+"That caused Break the World. That's what the Federation government thinks, it said."
+
+[stg_021.089152]
+{HERO}
+(So the New Earth Federation has carried over the conflict with the Coordinators from that world just as it was...)
+
+[stg_021.089248]
+Renton
+"Miss {HERO}, why did you come to this town?"
+
+[stg_021.089312]
+{HERO}
+"...I'm looking for someone. Finding that person is my top-priority mission right now."
+
+[stg_021.089408]
+Renton
+"...Is he maybe... your boyfriend?"
+
+[stg_021.089456]
+{HERO}
+"No. ...But he is someone very important to me..."
+
+[stg_021.089504]
+Renton
+(Diane... Miss {HERO} seems to be someone who's seen all kinds of worlds that I don't know...)
+
+[stg_021.089600]
+Renton
+(Maybe she's the one who'll take me out of this town...)
+
+[stg_021.089696]
+{HERO}
+"What's that sound?"
+
+[stg_021.089712]
+Renton
+"It's this. It's the sound my Compac Drive makes when it gets a message."
+
+[stg_021.089792]
+{HERO}
+"A Compac Drive... In the world you came from, it was an essential system, wasn't it?"
+
+[stg_021.089888]
+Renton
+"It's a medium that links people and machines... Without it, the machines of our world can't be moved."
+
+[stg_021.090000]
+{HERO}
+"It's pretty... It looks like some letters are being displayed..."
+
+[stg_021.090064]
+{HERO}
+"...Eureka?"
+
+[stg_021.090096]
+Renton
+"It's a message my Drive often gets. I wish it was a secret number of the army, or a code from Gekkostate."
+
+[stg_021.090224]
+{HERO}
+"Gekkostate?"
+
+[stg_021.090256]
+Renton
+"You've never heard of them?! A 《Lifting》 group that flies all over the world, with the charismatic rider Holland as its leader!"
+
+[stg_021.090368]
+Renton
+"They race around the world with their friends, chasing nothing but the waves of Trapar. They're the symbol of freedom!"
+
+[stg_021.090464]
+Renton
+"That's Gekkostate!"
+
+[stg_021.090512]
+Renton
+"To the army, they're supposed to be a gang of criminals who pop up anywhere and vanish again, though..."
+
+[stg_021.090592]
+{HERO}
+"You know a lot about them, Renton."
+
+[stg_021.090624]
+Renton
+"I never miss an issue of the indie magazine that Gekkostate puts out, 'ray=out'!"
+
+[stg_021.090736]
+{HERO}
+"...So the men wanted by the army are the idols of the young..."
+
+[stg_021.090800]
+{HERO}
+"Do you do 《Lifting》 too, Renton?"
+
+[stg_021.090848]
+Renton
+"Of course! ...I'm still not very good, but I'm trying hard, with Holland as the master of my heart!"
+
+[stg_021.090960]
+Renton
+"My goal right now is to nail a Cutback Drop Turn!"
+
+[stg_021.091040]
+{HERO}
+"A Cutback Drop Turn?"
+
+[stg_021.091088]
+Renton
+"It's a high-level lifting technique. I've heard Holland could do it from the age of 14."
+
+[stg_021.091184]
+Renton
+"So I'm gonna do it too! After all, my dream is to become a member of Gekkostate!"
+
+[stg_021.091296]
+Renton
+(In the end, the UN gave Miss {HERO} no clue in her search... They say she's asking around in town now.)
+
+[stg_021.091408]
+Renton
+(I offered to help, but she turned me down with a smile... I guess I'm not reliable after all...)
+
+[stg_021.091504]
+Axel
+"What are you doing, Renton?! Don't stand there daydreaming, help me with my work!"
+
+[stg_021.091600]
+Renton
+"Your work...? You mean servicing Miss {HERO}'s machine?"
+
+[stg_021.091664]
+Axel
+"That's right. It's quite a splendid piece of work. You should come and see it too."
+
+[stg_021.091744]
+Renton
+"It's not an LFO, right? Then I'm not interested."
+
+[stg_021.091808]
+Axel
+"What are you talking about?!"
+
+[stg_021.091840]
+Axel
+"If you can't take an interest in the machines of any and every world, you'll never be a decent mechanic!"
+
+[stg_021.091952]
+Renton
+"Wait a minute! When did I say that I was going to be a mechanic?!"
+
+[stg_021.092032]
+Axel
+"It's been settled for a long time."
+
+[stg_021.092064]
+Renton
+"Don't go settling it on your own!"
+
+[stg_021.092096]
+Axel
+"Then what else is there?!"
+
+[stg_021.092144]
+Renton
+"That's..."
+
+[stg_021.092176]
+Axel
+"...Listen, Renton. I don't care what you dream about. Ride that plank of yours too, if you like."
+
+[stg_021.092272]
+Axel
+"But... look at reality."
+
+[stg_021.092304]
+Renton
+"......"
+
+[stg_021.092336]
+Axel
+"Your father died and became a hero. Your sister Diane left home chasing a dream..."
+
+[stg_021.092448]
+Axel
+"All kinds of worlds have been mixed together. And even so, nothing has changed."
+
+[stg_021.092528]
+Axel
+"Only a fool believes in things like dreams and ideals."
+
+[stg_021.092592]
+Renton
+"That's not...!"
+
+[stg_021.092624]
+Axel
+"That sound... An LFO's coming?!"
+
+[stg_021.092672]
+Renton
+"Huh...? It's falling this way!!"
+
+[stg_021.092720]
+Axel
+"Run, Renton!!"
+
+[stg_021.092768]
+Renton
+"Uwaaaaaah!"
+
+[stg_021.092800]
+{HERO}
+"So you're Mr. Axel's grandson."
+
+[stg_021.092848]
+Renton
+(Wh-what is this guy?! A wild man?!)
+
+[stg_021.092896]
+{HERO}
+"I'm {HERO_FULL}."
+
+[stg_021.092912]
+{HERO}
+"But folks call me The Heat."
+
+[stg_021.092944]
+Renton
+(Diane... He's sweltering... So much that I can hardly breathe...)
+
+[stg_021.093024]
+Axel
+"This is Mr. {HERO_SHORT}. He's on a journey, and has dropped in to have his machine serviced."
+
+[stg_021.093120]
+{HERO}
+"Well, y'know, I'm a repairman myself, but I ran clean out of parts."
+
+[stg_021.093200]
+Renton
+(This guy... He's from outside the town...)
+
+[stg_021.093248]
+Axel
+"It seems he's looking for something. You take him to the 《UN》 terminal in town."
+
+[stg_021.093360]
+{HERO}
+"I'm counting on you, boy."
+
+[stg_021.093392]
+Renton
+"I'm not 'boy.' My name is Renton."
+
+[stg_021.093456]
+{HERO}
+"Sorry about that. Then, Renton... let me say it again, I'm counting on you."
+
+[stg_021.093536]
+Renton
+"All right."
+
+[stg_021.093568]
+Renton
+(A wild man from outside the town... Maybe my life... has started to move at last...!)
+
+[stg_021.093664]
+{HERO}
+"Sorry, Renton. You've only just come home from school, and I'm making you go back to town with me."
+
+[stg_021.093760]
+Renton
+"That's okay, Mr. {HERO_SHORT}. I can lift tomorrow, and if I stayed home, I'd just have to listen to Gramps's nagging."
+
+[stg_021.093872]
+{HERO}
+"That so? Anyway, just call me {HERO}. The Heat's OK too."
+
+[stg_021.093952]
+Renton
+"Th-then I'll call you {HERO}."
+
+[stg_021.094016]
+Renton
+(The Heat... There's nobody around me with that kind of taste, so it's refreshing... or rather, it's amazing...)
+
+[stg_021.094112]
+{HERO}
+"So, Renton... Sorry to pile it on, but show me how to use the 《UN》 too."
+
+[stg_021.094192]
+Renton
+"{HERO}... You've never used the UN?"
+
+[stg_021.094240]
+{HERO}
+"In the world I was in, that kinda technology hadn't spread."
+
+[stg_021.094320]
+Renton
+"It's real handy. The information that runs on the UN's updated in real time..."
+
+[stg_021.094416]
+Renton
+"As long as you've got a terminal, you can find out about the Multiverse after Break the World from anywhere."
+
+[stg_021.094528]
+{HERO}
+"Huh... It's even handier than I'd heard."
+
+[stg_021.094576]
+Renton
+"That said, here in the middle of nowhere, the only terminals are in the public center in town..."
+
+[stg_021.094672]
+{HERO}
+"The middle of nowhere, huh...? My world was all wasteland as far as you could see, with a town dotted here and there."
+
+[stg_021.094784]
+Renton
+(Sis... {HERO}'s wild. He's untamed. He's a grown man...!)
+
+[stg_021.094864]
+{HERO}
+"Did you grow up here, Renton?"
+
+[stg_021.094912]
+Renton
+"Yeah... I've lived in this worst of all towns ever since I was born."
+
+[stg_021.094992]
+Renton
+"The world got all messed up in Break the World, but around me nothing changed at all."
+
+[stg_021.095104]
+Renton
+"Nothing happens here and nothing changes. It's a boring town..."
+
+[stg_021.095168]
+{HERO}
+"I hear this area here's from a world called the 'Promised Land' that got thrown here."
+
+[stg_021.095248]
+Renton
+"Yeah... It's the world we were in."
+
+[stg_021.095296]
+{HERO}
+"Did you know, Renton? There's a place in North Ameria that's called the Promised Land too."
+
+[stg_021.095392]
+Renton
+"Wow, that's the first I've heard of it!"
+
+[stg_021.095424]
+Renton
+"But our Promised Land's a different planet from the Earth."
+
+[stg_021.095504]
+{HERO}
+"Now that's the first I've heard of it. For real?"
+
+[stg_021.095568]
+Renton
+"That's what I learned at school. That the planet we lived on was a planet of settlers from the Earth."
+
+[stg_021.095664]
+Renton
+"Thinking about it now, it was a weird planet. The Scub would suddenly heave up and wreck buildings, and everybody had a hard time..."
+
+[stg_021.095792]
+{HERO}
+"The Scub Coral... That's the ground of the Promised Land, huh...?"
+
+[stg_021.095856]
+Renton
+"And then, because of Break the World, it became one with the Earth. I sure was surprised."
+
+[stg_021.095952]
+{HERO}
+"So in the face of the Dimension Crash, neither time nor distance means anything..."
+
+[stg_021.096016]
+Renton
+"But even though something that big happened, around me it's the same old thing every day."
+
+[stg_021.096112]
+{HERO}
+"Ain't that just fine?"
+
+[stg_021.096144]
+{HERO}
+"I've traveled around a fair few places since the worlds got jumbled up... and where they're shooting at each other, it's a sorry sight."
+
+[stg_021.096256]
+Renton
+"...{HERO}, you're traveling around all sorts of places in this world, right?"
+
+[stg_021.096336]
+{HERO}
+"Pretty much. After all, they call me the wandering repairman."
+
+[stg_021.096416]
+Renton
+"If you don't mind, please tell me about it! I'm super interested!"
+
+[stg_021.096496]
+{HERO}
+"It's the least I can do for you showing me how to use the UN. Sure."
+
+[stg_021.096560]
+{HERO}
+"So, what do you wanna hear about first? The citizens running from the frozen land of Siberia in search of freedom..."
+
+[stg_021.096656]
+{HERO}
+"The fallen angels who gather human souls in a town in ruins... And then there's..."
+
+[stg_021.096736]
+Renton
+"Everything! I want to hear about everything!!"
+
+[stg_021.096800]
+{HERO}
+"Hold your horses. First I've gotta take care of my own business."
+
+[stg_021.096864]
+{HERO}
+"But man, this town's peace itself. Just a bit to the west they're shooting it out pretty hard..."
+
+[stg_021.096976]
+Renton
+"It's true that the 《Conflict Zone》's thin in the sky around here, so it seems ZAFT's built a base and is operating from it, but..."
+
+[stg_021.097104]
+Renton
+"But I... don't like ZAFT, or rather, I don't like Coordinators."
+
+[stg_021.097184]
+Renton
+"That caused Break the World. That's what the Federation government thinks, it said."
+
+[stg_021.097264]
+{HERO}
+"Huh... So they've even got that kinda stuff on the UN."
+
+[stg_021.097328]
+{HERO}
+"But if the 《Conflict Zone》's thin, that means... the 《Trapar》 gets dense around here, right?"
+
+[stg_021.097424]
+Renton
+"That's right. I don't know why, but that's how it is, they say."
+
+[stg_021.097504]
+Renton
+"...And even so, there's no decent lifting spot in this town."
+
+[stg_021.097584]
+{HERO}
+"You really do like lifting, huh?"
+
+[stg_021.097632]
+Renton
+"'Like' isn't the word! To me, Gekkostate and Holland are the same as gods!"
+
+[stg_021.097744]
+{HERO}
+"'Gecko's Great'?"
+
+[stg_021.097776]
+Renton
+"Gekkostate! Haven't you ever heard of them?"
+
+[stg_021.097840]
+Renton
+"It's a group of ace lifters, with the charismatic rider Holland as its leader!"
+
+[stg_021.097920]
+{HERO}
+"Huh... So that boss man was quite a celebrity back in his own world."
+
+[stg_021.098000]
+Renton
+"You know Holland?!"
+
+[stg_021.098048]
+{HERO}
+"Well, we ran into each other, sort of. I only met him the once, though."
+
+[stg_021.098128]
+Renton
+(Sis... This is amazing... {HERO}'s a grown-up after all. He's not just sweltering...!)
+
+[stg_021.098240]
+{HERO}
+"But those guys... When I saw 'em, the army was after 'em."
+
+[stg_021.098304]
+Renton
+"To the army, Gekkostate's supposed to be a gang of criminals."
+
+[stg_021.098384]
+{HERO}
+"You sure... know a lot, Renton."
+
+[stg_021.098432]
+Renton
+"My goal at the moment is to nail a Cutback Drop Turn!"
+
+[stg_021.098512]
+{HERO}
+"A cut-back drop... what?"
+
+[stg_021.098544]
+Renton
+"A Cutback Drop Turn!"
+
+[stg_021.098592]
+Renton
+"It's a high-level lifting technique! I've heard Holland could do it from the age of 14!"
+
+[stg_021.098688]
+Renton
+"So I'm gonna do it too! After all, my dream is to become a member of Gekkostate!"
+
+[stg_021.098800]
+Renton
+"Someday Gekkostate will come to this town... and then I'll nail the turn right in front of them, and Holland will scout me..."
+
+[stg_021.098928]
+{HERO}
+"Renton... You're 14, right?"
+
+[stg_021.098976]
+Renton
+"...! How did you know?!"
+
+[stg_021.099024]
+{HERO}
+"Nah... I just figured you were smack in the middle of that age."
+
+[stg_021.099072]
+{HERO}
+"What's that sound?"
+
+[stg_021.099104]
+Renton
+"It's this. It's the sound my Compac Drive makes when it gets a message."
+
+[stg_021.099184]
+{HERO}
+"A Compac Drive... That thing you can't do without in the world you came from, huh...?"
+
+[stg_021.099264]
+Renton
+"It's a medium that links people and machines... Without it, the machines of our world can't be moved."
+
+[stg_021.099376]
+{HERO}
+"It's a pretty thing... So, looks like it's showing some letters..."
+
+[stg_021.099456]
+{HERO}
+"Let's see... E... U... RE... KA?"
+
+[stg_021.099504]
+Renton
+"It's a message my Drive often gets. I wish it was a secret number of the army, or a code from Gekkostate."
+
+[stg_021.099632]
+{HERO}
+"That's just the kinda thing I mean by smack in the middle of 14!"
+
+[stg_021.099680]
+Renton
+"...By the way, {HERO}, what are you going to look up on the UN? I heard you're looking for something..."
+
+[stg_021.099792]
+{HERO}
+"It's not so much something as somebody. We got separated in the chaos of Break the World..."
+
+[stg_021.099904]
+Renton
+"Is it maybe your girlfriend?"
+
+[stg_021.099952]
+{HERO}
+"......"
+
+[stg_021.099968]
+Renton
+"I-I'm sorry! That was insensitive of me!"
+
+[stg_021.100048]
+{HERO}
+"Nah, it ain't that... It takes a while to explain, but if I leave out too much, that causes problems too..."
+
+[stg_021.100160]
+{HERO}
+"It's a pain, so let's say she's my fiancee. If you cut the story really short, that's what it comes to."
+
+[stg_021.100256]
+Renton
+(A grown man who travels the world in search of the fiancee he was parted from, relying on nothing but his own skill...)
+
+[stg_021.100352]
+Renton
+(Sis... Maybe {HERO}'s the savior who'll take me out of this town after all...)
+
+[stg_021.100464]
+Renton
+(In the end, the UN gave {HERO} no clue in his search. They say he's asking around in town now.)
+
+[stg_021.100576]
+Renton
+(I offered to help, but he turned me down with a smile... I guess I'm not reliable after all...)
+
+[stg_021.100672]
+Renton
+"Your work's servicing {HERO}'s machine?! Then I'll do it!!"
+
+[stg_021.100736]
+Axel
+"So you've finally taken an interest in mecha. ...It's quite a splendid machine. Come and take a look at it."
+
+[stg_021.100848]
+Renton
+"Heh heh... If I do a perfect job on {HERO}'s machine here, maybe he'll hire me as his own personal mechanic..."
+
+[stg_021.100960]
+Renton
+"And if I just get out of this town, I'm sure that someday I'll even get to Gekkostate..."
+
+[stg_021.101040]
+Axel
+"What are you talking about?! I won't allow you to leave town! You're going to live your life here!"
+
+[stg_021.101136]
+Renton
+"Wait a minute! Don't go settling that on your own!"
+
+[stg_021.101200]
+Renton
+"So I'm going to ask {HERO} to take me along..."
+
+[stg_021.101264]
+Axel
+"All kinds of worlds have been mixed together. And even so, nothing has changed."
+
+[stg_021.101344]
+{HERO}
+"...And so you are going to service that machine, the Nirvash?"
+
+[stg_021.101424]
+Axel
+"I've no reason to refuse, after all."
+
+[stg_021.101472]
+Axel
+"That said, in the case of that LFO, the problem seems to lie in a different area from mechanics."
+
+[stg_021.101568]
+{HERO}
+"I see..."
+
+[stg_021.101600]
+Axel
+"And how did your search go?"
+
+[stg_021.101664]
+{HERO}
+"Unfortunately, I couldn't find so much as a clue."
+
+[stg_021.101728]
+{HERO}
+"Then again, I didn't come here with anything to go on, so I'm not all that discouraged either."
+
+[stg_021.101824]
+Axel
+"Now then, Miss {HERO}. The servicing of your machine is finished..."
+
+[stg_021.101904]
+Axel
+"You had better leave this place as soon as you can."
+
+[stg_021.101984]
+{HERO}
+"What do you mean?"
+
+[stg_021.102016]
+Axel
+"I hope I'm only imagining things, but the peace here will soon be broken..."
+
+[stg_021.102112]
+Axel
+"Yes... If the girl who came with that Nirvash has to do with him..."
+
+[stg_021.102192]
+{HERO}
+"...So you're gonna service that machine, the Nirvash?"
+
+[stg_021.102272]
+{HERO}
+"If you like, I could lend a hand. Even with an LFO, I figure I'd be some use."
+
+[stg_021.102368]
+Axel
+"I thank you for the thought, but in the case of that LFO, the problem seems to lie in a different area from mechanics."
+
+[stg_021.102480]
+{HERO}
+"...To tell the truth, I've run across that LFO once before..."
+
+[stg_021.102560]
+{HERO}
+"I can't put it too well, but there's something about it that's different from other machines, that's for sure."
+
+[stg_021.102656]
+Axel
+"...Mr. {HERO}, how did your search go?"
+
+[stg_021.102720]
+{HERO}
+"Sorry to say, I didn't get so much as a nibble. Then again, I didn't come here with anything to go on."
+
+[stg_021.102832]
+Axel
+"The servicing of your machine is finished."
+
+[stg_021.102896]
+Axel
+"But I was told that it was a machine for large-scale repair work... You seem to use it mainly for destruction."
+
+[stg_021.103024]
+{HERO}
+"Aww... You're making me blush..."
+
+[stg_021.103056]
+Axel
+"And some of its functions have been sealed on purpose, I see..."
+
+[stg_021.103136]
+{HERO}
+(Sharp old man... I guess the years he's put in make the difference...)
+
+[stg_021.103200]
+Axel
+"Now then, Mr. {HERO}. You had better leave this place as soon as you can."
+
+[stg_021.103296]
+{HERO}
+"Him...? You mean Gekkostate?"
+
+[stg_021.103344]
+Axel
+"So you knew..."
+
+[stg_021.103376]
+Axel
+"Mr. {HERO}... It's shameless of me, but I have one favor to ask."
+
+[stg_021.103440]
+Axel
+"When you leave town, would you do it without letting Renton notice?"
+
+[stg_021.103536]
+{HERO}
+"How come...?"
+
+[stg_021.103568]
+Axel
+"That boy's interested in what's outside the town. He's sure to throw a tantrum about wanting to go with you."
+
+[stg_021.103680]
+{HERO}
+"A tantrum, huh...? ...But maybe he's just at that age, y'know?"
+
+[stg_021.103760]
+{HERO}
+"The time to set out on a journey comes to everybody... And to Renton too..."
+
+[stg_021.103824]
+Axel
+"I want to let him live a peaceful life...! That boy, if no one else...!"
+
+[stg_021.103920]
+{HERO}
+"Mr. Axel..."
+
+[stg_021.103952]
+Renton
+"I-it's unusual, isn't it? This LFO, the Nirvash..."
+
+[stg_021.104032]
+Eureka
+"Why?"
+
+[stg_021.104064]
+Renton
+"Huh...? 'Cause, well... it was moving even though there's no Compac Drive on it..."
+
+[stg_021.104160]
+Eureka
+"Ah... That. It wasn't there from the start, and it means nothing, so I don't need it."
+
+[stg_021.104240]
+Renton
+"But... without it, an LFO isn't supposed to be able to move..."
+
+[stg_021.104320]
+Renton
+"Then let's try putting mine on. It's an experiment."
+
+[stg_021.104384]
+Eureka
+"...Will it be all right?"
+
+[stg_021.104416]
+Renton
+"It'll be all right. I might not look it, but I'm a professional mechanic."
+
+[stg_021.104496]
+Eureka
+"A professional...?"
+
+[stg_021.104528]
+Renton
+"When you're as good a mechanic as me, you know that machines have hearts too."
+
+[stg_021.104624]
+Eureka
+"...What are you talking about? That's only natural."
+
+[stg_021.104688]
+Renton
+(Sis, this is amazing! She's the ideal girl, who doesn't think it's weird when I say that!)
+
+[stg_021.104768]
+Eureka
+"?"
+
+[stg_021.104784]
+Renton
+(She does seem a little odd, though...)
+
+[stg_021.104832]
+Eureka
+"...So, how is it?"
+
+[stg_021.104864]
+Renton
+"Huh...? That's weird. I put in the Compac Drive, and nothing happens..."
+
+[stg_021.104944]
+Eureka
+"Take it out after all."
+
+[stg_021.104976]
+Renton
+"Ah... No, but..."
+
+[stg_021.105008]
+Eureka
+"She's been moving without it up to now. And I can't believe in something I don't know."
+
+[stg_021.105104]
+Renton
+"You can't believe in it? But that's..."
+
+[stg_021.105152]
+Eureka
+"Besides..."
+
+[stg_021.105184]
+Eureka
+"Believing in something doesn't mean it's going to change anything."
+
+[stg_021.105264]
+Eureka
+"Sometimes you become unhappy because you believed too much. Sometimes, believing hurts..."
+
+[stg_021.105360]
+Renton
+"No, it's..."
+
+[stg_021.105392]
+Axel
+"...You're one of Holland's friends, aren't you?"
+
+[stg_021.105440]
+Eureka
+"......"
+
+[stg_021.105472]
+Renton
+"Gramps...!"
+
+[stg_021.105504]
+Axel
+"No, that doesn't matter. I meant to hand it over, whoever came."
+
+[stg_021.105584]
+Renton
+"What's this...?"
+
+[stg_021.105616]
+Axel
+"The Amita Drive."
+
+[stg_021.105648]
+Axel
+"This is what you came for, isn't it?"
+
+[stg_021.105696]
+Axel
+"...Because of this damn thing, my family fell apart."
+
+[stg_021.105776]
+Axel
+"If you want it, then take it! And... don't you ever show yourselves in front of us again!"
+
+[stg_021.105872]
+Renton
+"Gramps! You don't have to talk like that! And what's with this anyway, turning up all of a sudden?!"
+
+[stg_021.105968]
+Eureka
+"...Wait! Something's coming!"
+
+[stg_021.106016]
+Axel
+"Uuh... Renton..."
+
+[stg_021.106048]
+Renton
+"Gramps..."
+
+[stg_021.106080]
+Axel
+"What happened to the Nirvash?"
+
+[stg_021.106128]
+Renton
+"Sh-she's fighting the army!"
+
+[stg_021.106176]
+Axel
+"Renton... Take this to that girl."
+
+[stg_021.106240]
+Axel
+"The Compac Drive's expansion part... the Amita Drive."
+
+[stg_021.106320]
+Renton
+"The Amita Drive..."
+
+[stg_021.106352]
+Axel
+"That's right. Put this in, and the Satori will be opened, and that LFO will truly awaken... That's what your father said."
+
+[stg_021.106464]
+Renton
+"Dad did...?!"
+
+[stg_021.106496]
+Axel
+"Go, Renton! Use this, and make them all disappear!!"
+
+[stg_021.106576]
+Axel
+"...What about Renton?"
+
+[stg_021.106624]
+Holland
+"He seems to have lost consciousness, so I carried him to his room."
+
+[stg_021.106688]
+Axel
+"What's it look like where the Nirvash's... whatever that was happened?"
+
+[stg_021.106752]
+Holland
+"It's all pillars of salt. The same as that time... the same as when Master did it."
+
+[stg_021.106832]
+Axel
+"I see..."
+
+[stg_021.106864]
+Holland
+"...It's been a long time. I never thought that the day would come when I'd see you again."
+
+[stg_021.106960]
+Axel
+"...You've got some nerve showing your face here... Eh? Holland...!"
+
+[stg_021.107024]
+Axel
+"Honestly... Every time, you go and turn my life upside down like this. You're a real jinx...!"
+
+[stg_021.107136]
+Holland
+"Just one thing... Just let me say one thing..."
+
+[stg_021.107200]
+Holland
+"Thank you..."
+
+[stg_021.107232]
+Axel
+"...Well, I can more or less guess why you turned up together with the typeZERO."
+
+[stg_021.107328]
+Axel
+"You promised never to show your face again, and you came... Have you made up your mind? So that's why you came here."
+
+[stg_021.107440]
+Axel
+"Now that it's come to this, whatever happens to us, I suppose we can only take our share of the responsibility."
+
+[stg_021.107536]
+Axel
+"...But I want to give Renton, if no one else, an ordinary happiness here."
+
+[stg_021.107632]
+Holland
+"An ordinary happiness, huh...? And you're saying that kid wants this ordinary stuff?"
+
+[stg_021.107712]
+Axel
+"Someday... the day will come when we know which of us is right!"
+
+[stg_021.107776]
+Holland
+"Then why did you have him deliver the Amita Drive? Why did you have that kid deliver it, even if it meant doing something that crazy?"
+
+[stg_021.107888]
+Axel
+"...!"
+
+[stg_021.107920]
+Holland
+"You don't believe that at all. No, you're only covering up what you really believe."
+
+[stg_021.108032]
+Axel
+"Wrong! I seriously think so! Wh-what would a homeless bum like you understand?!"
+
+[stg_021.108144]
+Holland
+"Then why did you keep it hidden away like a treasure?!"
+
+[stg_021.108208]
+Axel
+"Because it was my son who created that thing... the Amita Drive!"
+
+[stg_021.108288]
+Axel
+"The truth is, you don't have the right to hold it! Besides me, the only one who can... is Renton!"
+
+[stg_021.108384]
+Axel
+"...I don't mean to forgive you. But right now, there's no one but you that I can entrust it to...!"
+
+[stg_021.108496]
+Axel
+"Enough... Just go home..."
+
+[stg_021.108544]
+Holland
+"...I'm sorry..."
+
+[stg_021.108576]
+Renton
+"I don't get it... I just don't get it..."
+
+[stg_021.108624]
+Axel
+"Renton, you..."
+
+[stg_021.108656]
+Renton
+"I don't get it... Why Dad made something like that, or why you were hiding it, Gramps..."
+
+[stg_021.108768]
+Renton
+"Why it's come to this... What... what should I..."
+
+[stg_021.108848]
+Holland
+"That's for you to decide."
+
+[stg_021.108896]
+Holland
+"What you believe in and what you make up your mind to do, that's all your own responsibility."
+
+[stg_021.108976]
+Holland
+"It's up to you whether you make the wave or kill it... That's how a lifter's supposed to think, right?"
+
+[stg_021.109056]
+Renton
+"The real... Holland..."
+
+[stg_021.109088]
+Holland
+"You've got your answer already, don't you?"
+
+[stg_021.109136]
+Renton
+"Oh..."
+
+[stg_021.109168]
+Holland
+"You believed in the wave... If you hadn't, you could never have done a Cutback Drop Turn."
+
+[stg_021.109264]
+Holland
+"In the end, you believed in the world. And... the world answered you."
+
+[stg_021.109360]
+Holland
+"Maybe stopping here's an option too. That's a fine decision too... But my master used to say this."
+
+[stg_021.109472]
+Holland
+"...Don't beg for it, win it. Then it shall be given."
+
+[stg_021.109536]
+Axel
+"Holland...! You...!"
+
+[stg_021.109584]
+Renton
+"That's... what Dad left me to remember him by..."
+
+[stg_021.109648]
+Holland
+"...What is it that you believe in?"
+
+[stg_021.109696]
+Holland
+"What did you believe in, inside the Nirvash?"
+
+[stg_021.109760]
+Renton
+"I..."
+
+[stg_021.109792]
+Axel
+"Renton! Don't let him... don't let Holland sweet-talk you!"
+
+[stg_021.109856]
+Holland
+"From here on, it's not something for us to butt in on. The rest is..."
+
+[stg_021.109920]
+Renton
+"I... I..."
+
+[stg_021.109952]
+Eureka
+"Renton..."
+
+[stg_021.109984]
+Renton
+"Eureka..."
+
+[stg_021.110016]
+Eureka
+"You... You really are interesting. Nirvash seems to like you too."
+
+[stg_021.110096]
+Renton
+"Huh...?"
+
+[stg_021.110128]
+Eureka
+"It's been a long time since I met a human like you."
+
+[stg_021.110176]
+Eureka
+"I met a human like you once, long ago. You're just like that human."
+
+[stg_021.110256]
+Renton
+"...Eureka..."
+
+[stg_021.110288]
+Eureka
+"Let's go..."
+
+[stg_021.110320]
+Eureka
+"A good wave's coming soon."
+
+[stg_021.110368]
+Renton
+"...Yeah."
+
+[stg_021.110416]
+ 
+                                - Gekko-Go, hangar -
+
+[stg_021.110464]
+Matthieu
+"Huh..."
+
+[stg_021.110496]
+Stoner
+"Hoo..."
+
+[stg_021.110528]
+Ken-Goh
+"Hmm..."
+
+[stg_021.110560]
+Moondoggie
+"......"
+
+[stg_021.110592]
+Renton
+"U-um...?"
+
+[stg_021.110624]
+Gidget
+"Huh... So this is the kid who made that Eureka laugh..."
+
+[stg_021.110704]
+Hap
+"But he's kinda more..."
+
+[stg_021.110752]
+Hilda
+"...ordinary than I expected."
+
+[stg_021.110784]
+Matthieu
+"...Do something funny."
+
+[stg_021.110816]
+Renton
+"Huh?"
+
+[stg_021.110848]
+Matthieu
+"Nooope, he can't even do funny."
+
+[stg_021.110896]
+Hap
+"Weak character..."
+
+[stg_021.110928]
+Gidget
+"...You know, you're pretty uncool!"
+
+[stg_021.110976]
+Renton
+"What?!"
+
+[stg_021.111008]
+Gidget
+"Let's go, Doggie. This is boring."
+
+[stg_021.111056]
+Moondoggie
+"Tch..."
+
+[stg_021.111088]
+Matthieu
+"After I set it up for him and everything."
+
+[stg_021.111136]
+Renton
+"Wh-what?"
+
+[stg_021.111168]
+Hilda
+"It's not that. He really is an ordinary kid."
+
+[stg_021.111216]
+Hap
+"And here I was wondering what a heavy-duty guy he'd be."
+
+[stg_021.111264]
+Stoner
+"Maybe we overrated him..."
+
+[stg_021.111296]
+Renton
+"Huh? U-um..."
+
+[stg_021.111328]
+Talho
+"......"
+
+[stg_021.111360]
+Renton
+"U-um! You're Talho, aren't you?! The exclusive model of 'ray=out'!"
+
+[stg_021.111456]
+Talho
+"You..."
+
+[stg_021.111488]
+Renton
+"Y-yes!"
+
+[stg_021.111520]
+Talho
+"Sooo lame."
+
+[stg_021.111552]
+Renton
+"Whaaat?!"
+
+[stg_021.111584]
+Holland
+"...Here, this is your tent."
+
+[stg_021.111632]
+Renton
+"A t-tent?"
+
+[stg_021.111664]
+Holland
+"There's no empty room on the Gekko-Go right now. Just sleep around there somewhere."
+
+[stg_021.111744]
+Renton
+"Whaaat?!"
+
+[stg_021.111776]
+Holland
+"In the end, you rolled in here like a runaway. You can put up with that much."
+
+[stg_021.111856]
+Holland
+"Well... I'll dig up some work for you somehow... See ya."
+
+[stg_021.111936]
+Renton
+"N-no way..."
+
+[stg_021.111968]
+Renton
+"Ngah!"
+
+[stg_021.112000]
+Linck
+"......"
+
+[stg_021.112032]
+Renton
+"Wh-why, you...! Kicking people out of the blue..."
+
+[stg_021.112096]
+Eureka
+"Don't do that, Linck."
+
+[stg_021.112128]
+Linck
+"But, Mama! There was somebody I don't know..."
+
+[stg_021.112192]
+Renton
+"From today, I'm a member of Gekkostate too!"
+
+[stg_021.112272]
+Renton
+"Hm? M-Mama...?!"
+
+[stg_021.112320]
+Maurice
+"......"
+
+[stg_021.112352]
+Maeter
+"......"
+
+[stg_021.112384]
+Eureka
+"Maurice, Maeter, Linck... They're my children."
+
+[stg_021.112448]
+Renton
+"Ch-childreeen?!"
+
+[stg_021.112480]
+Renton
+(Sis... It looks like things are pretty tough in Gekkostate...)
+
+[stg_021.112560]
+{HERO}
+"Yep, yep... That's how it's gotta be for the new kid."
+
+[stg_021.112624]
+Holland
+"In the end, he rolled in here like a runaway. He's gotta put up with being the crew's plaything, at least."
+
+[stg_021.112736]
+Holland
+"So, {HERO}... You wanna join Gekkostate too?"
+
+[stg_021.112816]
+{HERO}
+"No way...! I like a life with my feet on the ground."
+
+[stg_021.112880]
+{HERO}
+"For now, give me a ride north... let's see, to the middle of the Pacific. It's not like we're strangers."
+
+[stg_021.112992]
+Holland
+"Hey, hey... We're wanted men."
+
+[stg_021.113040]
+{HERO}
+"I'm in much the same boat."
+
+[stg_021.113072]
+Holland
+"...OK. Looks like you helped out Eureka and that brat, after all."
+
+[stg_021.113168]
+{HERO}
+"Thanks, boss man. No wonder you're the idol of the young."
+
+[stg_021.113232]
+Holland
+"Today's special. ...Well, it wasn't a bad day."
+
+[stg_021.113296]
+Renton
+"So this is Gekkostate..."
+
+[stg_021.113376]
+ 
+                                  - Argama, bridge -
+
+[stg_021.113424]
+Bright
+"What about that phenomenon?"
+
+[stg_021.113472]
+Torres
+"All the KLFs that failed to get away in time were shot down by that LFO."
+
+[stg_021.113552]
+Torres
+"The rest, the Mobile Suits, were all disabled by system failures too, or seem to have exploded from the inside."
+
+[stg_021.113664]
+Bright
+"The Trapar has well and truly bared its fangs, then."
+
+[stg_021.113728]
+Saegusa
+"They say the detailed analysis will be done at PLANT... and they ask us to report on the situation at the scene in detail."
+
+[stg_021.113840]
+Quattro
+"The Seven Swell... An inversion of the Trapar field..."
+
+[stg_021.113904]
+Bright
+"For us, the study of the Trapar itself has only just begun... and we have to run into a disaster like this..."
+
+[stg_021.114032]
+Bright
+"At this rate, I can understand Chairman Dullindal's concern, too, that the '《Summer of Love》' may come again."
+
+[stg_021.114144]
+Quattro
+"The Summer of Love... I hear that it was an abnormal increase of Trapar that occurred before Break the World."
+
+[stg_021.114256]
+Bright
+"...In the Promised Land, which used the Trapar, machines ran wild and lifelines were destroyed everywhere..."
+
+[stg_021.114368]
+Bright
+"That brought chaos and conflicts in many places, and they say it went to the brink of the collapse of the world's order."
+
+[stg_021.114464]
+Quattro
+"And the one who stopped it was the hero, Adrock Thurston..."
+
+[stg_021.114544]
+Bright
+"According to a report from ZAFT's intelligence, the hero Adrock's family home happened to be in that very town of Bellforest."
+
+[stg_021.114672]
+Quattro
+"And Gekkostate visited that town..."
+
+[stg_021.114736]
+Bright
+"So should we take it that Gekkostate does hold some secret to do with the Summer of Love?"
+
+[stg_021.114848]
+Quattro
+"At least Chairman Dullindal must have had some grounds for ordering us and the Minerva to make contact with Gekkostate."
+
+[stg_021.114976]
+Bright
+"Break the World has cut the AEUG's forces drastically. Now we are operating with the cooperation of ZAFT."
+
+[stg_021.115104]
+Quattro
+"That's no different from when we were in our original world. There is always a sponsor in the shadow of a war."
+
+[stg_021.115216]
+Bright
+"I'm not criticizing the situation. At the least, our immediate aims and ZAFT's are the same."
+
+[stg_021.115328]
+Quattro
+"To strike those who distort the way the New Federation's government should be... Our enemies are the Titans and 《Blue Cosmos》."
+
+[stg_021.115424]
+Bright
+"Yes... You could call them the cancer that's eating away at the Federation."
+
+[stg_021.115504]
+Quattro
+"The New Earth Federation is an organization that was born when the largest governments of each world merged."
+
+[stg_021.115584]
+Quattro
+"But its founding meant the same as a military alliance, and the government might as well be called a puppet of the military."
+
+[stg_021.115680]
+Bright
+"And it calls itself the policeman of the world, and intervenes by force in conflicts everywhere..."
+
+[stg_021.115760]
+Bright
+"The truth of which is annexation by force and attacks on the opposition, all in the name of keeping the peace."
+
+[stg_021.115840]
+Quattro
+"As a result, it's no exaggeration to say that the present Earth has been all but unified by the New Federation."
+
+[stg_021.115936]
+Quattro
+"Even those who aren't under its direct control, many countries and organizations, are tied to it in some way, in the form of support."
+
+[stg_021.116048]
+Bright
+"And even the truth gets rewritten just as they want it."
+
+[stg_021.116128]
+Bright
+"The people, who don't know the situation, seem to have been led to believe that the energy of Junius Seven's fall gave rise to the Multiverse."
+
+[stg_021.116256]
+Quattro
+"To think that the former Alliance's filming of ZAFT's movements and ours in that battle would have such lasting effects..."
+
+[stg_021.116368]
+Quattro
+"Thanks to that, public opinion on the Earth has turned completely against ZAFT."
+
+[stg_021.116432]
+Bright
+"It's an utterly absurd story. To use a disaster for propaganda without any scientific basis...!"
+
+[stg_021.116528]
+Quattro
+"And that is why we must fight. By disrupting their movements, we allow the Chairman to make his next move."
+
+[stg_021.116640]
+Bright
+"For the time being, we go on chasing Gekkostate and striking the Titans here and there..."
+
+[stg_021.116736]
+Kamille
+"Captain, I've brought 2nd Lieutenant {HERO_FULL}."
+
+[stg_021.116784]
+{HERO}
+"Excuse me."
+
+[stg_021.116816]
+Bright
+"I suppose I should say... how do you do? You people have saved us so many times, but this is the first time we've met face to face."
+
+[stg_021.116944]
+{HERO}
+"It is I who should thank you, for taking me under your protection in such a dangerous situation."
+
+[stg_021.117024]
+Quattro
+"We've already had a report on your unit's situation from Lieutenant Emma, who took your statement."
+
+[stg_021.117136]
+Bright
+"I'm sorry about Captain Denzel Hammer..."
+
+[stg_021.117200]
+{HERO}
+"To the very end, the Chief showed us what we had to do in this world in chaos."
+
+[stg_021.117280]
+Quattro
+"Unfortunately, on Lieutenant Toby Watson, about whom you inquired, we had no data either."
+
+[stg_021.117392]
+{HERO}
+"I see..."
+
+[stg_021.117424]
+Bright
+"Now then, Lieutenant... If you don't mind, would you lend us your strength?"
+
+[stg_021.117512]
+{HERO}
+"Huh...?"
+
+[stg_021.117536]
+Bright
+"As you know, this Multiverse too is being taken over by the powers around the former Titans."
+
+[stg_021.117632]
+Bright
+"The AEUG, for its part, has taken heavy losses. We are working together with ZAFT, but the truth is that we're short of forces."
+
+[stg_021.117744]
+Bright
+"What you people did, following your conscience after you were transferred to another world, looked like treason to the Titans."
+
+[stg_021.117856]
+Bright
+"As you are being chased by them, I think it would be safer for you to act together with us."
+
+[stg_021.117936]
+Bright
+"In the old world, the AEUG was made up from the start of soldiers who saw the rise of the Titans as a danger."
+
+[stg_021.118032]
+Quattro
+"In other words, we are traitors, just the same as you."
+
+[stg_021.118096]
+{HERO}
+"...I can agree with the AEUG's ideals, and now that I've traveled through this world, I can understand how dangerous the Titans are."
+
+[stg_021.118208]
+{HERO}
+"But there is something that I have to do."
+
+[stg_021.118272]
+Bright
+"The search for your comrade, Lieutenant Toby Watson?"
+
+[stg_021.118336]
+{HERO}
+"That is a part of it too."
+
+[stg_021.118368]
+Bright
+"...I understand. Because the world is as it is, I want to respect the will of the individual."
+
+[stg_021.118464]
+Bright
+"As long as you're on this ship, we guarantee the safety of you and your machine. Ride with us as far as you wish."
+
+[stg_021.118576]
+{HERO}
+"Thank you very much."
+
+[stg_021.118608]
+Bright
+"Do you have anywhere to go?"
+
+[stg_021.118656]
+{HERO}
+"I intend to go north, to the Pacific. Information from all over the world ought to gather there."
+
+[stg_021.118752]
+Quattro
+"Kamille, get a room ready for her. As for her machine, we'll let Astonaige work on it in her presence."
+
+[stg_021.118864]
+Kamille
+"Roger, sir."
+
+[stg_021.118896]
+Quattro
+"And one more thing... Put together the operation data of the Hyaku-Shiki and the Methuss. It will be used to develop that machine."
+
+[stg_021.119008]
+Kamille
+"Then...?"
+
+[stg_021.119040]
+Quattro
+"...Something may always happen. We too need to prepare forces of our own."
+
+[stg_021.119136]
+Kamille
+"If something happens...? Captain, do you suspect Chairman Dullindal?"
+
+[stg_021.119232]
+Quattro
+"It's only insurance. You may not think so, but I admire the Chairman's ability. It's just..."
+
+[stg_021.119328]
+Kamille
+"Just what?"
+
+[stg_021.119360]
+Quattro
+"People who talk in that manner seem to me to have something up their sleeve..."
+
+[stg_021.119440]
+Kamille
+"Captain Quattro, do you need me for something?"
+
+[stg_021.119488]
+Quattro
+"Kamille... Put together the operation data of the Hyaku-Shiki and the Methuss. It will be used to develop that machine."
+
+[stg_021.119600]
+Kamille
+"Understood."
+
+[stg_021.119648]
+ 
+     - New Earth Federation government, Sage Council -
+
+[stg_021.119696]
+Kuzemi
+"Then..."
+
+[stg_021.119728]
+Coda
+"Now that the Seven Swell has been confirmed, there can be no room for doubt about Adrock Thurston's Ageha Plan."
+
+[stg_021.119840]
+Braya
+"...Very well. We shall approve that man's return to his unit."
+
+[stg_021.119904]
+Jamitov
+"Three Sages... Do you say that what awaits this world is ruin?"
+
+[stg_021.119984]
+Coda
+"If we go on standing by with folded arms, it will come to that."
+
+[stg_021.120048]
+Coda
+"We have therefore provided the person best suited to deal with this problem. ...Come in."
+
+[stg_021.120144]
+Dewey
+"It is an honor to meet you, Commander-in-Chief Jamitov. I am Colonel Dewey Novac, formerly of the Predgio Towers Forces."
+
+[stg_021.120256]
+Jamitov
+"So you are the one who will carry on Adrock Thurston's will?"
+
+[stg_021.120336]
+Dewey
+"Whatever world it may be, I intend to devote all my strength to that end."
+
+[stg_021.120432]
+Jamitov
+"...Very well. You may move those in the military who come from the former Predgio Towers Forces under your command."
+
+[stg_021.120528]
+Jamitov
+"If it should be necessary, I will also approve an increase in your strength."
+
+[stg_021.120592]
+Dewey
+"Thank you, Commander-in-Chief."
+
+[stg_021.120640]
+Kuzemi
+"How very generous..."
+
+[stg_021.120672]
+Jamitov
+"If the world collapses, there will be no meaning in our existence either."
+
+[stg_021.120752]
+Braya
+"But if we divert the strength of the former Predgio Towers Forces, will it not cause trouble elsewhere?"
+
+[stg_021.120848]
+Braya
+"The Conflict Zone may be there, but it seems that space is restless."
+
+[stg_021.120928]
+Jamitov
+"That greenhorn of Logos keeps clamoring for us to strike the Coordinators, but there is an order to things."
+
+[stg_021.121024]
+Jamitov
+"To accomplish that, I have provided a man of my own. ...This is a good opportunity, so let me introduce him."
+
+[stg_021.121120]
+Scirocco
+"Excuse me. Commander-in-Chief Jamitov, and the Three Sages, who used to govern the Promised Land."
+
+[stg_021.121216]
+Scirocco
+"It is an honor to be granted an audience."
+
+[stg_021.121280]
+Jamitov
+"This is Captain Paptimus Scirocco. I will have this man command a special unit to crush those who get in our way."
+
+[stg_021.121392]
+Coda
+"To look at him, he seems to be of a different sort from the people of the Titans..."
+
+[stg_021.121472]
+Jamitov
+"This man is back from Jupiter. And he came back alive from the Seven Swell the other day, though he was close to it."
+
+[stg_021.121584]
+Dewey
+"...Well, well. As one would expect of Commander-in-Chief Jamitov's right-hand man."
+
+[stg_021.121664]
+Scirocco
+"I am honored by your praise, but a thing of that sort gave me no trouble at all."
+
+[stg_021.121744]
+Braya
+"Then the measures against the Coralians are entrusted entirely to Dewey Novac."
+
+[stg_021.121824]
+Dewey
+"Understood. I will show you results without fail."
+
+[stg_021.121888]
+Jamitov
+"Scirocco, I give you a unit. Crush those who get in our way without fail."
+
+[stg_021.121968]
+Scirocco
+"Roger. I shall show you what I am capable of."
+
+[stg_021.122032]
+Coda
+"All to give peace to this planet and to this world of chaos..."
+
+[stg_021.122096]
+Scirocco
+(Heh...)
+
+[stg_021.122128]
+Dewey
+(Wait for me, Holland... The king has now returned...)
+

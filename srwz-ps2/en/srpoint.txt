@@ -1,0 +1,333 @@
+[srpoint.0106]
+Each scenario has one SR Point.
+
+[srpoint.0171]
+The condition for getting it is given in "Objective".
+
+[srpoint.0220]
+The share of SR Points you win sets the difficulty, as follows.
+
+[srpoint.0289]
+"HARD"
+
+[srpoint.0320]
+About 80% or more of all points
+
+[srpoint.0357]
+"NORMAL"
+
+[srpoint.0390]
+About 30 to 79% of all points
+
+[srpoint.0429]
+"EASY"
+
+[srpoint.0458]
+Less than about 30% of all points
+
+[srpoint.0506]
+Each pilot has his or her own Spirit Commands.
+
+[srpoint.0567]
+They are used by spending SP, and do many different things.
+
+[srpoint.0628]
+E.g. "Accel"
+
+[srpoint.0649]
+Squad Movement +2, once
+
+[srpoint.0682]
+"Vigor"
+
+[srpoint.0699]
+Recovers 30% of own maximum HP
+
+[srpoint.0740]
+"Focus"
+
+[srpoint.0757]
+For one turn, hit and evade rates go up by 30%
+
+[srpoint.0812]
+As pilots go up in level they learn new Spirit Commands, and their
+
+[srpoint.0877]
+maximum SP increases too.
+
+[srpoint.0922]
+With "Save", the state of a map can be saved to the memory card (PS2).
+
+[srpoint.0989]
+ 
+
+[srpoint.1010]
+You go back to the saved state with "CONTINUE" on the title screen.
+
+[srpoint.1077]
+ 
+
+[srpoint.1094]
+And if you press these buttons together on a map,
+
+[srpoint.1147]
+you go back to the state you saved with "Save".
+
+[srpoint.1196]
+R1, R2, L1, L2,
+
+[srpoint.1253]
+START and SELECT (keep holding SELECT)
+
+[srpoint.1322]
+The basic Formation, which squads have when they enter the map.
+
+[srpoint.1375]
+The members drop back, and the leader does most of the fighting.
+
+[srpoint.1432]
+The members cannot join in attacks, but have a bonus in defense.
+
+[srpoint.1495]
+It has these features.
+
+[srpoint.1522]
+- Squad Att.
+
+[srpoint.1541]
+Cannot be used
+
+[srpoint.1558]
+- Sup. Defend
+
+[srpoint.1577]
+Can be used (takes the skill "Support Defend")
+
+[srpoint.1624]
+- All Attacks
+
+[srpoint.1645]
+Damage to members -20%
+
+[srpoint.1678]
+- Notes
+
+[srpoint.1697]
+Members' evade rate +20%
+
+[srpoint.1728]
+Tri-Charge can be used
+
+[srpoint.1770]
+A Formation with the leader at the center.
+
+[srpoint.1815]
+The members assist the leader's attack.
+
+[srpoint.1856]
+Good for concentrating attacks on one enemy.
+
+[srpoint.1907]
+It has these features.
+
+[srpoint.1934]
+- Squad Att.
+
+[srpoint.1953]
+Can be used (on one enemy,
+
+[srpoint.1982]
+     members' attack -50%)
+
+[srpoint.2015]
+- Sup. Defend
+
+[srpoint.2034]
+Can be used (takes the skill "Support Defend")
+
+[srpoint.2081]
+- All Attacks
+
+[srpoint.2102]
+Damage to the leader -20%
+
+[srpoint.2135]
+- Notes
+
+[srpoint.2154]
+In a Squad Attack, the leader's attack has
+
+[srpoint.2201]
+hit rate +20%
+
+[srpoint.2224]
+If a unit of the squad has a barrier, it covers all of them
+
+[srpoint.2275]
+ 
+
+[srpoint.2314]
+A Formation with the leader and the members spread out.
+
+[srpoint.2365]
+The leader and the members each attack an enemy.
+
+[srpoint.2410]
+Good for when you want to sweep away an enemy squad.
+
+[srpoint.2457]
+It has these features.
+
+[srpoint.2484]
+- Squad Att.
+
+[srpoint.2503]
+Can be used
+
+[srpoint.2518]
+(each attacks its own target;
+
+[srpoint.2549]
+  members' attack -20%)
+
+[srpoint.2582]
+- Sup. Defend
+
+[srpoint.2601]
+Cannot be used
+
+[srpoint.2618]
+- All Attacks
+
+[srpoint.2639]
+Damage to members -50%
+
+[srpoint.2682]
+Each of the three Formations has one it beats and one it loses to.
+
+[srpoint.2755]
+They go "Tri, Center, Wide, Tri...", each beating the next, and you get a bonus
+
+[srpoint.2826]
+when you attack the one yours beats.
+
+[srpoint.2875]
+Tri
+
+[srpoint.2890]
+Can use the Tri-Charge
+
+[srpoint.2921]
+Squad Att.
+
+[srpoint.2949]
+Sup. Def.
+
+[srpoint.2977]
+Center
+
+[srpoint.2994]
+Attacks one unit together
+
+[srpoint.3025]
+Squad Att.
+
+[srpoint.3042]
+   ○
+
+[srpoint.3053]
+ Sup. Def.
+
+[srpoint.3070]
+ ○
+
+[srpoint.3081]
+Wide
+
+[srpoint.3096]
+Attacks the whole squad
+
+[srpoint.3125]
+Squad Att.
+
+[srpoint.3142]
+   ○
+
+[srpoint.3153]
+ Sup. Def.
+
+[srpoint.3181]
+Battleships and single units take no Formation,
+
+[srpoint.3242]
+so they are left out of this.
+
+[srpoint.3290]
+Press the SELECT button on the stat screens, the unit list and so on to
+
+[srpoint.3359]
+show the data help, where you can read about terms, stats and controls
+
+[srpoint.3420]
+in detail.
+
+[srpoint.3449]
+While the general commands or a unit's commands are shown,
+
+[srpoint.3498]
+press the SELECT button to show the command help, which explains each
+
+[srpoint.3565]
+of the commands.
+
+[srpoint.3610]
+When the game is over you start the map again,
+
+[srpoint.3671]
+but what you won before that,
+
+[srpoint.3710]
+credits, PP, EXP and kills
+
+[srpoint.3745]
+ 
+
+[srpoint.3756]
+is carried over.
+
+[srpoint.3781]
+But when you try again with these carried over, you cannot get the SR
+
+[srpoint.3844]
+Point.
+
+[srpoint.3882]
+In "Strategy Q&A",
+
+[srpoint.3911]
+tips and facts useful for clearing the game
+
+[srpoint.3950]
+            are
+
+[srpoint.3961]
+put together.
+
+[srpoint.3988]
+There are two ways to get there.
+
+[srpoint.4023]
+1. On the title screen choose "LIBRARY",
+
+[srpoint.4076]
+and then "Strategy Q&A".
+
+[srpoint.4117]
+2. During the Intermission, under "Options"
+
+[srpoint.4166]
+choose "Library",
+
+[srpoint.4201]
+and then "Strategy Q&A".
+

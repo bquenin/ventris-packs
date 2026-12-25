@@ -1,0 +1,90 @@
+[messages.3399984]
+<{%s}>
+
+[messages.3404040]
+{%d}:{%s}
+
+[messages.3406056]
+(+{%d})
+
+[messages.3406976]
+{%2d} squads
+
+[messages.3411808]
+It becomes "{%s} L{%s}+{%s}".
+
+[messages.3411840]
+It becomes "{%s}+{%s}".
+
+[messages.3411872]
+"{%s}+1" is learned.
+
+[messages.3411904]
+"{%s}" is learned.
+
+[messages.3411936]
+"{%s}" is overwritten and lost.
+
+[messages.3420808]
+{%s} credits gained
+
+[messages.3420824]
+{%s} BS gained
+
+[messages.3421264]
+Got the Refit Parts "{%s}{%s}".
+
+[messages.3421296]
+Got "{%s}".
+
+[messages.3422672]
+To Stage {%s}, "{%s}"
+
+[messages.3422688]
+Stage {%s}, "{%s}"
+
+[messages.3422704]
+Stage {%s}, "
+
+[messages.3423952]
+"{%s}": choose an allied {%s}.
+
+[messages.3424560]
+{%s}L{%s}
+
+[messages.3424568]
+{%s}+{%s}
+
+[messages.3424576]
+{%s}L{%s}+{%s}
+
+[messages.3424656]
+{%s} / {%s}
+
+[messages.3428208]
+~"{%s}": Choose Unit~
+
+[messages.3428240]
+~"{%s}": Choose Squad~
+
+[messages.3429808]
+{%s}L
+
+[messages.3433016]
+~Stage {%s}
+
+[messages.3434152]
+Search <{%s}>
+
+[messages.3437200]
+~[Options] {%s}~
+
+[messages.3438376]
+{%s} / {%s}
+
+[messages.3439120]
+{%s} / {%s}
+
+[messages.3439144]
+{%s}/{%s}
+

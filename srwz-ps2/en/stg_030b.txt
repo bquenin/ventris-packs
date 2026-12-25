@@ -1,0 +1,1256 @@
+[stg_030b.34432]
+Gain
+"Not bad, Gainer! For Sara, you'd put your life on the line, is that it?!"
+
+[stg_030b.34512]
+Gainer
+"It's no use trying to rattle me with words like that!"
+
+[stg_030b.34576]
+Gain
+"Then see if you can keep up with this running of mine!"
+
+[stg_030b.34640]
+Cona
+"Go for it, Gain! Leave that Gainer in the dust!!"
+
+[stg_030b.34704]
+Ana
+"You mustn't lose, Gainer! It's your chance to put Gain in his place!"
+
+[stg_030b.34784]
+Kotsett
+"It's getting exciting, young lord. All of the People have their eyes on this race."
+
+[stg_030b.34880]
+Guin
+"The effect is greater than I imagined. I'm impressed by Gain's skill."
+
+[stg_030b.34960]
+Kotsett
+"Now then... The race is already halfway..."
+
+[stg_030b.35008]
+Kotsett
+"Gain and Gainer both keep up their war of words, and pass their sashes to the next runners at almost the same time!"
+
+[stg_030b.35120]
+Gengoro
+"Look, Mother. Next it's a battle between Kappei and Ichitaro."
+
+[stg_030b.35184]
+Hanae
+"Go, Kappei! Don't lose, Ichitaro! Do your best, both of youuu!!"
+
+[stg_030b.35264]
+Umee
+"This keeps those of us watching busy too."
+
+[stg_030b.35312]
+Kappei
+"Heh heh, Ichi! I'm no match for you in brains, but I won't lose in a foot race!"
+
+[stg_030b.35408]
+Ichitaro
+"Kappei! Neither battle nor the Ekiden is something you do all by yourself!"
+
+[stg_030b.35472]
+Ichitaro
+"You get carried away and do nothing but have your own way, and we're going to teach you that!"
+
+[stg_030b.35552]
+Chill
+"They're all really fired up!"
+
+[stg_030b.35600]
+Jabby
+"I'd heard that this was only recreation, but..."
+
+[stg_030b.35680]
+Captain
+"This fervor... It is real combat itself!"
+
+[stg_030b.35728]
+Mome
+"Ah! Master Kei's next!"
+
+[stg_030b.35760]
+Shaya
+"For Team Sara, it's Mimsy."
+
+[stg_030b.35808]
+Kei
+"Hey, Mimsy! Let's both do our best!"
+
+[stg_030b.35856]
+Mimsy
+"Don't talk to me. You and I are enemies!"
+
+[stg_030b.35920]
+Kei
+"Then it's a match between you and me! The one who loses goes on a date with the one who wins! Here I go!"
+
+[stg_030b.36000]
+Mimsy
+"That way only you come out ahead, Kei!"
+
+[stg_030b.36048]
+Kei
+"Ha ha ha! See if you can catch me!"
+
+[stg_030b.36096]
+Mimsy
+"Hey! Wait right there!!"
+
+[stg_030b.36144]
+Slay
+"What's he doing, that Kei?!"
+
+[stg_030b.36192]
+Shaya
+"Slay... You should have run too."
+
+[stg_030b.36256]
+Slay
+"Oh... I..."
+
+[stg_030b.36288]
+Leeg
+"The times being what they are, I think it's necessary to show that you can act, too."
+
+[stg_030b.36352]
+Slay
+"......"
+
+[stg_030b.36384]
+Kotsett
+"The race is about to reach its climax! It's finally the last runners before the anchors!"
+
+[stg_030b.36480]
+Guin
+"This will be the key that decides the match. Let's watch closely."
+
+[stg_030b.36544]
+Toby
+"Go for it, {HERO}! You're representing Glory Star, after all!"
+
+[stg_030b.36624]
+{HERO}
+(Toby... Please watch me. I'm... going to run for Glory Star and for you...!)
+
+[stg_030b.36720]
+Mel
+"Fight, Darling!! If you don't run your best, there'll be no dinner for you!"
+
+[stg_030b.36800]
+{HERO}
+"Get the camera ready, Mel! I'll show you a run by The Heat that'll even melt the snow!"
+
+[stg_030b.36896]
+Elchi
+"Wait a minute! It's too early for the fireworks at the goal!"
+
+[stg_030b.36960]
+Kihel
+"Captain Elchi! That is cannon fire!"
+
+[stg_030b.37008]
+Heizaemon
+"This is bad! Everyone, get back to the ship!"
+
+[stg_030b.37056]
+Gainer
+"An Overman?!"
+
+[stg_030b.37088]
+Gain
+"Saint Regan's Golem...! And a commander unit at that!"
+
+[stg_030b.37152]
+Asuham
+"Can you hear me, Black Southern Cross?!"
+
+[stg_030b.37200]
+Jiron
+"That guy... Is he calling Gain?"
+
+[stg_030b.37248]
+Asuham
+"I am Asuham Boone! I have been waiting for this day, to bring judgment down on you!"
+
+[stg_030b.37344]
+Asuham
+"If you have a shred of conscience, face me fair and square!"
+
+[stg_030b.37424]
+Maria
+"Is he... challenging him to a duel?!"
+
+[stg_030b.37472]
+Koji
+"Looks like it."
+
+[stg_030b.37504]
+Mamado
+"That explains everything...!"
+
+[stg_030b.37552]
+Mamado
+"Saint Regan didn't attack in earnest because they were waiting for Gain to come back!"
+
+[stg_030b.37664]
+Gain
+"If it's big brother Asuham Boone who's come, then I'd better go out there."
+
+[stg_030b.37744]
+Gainer
+"If Gain's accepted, does that mean that those two... knew each other in the past?"
+
+[stg_030b.37824]
+Asuham
+"It's been a long time, Gain Bijou. As you've accepted my challenge, it seems you had a little conscience left."
+
+[stg_030b.37936]
+Gain
+"That's not it. I've only come to give fitting thanks to the guy who wrecked our nice event."
+
+[stg_030b.38048]
+Gain
+"More to the point, you said fair and square, so if I win, you'll withdraw quietly, right?"
+
+[stg_030b.38144]
+Asuham
+"Of course. ...Though I don't think that such a thing could happen."
+
+[stg_030b.38208]
+Kappei
+"Gain! I'm coming to help you right now!"
+
+[stg_030b.38272]
+Gain
+"Stay out of it, Kappei! This is a duel!"
+
+[stg_030b.38336]
+Asuham
+"That's right! For Karin and for her daughter too, I'll bring you down here!"
+
+[stg_030b.38416]
+Gain
+"Her daughter...?"
+
+[stg_030b.38448]
+Gain
+"Did you say daughter?!"
+
+[stg_030b.38480]
+Shaya
+"Wh-what should we do, Mr. Heizaemon?"
+
+[stg_030b.38528]
+Heizaemon
+"As it's a private fight, I don't think there's any need for us to meddle. Everyone, stand by as you are."
+
+[stg_030b.38640]
+Ana
+"What cheering...!"
+
+[stg_030b.38672]
+Lioubov
+"It looks like the citizens too mean to watch the duel."
+
+[stg_030b.38752]
+Asuham
+"Very well! People, watch with your own eyes as the Contractor meets his end!"
+
+[stg_030b.38848]
+Gain
+"Wait a minute, Asuham!"
+
+[stg_030b.38896]
+Asuham
+"Here I come, Gain Bijou! This silver-white land is your grave!"
+
+[stg_030b.38976]
+Gain
+"So you're as quick to jump to conclusions as ever! There's nothing for it but to take you on!"
+
+[stg_030b.39056]
+Asuham
+"Ngh! Nwooooooh!"
+
+[stg_030b.39104]
+Gain
+"That settles it, Asuham. If you withdraw quietly, I'll spare your life, at least."
+
+[stg_030b.39184]
+Gain
+"So, about this daughter of Karin's..."
+
+[stg_030b.39232]
+Asuham
+"Curse you, Gain! Do you mean to show me mercy?!"
+
+[stg_030b.39296]
+Chill
+"It's the enemyyy! There's an awful lot of them!"
+
+[stg_030b.39344]
+Jiron
+"It's not just the Railway! They've even got Landships!"
+
+[stg_030b.39408]
+Horla
+"Ha ha ha, Jiron! So you came back to Siberia to get beaten by me!"
+
+[stg_030b.39488]
+Elchi
+"Oh no! Is that Horla?!"
+
+[stg_030b.39536]
+Rag
+"Knowing him, this time he wagged his tail for that Saint Regan and got himself hired."
+
+[stg_030b.39632]
+Blume
+"Come to think of it, even his Landship's gotten a little better."
+
+[stg_030b.39712]
+Geraba
+"B-Bro! They've found out what we're doing!"
+
+[stg_030b.39776]
+Horla
+"You idiot! If you say things you shouldn't, it's the same as saying 'yes, that's right!'"
+
+[stg_030b.39872]
+Horla
+"And as long as we're on a Landship, call me Captain!"
+
+[stg_030b.39952]
+Geraba
+"S-sorry, Br... Captain!"
+
+[stg_030b.40000]
+Shaya
+"Never mind that funny pair over there... What are we going to do about this huge army?!"
+
+[stg_030b.40080]
+Gain
+"What's this, Asuham?! Wasn't it a one-on-one fight?!"
+
+[stg_030b.40160]
+Asuham
+"That was only between you and me. From here on, I'm carrying out my duty as captain of Saint Regan!"
+
+[stg_030b.40272]
+Sara
+"What's thaaat?! You can't get away with selfish logic like that!"
+
+[stg_030b.40336]
+Gauli
+"All units, launch! Hurry!!"
+
+[stg_030b.40384]
+Asuham
+"I won't let you! I'll finish you off before you can! All forces, begin the attack!"
+
+[stg_030b.40464]
+???
+"That is hardly fair, now, is it?"
+
+[stg_030b.40512]
+Bello
+"What's that?! A train?!"
+
+[stg_030b.40560]
+Kejinan
+"Aaah! It's him!"
+
+[stg_030b.40608]
+Roger
+"Big O, it's showtime!!"
+
+[stg_030b.40656]
+{HERO}
+"Big O! Is it Roger Smith?!"
+
+[stg_030b.40704]
+Roger
+"{HERO_FULL}, what a coincidence to meet you in a place like this."
+
+[stg_030b.40752]
+Toby
+"Do you know him, {HERO}?"
+
+[stg_030b.40784]
+{HERO}
+"They're the first people I met in this world. They helped me in a city called Paradigm City."
+
+[stg_030b.40880]
+Toby
+"Paradigm...?"
+
+[stg_030b.40912]
+{HERO}
+"That big black guy! Is it Roger, the boss man?!"
+
+[stg_030b.40976]
+Mel
+"Do you know him, Darling?"
+
+[stg_030b.41024]
+{HERO}
+"You could say so. He was good to me in a city called Paradigm City."
+
+[stg_030b.41104]
+Mel
+"Paradigm...?"
+
+[stg_030b.41136]
+Joseph
+(I've seen a mechanical giant like that one... somewhere...)
+
+[stg_030b.41200]
+Joseph
+(That's right...! It was when I was investigating Lost Mountain with Sid...)
+
+[stg_030b.41280]
+Asuham
+"Who are you?! Do you mean to get in the way of us of Saint Regan?!"
+
+[stg_030b.41360]
+Roger
+"First, let me answer your first question. My name is Roger Smith, Negotiator."
+
+[stg_030b.41456]
+Kejinan
+"Negotiator, my foot! You're the 'Men in Black,' that's who you are!"
+
+[stg_030b.41536]
+Shaya
+"The Men in Black... You mean the outlaws who use the Railway's tracks without asking?!"
+
+[stg_030b.41632]
+Norman
+"That is not accurate. This Prairie Dog has been modified so that it can run in places other than the tracks as well."
+
+[stg_030b.41760]
+Roger
+"It is quite all right for there to be a train that does not run on tracks. That, too, is freedom."
+
+[stg_030b.41840]
+Kejinan
+"Don't talk crap! Then don't use the Railway's tracks!"
+
+[stg_030b.41920]
+Roger
+"It is true that I have borrowed your tracks. But that was only because there were tracks where I was going, and I advanced along them."
+
+[stg_030b.42032]
+Enge
+"That's what you call a free ride!"
+
+[stg_030b.42096]
+Roger
+"Then, on to the next question... Let me answer the one about my purpose."
+
+[stg_030b.42160]
+Jaboli
+"That's not fair! He just slid right past the subject!"
+
+[stg_030b.42208]
+Dorothy
+"...So she says."
+
+[stg_030b.42256]
+Roger
+"It is the theory of negotiation to keep up the conversation at your own pace, Dorothy."
+
+[stg_030b.42336]
+Gach
+"Roger Smith! Could it be you, the jack-of-all-trades?!"
+
+[stg_030b.42400]
+Roger
+"Please make no mistake. It is true that I take on the arbitration, negotiation and resolution of every sort of case..."
+
+[stg_030b.42512]
+Roger
+"But not as a jack-of-all-trades. Strictly as a Negotiator."
+
+[stg_030b.42592]
+Gain
+"In short, you were asked to be a bodyguard while we were away?"
+
+[stg_030b.42672]
+Roger
+"The request that I accepted was for negotiation. Let me make that point quite clear."
+
+[stg_030b.42752]
+Asuham
+"Enough! In other words, you're on the Yapan Ceiling's side! Zakki! Attack him too!"
+
+[stg_030b.42848]
+Zakki
+"Roger!"
+
+[stg_030b.42880]
+Norman
+"What will you do, Master Roger?"
+
+[stg_030b.42928]
+Roger
+"I am dealing with an unfair man. Regrettably, the negotiations have broken down before they could even begin."
+
+[stg_030b.43024]
+Dorothy
+"So the negotiation failed this time too, in the end."
+
+[stg_030b.43088]
+Roger
+"Most of the blame lies with the other side. It may sound like an excuse, but let me make that much clear."
+
+[stg_030b.43184]
+Roger
+"Norman! You fall back with Dorothy."
+
+[stg_030b.43248]
+Norman
+"Then I shall go and begin the preparations for dinner."
+
+[stg_030b.43328]
+Roger
+"I am getting rather tired of borscht. Make it something else, please."
+
+[stg_030b.43392]
+Norman
+"Certainly."
+
+[stg_030b.43424]
+Asuham
+"So you mean to defy us to the end?!"
+
+[stg_030b.43472]
+Roger
+"It may be a verbal one, but the contract with the Yapan Ceiling has been concluded. I am merely acting in accordance with it."
+
+[stg_030b.43584]
+Roger
+"But is it all right, I wonder? To be dealing only with me..."
+
+[stg_030b.43648]
+Asuham
+"What?!"
+
+[stg_030b.43680]
+Maria
+"Thank you, Men in Black! Thanks to you, we gained time to launch!"
+
+[stg_030b.43776]
+Koji
+"In this case it's the singular, so he's not the Men in Black, but the Man in Black."
+
+[stg_030b.43856]
+Kei
+"The 'Man in Black'... I feel like I've heard that somewhere..."
+
+[stg_030b.43920]
+Sara
+"In a battle like this...!"
+
+[stg_030b.43952]
+Adette
+"If you crush the head, it's all over!!"
+
+[stg_030b.44000]
+Gainer
+"Sara! And Adette too!"
+
+[stg_030b.44064]
+Gain
+"What are you two up to?"
+
+[stg_030b.44112]
+Sara
+"It's just as we said before! Gain, let's go for the enemy's captain!"
+
+[stg_030b.44192]
+Adette
+"Now that it's come to this, there's no duel anymore! We'll lend a hand too!"
+
+[stg_030b.44272]
+Gain
+"Roger that. With a beauty on each arm, a man gets fired up."
+
+[stg_030b.44336]
+Toby
+"That's perfect! From here on, it's the continuation of the Ekiden!"
+
+[stg_030b.44416]
+Jiron
+"Aaall right! So the team that takes down the most enemies wins!"
+
+[stg_030b.44496]
+Kei
+"I'm in on that contest!"
+
+[stg_030b.44528]
+Roger
+"I do not know what this is about, but I shall serve as the judge."
+
+[stg_030b.44592]
+{HERO}
+"That's perfect! From here on, let's go on with the Ekiden!"
+
+[stg_030b.44672]
+Asuham
+"Damn you! As if I could lose to people who treat it as half a game!"
+
+[stg_030b.44752]
+Gain
+"Big brother Asuham Boone! If you underestimate the games these guys play, you'll be in for a world of hurt!"
+
+[stg_030b.44848]
+Asuham
+"Silence, Gain! I'll make you feel my power anew!"
+
+[stg_030b.44928]
+Gain
+"Anybody who's fighting an Overman for the first time, be careful! They use Overskills!"
+
+[stg_030b.45024]
+Gain
+"When you fight an Overman, you've got to check the opponent's Overskill!"
+
+[stg_030b.45120]
+Asuham
+"Here I come! I'll bury both the Men in Black and the People of Wulgusk with my own hands!"
+
+[stg_030b.45216]
+Roger
+"I shall not let you!"
+
+[stg_030b.45248]
+Roger
+"Big O! Action!!"
+
+[stg_030b.45296]
+Asuham
+"Curse you, Gain! As we've been interrupted, that's enough for today!"
+
+[stg_030b.45376]
+Gain
+"Wasn't it you who butted in first, Asuham?"
+
+[stg_030b.45456]
+Asuham
+"Next time! Next time I'll avenge Karin with my own hands!"
+
+[stg_030b.45536]
+Gain
+"He's as quick to jump to conclusions as ever, that brother of hers..."
+
+[stg_030b.45600]
+Sara
+"Take that! Saint Regan or not, we won't lose!"
+
+[stg_030b.45680]
+Adette
+"Siberia's our turf. There's nothing a little lordling from the Center could do about it."
+
+[stg_030b.45792]
+Gainer
+"They're both so tough..."
+
+[stg_030b.45840]
+Kei
+"So, Mr. Negotiator, what's the result of the contest?"
+
+[stg_030b.45904]
+Roger
+"Then allow me to announce it..."
+
+[stg_030b.45952]
+Roger
+"Judge Black! The winner is Sara Kodama's team!"
+
+[stg_030b.46016]
+Sara
+"We did it! Team Kodama! Hey, hey, hooo!"
+
+[stg_030b.46080]
+Gainer
+"Hooo!"
+
+[stg_030b.46112]
+Sochie
+"Hooo!"
+
+[stg_030b.46144]
+Adette
+"I can't accept a contest like that! It's only something that got tacked on afterward!"
+
+[stg_030b.46224]
+Sara
+"Then let's settle it properly with the Ekiden! We'll run it one more time!"
+
+[stg_030b.46320]
+Maria
+"Whaaat?! We're going to run again?!"
+
+[stg_030b.46368]
+Sara
+"Now that it's come to this, we're doing it all the way! I'm going to beat her to a pulp!"
+
+[stg_030b.46464]
+Adette
+"You've got nerve, little lady! I'll turn the tables on you!"
+
+[stg_030b.46544]
+Kei
+(Boy, there's no way I could voice an objection here...)
+
+[stg_030b.46608]
+Gainer
+(So I guess those two are alike after all...)
+
+[stg_030b.46672]
+Roger
+"Judge Black! The winner is Adette Kistler's team!"
+
+[stg_030b.46736]
+Adette
+"All right!!"
+
+[stg_030b.46768]
+Blume
+"We did it, Adette!"
+
+[stg_030b.46816]
+Kei
+"Long live Captain Adette!"
+
+[stg_030b.46848]
+Sara
+"Wait a minute! That's got nothing at all to do with the Ekiden!"
+
+[stg_030b.46928]
+Adette
+"If you've got a complaint, then let's run it one more time and settle it with the Ekiden!"
+
+[stg_030b.47024]
+Ichitaro
+"W-we're going to run again?!"
+
+[stg_030b.47072]
+Adette
+"Don't grumble at me! If you whine over a little thing like that, you'll never make it in Team Adette!"
+
+[stg_030b.47184]
+Maaie
+"Whaaat?! Don't tell me that we're her henchmen for good now?!"
+
+[stg_030b.47264]
+Sara
+"Aaall right! We'll settle it once and for all here!"
+
+[stg_030b.47328]
+Koji
+(It's no good... They're both completely heated up...)
+
+[stg_030b.47392]
+Roger
+"Judge Black! A draw! This contest is a tie!"
+
+[stg_030b.47456]
+Sara
+"Whaaat?!"
+
+[stg_030b.47488]
+Loran
+"What's wrong with that? It means that both teams did their best."
+
+[stg_030b.47568]
+Adette
+"What are you talking about?! It's because we did our best that there's no point if it isn't settled!"
+
+[stg_030b.47664]
+Sara
+"That's right! If that's how it is, we go back to the start, and settle it with the Ekiden!"
+
+[stg_030b.47744]
+Ichitaro
+"P-please, have mercy. My body's all worn out already..."
+
+[stg_030b.47808]
+Sara
+"Let's go, Team Kodama! We're going to settle it once and for all!"
+
+[stg_030b.47888]
+Sara
+"Hurry up and give in!"
+
+[stg_030b.47936]
+Adette
+"Same to you! Don't you act big, you brat who came crawling back!!"
+
+[stg_030b.48000]
+Ana
+"Do your best, both of youuu! The goal's right over theeere!"
+
+[stg_030b.48064]
+Kotsett
+"But, young lord. Wouldn't those two go faster if they ran normally, instead of getting in each other's way?"
+
+[stg_030b.48160]
+Guin
+"Once it comes to this, it's a matter of pride. Their aim must be not just to win, but to crush the other utterly."
+
+[stg_030b.48272]
+Kihel
+"What a wonderful fighting spirit... Is that what I should say...?"
+
+[stg_030b.48336]
+Sara
+"...In a contest like this, it's youth that counts!"
+
+[stg_030b.48384]
+Adette
+"As if these supple, well-trained legs could lose to a brat!"
+
+[stg_030b.48448]
+Gainer
+"Go for it, Sara!"
+
+[stg_030b.48496]
+Gain
+"Adette! Show us a woman's pride!"
+
+[stg_030b.48560]
+Koji
+"Fight, Sara!"
+
+[stg_030b.48592]
+Jiron
+"Don't lose, Adette!"
+
+[stg_030b.48624]
+Elchi
+"Go for iiit! The goal's right in front of youuu!"
+
+[stg_030b.48680]
+Chiyonishiki
+"!"
+
+[stg_030b.48704]
+Linxes
+"!"
+
+[stg_030b.48720]
+Fatman
+"Eeelllchiii!!"
+
+[stg_030b.48768]
+Captain
+"And it is a gooooooal!!"
+
+[stg_030b.48816]
+Chill
+"Yaaay! The winner is Fatman!!"
+
+[stg_030b.48864]
+Fatman
+"!"
+
+[stg_030b.48896]
+Elchi
+"Well done, Fatman! You ran every leg all by yourself! That's my Fatman!"
+
+[stg_030b.48976]
+Mome
+"That was amazing, Master Fatman! You were so cool!"
+
+[stg_030b.49040]
+Shaya
+"Truly an iron man... no, a superman!"
+
+[stg_030b.49088]
+Kihel
+"Please accept my highest praise for that valiant figure of yours."
+
+[stg_030b.49152]
+Fatman
+"~~~"
+
+[stg_030b.49184]
+Sara
+"Wh-what's... that supposed to be...?"
+
+[stg_030b.49216]
+Adette
+"Is an ending like this allowed...?"
+
+[stg_030b.49264]
+Zakki
+"Good grief...! This is what happens when the captain mixes personal feelings into his duty...!"
+
+[stg_030b.49344]
+Zakki
+"We'll withdraw here, and work out our plan again!"
+
+[stg_030b.49408]
+Horla
+"Th-this is bad! The Landship that Captain Asuham gave me!"
+
+[stg_030b.49488]
+Horla
+"Damn it! It's not worth my life! I'm escaping!!"
+
+[stg_030b.49552]
+Rag
+"That guy... wrecked his Landship again."
+
+[stg_030b.49616]
+Blume
+"Maybe he's just not cut out to be a captain?"
+
+[stg_030b.49680]
+Daiku
+"That's right. Aah, what a waste..."
+
+[stg_030b.49728]
+Kejinan
+"D-damn iiit! And they'd gone and gotten me a new model of Dobeck!"
+
+[stg_030b.49824]
+Kejinan
+"It can't be helped! I'm falling back!"
+
+[stg_030b.49872]
+Enge
+"Th-this is bad! If I've wrecked a new model, my rating's going to drop again!"
+
+[stg_030b.49952]
+Enge
+"I'm falling back while it still moves!"
+
+[stg_030b.49984]
+Jaboli
+"I-if I lose in a place like this, I'll be betraying Lord Asuham's hopes!"
+
+[stg_030b.50080]
+Jaboli
+"But I do value my life after all! I'm falling baaack!"
+
+[stg_030b.50144]
+Geraba
+"Th-this is bad! If I go home like this, I'll get lectured by Bro again!"
+
+[stg_030b.50224]
+Geraba
+"Damn iiit! You guys should've just never come back!!"
+
+[stg_030b.50304]
+Gain
+"But this takes me back, Asuham! So you'd been thrown into this world too!"
+
+[stg_030b.50400]
+Asuham
+"I'm not here to talk about stupid old times with you!"
+
+[stg_030b.50480]
+Asuham
+"My aim is one thing only! To punish you!"
+
+[stg_030b.50544]
+Gain
+"Hey, hey! As captain of Saint Regan, don't you have to stop the Exodus?!"
+
+[stg_030b.50640]
+Asuham
+"That comes second! Die, Gain Bijou!"
+
+[stg_030b.50704]
+Gain
+"You've sunk low, Asuham! To use even dirty tricks to carry out your duty!"
+
+[stg_030b.50800]
+Asuham
+"You are the root of it all! My life, and my beloved sister's, were destroyed by you!"
+
+[stg_030b.50896]
+Gain
+"You're exaggerating! What went on between me and Karin has got nothing to do with you!"
+
+[stg_030b.50992]
+Asuham
+"Don't speak my sister's name so lightly! You beast!"
+
+[stg_030b.51056]
+Gainer
+"Does he... have some old score with Gain?!"
+
+[stg_030b.51104]
+Asuham
+"You, Overman with the hair! If you get in the way of my battle with Gain, I'll crush you first!"
+
+[stg_030b.51216]
+Gainer
+"Like the King Gainer would ever lose to someone who fights out of personal feelings like thaaat!"
+
+[stg_030b.51296]
+Adette
+"Kejinan! Do you think you can beat me?!"
+
+[stg_030b.51360]
+Kejinan
+"Uoooh, Sis! I'll beat you, and prove that I'm a strong man!"
+
+[stg_030b.51456]
+Adette
+"Just you try it, if you can! Show me your guts!"
+
+[stg_030b.51536]
+Enge
+"Let's stop this, Sis! Now that even Saint Regan's come out, there's absolutely no chance for the Exodus!"
+
+[stg_030b.51648]
+Adette
+"Answer me, Enge! Since when has the Railway Guard been the Center's pet dog?!"
+
+[stg_030b.51744]
+Enge
+"Th-that's..."
+
+[stg_030b.51776]
+Adette
+"If you're a man, don't give in to rank and power, and show me that you can stick to what you mean! Learn from the Yapan Ceiling!"
+
+[stg_030b.51888]
+Adette
+"Now that's unusual, Jaboli! You, coming out to the front line?"
+
+[stg_030b.51968]
+Jaboli
+"I am no longer the Jaboli that you knew, sister!"
+
+[stg_030b.52032]
+Jaboli
+"I'm fighting for Lord Asuham!"
+
+[stg_030b.52096]
+Adette
+"So you went and fell head over heels for a man from the Center...! Good grief... That's just like you, Jaboli!!"
+
+[stg_030b.52208]
+Kappei
+"Uchuta, Keiko! You'd better back me up properly!"
+
+[stg_030b.52272]
+Uchuta
+"Kappei! You bastard, do you still think that you're fighting all by yourself?!"
+
+[stg_030b.52352]
+Keiko
+"That's right! Don't you understand yet what Ichitaro told you?!"
+
+[stg_030b.52432]
+Kappei
+"Oh, shut up! I'm the main pilot of Zambot 3!"
+
+[stg_030b.52512]
+Kappei
+"You two just have to move the way I tell you to!"
+
+[stg_030b.52576]
+Asuham
+"Men in Black! If you disturb the order of Siberia, you'll have me to deal with!"
+
+[stg_030b.52672]
+Roger
+"It is true that black is the color I like, but I must decline a nickname fit for villains."
+
+[stg_030b.52768]
+Roger
+"Moreover, an unfair person such as you has no right to use a word like order."
+
+[stg_030b.52864]
+Asuham
+"Silence! I'll teach you the law of Siberia too, that might is right!"
+
+[stg_030b.52944]
+Roger
+"Very well. Then I too shall fight you, under my own law!"
+
+[stg_030b.53024]
+Jiron
+"Good for you, Horla! You got to ride a slightly better Landship than before!"
+
+[stg_030b.53104]
+Horla
+"Shut up! If it weren't for you lot, I'd be captain of the Iron Gear by now, at Miss Elchi's side!"
+
+[stg_030b.53216]
+Jiron
+"What the...?! Were you still not over Elchi and the Iron Gear?!"
+
+[stg_030b.53312]
+Horla
+"Shut uuup! Give me back my plan for life!!"
+
+[stg_030b.53376]
+Geraba
+"Crusher! So you came back to Siberia too!"
+
+[stg_030b.53456]
+{HERO}
+"You just don't learn, do you?! Is it that much fun to go and provoke me, and get beaten and go home every time?!"
+
+[stg_030b.53568]
+Geraba
+"Sh-shut up! I'm not with Bro because I like getting hit and kicked!"
+
+[stg_030b.53680]
+{HERO}
+"Aaall right! I get what your tastes are! I'll cooperate too!"
+
+[stg_030b.53744]
+{HERO}
+"Get yourself torn down by me here, and then go get punished by your bro!"
+
+[stg_030b.53856]
+Gach
+"Welcome, Men in Black. We are glad to have you."
+
+[stg_030b.53920]
+Roger
+"I am sorry, but there seems to be a certain misunderstanding in that name."
+
+[stg_030b.54016]
+Roger
+"It would be better for our relations if you refrained from using it from now on."
+
+[stg_030b.54096]
+Mamado
+"Forgive me. ...But I had ample opportunity to see your skill in today's battle."
+
+[stg_030b.54192]
+Mamado
+"Allow me to engage that skill."
+
+[stg_030b.54240]
+Roger
+"I would be reluctant to have the resolution of matters by force thought of as my weapon."
+
+[stg_030b.54304]
+Mamado
+"Forgive me once again. We know of you only from the information that goes around on the UN."
+
+[stg_030b.54400]
+Roger
+"The UN...? I admit that it is convenient, but its irresponsible rumors are troublesome."
+
+[stg_030b.54496]
+Dorothy
+"Where there's smoke, there's fire..."
+
+[stg_030b.54544]
+Roger
+"I respectfully accept the contract, but please do not forget that my true profession is that of a Negotiator."
+
+[stg_030b.54656]
+Mamado
+"Understood. We'll be expecting great things of you in that as well."
+
+[stg_030b.54720]
+Roger
+"But although I had heard about Exoduses in general beforehand, this one seems to be a good deal livelier..."
+
+[stg_030b.54832]
+Mamado
+"This too is how people live. We're human beings, after all."
+
+[stg_030b.54896]
+Roger
+(How people live...? It is true that there is an unrestrained freedom here that the Dome did not have...)
+
+[stg_030b.54992]
+Dorothy
+"Roger... The Ekiden seems to be coming to an end."
+
+[stg_030b.55056]
+Roger
+"I see... Then let us go and see the moment of the goal."
+
+[stg_030b.55168]
+ 
+                       - Yapan Ceiling, Gainer's room -
+
+[stg_030b.55216]
+Gainer
+(...It's been a day full of all sorts of things, but somehow I've made it back to the Yapan Ceiling...)
+
+[stg_030b.55312]
+Gainer
+(How many months has it been since I last came back to this room...?)
+
+[stg_030b.55392]
+???
+"Huh...?"
+
+[stg_030b.55424]
+Gainer
+"U-uwah! Who's there?!"
+
+[stg_030b.55472]
+Adette
+"Don't make such a pitiful sound. You're a man, aren't you?"
+
+[stg_030b.55552]
+Gainer
+"Miss Adette Kistler...! What are you doing in my room?!"
+
+[stg_030b.55632]
+Adette
+"Your room? It's my room now."
+
+[stg_030b.55680]
+Gainer
+"What?!"
+
+[stg_030b.55712]
+Adette
+"In short, while you people were gone, I moved in here."
+
+[stg_030b.55792]
+Adette
+"Just so you know, it's my room now, so I won't have you telling me to get out."
+
+[stg_030b.55888]
+Gainer
+"Then what am I supposed to...?"
+
+[stg_030b.55936]
+Adette
+"We can just live here together. It was your room to begin with."
+
+[stg_030b.56016]
+Gainer
+"Th-that sort of thing is...?!"
+
+[stg_030b.56064]
+Adette
+"Haah... This suit's easy to move in, but it makes me sweat."
+
+[stg_030b.56128]
+Adette
+"Then I'll be using the shower first."
+
+[stg_030b.56192]
+Gainer
+(S-Sara... I thought I'd come home to the Yapan Ceiling, but it's too stimulating for me...)
+
+[stg_030b.56288]
+Gainer
+(What's going to become of me...?)
+

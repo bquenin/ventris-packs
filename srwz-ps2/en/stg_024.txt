@@ -1,0 +1,2988 @@
+[stg_024.062080]
+Gorv
+"What's wrong, Mimsy? Coming back in such a hurry..."
+
+[stg_024.062144]
+Leeg
+"Kei, did you manage to buy the anti-gravity unit core? And what's with that robot girl?"
+
+[stg_024.062240]
+Kei
+"I'll explain later, Leeg! Just hurry up and put the unit core in!"
+
+[stg_024.062304]
+Mimsy
+"It's Chiram! Chiram's Singularity search party is coming!"
+
+[stg_024.062368]
+Slay
+"What?! That's why I was against taking Kei to the Market!"
+
+[stg_024.062464]
+Mome
+"Who do you think you are?! I, Mome, won't have anyone speak ill of Master Kei!"
+
+[stg_024.062544]
+Mimsy
+"This isn't the time to be squabbling! Here they come!"
+
+[stg_024.062608]
+Papty
+"Shaya! It's Chiraaam!"
+
+[stg_024.062656]
+Shaya
+"Fighting at the Market's forbidden! What's going on?!"
+
+[stg_024.062736]
+Henry
+"So that's the Glomar, where the Singularity is. We surround it at once!"
+
+[stg_024.062816]
+Chiram Soldier
+"Please wait, Lieutenant Henry! There's a Singularity reading from another spot as well!"
+
+[stg_024.062896]
+Henry
+"The other Singularity!"
+
+[stg_024.062944]
+{HERO}
+"Can you hear me, Emaan people?! I'm {HERO_FULL}..."
+
+[stg_024.063008]
+{HERO}
+"I don't know the reason, but Chiram is after me, just like you!"
+
+[stg_024.063088]
+Mimsy
+"You're the one we met at the Market, aren't you? This is the Glomar, of Emaan."
+
+[stg_024.063168]
+Mimsy
+"As we both want the same thing, I propose that we cooperate and intercept Chiram."
+
+[stg_024.063264]
+{HERO}
+"Roger. Then I'll give you cover."
+
+[stg_024.063328]
+Shaya
+"Is this all right, Mimsy?!"
+
+[stg_024.063376]
+Mimsy
+"In this situation, there's no other choice. Hurry up and launch Maaie and Lieea on our side too!"
+
+[stg_024.063488]
+Shaya
+"R-right! Maaie, Lieea, please!"
+
+[stg_024.063552]
+{HERO}
+"You hear me, Emaan?! I'm {HERO_FULL} of Beater Service..."
+
+[stg_024.063616]
+{HERO}
+"The Heat, folks call me, and that's who I am!"
+
+[stg_024.063664]
+Shaya
+"Have you heard of him, Mimsy?"
+
+[stg_024.063712]
+Mimsy
+"I've heard talk of someone called The Crusher, who rides a machine like that..."
+
+[stg_024.063808]
+{HERO}
+"That one, huh?!"
+
+[stg_024.063840]
+Mimsy
+"You're the one we met at the Market, that Chiram was after, aren't you? This is the Glomar, of Emaan."
+
+[stg_024.063952]
+{HERO}
+"Yeah, that's it! I was just about to say the same thing!"
+
+[stg_024.064016]
+Maaie
+"Let's go, Lieea!"
+
+[stg_024.064048]
+Lieea
+"Even if it's Chiram, we won't lose!"
+
+[stg_024.064096]
+Mimsy
+"We're counting on you two! Protect the Glomar, no matter what!"
+
+[stg_024.064160]
+Kei
+"Hold it, Mimsy! Leave that part to me!"
+
+[stg_024.064224]
+Mimsy
+"Kei?! Is that you, Kei?!"
+
+[stg_024.064256]
+Kei
+"That's right! And this is my new machine, fresh out of the oven. Its name is the Orguss!"
+
+[stg_024.064352]
+Lieea
+"Yaaay! It's finished!"
+
+[stg_024.064400]
+Maaie
+"You look great, Kei!"
+
+[stg_024.064432]
+Kei
+"Thanks, you two! Now, cover me, will you?!"
+
+[stg_024.064496]
+Maaie
+"Yeah!"
+
+[stg_024.064528]
+Kei
+"Can you hear me, {HERO}, sweetie? This is Kei Katsuragi. Nice to meet you all over again."
+
+[stg_024.064608]
+{HERO}
+"Y-yes, sir!"
+
+[stg_024.064640]
+Mimsy
+"Honestly, Kei, playing up to a girl again...!"
+
+[stg_024.064704]
+Mome
+"When he's got me! Honestly, Master Kei!"
+
+[stg_024.064752]
+Shaya
+"All right, all right, you two. The battle's starting, so take your stations."
+
+[stg_024.064832]
+Mome
+"I understand! I'll help too!"
+
+[stg_024.064896]
+Henry
+"So the Singularities are riding those two!"
+
+[stg_024.064944]
+Henry
+"All units, commence attack! Destroy the Singularities' machines and drag the two of them out!"
+
+[stg_024.065040]
+{HERO}
+"I can't let myself be beaten without even knowing why...!"
+
+[stg_024.065104]
+Kei
+"Now, time for the Orguss's test drive...! Let's see what it can do!"
+
+[stg_024.065168]
+Kei
+"Can you hear me, Mr. Repairman? This is Kei Katsuragi. Nice to meet you."
+
+[stg_024.065248]
+{HERO}
+"Same here! Call me {HERO}, or The Heat!"
+
+[stg_024.065328]
+Kei
+"...Nice of you to offer, but that kind of taste isn't really my thing."
+
+[stg_024.065408]
+Mimsy
+"Kei! Take this seriously!"
+
+[stg_024.065456]
+Mome
+"That's right, Master Kei!"
+
+[stg_024.065488]
+{HERO}
+"If you think you can take us, give it a try! Me and the Gunleon don't come cheap!"
+
+[stg_024.065568]
+Henry
+"Tch! So the mission's a failure! We fall back and join up with Captain Roberto!"
+
+[stg_024.065648]
+Mome
+"We did it, Master Kei! Chiram's going home!"
+
+[stg_024.065712]
+Kei
+"Well... That's about the size of it."
+
+[stg_024.065760]
+Slay
+"That guy... He's getting carried away again...!"
+
+[stg_024.065808]
+Papty
+"Shaya! Another unit is approaching this airspaaace!"
+
+[stg_024.065888]
+Shaya
+"Whaaat?! Is something else coming?!"
+
+[stg_024.065936]
+Mimsy
+"Papty! What direction is it coming from?!"
+
+[stg_024.066000]
+Papty
+"W-well... From all sorts of directions..."
+
+[stg_024.066048]
+Holland
+"Damn it! With those crows chasing us, we ended up in a place like this!"
+
+[stg_024.066128]
+Matthieu
+"But hey, Leader. That's an Emaan caravan, right? They're not enemies, at least."
+
+[stg_024.066224]
+Gidget
+"Wait a minute! Federation Forces coming from 12 o'clock!"
+
+[stg_024.066304]
+Talho
+"With this timing?!"
+
+[stg_024.066336]
+Neo
+"So that's the Gekkostate we've heard so much about."
+
+[stg_024.066384]
+Sting
+"An air cruiser and a few LFOs... If they let a bunch like that have its way with them, the Titans aren't much either."
+
+[stg_024.066512]
+Auel
+"But it's thanks to them getting away at Bellforest that we got our turn on stage."
+
+[stg_024.066624]
+Neo
+"Exactly. If you take them too lightly, you'll go the same way as the Titans."
+
+[stg_024.066704]
+Neo
+"Besides, the Federation Forces aren't the only ones after them."
+
+[stg_024.066768]
+Stellar
+"They're here, Neo!"
+
+[stg_024.066800]
+Quattro
+"We were chasing Gekkostate, and now we run into the Federation Forces."
+
+[stg_024.066880]
+Lunamaria
+"Captain Quattro! Those are the ones who stole ZAFT's machines from Armory One!"
+
+[stg_024.066976]
+Shinn
+"If they're with the New Federation Forces, then... they were part of the Alliance after all!"
+
+[stg_024.067056]
+Kamille
+"What do we do, Captain?"
+
+[stg_024.067088]
+Quattro
+"The Federation Forces will attack both Gekkostate and us. All units, prepare to intercept."
+
+[stg_024.067184]
+Rey
+"The same situation as at Bellforest..."
+
+[stg_024.067232]
+Bright
+"Captain Gladys, is that all right with you?"
+
+[stg_024.067280]
+Talia
+"Roger. Whittling down the Federation Forces' strength is part of our mission too, after all."
+
+[stg_024.067360]
+Mimsy
+"First Chiram, and now we're caught between the Federation Forces and ZAFT..."
+
+[stg_024.067440]
+Shaya
+"The Federation Forces, aren't they the ones who saved us the other day?"
+
+[stg_024.067520]
+Mimsy
+"But that doesn't mean they're on our side today. Kei, come back to the Glomar! Let's get away while we can!"
+
+[stg_024.067632]
+Kei
+"Roger! I'd rather not get dragged into the army's quarrels at this point."
+
+[stg_024.067712]
+Sting
+"Neo, the Emaan ship's trying to get away."
+
+[stg_024.067776]
+Neo
+"...I've just had an order. We're to capture the Emaan ship and the machines that are cooperating with it."
+
+[stg_024.067872]
+Auel
+"What a pain. Basically we just have to shoot the machines down so they can't get away, right?"
+
+[stg_024.067968]
+Neo
+"Funny how things turn out. The other day we fought side by side, and today we capture them..."
+
+[stg_024.068032]
+Shaya
+"M-Mimsy! The Federation Forces people seem different from the other day...!"
+
+[stg_024.068112]
+Mimsy
+"It looks like the Federation Forces are after the Singularity too...!"
+
+[stg_024.068176]
+Kei
+"No choice... Let's get a free ride from ZAFT here."
+
+[stg_024.068240]
+Kei
+"I use my old enemies to fight my old friends... That's the real charm of the Multiverse!"
+
+[stg_024.068320]
+{HERO}
+"Hear me, Argama?! This is {HERO_FULL} of Glory Star!"
+
+[stg_024.068400]
+Bright
+"That machine... So it is her."
+
+[stg_024.068448]
+Renton
+"Holland! That's the lady who helped us in Bellforest!"
+
+[stg_024.068528]
+Holland
+"I can see that for myself. The question is how we get out of this mess."
+
+[stg_024.068624]
+{HERO}
+"Gekkostate and the people of Emaan, please listen too!"
+
+[stg_024.068688]
+{HERO}
+"The Federation Forces are going to attack us! I think it's best that we cooperate here and drive them off!"
+
+[stg_024.068800]
+Talia
+"...She has a point. Arthur, notify all units. We accept her proposal."
+
+[stg_024.068880]
+Arthur
+"Roger!"
+
+[stg_024.068912]
+Talho
+"What're you gonna do, Holland?"
+
+[stg_024.068960]
+Holland
+"What is there to do? We've got no choice but to do what that woman says."
+
+[stg_024.069040]
+Renton
+"Miss {HERO}! It's me, Renton! I'm so glad to see you again!"
+
+[stg_024.069120]
+{HERO}
+"It's been a long time, Renton. So you got into Gekkostate."
+
+[stg_024.069184]
+Renton
+"Yes! I'm in training every day!"
+
+[stg_024.069232]
+Eureka
+"Renton... Your face looks funny..."
+
+[stg_024.069280]
+Bright
+"All units! Your only target is the Federation Forces! Give cover to Gekkostate, the Emaan and the Virgola!"
+
+[stg_024.069392]
+Holland
+"You got that, you guys?! We scatter those army guys, and then we clear out of here, fast!"
+
+[stg_024.069488]
+Sting
+"Tch...! They just teamed up on the spot!"
+
+[stg_024.069568]
+Neo
+"Well now, we're up against a really crazy mixed force..."
+
+[stg_024.069632]
+Neo
+"Then again... the New Federation Forces aren't so different."
+
+[stg_024.069680]
+{HERO}
+"Holland, can you hear me?! It's me! {HERO}! The Heat!!"
+
+[stg_024.069760]
+Holland
+"I can hear you without you yelling your damn head off!"
+
+[stg_024.069824]
+Renton
+"{HERO}! It's really {HERO}!"
+
+[stg_024.069856]
+{HERO}
+"Hey, Renton! Keeping up your training to be a man?!"
+
+[stg_024.069920]
+Bright
+"That machine... It belongs to the civilian who helped us in Bellforest."
+
+[stg_024.070000]
+{HERO}
+"ZAFT and you Emaan folks, listen up too!"
+
+[stg_024.070048]
+{HERO}
+"We've all got our own reasons, but every one of us is an enemy of the Federation Forces!"
+
+[stg_024.070112]
+{HERO}
+"This is a good chance. Let's all get together and hit back at those stuck-up guys!"
+
+[stg_024.070192]
+Holland
+"...I don't mind the sound of that."
+
+[stg_024.070240]
+Bright
+"His motives are a little impure, but I suppose we ought to do as that man says here."
+
+[stg_024.070320]
+Talia
+"Arthur, notify all units. We accept his proposal."
+
+[stg_024.070384]
+Holland
+"What is there to do? Guess we'll take the repairman up on his proposal!"
+
+[stg_024.070480]
+Renton
+"Eureka! Let's do our best too, and fight together with {HERO}!"
+
+[stg_024.070544]
+Eureka
+"It's fine to be eager, but don't make a mess in the cockpit today."
+
+[stg_024.070624]
+Renton
+"It's all right! I brought a plastic bag today, in case I get sick!"
+
+[stg_024.070704]
+Bright
+"All units! Your only target is the Federation Forces! Give cover to Gekkostate, the Emaan and that man!"
+
+[stg_024.070816]
+Holland
+"We scatter those army guys, and then we clear out of here, fast!"
+
+[stg_024.070896]
+Neo
+"In this situation, a long fight's against us."
+
+[stg_024.070944]
+Neo
+"And on top of that, a troublesome bunch is coming too... We withdraw here."
+
+[stg_024.071008]
+Shinn
+"You're not getting away! I won't let you use the Second Stage Series any longer!"
+
+[stg_024.071088]
+Kamille
+"Wait, Shinn! Lieutenant Reccoa and the scouts have detected another unit coming!"
+
+[stg_024.071168]
+Rey
+"This reading...!"
+
+[stg_024.071200]
+Arthur
+"A-aliens, Captain! It's a unit of aliens!"
+
+[stg_024.071264]
+Talia
+"Calm down, Arthur! We've run into aliens any number of times by now!"
+
+[stg_024.071360]
+Butcher
+"Hoh hoh hoh, so that bunch that gets in our way is somewhere around here?"
+
+[stg_024.071456]
+Gizzar
+"Yes, Lord Butcher."
+
+[stg_024.071488]
+Butcher
+"Then let us rampage against the ones who are here now, and lure them out. You don't mind, Lord Teral?"
+
+[stg_024.071584]
+Teral
+"Roger."
+
+[stg_024.071616]
+Kei
+"Even aliens now...? This world... is way too messed up!"
+
+[stg_024.071696]
+Mimsy
+"Be careful! Here comes yet another unit!"
+
+[stg_024.071760]
+{HERO}
+"The King Beal?! Then, Kappei and the others are there!"
+
+[stg_024.071824]
+Kappei
+"Long time no see, {HERO}!"
+
+[stg_024.071856]
+Koji
+"Looks like you're doing fine! That's a relief, for a start!"
+
+[stg_024.071920]
+{HERO}
+"The King Beal! Does that mean it's Toshiya and his team?!"
+
+[stg_024.071984]
+Toshiya
+"{HERO}! So we meet again!"
+
+[stg_024.072016]
+Eiji
+"How're you doing, pops? Staying as sweltering as ever?"
+
+[stg_024.072096]
+Butcher
+"Hoh hoh hoh. We haven't even done anything yet, and there they are. What an impatient lot."
+
+[stg_024.072192]
+Heizaemon
+"To every human being on this spot. This is Heizaemon Kamikita of the King Beal."
+
+[stg_024.072288]
+Talia
+"The King Beal... So that's the anti-alien unit the Chairman spoke of, outside the Federation Forces' chain of command."
+
+[stg_024.072384]
+Heizaemon
+"Our purpose is to protect all human beings from the aliens."
+
+[stg_024.072448]
+Heizaemon
+"Those who agree with this aim, cooperate with us, if only for now and on this spot!"
+
+[stg_024.072544]
+Kappei
+"What's that, Grandpa?! You're gonna ask ZAFT's Coordinators to help too?!"
+
+[stg_024.072640]
+Toshiya
+"What're you talking about, Kappei?! From where the aliens stand, we're all Earthlings, every one of us!"
+
+[stg_024.072736]
+Gengoro
+"Toshiya's right. Think about whether this is the time to be fussing over such small things."
+
+[stg_024.072832]
+Kappei
+"A-all right, Dad!"
+
+[stg_024.072880]
+Hap
+"They say those aliens attack anything and anybody they come across."
+
+[stg_024.072960]
+Matthieu
+"In other words, slipping off in the confusion's gonna be toughhh too!"
+
+[stg_024.073040]
+Quattro
+"Captain Bright, let's answer that old man and cooperate with them ourselves."
+
+[stg_024.073120]
+Bright
+"Yes... We can't overlook an invasion by aliens."
+
+[stg_024.073200]
+Butcher
+"Hoh hoh, Commander Teral. We came down to the Earth together to mark our alliance, and already there's a battle... How delightful."
+
+[stg_024.073312]
+Teral
+(These Gaizok... Are they a band who simply enjoy destruction and slaughter...?)
+
+[stg_024.073392]
+Teral
+(But for the sake of our goal, even they have their uses.)
+
+[stg_024.073472]
+Butcher
+"I feel bad for King Vega, who's minding the house, but let's begin the joint Gaizok, Vega and Eldar party here!"
+
+[stg_024.073584]
+Teral
+"Roger, Killer the Butcher."
+
+[stg_024.073632]
+Butcher
+"Wrong, wrong! I taught you how to answer at a time like this!"
+
+[stg_024.073712]
+Teral
+"......"
+
+[stg_024.073744]
+Teral
+"...Gyoi, Butcher..."
+
+[stg_024.073792]
+Butcher
+"Hoh hoh hoh, so you do know how."
+
+[stg_024.073856]
+Jeela
+"Lord Teral..."
+
+[stg_024.073888]
+Leats
+"Kgh... That Butcher creature, making Lord Teral do such a thing...!"
+
+[stg_024.073984]
+Teral
+"Bear with it, Jeela, Leats... For the sake of our homeland, Eldar..."
+
+[stg_024.074064]
+Butcher
+"Hoh hoh hoh! Delightful, delightful! Then let the party begin!"
+
+[stg_024.074144]
+Butcher
+"Hoh hoh hoh! The Earthlings aren't bad at all! This is getting more and more fun!"
+
+[stg_024.074224]
+Butcher
+"That's all for today! Let's save the feast for later. We're going home, Lord Teral!"
+
+[stg_024.074320]
+Teral
+"Very well. We too have achieved our aim of ascertaining the Earthlings' strength."
+
+[stg_024.074400]
+Teral
+"All forces, fall back!"
+
+[stg_024.074432]
+Teral
+"Trinity Energy, and the power of the Earthlings, I have seen with these eyes. That is all for today."
+
+[stg_024.074544]
+Butcher
+"The Eldar are a feeble lot too, aren't they? Oh well, let's pull out."
+
+[stg_024.074640]
+Butcher
+"We're going home, everyone!"
+
+[stg_024.074672]
+Umee
+"Oh my... Have they all gone home?"
+
+[stg_024.074720]
+Gengoro
+"Father, judging by today's battle, it seems that the Gaizok and the Eldar have joined hands."
+
+[stg_024.074816]
+Heizaemon
+"If the Gaizok's mission is to destroy civilizations, as it says in our ancestors' ancient records..."
+
+[stg_024.074912]
+Heizaemon
+"Then the Eldar and the Vega, who join hands with them, must be called fearsome beings as well."
+
+[stg_024.074992]
+Ichitaro
+"I'll report this to Director Tsukikage at Trinity City."
+
+[stg_024.075072]
+Shaya
+"It's finally over... Though the Market's been wrecked..."
+
+[stg_024.075168]
+Jabby
+"!"
+
+[stg_024.075184]
+Mimsy
+"What's wrong, Jabby? Don't tell me you feel a transfer?!"
+
+[stg_024.075248]
+Jabby
+"It resembles a transfer, but I feel something more dangerous..."
+
+[stg_024.075328]
+Kei
+"Jabby, who can sense the twists in space-time, is scared...?"
+
+[stg_024.075392]
+Meyrin
+"Captain, I've picked up an SOS! The sender is... the Moonrace!"
+
+[stg_024.075472]
+Talia
+"They were supposed to have come down in North Ameria, and they're near here?!"
+
+[stg_024.075552]
+Meyrin
+"They say they've been attacked by something and are on the run!"
+
+[stg_024.075616]
+Saegusa
+"The Moonrace's ship is coming, and something's chasing it!"
+
+[stg_024.075680]
+Phil
+"You monsters! Are you still coming after us?!"
+
+[stg_024.075744]
+Dianna
+"Miran, can we not shake them off?!"
+
+[stg_024.075808]
+Miran
+"Please rest easy, Lady Dianna. We have already asked the units that can be seen over there for help."
+
+[stg_024.075904]
+Phil
+"Minister Miran! Those people have caught the monsters' attention!"
+
+[stg_024.075984]
+Miran
+"Good... Take the Soleil out of this airspace in the meantime."
+
+[stg_024.076048]
+Meyrin
+"The Moonrace's ship is leaving!"
+
+[stg_024.076112]
+Arthur
+"Oh, no! They've gone and dumped the monsters on us?!"
+
+[stg_024.076176]
+Mizuki
+(I've seen them in the data... Those monsters are...)
+
+[stg_024.076240]
+Luna
+"What are those things?! Skeletons and a giant hand?!"
+
+[stg_024.076288]
+Eiji
+"Quit squealing! One thing's for sure, they're no heroes of justice!"
+
+[stg_024.076384]
+Toga
+"Be quiet, both of you. Something is coming...!"
+
+[stg_024.076432]
+Toshiya
+"What's that robot?!"
+
+[stg_024.076480]
+Silvia
+"This is Aquarion, of the Earth Rebirth Organization DEAVA!"
+
+[stg_024.076560]
+Apollo
+"Those monsters over there... They're Shadow Angels!"
+
+[stg_024.076640]
+Mimsy
+"I've heard of them! They're monsters that appear and vanish anywhere, and gather human souls!"
+
+[stg_024.076736]
+Pierre
+"Right you are, sweetheart! And we happen to be professional exterminators of those Shadow Angels!"
+
+[stg_024.076832]
+{HERO}
+"Shadow Angels... To think that there are even monsters like that in the Multiverse...!"
+
+[stg_024.076912]
+{HERO}
+"Huh, so those guys had come to this world too!"
+
+[stg_024.076976]
+Chill
+"Jiron! That really is Apollo's Aquarion!"
+
+[stg_024.077056]
+Jiron
+"It's true! Who'd have thought we'd meet them in a place like this?!"
+
+[stg_024.077120]
+Silvia
+"Aren't those... the people we met in that small transfer before Break the World?!"
+
+[stg_024.077216]
+Pierre
+"No doubt about it! It's Jiron and the others that we met in Ark City!"
+
+[stg_024.077280]
+Apollo
+"Heh... I figured you all got blown away when me and that Toma bastard clashed, but you guys're tougher than you look."
+
+[stg_024.077408]
+Gain
+"I could say the same to you."
+
+[stg_024.077456]
+Silvia
+"But why are you all here? Isn't the timing a little too good?"
+
+[stg_024.077552]
+Garrod
+"Tiffa's foresight guided us here."
+
+[stg_024.077616]
+Elchi
+"It was a surprise. We were just about to land in Gallia, and we got word from the Freeden to come back here..."
+
+[stg_024.077728]
+Jamil
+"I apologize for the sudden call. But in Tiffa's prophetic dream, something momentous happens here..."
+
+[stg_024.077824]
+Jamil
+"Something that concerns a great many people, including us and you."
+
+[stg_024.077920]
+Gain
+"If you go that far, it does get on my mind. We couldn't ignore it."
+
+[stg_024.077984]
+Guin
+"Captain Elchi, please have Gauli, Captain Gavane and the others follow the Moonrace."
+
+[stg_024.078080]
+Elchi
+"Roger, Lord Guin."
+
+[stg_024.078112]
+Kihel
+(So the Soleil has gone...)
+
+[stg_024.078160]
+Loran
+(Lady Dianna... I hope that you get away safely.)
+
+[stg_024.078224]
+Garrod
+"Man, what the heck's going on here...?"
+
+[stg_024.078272]
+Witz
+"ZAFT and the AEUG, that super robot army everyone's talking about, and even an Emaan caravan."
+
+[stg_024.078368]
+Roybea
+"And to top it off, there's Gekkostate over there!"
+
+[stg_024.078448]
+Gainer
+"Wow... It's like an exhibition of machines from all kinds of worlds."
+
+[stg_024.078512]
+Bright
+"To the members of DEAVA, please explain the situation!"
+
+[stg_024.078576]
+Apollo
+"What's there to explain...?! Leave those Shadow Angels alone, and they're gonna harvest your lives!"
+
+[stg_024.078672]
+Shaya
+"So the rumors are true!"
+
+[stg_024.078704]
+Silvia
+"Yes! We of DEAVA are fighting the Shadow Angels with this Aquarion!"
+
+[stg_024.078800]
+Apollo
+"It's too late to run now. Their target got away, so they've switched to you lot!"
+
+[stg_024.078896]
+Pierre
+"If you guys have got weapons too, then help us out! We fight the Shadow Angels!"
+
+[stg_024.078992]
+Jamil
+"Tiffa... Was it this battle with the Shadow Angels that you foresaw?"
+
+[stg_024.079072]
+Tiffa
+"I don't know... I only felt that I had to come here..."
+
+[stg_024.079168]
+Garrod
+"Jamil! I've fought those Shadow Angels before, in the old world!"
+
+[stg_024.079248]
+Jiron
+"Anyway, there's no doubt that they're dangerous! As long as we're here, we've got to fight!"
+
+[stg_024.079344]
+Holland
+"Damn it! We've totally missed our chance to clear out!"
+
+[stg_024.079424]
+Eureka
+"......"
+
+[stg_024.079456]
+Renton
+"What's wrong, Eureka...?!"
+
+[stg_024.079504]
+Eureka
+"...They are the same too..."
+
+[stg_024.079536]
+Kei
+"Chiram, the Federation Forces, aliens, and now we're off to slay monsters?"
+
+[stg_024.079600]
+Shaya
+"...This really, really isn't our day..."
+
+[stg_024.079648]
+{HERO}
+"There's nothing for it but to fight...! I have to fight, to carry out the mission of Glory Star...!"
+
+[stg_024.079760]
+{HERO}
+"We've got no choice. Then all that's left is to go all the way!"
+
+[stg_024.079824]
+{HERO}
+"Here I come, skeletons! I'm gonna tear you down in this world too!"
+
+[stg_024.079888]
+Pierre
+"Apollo! Today you've got none other than Pierre riding with you! Let's make it flashy!"
+
+[stg_024.079984]
+Silvia
+"Honestly, Pierre... You're getting way too carried away, just because you got named pilot of the Mars instead of my brother!"
+
+[stg_024.080096]
+Apollo
+"I don't care about the Mars or the Luna! To get Baron back, I'm gonna beat every last one of the Shadow Angels!!"
+
+[stg_024.080208]
+{HERO}
+"Trouble with the Gunnery Carver?! What is it?!"
+
+[stg_024.080272]
+{HERO}
+"What's that?!"
+
+[stg_024.080304]
+Asakim
+"......"
+
+[stg_024.080336]
+{HERO}
+"There's no mistake...! That's... That's...!"
+
+[stg_024.080384]
+{HERO}
+"The man who killed the Chief!"
+
+[stg_024.080416]
+Quattro
+"Don't move carelessly, Lieutenant...!"
+
+[stg_024.080464]
+Asakim
+"So your anger moved your body... But that is not what I want from you..."
+
+[stg_024.080576]
+{HERO}
+"Ngh...!"
+
+[stg_024.080608]
+Koji
+"{HERO}, run!!"
+
+[stg_024.080640]
+{HERO}
+"B-but this man is...!"
+
+[stg_024.080672]
+Asakim
+"Let sweet despair consume you. That is just what..."
+
+[stg_024.080736]
+???
+"Not on my watch, Asakim!"
+
+[stg_024.080784]
+Asakim
+"Heh... Toby Watson...!"
+
+[stg_024.080832]
+{HERO}
+"Lieutenant...! Lieutenant Toby, is it you?!"
+
+[stg_024.080880]
+Toby
+"...Can't you see the star on my back, {HERO}?"
+
+[stg_024.080928]
+Toby
+"The Glory Star, that you carry on your back too!"
+
+[stg_024.080992]
+{HERO}
+"I can see it... I can see it too!"
+
+[stg_024.081040]
+Toby
+"Toby Watson, the clutch shooter of Glory Star, reporting for duty!"
+
+[stg_024.081136]
+Toby
+"But the love scene of our reunion can wait! First we avenge the Chief!"
+
+[stg_024.081216]
+{HERO}
+"Lieutenant, who is that man?"
+
+[stg_024.081264]
+Toby
+"His name's Asakim Dowen. That name, and the fact that he's after us, are all I know...!"
+
+[stg_024.081376]
+{HERO}
+"Asakim... Dowen..."
+
+[stg_024.081408]
+Luna
+"Lieutenant Toby, you were alive!"
+
+[stg_024.081456]
+Kappei
+"I thought you were just some easygoing guy, but you're pretty good!"
+
+[stg_024.081520]
+Toby
+"I've got things to do too! I can't afford to die that easily!"
+
+[stg_024.081600]
+Toby
+"Let's do it, {HERO}! Cover me!"
+
+[stg_024.081648]
+{HERO}
+"Yes, Lieutenant!"
+
+[stg_024.081680]
+Asakim
+"Heh heh... So the cast is gathering."
+
+[stg_024.081728]
+{HERO}
+"What's wrong, Gunleon?! You break down at a time like this?!"
+
+[stg_024.081792]
+{HERO}
+"What's with that machine?!"
+
+[stg_024.081824]
+Asakim
+"Is that the one, Mel?"
+
+[stg_024.081856]
+Mel
+"No doubt about it...! That's Darling's Gunleon!"
+
+[stg_024.081920]
+{HERO}
+"That voice... Mel?! Is that you, Mel?!"
+
+[stg_024.081968]
+Mel
+"Open the hatch, Darling!"
+
+[stg_024.082016]
+Mel
+"Darling!!"
+
+[stg_024.082048]
+{HERO}
+"Whoa there!"
+
+[stg_024.082080]
+Mel
+"It's Darling! The real Darling, the one I saw in my dreams!!"
+
+[stg_024.082144]
+{HERO}
+"You dumb girl! Where the heck've you been all this time?! Dang it all to heck!!"
+
+[stg_024.082224]
+Mel
+"He... Asakim saved me."
+
+[stg_024.082288]
+Asakim
+"That is how it is."
+
+[stg_024.082320]
+{HERO}
+"Thanks, man! For protecting Mel till this very day!"
+
+[stg_024.082400]
+Asakim
+"Don't mention it. This too is a kind of bond."
+
+[stg_024.082448]
+{HERO}
+"You're a nice guy... I'm {HERO_FULL}, but folks call me..."
+
+[stg_024.082512]
+Asakim
+"The Heat, isn't it? I've heard it from Mel many times. That you are a hot-blooded man..."
+
+[stg_024.082592]
+{HERO}
+"Heh... You're making me blush."
+
+[stg_024.082624]
+Mel
+"This isn't the time to be grinning, Darling! There's Shadow Angels right in front of us!"
+
+[stg_024.082720]
+{HERO}
+"Asakim! I want you to lend a hand too!"
+
+[stg_024.082768]
+Asakim
+"I understand. I will lend you my strength, and the Shurouga's."
+
+[stg_024.082832]
+Jiron
+"{HERO}! So you found Mel!"
+
+[stg_024.082880]
+Chill
+"Welcome back, Mel!"
+
+[stg_024.082928]
+Sara
+"Now we just have to beat the Shadow Angels, and all's well! Let's do our best, Mel!"
+
+[stg_024.082992]
+Mel
+"Thank you, everyone!"
+
+[stg_024.083024]
+{HERO}
+"Gunleon! You got a little heavier, but now that seat ain't empty anymore!"
+
+[stg_024.083120]
+{HERO}
+"Let's go, Mel! Asakim! All that's left is the Big Teardown on those Shadow Angels!"
+
+[stg_024.083184]
+Asakim
+"Very well."
+
+[stg_024.083216]
+Pierre
+"That went easier than I thought."
+
+[stg_024.083264]
+Silvia
+"But I was surprised. To think that besides Aquarion there are people who can hold their own with the Shadow Angels..."
+
+[stg_024.083360]
+Apollo
+"Well, I'll give you guys credit for not gettin' in our way, at least."
+
+[stg_024.083424]
+Toby
+"You're the only one left...! You'd better be ready, Asakim!"
+
+[stg_024.083488]
+{HERO}
+"Before that, answer me! Why did you kill the Chief?!"
+
+[stg_024.083568]
+Asakim
+"If you knew the answer, you would only writhe in still greater grief."
+
+[stg_024.083648]
+Toby
+"What?!"
+
+[stg_024.083680]
+Asakim
+"But for now, rejoice in your reunion with your comrade. ...We will meet again, my jewel-like offerings."
+
+[stg_024.083760]
+Toby
+"We're worn down too. There's no chasing him..."
+
+[stg_024.083824]
+{HERO}
+"Asakim Dowen... So that is the man who killed the Chief..."
+
+[stg_024.083888]
+{HERO}
+"You're leaving, Asakim?"
+
+[stg_024.083920]
+Asakim
+"I have delivered Mel to you, and with that my part is over."
+
+[stg_024.083984]
+Mel
+"Thank you, Asakim... However much I thank you, it could never be enough."
+
+[stg_024.084080]
+{HERO}
+"We'll meet again, right, Asakim?"
+
+[stg_024.084128]
+Asakim
+"Of course. It is our destiny to be drawn to each other, you two and I."
+
+[stg_024.084192]
+{HERO}
+"Whenever you're in trouble, give a shout to Beater Service, the wandering repairmen."
+
+[stg_024.084288]
+{HERO}
+"I'll come running to wherever you are, brother!"
+
+[stg_024.084336]
+Asakim
+"Thank you, The Heat. ...May we be smiling together the next time, too."
+
+[stg_024.084416]
+Mel
+"Asakim..."
+
+[stg_024.084448]
+{HERO}
+"He's one cool guy... You don't meet many people with eyes that clear..."
+
+[stg_024.084528]
+Talia
+"To the pilots of DEAVA. Could you share with us what you know about those Shadow Angels?"
+
+[stg_024.084640]
+Apollo
+"What're you gonna do if you hear it?"
+
+[stg_024.084688]
+Arthur
+"What?!"
+
+[stg_024.084720]
+Apollo
+"We'll take care of them. You guys can just go on fightin' with other humans."
+
+[stg_024.084816]
+Shinn
+"It's not like we're at war because we enjoy it...!"
+
+[stg_024.084880]
+Pierre
+"Hey, Apollo. Isn't that attitude a bit much, whatever way you look at it?"
+
+[stg_024.084960]
+Apollo
+"...I'm goin' home, Pierre, Princess Dimwit. If we're late, that old man'll get on our case."
+
+[stg_024.085056]
+Silvia
+"Who are you calling Princess Dimwit?! When you're just a stray dog yourself!"
+
+[stg_024.085120]
+Pierre
+"So that's how it is, everybody. Sorry, but we've got our own reasons, so we'll be excusing ourselves here!"
+
+[stg_024.085232]
+Jiron
+"H-hey! Wait, Apollo!"
+
+[stg_024.085280]
+Apollo
+"See ya, Jiron! That lizard back then was good!"
+
+[stg_024.085344]
+Kiraken
+"What's with that attitude o' his?!"
+
+[stg_024.085392]
+Julie
+"Insolent, arrogant and overbearing... To think that a person with so little team spirit pilots a combining mecha."
+
+[stg_024.085488]
+Eiji
+"Compared to him, even Toga's a decent human being."
+
+[stg_024.085552]
+Toga
+"......"
+
+[stg_024.085568]
+Mizuki
+(Is he maybe in a huff? ...If so, that may be a bit of progress.)
+
+[stg_024.085648]
+Jiron
+"It's true his attitude's nothing to be proud of, but he's a surprisingly good guy, you know."
+
+[stg_024.085728]
+Kei
+"Huh... So you people know them?"
+
+[stg_024.085792]
+Garrod
+"Pretty much... Though we were only together for a little while, in the old world."
+
+[stg_024.085888]
+Lunamaria
+"Say, your machine... looks a little like the Second Stage Series."
+
+[stg_024.085968]
+Garrod
+"You mean my Gundam? This is the GX."
+
+[stg_024.086032]
+Kamille
+"So that one's a Gundam too..."
+
+[stg_024.086080]
+Loran
+"But it's amazing... So many kinds of mechanical dolls gathered in one place..."
+
+[stg_024.086176]
+Sochie
+"It really is... Over there's one that looks just like Mr. Gavane's Borjarnon."
+
+[stg_024.086272]
+Miashei
+"Super robots are bigger than I'd heard, huh?!"
+
+[stg_024.086352]
+Kappei
+"Heh heh heh... Awesome, right?! That's our Zambot 3!"
+
+[stg_024.086416]
+Matthieu
+"Stoner, make sure you get pictures. This scene... I bet it's gonna be worth a fortune."
+
+[stg_024.086512]
+Stoner
+"I'm doing it already. You don't get to see a view this grand every day."
+
+[stg_024.086608]
+Holland
+"You idiots! ZAFT's after us too! Don't go getting cozy!"
+
+[stg_024.086704]
+Renton
+"C-come to think of it, that's right!"
+
+[stg_024.086752]
+Holland
+"Let's go, you guys! There's no point in hanging around here!"
+
+[stg_024.086816]
+Maria
+"Koji! Those people are gone!"
+
+[stg_024.086864]
+Koji
+"Oh, no! If they were the real Gekkostate, I wanted to get their autographs!"
+
+[stg_024.086960]
+Bright
+"Torres, trace their course! We follow them!"
+
+[stg_024.087024]
+Torres
+"C-Captain! There's a machine entering this area!"
+
+[stg_024.087088]
+Bright
+"The enemy again...?!"
+
+[stg_024.087120]
+Emma
+"A Federation Forces Mobile Suit...?"
+
+[stg_024.087168]
+Lowen
+"The mixed force of ZAFT and the AEUG, the Emaan caravan, the Breakers of Gallia, the Vultures of South Ameria..."
+
+[stg_024.087280]
+Lowen
+"The King Beal team... and all others who are present here."
+
+[stg_024.087360]
+Lowen
+"I am Captain Lowen General, of Chimera, a special unit of the New Earth Federation Forces."
+
+[stg_024.087456]
+Garrod
+"So it is the New Federation Forces!"
+
+[stg_024.087504]
+Sara
+"Did you come to arrest us?!"
+
+[stg_024.087552]
+Lowen
+"No, I did not. I have come here on the instructions of a certain person, to ask for your cooperation."
+
+[stg_024.087648]
+Bright
+"The Federation Forces are asking us for cooperation?"
+
+[stg_024.087696]
+Lowen
+"I am carrying no weapons. Please, everyone, hear me out."
+
+[stg_024.087792]
+Jamil
+"...Very well. I'll agree to a meeting."
+
+[stg_024.087856]
+Lowen
+"Thank you very much!"
+
+[stg_024.087904]
+Elchi
+"Is that all right, Captain Jamil?!"
+
+[stg_024.087952]
+Jamil
+"If he has to do with what Tiffa foresaw, I want to make sure of it."
+
+[stg_024.088048]
+Tiffa
+"......"
+
+[stg_024.088080]
+Heizaemon
+"The Federation Forces' Chimera... Is he in the service of that person...?"
+
+[stg_024.088144]
+Lowen
+"......"
+
+[stg_024.088176]
+Toby
+"You'd better be ready, Asakim! I'm gonna settle this here!"
+
+[stg_024.088240]
+{HERO}
+"Asakim Dowen... So that is the man who killed the Chief..."
+
+[stg_024.088304]
+Shinn
+"I'll take back the Second Stage that you stole, with my own hands!"
+
+[stg_024.088384]
+Kappei
+"Here I come, Killer the Butcher! This is for our ancestors, and for us! Take that!"
+
+[stg_024.088480]
+Butcher
+"Hoh hoh hoh hoh. Attacking out of sheer emotion... Earthlings really are dangerous creatures."
+
+[stg_024.088576]
+Pierre
+"At last, I'm the head! My long-awaited turn has come!"
+
+[stg_024.088656]
+Silvia
+"Do it properly, Pierre! If you put a scratch on my brother's Mars, I won't forgive you!"
+
+[stg_024.088752]
+Pierre
+"Like I'd mess up like that! Just you watch, Sirius's got his swordsmanship, and I've got my killer shot!"
+
+[stg_024.088864]
+Pierre
+"I'm gonna nail it! My flaming goal!"
+
+[stg_024.088912]
+Kei
+"Now then! I'm counting on you, Orguss! From now on, you're my partner, after all!"
+
+[stg_024.089008]
+{HERO}
+(The soldiers of Chiram called Kei and me the Singularity...)
+
+[stg_024.089072]
+{HERO}
+(What is the Singularity...? And why is Chiram trying to get hold of it...?)
+
+[stg_024.089168]
+{HERO}
+"Mixing me up with some guy named Sing Ularity, well, that I can forgive."
+
+[stg_024.089248]
+{HERO}
+"But I don't like that attitude, trying to settle things by force!"
+
+[stg_024.089328]
+Kamille
+"The New Federation Forces include not just the Federation Forces of our world, but the armies of Shinn's world and others too."
+
+[stg_024.089440]
+Kamille
+"Can we win by just repeating local battles like this...?!"
+
+[stg_024.089520]
+Shinn
+"In Break the World the world got turned upside down, and fighting began everywhere...!"
+
+[stg_024.089616]
+Shinn
+"So I'll fight too...! Anybody who wants to make war in this world's going to have to deal with me!"
+
+[stg_024.089712]
+Holland
+(So it's not just the Federation Forces, with Adrock's research. ZAFT's got its eye on Eureka too...!)
+
+[stg_024.089824]
+Holland
+(At this rate, we'll just get dragged along into it again, like at Bellforest...!)
+
+[stg_024.089920]
+Renton
+(Today I'm gonna hold out till the end, no matter what...! I've had enough of them calling me Barfy...!)
+
+[stg_024.090032]
+Eureka
+"Renton... It's fine to hold it in, but keep an eye on the Amita Drive. That's your job."
+
+[stg_024.090144]
+Renton
+"I-I know!"
+
+[stg_024.090176]
+Renton
+(Sis... So much for my position in Gekkostate...)
+
+[stg_024.090256]
+Kiraken
+"Seems aliens sure like to show up wherever we go, though. Is it like they say, a dog that walks around finds a stick?"
+
+[stg_024.090352]
+Julie
+"No... I don't think it's chance. Judging by our battles up to now, the enemy is clearly after God Sigma."
+
+[stg_024.090464]
+Julie
+"Those Eldar in particular."
+
+[stg_024.090512]
+Toshiya
+"Then that suits us fine! If they come to us, it saves us the trouble of going to them!"
+
+[stg_024.090608]
+Julie
+"Toshiya... There are times when I envy you that positive outlook of yours."
+
+[stg_024.090672]
+Toshiya
+"Let's go, Julie, Kiraken! We'll show them the power of Trinity Energy!"
+
+[stg_024.090768]
+Keiko
+"It looks like the Eldar have joined hands with the Gaizok too."
+
+[stg_024.090832]
+Uchuta
+"But we're fighting together too! No way we're gonna lose!"
+
+[stg_024.090912]
+Kappei
+"Shut up, Uchuta! The Gaizok, if nobody else, we of the Jin family are gonna beat ourselves!"
+
+[stg_024.090992]
+Kappei
+"They burned down our town, and I don't need anybody's help to beat 'em! I'm gonna do it myself!!"
+
+[stg_024.091088]
+Eina
+"To think that aliens appear even in a place like this... W-will Japan be all right...?!"
+
+[stg_024.091184]
+Leele
+"Uncle..."
+
+[stg_024.091216]
+Toga
+"G-Shadow, there is no need to worry. Sandman will never yield, whoever he's up against."
+
+[stg_024.091296]
+Luna
+"It's just like Toga says, Leele! I can't even imagine that man getting beaten by anybody!"
+
+[stg_024.091392]
+Leele
+"Yes... Thank you, Toga, Luna."
+
+[stg_024.091456]
+Eiji
+"Heh... Toga said something warm for once."
+
+[stg_024.091520]
+Mizuki
+"Heh heh... Maybe you people are rubbing off on him."
+
+[stg_024.091568]
+Toga
+"That's enough talk! All Gran Divas, begin the attack!"
+
+[stg_024.091648]
+Eiji
+"Yeah! Let's go, Toga!"
+
+[stg_024.091696]
+Koji
+"Damn it! If only we'd finished off King Vega back then, they wouldn't be throwing their weight around now!"
+
+[stg_024.091808]
+Koji
+"That's why we'll clean them up ourselves! Even without Duke Fleed!"
+
+[stg_024.091888]
+Gain
+"Siberia's just ahead. It'd be no joke to get done in here, Gainer, my boy!"
+
+[stg_024.091984]
+Gainer
+"I know! And you'd better work hard once we're back in Siberia, Mr. Gain!"
+
+[stg_024.092080]
+Gain
+"But of course. ...Now then, let me carve a black cross into the fallen angels, and fly back to the freezing wasteland...!"
+
+[stg_024.092192]
+Gainer
+(He's poetic...! It's annoying, but...)
+
+[stg_024.092240]
+Jiron
+"Stay sharp, everybody! The outing's not over till you get home!"
+
+[stg_024.092320]
+Rag
+"What's with that saying?"
+
+[stg_024.092352]
+Jiron
+"Elchi taught it to me. She says it's for tightening people up when they get slack on the way back from an expedition."
+
+[stg_024.092464]
+Blume
+"Huh... Now that's culture for you."
+
+[stg_024.092512]
+Daiku
+"Won't fill your belly, though."
+
+[stg_024.092560]
+Chill
+"But when we get back to Gallia, we can eat lizard again!"
+
+[stg_024.092624]
+Jiron
+"That's right! So we can't afford to go down in a place like this!"
+
+[stg_024.092704]
+Loran
+(Lady Dianna and her people are going to Gallia too... It'd be good if the problem gets solved there...)
+
+[stg_024.092800]
+Sochie
+"Don't daydream, Loran! The enemy's right in front of you!"
+
+[stg_024.092880]
+Loran
+"I know, Miss Sochie!"
+
+[stg_024.092928]
+Loran
+(The New Federation seized Inglessa, and I got separated from Keith and Fran too...)
+
+[stg_024.093024]
+Loran
+(But as a servant of the Heim family, I'll protect Miss Sochie and Miss Kihel, no matter what...!)
+
+[stg_024.093136]
+Loran
+(For the two of them, who made my two years in Inglessa such a wonderful time, and for the late master...!)
+
+[stg_024.093248]
+Witz
+"Man, those Shadow Angels are creepy bastards!"
+
+[stg_024.093328]
+Roybea
+"Fallen angels, huh...? Just the monsters for this world of chaos."
+
+[stg_024.093408]
+Garrod
+"So the fight with those guys was what Tiffa foresaw...!"
+
+[stg_024.093504]
+Apollo
+(You wait, Baron... The Shadow Angels took you away, but I'm gonna save you, no matter what!)
+
+[stg_024.093600]
+Apollo
+"And that's why I can't afford to lose in a place like this!!"
+
+[stg_024.093680]
+Toby
+"Asakim...! I've been chasing you all this time through this messed-up world!"
+
+[stg_024.093776]
+Toby
+"Today I'm gonna beat you, and offer a cold beer to the Chief's soul!"
+
+[stg_024.093856]
+Asakim
+"It is dangerous to speak to the souls of the dead. You might be drawn into the underworld."
+
+[stg_024.093936]
+{HERO}
+"Oh..."
+
+[stg_024.093952]
+Asakim
+"Besides, the emotion that I want from you two is not anger..."
+
+[stg_024.094032]
+Toby
+"Talk in your sleep when you're dead! Here I come!!"
+
+[stg_024.094096]
+Asakim
+"The Heat, I will back you up with the Shurouga. You need only fight as you please."
+
+[stg_024.094192]
+{HERO}
+"I'm counting on you, brother! I leave my back to you!"
+
+[stg_024.094240]
+Mel
+(It's strange... {HERO} and Asakim... It's as if they'd known each other since long, long ago...)
+
+[stg_024.094352]
+ 
+                     - Trading Point, Market grounds -
+
+[stg_024.094400]
+Kei
+"The Trading Point's Market is really huge, isn't it?"
+
+[stg_024.094464]
+Mimsy
+"This island, halfway between Gallia and North Ameria, is a neutral zone."
+
+[stg_024.094544]
+Mimsy
+"So a Trading Point has formed here, where goods get traded, and people exchange information that isn't on the UN."
+
+[stg_024.094688]
+Kei
+"You know a lot, Mimsy."
+
+[stg_024.094720]
+Mimsy
+"That's because Emaan is a country of commerce. The Emaan form caravans and go around the Markets all over the world."
+
+[stg_024.094832]
+Mimsy
+"Besides, Emaan and Chiram are natives of this world. We're long since used to a world like this."
+
+[stg_024.094944]
+Kei
+"Those two were the very first worlds to be made part of the Multiverse, weren't they...?"
+
+[stg_024.095024]
+Kei
+"So that means the New Federation, the Moonrace, PLANT and so on are the Multiverse's newcomers."
+
+[stg_024.095120]
+Mimsy
+"That's right. It's been over 20 years since Emaan and Chiram came into being, after all."
+
+[stg_024.095216]
+Mimsy
+"Though it seems that there's a little slippage in time between the worlds and the people that got gathered here."
+
+[stg_024.095312]
+Kei
+"Slippage in time?"
+
+[stg_024.095344]
+Mimsy
+"For example, for the world as a whole, Break the World was half a year ago, but you were thrown here three months ago, Kei."
+
+[stg_024.095472]
+Kei
+(I hear that because of that, an incredible number of people went missing...)
+
+[stg_024.095552]
+Kei
+(...I wonder, was it caused by the Space/Time Oscillation Bomb that I set off after all...?)
+
+[stg_024.095632]
+Kei
+(But I'd never even heard that a weapon like that was being developed.)
+
+[stg_024.095712]
+Mimsy
+"What's wrong, Kei?"
+
+[stg_024.095744]
+Kei
+"Ah, no... I was just wondering if people I know and my country got thrown into this world too..."
+
+[stg_024.095840]
+Mimsy
+"...And if they did, would you go to them, Kei?"
+
+[stg_024.095920]
+Kei
+"I'll think about that when the time comes. I'm pretty fond of the life I have now, you see."
+
+[stg_024.096000]
+Kei
+"After all, the Glomar's got you, Mimsy."
+
+[stg_024.096048]
+Mimsy
+"Come on! And here I was asking you seriously!"
+
+[stg_024.096096]
+Kei
+"I'm always serious. Especially in front of girls."
+
+[stg_024.096160]
+Mimsy
+"In your case, Kei, I can never quite trust you."
+
+[stg_024.096224]
+Kei
+"Anyway, right now I'm a member of the 'Factory' led by Shaya. I don't mean to go anywhere for a while."
+
+[stg_024.096336]
+Mimsy
+"But that Emaan-style outfit does suit you now, I must say."
+
+[stg_024.096416]
+Kei
+"A good-looking man can wear anything."
+
+[stg_024.096480]
+Mimsy
+"In your case, you've gotten used to the new world a bit too easily."
+
+[stg_024.096560]
+Kei
+"I owe that to all of you. I'm grateful to Shaya, and to you and the others, for picking me up when I didn't know a thing."
+
+[stg_024.096672]
+Kei
+"Though it seems I've made your boyfriend Slay jealous."
+
+[stg_024.096752]
+Mimsy
+"Slay and I don't have that kind of relationship."
+
+[stg_024.096800]
+Kei
+"No? But you must have noticed that he thinks so, right?"
+
+[stg_024.096880]
+Kei
+"Today too, he gave me a ferocious look when I went out with you."
+
+[stg_024.096960]
+Mimsy
+"...More importantly, are you done with your shopping? There was something Leeg asked you to get, wasn't there?"
+
+[stg_024.097056]
+Kei
+"Yeah, all set. Once this anti-gravity unit core's in, that thing will be finished at last."
+
+[stg_024.097152]
+Kei
+"But that shopkeeper... When I beat the price down, he made a pretty sour face..."
+
+[stg_024.097232]
+Mimsy
+"I suppose that's because he'd heard the rumors about the Man in Black too."
+
+[stg_024.097312]
+Kei
+"The Man in Black?"
+
+[stg_024.097344]
+Mimsy
+"He's a man dressed all in black who turns up at Markets in different places."
+
+[stg_024.097408]
+Mimsy
+"They say he talks people round and always makes them give him a huge discount. He's on the watch list everywhere."
+
+[stg_024.097520]
+Kei
+"Huh... A mysterious phantom, eh?"
+
+[stg_024.097568]
+Mimsy
+"Never mind that, what about your new machine, Kei? It's a fusion of the Gerwalk type you were riding and Emaan's Drifand, isn't it?"
+
+[stg_024.097696]
+Mimsy
+"You and Leeg have been working on it together all this month, after all. That machine... Have you decided on a name yet?"
+
+[stg_024.097808]
+Kei
+"Valhalla, Gammon, everybody had an opinion of their own..."
+
+[stg_024.097888]
+Kei
+"In the end, we decided to give it the name of a god of battle from the world Jabby was in."
+
+[stg_024.097968]
+Mimsy
+"The name of a god of battle..."
+
+[stg_024.098016]
+Kei
+"I was voting for Nebulard, though."
+
+[stg_024.098080]
+Mome
+"Please..."
+
+[stg_024.098112]
+Kei
+"Hm? What's wrong, little lady?"
+
+[stg_024.098160]
+Mome
+"Buy me..."
+
+[stg_024.098192]
+Kei
+"Huh...?! W-wait a minute!"
+
+[stg_024.098240]
+Mome
+"I may not look it, but I'm a nurse... But I can do cleaning and washing too, and I have lots of other functions."
+
+[stg_024.098352]
+Kei
+"It may be a Trading Point, but to think they even sell little girls..."
+
+[stg_024.098432]
+Kei
+"Even in a Multiverse where anything goes, this is out!"
+
+[stg_024.098496]
+Mimsy
+"Calm down, Kei. This girl... is a robot."
+
+[stg_024.098560]
+Kei
+"A robot?!"
+
+[stg_024.098592]
+Mome
+"Yes... I'm a robot made in Mu."
+
+[stg_024.098656]
+Kei
+"Mu? I've never heard that name..."
+
+[stg_024.098704]
+Mimsy
+"Mu is the country of robots. But it seems to have disappeared somewhere in Break the World."
+
+[stg_024.098816]
+Kei
+"...What's your name?"
+
+[stg_024.098848]
+Mome
+"It's Mome."
+
+[stg_024.098880]
+Kei
+"Say, Mimsy... Buy her for me."
+
+[stg_024.098944]
+Mimsy
+"What are you talking about?! We came to buy parts for the Drifand!"
+
+[stg_024.099040]
+Kei
+"But I can't just leave her..."
+
+[stg_024.099088]
+Mimsy
+"Listen, Kei. That girl's a robot... She doesn't need misplaced sympathy."
+
+[stg_024.099168]
+Kei
+"If that's how you're going to be, then I've got ideas of my own. If you won't buy her, I'm not going home."
+
+[stg_024.099264]
+Mimsy
+"Don't throw a tantrum like a child...!"
+
+[stg_024.099312]
+Kei
+"I know, you see. The truth is that you people picked me up because I'm something special, right?"
+
+[stg_024.099408]
+Mimsy
+"!"
+
+[stg_024.099424]
+Kei
+"If you won't buy her, then this is goodbye."
+
+[stg_024.099488]
+Mimsy
+"...All right. If you put it that way, there's nothing for it..."
+
+[stg_024.099552]
+Kei
+"Thank you, Mimsy!"
+
+[stg_024.099584]
+Mimsy
+"Then I'll go and pay. You two wait here."
+
+[stg_024.099664]
+Kei
+"Is this all right with you, Mome?"
+
+[stg_024.099696]
+Mome
+"Thank you very much, Master!"
+
+[stg_024.099744]
+Kei
+"Would you drop that 'Master'? It tickles."
+
+[stg_024.099808]
+Mome
+"But, Master, you're my master."
+
+[stg_024.099856]
+Kei
+"Then let's do this...! Call me by my name."
+
+[stg_024.099920]
+Mome
+"I understand, Master Kei!"
+
+[stg_024.099952]
+Kei
+"Still with the 'Master'... Well, I'll put up with that much."
+
+[stg_024.100016]
+Mome
+"And, Master Kei... It seems kind of noisy over there..."
+
+[stg_024.100096]
+Kei
+"Are those... Chiram soldiers? It looks like they're chasing somebody..."
+
+[stg_024.100176]
+Henry
+"Found you, Singularity...! Quietly do as we tell you."
+
+[stg_024.100256]
+{HERO}
+"Y-you must be mistaking me for someone else. I'm only looking for someone here at this Trading Point."
+
+[stg_024.100352]
+{HERO}
+"I am not this person called the Singularity that you..."
+
+[stg_024.100400]
+Henry
+"What an unsightly excuse! ...Hey, check the sensor's reading!"
+
+[stg_024.100480]
+Chiram Soldier
+"Yes, Lieutenant Henry. There is definitely a Singularity reading in this Market..."
+
+[stg_024.100576]
+Chiram Soldier
+"The sensor is reacting to this woman."
+
+[stg_024.100624]
+{HERO}
+"You seem to be soldiers of Chiram, but by what right are you trying to detain me...?!"
+
+[stg_024.100736]
+Henry
+"I don't need to answer that question. Capturing the Singularity is one of the most important strategic goals of our army."
+
+[stg_024.100848]
+Kei
+"That's far enough, soldiers of Chiram."
+
+[stg_024.100896]
+Henry
+"And who are you?"
+
+[stg_024.100928]
+Kei
+"I'm Kei Katsuragi. ...Not that the name will mean anything to you."
+
+[stg_024.100992]
+{HERO}
+"Kei Katsuragi...?! Are you the one who was defending the Orbital Elevator...?!"
+
+[stg_024.101088]
+Kei
+"That voice... I had a hunch it might be, and it really is you, {HERO}, sweetie."
+
+[stg_024.101152]
+Kei
+"I never, ever forget a girl's voice, you see."
+
+[stg_024.101216]
+Chiram Soldier
+"L-Lieutenant Henry! I've detected an even stronger Singularity reading from this man!"
+
+[stg_024.101312]
+Henry
+"What?! There's more than one Singularity here?!"
+
+[stg_024.101376]
+Mimsy
+"What are you doing, Kei?!"
+
+[stg_024.101424]
+Kei
+"What...? Helping someone in need..."
+
+[stg_024.101456]
+Mimsy
+"Don't you understand your position?! Showing your face to Chiram of your own accord!"
+
+[stg_024.101552]
+Henry
+"If that's how it is, capture the man and the woman both! The details can be looked into back home!!"
+
+[stg_024.101632]
+Kei
+"Run, Mimsy, Mome! And you, {HERO}, sweetie!"
+
+[stg_024.101696]
+{HERO}
+"You've got the wrong guy, pal. I ain't named Sing Ularity."
+
+[stg_024.101776]
+{HERO}
+"...Or was it Singu Larity?"
+
+[stg_024.101824]
+Henry
+"This guy! Are you making fun of us?!"
+
+[stg_024.101888]
+{HERO}
+"I'm the wandering repairman, {HERO_FULL}. Folks call me..."
+
+[stg_024.101952]
+Chiram Soldier
+"The sensor is reacting to this man."
+
+[stg_024.102000]
+{HERO}
+"You guys're soldiers of Chiram, right? What's the big idea, trying to grab people like this?"
+
+[stg_024.102096]
+{HERO}
+"Kei Katsuragi...?!"
+
+[stg_024.102128]
+Kei
+"Huh...? You know me?"
+
+[stg_024.102176]
+{HERO}
+"Hmmm... I feel like I've heard of you or seen you somewhere..."
+
+[stg_024.102240]
+Kei
+"What's that supposed to mean...?"
+
+[stg_024.102272]
+Kei
+"What...? I was just a little curious..."
+
+[stg_024.102320]
+Henry
+"If that's how it is, capture them both! The details can be looked into back home!!"
+
+[stg_024.102400]
+Kei
+"Run, Mimsy, Mome!"
+
+[stg_024.102448]
+{HERO}
+"Hey, pal! Don't you care what happens to me?!"
+
+[stg_024.102512]
+Kei
+"I heard the commotion, so I just showed my face. You go ahead and do as you like!"
+
+[stg_024.102608]
+{HERO}
+"You irresponsible bastard! You stir things up, and then you just run out on me?!"
+
+[stg_024.102720]
+ 
+                            - Minerva, briefing room -
+
+[stg_024.102768]
+Lowen
+"...Now, everyone... As we have all introduced ourselves, please hear what I have to say."
+
+[stg_024.102880]
+Bright
+(This man...)
+
+[stg_024.102912]
+Talia
+(He comes aboard the Minerva unarmed. Is that because he's so sure of his own innocence...?)
+
+[stg_024.103008]
+Lowen
+"Allow me to introduce myself once again. I am Captain Lowen General..."
+
+[stg_024.103104]
+Lowen
+"Of the 23rd Independent Unit of the New Earth Federation Forces, known as Chimera."
+
+[stg_024.103184]
+Heizaemon
+(And the one who sent this man to us is most likely...)
+
+[stg_024.103248]
+Guin
+"Captain Lowen, did you come here knowing that almost everyone present is in a position hostile to the New Federation?"
+
+[stg_024.103376]
+Lowen
+"Yes... Only a very few people within the military know that I am here."
+
+[stg_024.103488]
+Elchi
+"Oh... Then it's a secret mission."
+
+[stg_024.103536]
+Lowen
+"Y-yes...! That is correct, ma'am!!"
+
+[stg_024.103584]
+Elchi
+"...? You seem to have gotten nervous all of a sudden..."
+
+[stg_024.103648]
+Lowen
+"I-I'm very sorry...! I am... well... not good with women..."
+
+[stg_024.103728]
+Shaya
+"Hmmm... What an unfortunate personality."
+
+[stg_024.103776]
+Jamil
+"But I can't read what someone from the Federation Forces intends by contacting us in secret."
+
+[stg_024.103856]
+Lowen
+"That is..."
+
+[stg_024.103888]
+Gain
+"You're not thinking of a coup or something, and telling us to lend you a hand with it, are you?"
+
+[stg_024.103984]
+Lowen
+"...That is not far off the mark."
+
+[stg_024.104032]
+Bright
+"What...?"
+
+[stg_024.104064]
+Lowen
+"Colonel Bright... Is that something to surprise you, a member of the AEUG?"
+
+[stg_024.104144]
+Quattro
+"To say that... It seems that you know how the AEUG came about, Captain."
+
+[stg_024.104224]
+Lowen
+"Yes... I have heard that the AEUG was formed by people in the old Earth Federation Forces who saw the rise of the Titans as a danger."
+
+[stg_024.104352]
+Quattro
+"And you mean that you and the person who gave you your instructions think along the same lines?"
+
+[stg_024.104432]
+Lowen
+"Yes... The present New Earth Federation may be called a gathering of the greatest powers of various worlds..."
+
+[stg_024.104544]
+Lowen
+"And for that very reason it is domineering toward others, and inside it is rife with terrible power struggles and corruption."
+
+[stg_024.104656]
+Guin
+"...That is so. We may say that the world is now coming under the rule of the huge organization called the New Federation."
+
+[stg_024.104752]
+Gain
+"If they're at each other's throats that much, why don't they just hurry up and split, and get it over with?"
+
+[stg_024.104848]
+Lowen
+"For better or worse... the state of the world does not allow the Federation Forces to split."
+
+[stg_024.104928]
+Shaya
+"What do you mean?"
+
+[stg_024.104960]
+Heizaemon
+"It is the existence of an outside enemy, young lady."
+
+[stg_024.105008]
+Lowen
+"It is just as Mr. Heizaemon says. ...As you all know, this world is now in the middle of chaos."
+
+[stg_024.105120]
+Lowen
+"There is not only the war with the space emigrants... with PLANT and the other colonies and the former Revolutionary Army..."
+
+[stg_024.105216]
+Lowen
+"There are relations with the native states Chiram and Emaan, talks with self-governing cities and states, the Moonrace's return..."
+
+[stg_024.105328]
+Lowen
+"And then dealing with invaders like the Shadow Angels, and the aliens with their base on the Moon... The New Federation has many enemies."
+
+[stg_024.105456]
+Gain
+"If they call themselves the policeman of the world, they can't very well drop all that."
+
+[stg_024.105536]
+Guin
+"I see. If control within the Federation Forces were lost, it would hinder the fight against all those."
+
+[stg_024.105632]
+Lowen
+"And if the war spreads... naturally, it will affect the lives of the citizens too."
+
+[stg_024.105712]
+Lowen
+"To bring the citizens still more chaos in this Multiverse is something that must be avoided at all costs."
+
+[stg_024.105808]
+Bright
+"Chairman Dullindal of PLANT understands that too."
+
+[stg_024.105888]
+Talia
+"Our orders for the Argama and the Minerva are also limited to fighting the Titans and the other units directly under headquarters."
+
+[stg_024.106016]
+Lowen
+"In consideration of these circumstances, we mean to gather supporters and carry out the reform of the Federation Forces in private."
+
+[stg_024.106128]
+Lowen
+"And what I want to ask of you all in this is your cooperation in the fight to protect the order of the world."
+
+[stg_024.106224]
+Jamil
+"A fight for order?"
+
+[stg_024.106256]
+Lowen
+"ZAFT and the AEUG are free to go on dealing with the Federation Forces just as they do now."
+
+[stg_024.106336]
+Lowen
+"But I would like you not only to do that, but to fight those powers that appear to be enemies of humanity and of the world."
+
+[stg_024.106432]
+Heizaemon
+"In other words, you would give everyone here the same role as the King Beal team..."
+
+[stg_024.106528]
+Lowen
+"So you have noticed after all."
+
+[stg_024.106576]
+Heizaemon
+"Someone in the military had Blue Fixer made independent of the Federation Forces, with the right to act on its own... Is that your superior?"
+
+[stg_024.106704]
+Lowen
+"...I cannot answer that here."
+
+[stg_024.106768]
+Gain
+"So you give us an answer while keeping your discipline as a soldier..."
+
+[stg_024.106848]
+Gain
+"I'd say you're quite a likable fellow, Captain Lowen General."
+
+[stg_024.106928]
+Lowen
+"Thank you very much."
+
+[stg_024.106976]
+Bright
+"The peace and order of the world are what we wish for as well..."
+
+[stg_024.107056]
+Bright
+"And we have no objection to fighting such powers... for example, today's aliens and Shadow Angels."
+
+[stg_024.107152]
+Quattro
+"But when it is you, a member of the Federation Forces, who asks for that, it's a different story. Let us hear what is behind it."
+
+[stg_024.107264]
+Quattro
+"Seen from the other side, your proposal is the same as saying that you will use us."
+
+[stg_024.107344]
+Lowen
+"As one would expect, Captain Quattro. There is no deceiving your eyes."
+
+[stg_024.107424]
+Quattro
+(This man... seems to know not only how the AEUG came about, but my past as well.)
+
+[stg_024.107520]
+Lowen
+"...At present, it is hard to call the New Earth Federation Forces an organization for protecting all the people."
+
+[stg_024.107616]
+Talia
+"Do you mean its anti-Coordinator and anti-Spacenoid policies?"
+
+[stg_024.107696]
+Lowen
+"That is not all. Depending on the situation, the Federation Forces of today might abandon even regions that belong to the Federation."
+
+[stg_024.107824]
+Bright
+"Now that headquarters is full of Titans people, that isn't out of the question."
+
+[stg_024.107920]
+Bright
+"It's nothing new for them to cut off those who don't go along with their will."
+
+[stg_024.108016]
+Gain
+"Even if it was in the confusion, to have taken over an organization that size... Those Titans are quite something."
+
+[stg_024.108128]
+Lowen
+"But the truth is just as Colonel Bright says."
+
+[stg_024.108208]
+Jamil
+"So you want us to save people who are abandoned by the Federation like that."
+
+[stg_024.108304]
+Lowen
+"I do not mean this as payment, but we will cooperate to the fullest with supplies, information, funds and so on."
+
+[stg_024.108432]
+Shaya
+"Even if you say that, we're just merchants..."
+
+[stg_024.108496]
+Lowen
+"Of course, I understand your positions too. Whatever cooperation is possible will be enough."
+
+[stg_024.108576]
+Lowen
+"But for the peace and order of this planet, I would like to borrow your strength. I beg you."
+
+[stg_024.108688]
+Guin
+"...It certainly has its merits. If this many forces keep in touch with one another, at the least, it makes a great power."
+
+[stg_024.108816]
+Guin
+(For my purposes, at the least.)
+
+[stg_024.108864]
+Bright
+"Captain Lowen, we can't answer on the spot, but we've understood the ideals and the passion of the organization you belong to."
+
+[stg_024.108976]
+Lowen
+"Then...?"
+
+[stg_024.109008]
+Talia
+"This is an important matter for deciding ZAFT's future strategy as well."
+
+[stg_024.109088]
+Talia
+"I agree to cooperate at the level of the field. Beyond that, I will report to Dullindal, the Chairman of the PLANT Council."
+
+[stg_024.109216]
+Lowen
+"Thank you very much, Captain Gladys. Just to have gained a line to the Chairman is a great step forward for us."
+
+[stg_024.109344]
+Elchi
+"Say, Gain. Wouldn't it be all right for us to cooperate too, as far as we can?"
+
+[stg_024.109440]
+Gain
+"If we've got a line to the military, the Exodus gets easier too..."
+
+[stg_024.109520]
+Gain
+"Shall we make that part give and take, Captain Lowen?"
+
+[stg_024.109600]
+Lowen
+"The Siberian region is managed by a special body even within the Federation Forces, but we will cooperate as far as possible."
+
+[stg_024.109728]
+Jamil
+"We too promise to cooperate, in our own way."
+
+[stg_024.109792]
+Jamil
+"And with that, there are some things that I'd like you to look into."
+
+[stg_024.109856]
+Lowen
+"I understand. If it is within what we are able to do."
+
+[stg_024.109920]
+Shaya
+"Then we could at least lend a hand... Though of course, being Emaan, we'll be asking for something in return."
+
+[stg_024.110048]
+Heizaemon
+"For us, I suppose, nothing changes from before..."
+
+[stg_024.110096]
+Heizaemon
+"But when it comes to fighting aliens, we have experience. We will provide our combat data to you all."
+
+[stg_024.110192]
+Lowen
+"Thank you very much, everyone...!"
+
+[stg_024.110240]
+Guin
+"There is no need for thanks, Captain Lowen. Everyone alike wishes for peace and order."
+
+[stg_024.110336]
+Lowen
+"Then, let us install a UN terminal on each of your ships as a line for communication."
+
+[stg_024.110432]
+Lowen
+"I will never forget this day, as the day when the powers that protect the Earth came together."
+
+[stg_024.110528]
+Bright
+"Powers that protect the Earth..."
+
+[stg_024.110560]
+Gain
+"Now that's thinking on a big scale."
+
+[stg_024.110608]
+Elchi
+"But I don't mind it. Let's do our best too!"
+
+[stg_024.110688]
+Jamil
+(Powers coming together... Tiffa... So this was what you meant...)
+
+[stg_024.110784]
+Toby
+"...I see... So you were looking for me too, {HERO}..."
+
+[stg_024.110848]
+{HERO}
+"...Even after losing the Chief, I have never forgotten that I am a member of Glory Star."
+
+[stg_024.110944]
+{HERO}
+"I therefore judged that finding you, Lieutenant Toby, and completing the Virgola was my mission."
+
+[stg_024.111056]
+Toby
+"There's one more thing we've got to do."
+
+[stg_024.111104]
+{HERO}
+"Yes... Let us avenge the Chief... with our own hands."
+
+[stg_024.111168]
+{HERO}
+"Were you chasing that man... Asakim Dowen, all this time, Lieutenant?"
+
+[stg_024.111248]
+Toby
+"It's more like he attacked me, time and again..."
+
+[stg_024.111312]
+{HERO}
+"Then..."
+
+[stg_024.111328]
+Toby
+"It was clear from today's battle too. We of Glory Star are what he's aiming at."
+
+[stg_024.111424]
+{HERO}
+"But for what purpose?"
+
+[stg_024.111456]
+Toby
+"That I don't know. I've had it out with him a few times, but in the end I never found out, up to today."
+
+[stg_024.111552]
+Toby
+"But from the way he talks, it's certain that he'll show up in front of us again."
+
+[stg_024.111624]
+{HERO}
+"Yes, sir..."
+
+[stg_024.111648]
+Toby
+"{HERO}... We can't even go back to the military anymore... Do you still mean to go on with Glory Star?"
+
+[stg_024.111744]
+{HERO}
+"...That is all that is left to me in this world."
+
+[stg_024.111808]
+Toby
+"...All right. From today, the two of us will carry on the mission. You got that, Lieutenant?"
+
+[stg_024.111888]
+{HERO}
+"Sir! Yes, sir!"
+
+[stg_024.111920]
+Toby
+"That said, we're not soldiers anymore. So this is my last order as your superior."
+
+[stg_024.112016]
+{HERO}
+"What is it, Lieutenant?"
+
+[stg_024.112048]
+Toby
+"From today, call me Toby."
+
+[stg_024.112096]
+Toby
+"We're not superior and subordinate anymore. We're each other's only comrade."
+
+[stg_024.112176]
+{HERO}
+"I-I understand..."
+
+[stg_024.112208]
+{HERO}
+"Toby..."
+
+[stg_024.112224]
+Toby
+"Well done. I'm counting on you from now on too, {HERO}."
+
+[stg_024.112288]
+{HERO}
+"Then, you... don't remember that Asakim saving you?"
+
+[stg_024.112368]
+Mel
+"Nope... When I came to, he was there beside me."
+
+[stg_024.112432]
+{HERO}
+"But who is he, anyway...?"
+
+[stg_024.112480]
+Mel
+"...He never told me clearly, but it seems he's a member of some kind of organization."
+
+[stg_024.112560]
+{HERO}
+"An organization...? Like the Federation Forces?"
+
+[stg_024.112592]
+Mel
+"I don't really know. But sometimes he got in touch with someone..."
+
+[stg_024.112672]
+Mel
+"He said that information comes together where he is, so he'd find you for me too, Darling."
+
+[stg_024.112768]
+{HERO}
+"I see... Well, whatever it is, I'm glad you're safe."
+
+[stg_024.112832]
+{HERO}
+"If anything happened to you, I couldn't look the Chief in the face."
+
+[stg_024.112896]
+Mel
+"You're sweltering!"
+
+[stg_024.112928]
+{HERO}
+"Wh-what's that?! This Heat Smile's your favorite, ain't it?!"
+
+[stg_024.113008]
+Mel
+"Maybe my tastes changed a little from living with Asakim..."
+
+[stg_024.113072]
+{HERO}
+"What the heeeck?! Ain't I your darling?!"
+
+[stg_024.113152]
+Mel
+"I'm still young, you know. It's all right if I've got some time left to have my doubts, isn't it?"
+
+[stg_024.113248]
+{HERO}
+"Listen to the little girl. If you wanna wrap men around your finger, do it once you're dry behind the ears."
+
+[stg_024.113360]
+Mel
+"That's how you're completely different from Asakim, treating me like a child!"
+
+[stg_024.113440]
+{HERO}
+"Yeah, yeah... Next to him, I'm a sweltering guy, all right...!"
+
+[stg_024.113520]
+Mel
+(I'm sorry, Darling... I do know... that you were looking for me as hard as you could...)
+
+[stg_024.113632]
+Mel
+(Thank you, Darling... Let's go traveling and look for Papa again, me and you and the Gunleon...)
+
+[stg_024.113744]
+{HERO}
+"Time to sleep, Mel! Now that I've found you, next we look for the Chief!"
+
+[stg_024.113824]
+Mel
+"Yeah! Just for today, I could even sleep in your bed!"
+
+[stg_024.113888]
+{HERO}
+"Save that kinda line for when you've got a waist, dang it!"
+
+[stg_024.113968]
+Koji
+"That's a Trading Point for you. It's on a different scale from the Markets we've seen so far."
+
+[stg_024.114048]
+Kappei
+"It's awesome... Looks like... they really do sell everything here."
+
+[stg_024.114128]
+Kei
+"Sure do. They say there's nothing you can't get in a Market run by the Emaan."
+
+[stg_024.114224]
+Mimsy
+"Honestly, Kei, you talk as if you were born Emaan."
+
+[stg_024.114304]
+Keiko
+"But, Kei, you're from the same world as us, aren't you?"
+
+[stg_024.114368]
+Kei
+"Yeah, that's right. My Orguss was made by fusing the Bronco II from the old world with an Emaan Drifand."
+
+[stg_024.114480]
+Koji
+"About that. Emaan and Chiram machines use inertial control, right?"
+
+[stg_024.114576]
+Mimsy
+"Yes, that's right."
+
+[stg_024.114608]
+Koji
+"In the world I was in, I was researching that kind of technology myself."
+
+[stg_024.114672]
+Koji
+"If you don't mind, could you teach me a little about Emaan's inertial control technology?"
+
+[stg_024.114752]
+Kei
+"Even if you say so, I don't know that much about the theory either..."
+
+[stg_024.114832]
+Mimsy
+"I think that Leeg, our mechanic, could explain the basics, at least..."
+
+[stg_024.114928]
+Koji
+"That's plenty. After that, I'll read up on it and manage by myself."
+
+[stg_024.115008]
+Uchuta
+"Koji, if it's a research book on that inertial control stuff you want, they were selling one over there."
+
+[stg_024.115088]
+Koji
+"For real, Uchuta?! Take me there!"
+
+[stg_024.115152]
+Uchuta
+"Yeah, sure. Follow me."
+
+[stg_024.115200]
+Kappei
+"Huh... So Koji's a hard worker, who'd have thought?"
+
+[stg_024.115264]
+Keiko
+"Come on! Being rude again!"
+
+[stg_024.115312]
+Kei
+"But what's that guy going to make with inertial control...?"
+
+[stg_024.115408]
+Leeg
+"...Now then, that's it finished, for a start."
+
+[stg_024.115456]
+Koji
+"Thank you very much, Leeg! You even helped with the work..."
+
+[stg_024.115536]
+Leeg
+"No need for thanks. As an engineer, I enjoy laying hands on mecha from other worlds too."
+
+[stg_024.115632]
+Leeg
+"It was a good way to pass the time while Shaya and the others were in their meeting."
+
+[stg_024.115712]
+Kei
+"So this flying saucer is what came out of studying inertial control engineering..."
+
+[stg_024.115792]
+Koji
+"I used the pieces of Super Alloy New-Z and built in an Inertial Control System. Something, isn't it?"
+
+[stg_024.115888]
+Kappei
+"It's awesome, Koji! You collected all that junk and made a UFO out of it!"
+
+[stg_024.115984]
+Koji
+"Remember this, Kappei. UFO is short for 'unidentified flying object,' and what I made is the TFO."
+
+[stg_024.116080]
+Maria
+"But it doesn't look like something like this would be any use in battle."
+
+[stg_024.116160]
+Koji
+"That's not the point. You just don't understand a man's romance, Maria."
+
+[stg_024.116256]
+Leeg
+"But the young lady has a point too. As it's taking up our hangar, let's touch it up so that it's at least a little use."
+
+[stg_024.116368]
+Koji
+"You just watch, Maria! One of these days I'll make you feel the power of the reborn new TFO!"
+

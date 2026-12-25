@@ -1,0 +1,1298 @@
+[stg_002.45904]
+{HERO}
+"Ngh... uhh..."
+
+[stg_002.45936]
+Denzel
+"All units, are you all right?! Report your situation!"
+
+[stg_002.46000]
+Toby
+"Uh, Chief... You say report, but I haven't got a clue what just happened."
+
+[stg_002.46096]
+{HERO}
+"We were... fighting the AEUG on the surface of the Moon... Where is this...?"
+
+[stg_002.46176]
+Toby
+"It's the inside of a Colony, whichever way you look at it."
+
+[stg_002.46224]
+Denzel
+"What is going on... What is this...?"
+
+[stg_002.46272]
+Vino
+"What are those machines?! Did we have anything like that stationed at Armory One?!"
+
+[stg_002.46368]
+Yolant
+"No idea... Shinn, do you know them?"
+
+[stg_002.46432]
+Shinn
+"No... There's nothing like them in the development plans for the Second Stage Series either."
+
+[stg_002.46512]
+Lunamaria
+"What's going on, Rey?! Why are there machines we don't know in Armory One?!"
+
+[stg_002.46624]
+Rey
+"Machines we don't know... Unknowns... And that means?"
+
+[stg_002.46688]
+Lunamaria
+"They're... the enemy...!"
+
+[stg_002.46736]
+Sting
+"So ZAFT's come out to meet us."
+
+[stg_002.46784]
+Auel
+"Then those machines really are... our assist?"
+
+[stg_002.46848]
+Sting
+"That's the only way to see it. Let's get on with our own job. You can do it, right, Stellar?"
+
+[stg_002.46960]
+Stellar
+"Yeah..."
+
+[stg_002.46992]
+Toby
+"Chief! Mobile Suits coming out!"
+
+[stg_002.47040]
+Denzel
+"Those are..."
+
+[stg_002.47072]
+{HERO}
+"Zakus...?! But they're different from the Hi-Zack...!"
+
+[stg_002.47136]
+Toby
+"Then this is a Zeon Colony?!"
+
+[stg_002.47200]
+{HERO}
+"B-but, Lieutenant... We were fighting on the Moon. How could we be in 《Side 3》...?!"
+
+[stg_002.47296]
+Toby
+"How should I know?! I bet we passed out in the middle of the battle and the AEUG hauled us off!"
+
+[stg_002.47392]
+Denzel
+"As long as we don't know the situation, it's dangerous to make a careless move. I'll make contact with them."
+
+[stg_002.47488]
+ZAFT Soldier
+"A transmission on an open channel? From that unknown?"
+
+[stg_002.47568]
+Denzel
+"This is Captain Denzel Hammer, Tactics Research Team, lunar garrison, Earth Federation Forces."
+
+[stg_002.47664]
+Denzel
+"As to why we are presently in this place, we ourselves do not understand the situation. I request an explanation at once."
+
+[stg_002.47760]
+ZAFT Soldier
+"Earth Federation Forces? Some new organization the Naturals have made?"
+
+[stg_002.47824]
+ZAFT Soldier
+"From the name, I'd say it's connected in some way to the Earth Alliance."
+
+[stg_002.47904]
+ZAFT Soldier
+"But they broke into Armory One without any notice. It's only reasonable to see them as enemies."
+
+[stg_002.48016]
+ZAFT Soldier
+"What's happening?!"
+
+[stg_002.48048]
+ZAFT Soldier
+"R-reporting! It seems the arsenal of the Second Stage Series has been attacked by someone!"
+
+[stg_002.48160]
+ZAFT Soldier
+"What?!"
+
+[stg_002.48192]
+{HERO}
+"W-we haven't... done anything..."
+
+[stg_002.48240]
+Toby
+"This is not looking good...!"
+
+[stg_002.48288]
+ZAFT Soldier
+"All units, prepare to attack! The unknowns are an assault force using Mirage Colloid!"
+
+[stg_002.48384]
+ZAFT Soldier
+"Has the Earth Alliance come to hit the launching ceremony...?!"
+
+[stg_002.48448]
+ZAFT Soldier
+"What else could it be?! Intercept them!"
+
+[stg_002.48512]
+{HERO}
+"Chief...!"
+
+[stg_002.48544]
+Denzel
+"We've no choice...! If they're going to attack, we have to protect the Virgolas."
+
+[stg_002.48640]
+Denzel
+"And in this situation, a clumsy explanation would only make them suspect us more."
+
+[stg_002.48720]
+Toby
+"I guess so. The odds are totally against us!"
+
+[stg_002.48784]
+Denzel
+"We're fighting back, Toby! You back up the lieutenant!"
+
+[stg_002.48864]
+Toby
+"Roger!"
+
+[stg_002.48896]
+Denzel
+"But our aim is to grasp the situation! Don't target their cockpits!"
+
+[stg_002.48976]
+{HERO}
+"R-roger!"
+
+[stg_002.49008]
+Cagalli
+"Whoa!"
+
+[stg_002.49040]
+Alex
+"Are you all right, Cagalli?!"
+
+[stg_002.49088]
+Cagalli
+"Y-yeah. What about you, Athrun?"
+
+[stg_002.49152]
+Alex
+"...I'm Alex Dino now. I threw that name away."
+
+[stg_002.49232]
+Cagalli
+"I'm sorry..."
+
+[stg_002.49264]
+Alex
+"And my mission is to protect you. Let's go."
+
+[stg_002.49328]
+Cagalli
+"Go where?! We lost sight of Chairman Dullindal and the others in that explosion..."
+
+[stg_002.49424]
+Alex
+"Even so, if we stay here we're only waiting to die!"
+
+[stg_002.49504]
+Cagalli
+"...All right. I'll leave it to you..."
+
+[stg_002.49552]
+Alex
+(Kira... I'll protect Cagalli, no matter what...)
+
+[stg_002.49616]
+Denzel
+"Is that all of them...?"
+
+[stg_002.49648]
+Toby
+"But, Chief... What are we gonna do now?"
+
+[stg_002.49712]
+Denzel
+"All we can do is surrender quietly and explain ourselves. If they'll listen to us, that is."
+
+[stg_002.49824]
+Toby
+"Come to think of it, what happened with that explosion at the factory...?"
+
+[stg_002.49888]
+{HERO}
+"Chief, Lieutenant Toby! I'm picking up new machines!"
+
+[stg_002.49952]
+Denzel
+"More Mobile Suits I've never seen! Gundam types?!"
+
+[stg_002.50032]
+{HERO}
+"The design of the head is certainly similar..."
+
+[stg_002.50080]
+Toby
+"Hey, hey! What's going on?! What is this Colony, with Zakus and Gundams we don't know about?!"
+
+[stg_002.50192]
+Sting
+"How's yours, Auel?"
+
+[stg_002.50240]
+Auel
+"Not bad. Just what you'd expect of ZAFT's latest machine."
+
+[stg_002.50304]
+Sting
+"Stellar looks good to go too. All right... First we take out the facilities around us."
+
+[stg_002.50384]
+Toby
+"Those Gundams are wrecking the facilities!"
+
+[stg_002.50448]
+{HERO}
+"I-I just intercepted a transmission! It seems those three Gundams have been stolen by someone!"
+
+[stg_002.50560]
+Toby
+"Hold on a second! With this timing, it looks like we helped them steal the things!"
+
+[stg_002.50656]
+Denzel
+"Now we know why that Zaku unit attacked us..."
+
+[stg_002.50736]
+Denzel
+"They took us for part of the gang...!"
+
+[stg_002.50800]
+Cagalli
+"Can you do this...?!"
+
+[stg_002.50848]
+Alex
+"If we'd stayed there, we'd only have been waiting to die."
+
+[stg_002.50896]
+Cagalli
+"But the ZAFT interceptors are beaten, and it's one against six!"
+
+[stg_002.50976]
+Alex
+"I can't let you die in a place like this!"
+
+[stg_002.51040]
+Cagalli
+"Athrun..."
+
+[stg_002.51072]
+Auel
+"What do we do, Sting? One of 'em's come out."
+
+[stg_002.51136]
+Sting
+"There's only one. We'll finish it!"
+
+[stg_002.51184]
+Cagalli
+"Here they come!"
+
+[stg_002.51216]
+Alex
+"Hold on tight, Cagalli!"
+
+[stg_002.51264]
+Auel
+"He dodged it?! That's gotta be a fluke!!"
+
+[stg_002.51328]
+Auel
+"This guy... He's no ordinary pilot!"
+
+[stg_002.51376]
+Cagalli
+"Ngh... uuh!"
+
+[stg_002.51408]
+Alex
+"...At this rate, even if they don't hit us, Cagalli won't hold out!"
+
+[stg_002.51488]
+Sting
+"How about this?!"
+
+[stg_002.51520]
+Cagalli
+"Whoaaa!"
+
+[stg_002.51552]
+Alex
+"Ngh! They got us!"
+
+[stg_002.51600]
+Sting
+"You're mine!"
+
+[stg_002.51632]
+Stellar
+"Sting! Something's coming!"
+
+[stg_002.51680]
+Sting
+"Tch!"
+
+[stg_002.51712]
+Alex
+"Now!"
+
+[stg_002.51744]
+Denzel
+"That small fighter, is it reinforcements for the Zakus?!"
+
+[stg_002.51792]
+{HERO}
+"Chief! There's more coming!"
+
+[stg_002.51824]
+Sting
+"What?!"
+
+[stg_002.51856]
+Alex
+"It combined and turned into a Mobile Suit...?!"
+
+[stg_002.51920]
+Shinn
+"Why are you doing this...?!"
+
+[stg_002.51952]
+Shinn
+"Do you want another war that badly?!"
+
+[stg_002.52000]
+Toby
+"What do we do, Chief?! Do we slip away too, while it's all a mess?!"
+
+[stg_002.52080]
+{HERO}
+"B-but where to, when we don't even understand the situation?!"
+
+[stg_002.52144]
+Denzel
+"Instead of resisting for nothing, it might be the better plan to prove our innocence here..."
+
+[stg_002.52240]
+{HERO}
+"Then...?!"
+
+[stg_002.52256]
+Denzel
+"Denzel chooses"
+"1. Escape from the Colony"
+"2. Subdue the stolen Gundams"
+
+[stg_002.52352]
+Denzel
+"Escape comes first! We'll take advantage of those three Gundams!"
+
+[stg_002.52432]
+Toby
+"So in the end we turn out to be the robbers' accomplices, huh?"
+
+[stg_002.52496]
+Denzel
+"You can complain later! A soldier does what has to be done now! Got it, Lieutenant?!"
+
+[stg_002.52592]
+Toby
+"Tch... Now there's more of them after us!"
+
+[stg_002.52640]
+Auel
+"What do we do, Sting?"
+
+[stg_002.52688]
+Sting
+"Our mission is to bring these machines home. We brush them off and get out of here."
+
+[stg_002.52768]
+Auel
+"What about those guys? We don't even know if they're friends or enemies."
+
+[stg_002.52848]
+Sting
+"They don't seem to want to attack us. Leave them alone."
+
+[stg_002.52928]
+Sting
+"Let's go, Stellar. You can do it, right?"
+
+[stg_002.52976]
+Alex
+"...Cagalli, strap yourself in."
+
+[stg_002.53024]
+Cagalli
+"You... What are you going to do?"
+
+[stg_002.53056]
+Alex
+"We can't just let them have the stolen machines..."
+
+[stg_002.53136]
+Alex
+"We'll cooperate with ZAFT and go after them."
+
+[stg_002.53200]
+Cagalli
+"...All right. I'll leave it to you."
+
+[stg_002.53248]
+Denzel
+"Star 2, Star 3! We're escaping by this route!"
+
+[stg_002.53312]
+Toby
+"So we shake 'em off, reach that point, and we're OK, right?"
+
+[stg_002.53392]
+Shinn
+"You're not getting away! If you want war that much, I'll take you on myself!!"
+
+[stg_002.53472]
+Shinn
+"Damn it! So real combat doesn't go like training...!"
+
+[stg_002.53536]
+Denzel
+"Good! Break through now! Hurry!!"
+
+[stg_002.53592]
+{HERO}
+"Roger!"
+
+[stg_002.53616]
+Alex
+"I won't let you!!"
+
+[stg_002.53648]
+{HERO}
+"Aah!"
+
+[stg_002.53664]
+Toby
+"{HERO}!!"
+
+[stg_002.53696]
+{HERO}
+"Ngh! Let go... Let me go!!"
+
+[stg_002.53728]
+Alex
+"Stop this pointless resistance. If you resist any more, I'll disable your machine...!"
+
+[stg_002.53816]
+{HERO}
+"......"
+
+[stg_002.53840]
+Denzel
+"...We surrender, Toby."
+
+[stg_002.53888]
+Toby
+"Looks like that's all we can do... They're not aiming for the cockpits. Let's pray they notice that we didn't either."
+
+[stg_002.54016]
+Shinn
+"They've disarmed...? Are those unknowns surrendering...?"
+
+[stg_002.54080]
+Auel
+"Sting! Looks like those guys are giving up!"
+
+[stg_002.54144]
+Stellar
+"Aren't we going to help them?"
+
+[stg_002.54176]
+Sting
+"We just have to carry out our own mission. Let's go while they're busy."
+
+[stg_002.54256]
+Shinn
+"Damn! Those guys...!"
+
+[stg_002.54288]
+Talia
+"Shinn, are you all right?!"
+
+[stg_002.54320]
+Shinn
+"Captain Gladys..."
+
+[stg_002.54352]
+Talia
+"Return to the Minerva at once. We are going after the stolen machines."
+
+[stg_002.54448]
+Shinn
+"Roger!"
+
+[stg_002.54480]
+Talia
+"And bring the three machines that surrendered to the Minerva too, along with the Zaku with the unknown pilot."
+
+[stg_002.54576]
+Shinn
+"But the Minerva is..."
+
+[stg_002.54608]
+Talia
+"There's no time to explain in detail. For now, be quiet and follow orders."
+
+[stg_002.54688]
+Shinn
+"Roger..."
+
+[stg_002.54720]
+Alex
+(Is there going to be... war again...?)
+
+[stg_002.54768]
+Cagalli
+"Aah!!"
+
+[stg_002.54800]
+Alex
+"We can't fight any longer...!"
+
+[stg_002.54848]
+Shinn
+"Not so fast!!"
+
+[stg_002.54880]
+Shinn
+"Don't move! If you resist any more, I've got my own ideas about what to do!!"
+
+[stg_002.54960]
+Alex
+"They've disarmed...? Are those unknowns surrendering...?"
+
+[stg_002.55040]
+Denzel
+"Hurry, Lieutenant!"
+
+[stg_002.55072]
+{HERO}
+"I did it...! Now to escape..."
+
+[stg_002.55104]
+Denzel
+"Don't let your guard down, Lieutenant!"
+
+[stg_002.55136]
+Shinn
+"You're not getting away!!"
+
+[stg_002.55168]
+Stellar
+"Sting!"
+
+[stg_002.55200]
+Sting
+"Don't worry! It still moves!!"
+
+[stg_002.55264]
+Auel
+"Don't fall behind, Sting! I'll cover you!"
+
+[stg_002.55344]
+Alex
+"Ngh! It can still move!"
+
+[stg_002.55392]
+Denzel
+"Good! We're breaking away too!"
+
+[stg_002.55440]
+Toby
+"Let's go, {HERO}! Stay with me!"
+
+[stg_002.55488]
+Toby
+"Looks like that's all we can do... ...They're not aiming for the cockpits. Let's pray they notice that we didn't either."
+
+[stg_002.55616]
+Stellar
+"Auel!"
+
+[stg_002.55648]
+Auel
+"Damn it! Those bastards! How dare they!!"
+
+[stg_002.55696]
+Sting
+"We're breaking away, Auel! I'll cover you!"
+
+[stg_002.55760]
+Toby
+"That's all we can do, I guess... ...They're not aiming for the cockpits. Let's pray they notice that we didn't either."
+
+[stg_002.55888]
+Stellar
+"You...! How dare you!!"
+
+[stg_002.55920]
+Sting
+"Stop, Stellar! We're breaking away!"
+
+[stg_002.55968]
+Stellar
+"I'd never lose to these...!!"
+
+[stg_002.56000]
+Auel
+"Then you can stay here and die!"
+
+[stg_002.56048]
+Stellar
+"Ah! Uh...!"
+
+[stg_002.56080]
+Sting
+"Auel!"
+
+[stg_002.56112]
+Auel
+"I'll tell Neo for you. That you said goodbye!"
+
+[stg_002.56176]
+Stellar
+"...Die? Ah... I... hah... hah... No... Ah... aaaaah!!"
+
+[stg_002.56256]
+Sting
+"Auel! You...!"
+
+[stg_002.56288]
+Auel
+"She wouldn't have stopped otherwise. What else could I do?"
+
+[stg_002.56368]
+Sting
+"Shut up, you idiot! You and your big mouth!!"
+
+[stg_002.56416]
+Stellar
+"Nooooooooo!!"
+
+[stg_002.56464]
+Auel
+"It worked out, didn't it?"
+
+[stg_002.56496]
+Sting
+"Anyway, let's go! Don't fall behind!"
+
+[stg_002.56544]
+Alex
+"Ngh! We can't catch up!"
+
+[stg_002.56592]
+Denzel
+"We're going to subdue the three stolen Gundams."
+
+[stg_002.56640]
+Toby
+"Are you serious, Chief?! We're switching sides just like that?!"
+
+[stg_002.56704]
+Denzel
+"If we clumsily try to escape, things will only get worse. First we prove who we are."
+
+[stg_002.56816]
+Shinn
+"A transmission? From those unknowns?"
+
+[stg_002.56864]
+Denzel
+"I repeat, please respond! We have no hostile intent! We only fought just now to defend ourselves!"
+
+[stg_002.56976]
+Shinn
+"Nice try! You sneak into Armory One, and then you tell us that?!"
+
+[stg_002.57056]
+Alex
+"ZAFT pilot, there's no time to argue."
+
+[stg_002.57120]
+Shinn
+"You're... not ZAFT?!"
+
+[stg_002.57168]
+Alex
+"...I'm from Orb. I'm borrowing this machine because it's an emergency."
+
+[stg_002.57248]
+Alex
+"What you have to do right now is recover the stolen Mobile Suits. Then make that come first."
+
+[stg_002.57360]
+Shinn
+"You're telling me to trust that shady bunch?!"
+
+[stg_002.57424]
+Talia
+"Shinn, can you hear me? He's right. For now, put the recovery of the stolen Chaos, Abyss and Gaia first."
+
+[stg_002.57536]
+Talia
+"We have no other machines to send. For now we can only believe what those unknowns say."
+
+[stg_002.57632]
+Shinn
+"But...!"
+
+[stg_002.57664]
+Talia
+"This is an order. Go after Chaos, Abyss and Gaia at once, and recover them."
+
+[stg_002.57760]
+Shinn
+"...Roger."
+
+[stg_002.57792]
+Auel
+"What do we do, Sting? Looks like that new model and the three unknowns have teamed up."
+
+[stg_002.57888]
+Sting
+"Tch...! What the hell are those guys?! I thought they came to assist us...!"
+
+[stg_002.57984]
+Sting
+"Auel, Stellar! We'll scatter them and break away!"
+
+[stg_002.58064]
+Auel
+"Roger! Thrills right up to the end, huh?"
+
+[stg_002.58112]
+Stellar
+"......"
+
+[stg_002.58144]
+Denzel
+"Star 2, Star 3, you heard that. It looks like their commander has decided to trust us."
+
+[stg_002.58256]
+Denzel
+"We'll back up that Gundam with the sword and hold down those three!"
+
+[stg_002.58352]
+Toby
+"Star 2, roger!"
+
+[stg_002.58384]
+{HERO}
+"Star 3, roger!"
+
+[stg_002.58416]
+{HERO}
+"What was that?!"
+
+[stg_002.58448]
+Denzel
+"Is this Colony under attack from outside?!"
+
+[stg_002.58512]
+Alex
+"Ngh! So there is an organization behind them!"
+
+[stg_002.58592]
+Sting
+"Shut up, you idiot! You and your big mouth!!"
+
+[stg_002.58640]
+Alex
+"I've never seen this type...! Is the Alliance's technology beyond even Orb's and PLANT's...?!"
+
+[stg_002.58752]
+Cagalli
+"Are you all right, Athrun...?"
+
+[stg_002.58800]
+Alex
+"I know how ZAFT machines handle...! I'll do all I can!"
+
+[stg_002.58896]
+Alex
+"And I will protect you... no matter what!"
+
+[stg_002.58960]
+Shinn
+"Do you people want to fight that much?! If there's a war, thousands and thousands of people will shed blood and tears!"
+
+[stg_002.59072]
+Shinn
+"Are you saying that the war two years ago wasn't enough?!!"
+
+[stg_002.59152]
+Sting
+"I don't know who the hell you are, but we've got no time to play with you...!"
+
+[stg_002.59232]
+Sting
+"We've got our reasons why we have to keep on winning!!"
+
+[stg_002.59312]
+Auel
+"Just what I needed! You can be the opponents for this thing's combat test!"
+
+[stg_002.59376]
+Auel
+"If you're not on our side, I'll do whatever I like with you!"
+
+[stg_002.59440]
+Stellar
+"If the mission's a success, Neo will praise me..."
+
+[stg_002.59504]
+Stellar
+"Anyone who gets in the way of that... can just disappear...!"
+
+[stg_002.59568]
+Shinn
+"It's a Second Stage machine, the same as mine...! Like I'd lose!"
+
+[stg_002.59632]
+Alex
+(Once, ZAFT stole Mobile Suits that the Alliance had developed...)
+
+[stg_002.59712]
+Alex
+(And this time, it's ZAFT that has its machines stolen.)
+
+[stg_002.59792]
+Alex
+(Is a war like that one about to begin again...?!)
+
+[stg_002.67488]
+ 
+                       - Armory One, near the docks -
+
+[stg_002.67536]
+Dullindal
+"...Then, Princess. Is that the business that brought you from 《Orb》 to 《Armory One》?"
+
+[stg_002.67664]
+Cagalli
+"I understand that you're a busy man, Chairman Dullindal, and that you have your circumstances."
+
+[stg_002.67744]
+Cagalli
+"But I must have a clear answer on this matter from your country, 《PLANT》."
+
+[stg_002.67840]
+Dullindal
+"...That we stop the military use of the technology and the people that flowed out of your country, 《Orb》, in the last war..."
+
+[stg_002.67968]
+Cagalli
+"That's right. ...I'm grateful to your country for taking in the refugees from Orb."
+
+[stg_002.68064]
+Cagalli
+"But I've asked you, again and again, to put an immediate stop to their military use."
+
+[stg_002.68176]
+Dullindal
+"......"
+
+[stg_002.68208]
+Cagalli
+"After that war, the 《Earth Alliance》 and 《PLANT》 concluded the 《Junius Treaty》..."
+
+[stg_002.68304]
+Cagalli
+"《Natural》s and 《Coordinator》s were supposed to have started walking toward a life together."
+
+[stg_002.68400]
+Cagalli
+"The world is trying to change. So why does PLANT go on rearming...?!"
+
+[stg_002.68496]
+Cagalli
+"And as Orb's Representative, I can't overlook that people from Orb have a part in it!"
+
+[stg_002.68608]
+Dullindal
+"...You are a brave person, Princess. You too piloted a Mobile Suit and fought in the last war."
+
+[stg_002.68704]
+Cagalli
+"......"
+
+[stg_002.68736]
+Dullindal
+"And you are the successor of Lord 《Uzumi》, the Lion of Orb, who yielded to no pressure and held to his country's ideals to the last."
+
+[stg_002.68864]
+Dullindal
+"Then I believe you understand very well what we ought to be, in the world as it is today?"
+
+[stg_002.68976]
+Cagalli
+"Orb is a nation whose ideal is neutrality, and we will defend it to the end. ...That's all."
+
+[stg_002.69072]
+Dullindal
+"To invade no other nation, to allow no other nation to invade, and to take no part in the conflicts of others...?"
+
+[stg_002.69168]
+Cagalli
+"That's right."
+
+[stg_002.69200]
+Dullindal
+"It is, of course, the same for us. If only we could live so, nothing would be better."
+
+[stg_002.69280]
+Cagalli
+"Then why do you go on rearming?! I hear the new ship you launch today will carry new machines!"
+
+[stg_002.69392]
+Dullindal
+"The ideal of neutrality, the keeping of peace... Without power, those cannot come true..."
+
+[stg_002.69472]
+Dullindal
+"Surely you know that, Princess... No, surely you know it better than I?"
+
+[stg_002.69552]
+Dullindal
+"Besides, 《ZAFT》 does not exist only to fight the 《Natural》s."
+
+[stg_002.69664]
+Cagalli
+"Huh...?"
+
+[stg_002.69696]
+Dullindal
+"ZAFT exists to protect PLANT. If invaders appear, it must drive them off."
+
+[stg_002.69808]
+Cagalli
+"Who but the Earth Alliance would ever go to war with PLANT...?!"
+
+[stg_002.69888]
+Dullindal
+"Someone from beyond this star, the Earth... Yes... Aliens, for example..."
+
+[stg_002.69968]
+Cagalli
+"Chairman! Please don't joke with me! I came here to talk about real problems!"
+
+[stg_002.70064]
+Cagalli
+"If you want to talk about aliens invading, like in some science fiction novel, do it later!"
+
+[stg_002.70144]
+Dullindal
+"A science fiction novel? I believe you too have heard of 《Evidence 01》, Princess."
+
+[stg_002.70240]
+Cagalli
+"I have no intention of debating here whether that fossil can be trusted...!"
+
+[stg_002.70320]
+Dullindal
+"Even so, I believe it is proof that life exists beyond the Earth."
+
+[stg_002.70400]
+Cagalli
+"Then you're saying a herd of those space whales is going to attack the Earth and PLANT?"
+
+[stg_002.70496]
+Dullindal
+"I am not saying that, but..."
+
+[stg_002.70544]
+Cagalli
+"It's too ridiculous even to think about!"
+
+[stg_002.70592]
+Cagalli
+"Over half a century since mankind went into space, we've begun to settle Io, a moon of Jupiter. And outer space was surveyed again and again."
+
+[stg_002.70720]
+Cagalli
+"But no solid proof that life exists beyond the Earth has ever been found. That's the reality."
+
+[stg_002.70816]
+Cagalli
+"Chairman...! Fantasies are all well and good, but shouldn't we be discussing the reality in front of our eyes?"
+
+[stg_002.70912]
+Dullindal
+"Very well, Princess."
+
+[stg_002.70960]
+Cagalli
+"And I'd like you to stop calling me Princess...!"
+
+[stg_002.71024]
+Dullindal
+"I beg your pardon once again, Representative Athha. Then let us speak of real matters."
+
+[stg_002.71136]
+Dullindal
+"In the 《Battle of Orb》 in the last war, the people of Orb became refugees, and PLANT has taken them in."
+
+[stg_002.71248]
+Cagalli
+"As I said before, I'm grateful for that."
+
+[stg_002.71312]
+Dullindal
+"So that they may make a living here, they wish to put their skills to use. Can one really blame them for that?"
+
+[stg_002.71440]
+Cagalli
+"But! Too much power invites conflict!"
+
+[stg_002.71488]
+Dullindal
+"No, Princess. It is because conflict does not end that power is needed."
+
+[stg_002.71568]
+Dullindal
+"And in the midst of it, people find what it is they must do, and simply do it."
+
+[stg_002.71648]
+Dullindal
+"In fact, there are reports from the last war of ZAFT people who sided with Orb."
+
+[stg_002.71744]
+Cagalli
+"That's..."
+
+[stg_002.71776]
+Dullindal
+"For example, the young man there, your bodyguard... Is he not a Coordinator?"
+
+[stg_002.71888]
+Alex
+"......"
+
+[stg_002.71952]
+ 
+                                 - Armory One, city -
+
+[stg_002.72000]
+Stellar
+"Hee hee... hee..."
+
+[stg_002.72032]
+Stellar
+"Hee hee... Ahaha! Ahaha!"
+
+[stg_002.72080]
+Auel
+"What's she doing? Dancing and prancing around..."
+
+[stg_002.72144]
+Sting
+"Putting on the act of a giddy fool..."
+
+[stg_002.72192]
+Auel
+"Huh?"
+
+[stg_002.72224]
+Sting
+"...I guess? You play the fool too, go on."
+
+[stg_002.72288]
+Sting
+"The main event's about to start, after all."
+
+[stg_002.72352]
+Auel
+"Yeah..."
+
+[stg_002.72384]
+Stellar
+"Hee hee... Ahaha, hee hee..."
+
+[stg_002.72432]
+Shinn
+"Ah... Sorry! Are you OK?"
+
+[stg_002.72464]
+Shinn
+"Um... I was looking the other way too, so I didn't notice you coming..."
+
+[stg_002.72544]
+Shinn
+"But I'm glad... that you didn't fall..."
+
+[stg_002.72608]
+Stellar
+"Your hand... Let go... My chest..."
+
+[stg_002.72640]
+Shinn
+"Ah...! Ah!!! S-sorry!"
+
+[stg_002.72688]
+Shinn
+"What was with that girl...?"
+
+[stg_002.72720]
+Vino
+"Shinn, we saw that!"
+
+[stg_002.72752]
+Shinn
+"Vino, Yolant!"
+
+[stg_002.72784]
+Yolant
+"Her chest... You grabbed it, didn't you?"
+
+[stg_002.72824]
+Shinn
+"Huh...?"
+
+[stg_002.72848]
+Yolant
+"You lucky pervert!"
+
+[stg_002.72896]
+Vino
+"Man... And us mechanics have to report already... You pilots have it so easy."
+
+[stg_002.72992]
+Shinn
+"N-no, you're wrong! Hey, you guys...!"
+
+[stg_002.73040]
+Vino
+"Ngh!"
+
+[stg_002.73072]
+Shinn
+"What is this... ringing in my ears...?"
+
+[stg_002.73136]
+Lunamaria
+"Shinn! You're launching?!"
+
+[stg_002.73184]
+Shinn
+"The order's already out! The Zakus can't launch, so I have to do it!"
+
+[stg_002.73264]
+Rey
+"Be careful. You're up against three Second Stage machines."
+
+[stg_002.73328]
+Shinn
+"I know. I'll fight for you and Luna too!"
+
+[stg_002.73392]
+Meyrin
+"Impulse, stand by for launch. Pilot, please go to the Core Splendor."
+
+[stg_002.73472]
+Shinn
+"I'm off!"
+
+[stg_002.73504]
+Lunamaria
+"Be careful, Shinn!"
+
+[stg_002.73584]
+Meyrin
+"Selecting Sword as the module for Impulse. Opening Silhouette Hangar 2."
+
+[stg_002.73680]
+Meyrin
+"Silhouette Flyer, stand by for ejection. Platform set. Center catapult online."
+
+[stg_002.73808]
+Arthur
+"Captain, this is Shinn's first sortie! Can he do it?!"
+
+[stg_002.73872]
+Talia
+"It's not whether he can do it, Arthur. He has to."
+
+[stg_002.73936]
+Talia
+"We can't let them have the Second Stage Series."
+
+[stg_002.74000]
+Arthur
+"But...!"
+
+[stg_002.74032]
+Talia
+"What bothers me more is those three mysterious machines."
+
+[stg_002.74096]
+Arthur
+"N-now that you mention it... How did they get into Armory One?"
+
+[stg_002.74192]
+Talia
+"Are you telling me the Alliance has developed some new technology that we don't know about...?"
+
+[stg_002.74272]
+Dullindal
+"...Those are not Alliance machines."
+
+[stg_002.74320]
+Talia
+"Chairman...!"
+
+[stg_002.74352]
+Dullindal
+"Forgive me, Captain. As it is an emergency, I have taken refuge on the Minerva."
+
+[stg_002.74448]
+Talia
+"That's all right, but..."
+
+[stg_002.74480]
+Dullindal
+"More importantly, give your orders. We must not let the three stolen machines escape."
+
+[stg_002.74560]
+Talia
+"Understood. ...Meyrin, launch Shinn!"
+
+[stg_002.74624]
+Meyrin
+"Roger! Catapult open, course clear!"
+

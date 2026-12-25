@@ -1,0 +1,944 @@
+[stg_014a.19584]
+Mel
+"The snow's completely gone around here..."
+
+[stg_014a.19632]
+{HERO}
+"It don't look like it melted, either..."
+
+[stg_014a.19680]
+{HERO}
+"On top of that, Gunleon's sensors are picking up particles in the air that I've never seen before..."
+
+[stg_014a.19776]
+Mel
+"What does it mean?"
+
+[stg_014a.19808]
+{HERO}
+"...Mel, get this all down good. This is something outrageous..."
+
+[stg_014a.19888]
+{HERO}
+"Looks like this whole area got thrown here by the twist."
+
+[stg_014a.19952]
+Mel
+"Ngh...!"
+
+[stg_014a.19984]
+{HERO}
+"Is there gonna be another twist?!"
+
+[stg_014a.20032]
+Holland
+"Damn it... What's going on...? We should've charged into the Coralian's Zone...!"
+
+[stg_014a.20144]
+Matthieu
+"What the heck happened?! All of a sudden it's night!"
+
+[stg_014a.20224]
+Holland
+"Talho! Where are we?! Work out our position!!"
+
+[stg_014a.20288]
+Talho
+"I'm doing it! Never mind that, what about the military right in front of us?!"
+
+[stg_014a.20368]
+Holland
+"So they were after the Coralian too, and got thrown all the way here?"
+
+[stg_014a.20448]
+Federation Captain
+"What in the world happened...?! Is this the work of the Kute-class Coralian?!"
+
+[stg_014a.20544]
+Federation Soldier
+"Captain! We've confirmed Gekkostate again! What do we do?!"
+
+[stg_014a.20624]
+Federation Captain
+"Attack, of course! That lot are an armed anti-government group, hiding behind the skin of lifters!"
+
+[stg_014a.20736]
+Federation Captain
+"We even have orders to exterminate them if they can't be arrested!"
+
+[stg_014a.20816]
+Federation Soldier
+"Roger!"
+
+[stg_014a.20848]
+Matthieu
+"The military guys are attacking!"
+
+[stg_014a.20896]
+Stoner
+"Well, naturally. To the military, we of Gekkostate are a thorn in the side that turns up out of nowhere."
+
+[stg_014a.21008]
+Hap
+"So the right answer is to hit us while they can."
+
+[stg_014a.21056]
+Hilda
+"By the way, what's... that over there?"
+
+[stg_014a.21104]
+Matthieu
+"I've never seen a machine like that. Do you know it, Stoner?"
+
+[stg_014a.21168]
+Stoner
+"No... But judging by the situation, it doesn't look like one of the military's weapons."
+
+[stg_014a.21248]
+Mel
+"Darling! Those black airplanes over there are shooting at us!"
+
+[stg_014a.21312]
+{HERO}
+"Sheesh! Don't bring your shoot-outs along when you get thrown someplace else, you dopes!"
+
+[stg_014a.21408]
+Holland
+"They started shooting on their own, so what are we supposed to do about it?!"
+
+[stg_014a.21488]
+{HERO}
+"Oh, you heard that?"
+
+[stg_014a.21520]
+Holland
+"Answer me. Who are you, and where are we?"
+
+[stg_014a.21584]
+{HERO}
+"You got the time to be asking that?"
+
+[stg_014a.21632]
+Talho
+"What'll we do, Holland?! Run?! Or fight back?!"
+
+[stg_014a.21712]
+Holland
+"If we turned tail on the military, Gekkostate's name would be mud!"
+
+[stg_014a.21792]
+Hap
+"That's more like it."
+
+[stg_014a.21824]
+Holland
+"Hey, you over there! The military attacks anybody, no questions asked! If you don't wanna die, give us a hand!"
+
+[stg_014a.21936]
+{HERO}
+"You guys look like a better bet than somebody who just starts shooting... All right, I'll help you out."
+
+[stg_014a.22048]
+{HERO}
+"I'm the sub-leader of Beater Service, the wandering Repairmen... {HERO_FULL}..."
+
+[stg_014a.22128]
+{HERO}
+"But folks call me The Heat."
+
+[stg_014a.22160]
+Matthieu
+"The Heeeat? That's kinda old-fashioned, isn't it?"
+
+[stg_014a.22224]
+Hilda
+"Matthieu! Is this the time for wisecracks?!"
+
+[stg_014a.22288]
+Matthieu
+"Sorry, honey!"
+
+[stg_014a.22320]
+Holland
+"I'm Holland, leader of Gekkostate. Glad to have you, for now."
+
+[stg_014a.22416]
+{HERO}
+"Right! As for where we are, I'll tell you all about it later!"
+
+[stg_014a.22496]
+Holland
+"Now that that's settled, we just do it! Everybody ready?!"
+
+[stg_014a.22576]
+Talho
+"Hap, Ken-Goh! The Gekko-Go's charging in too!"
+
+[stg_014a.22640]
+Holland
+"Eureka, can you do it?"
+
+[stg_014a.22688]
+Eureka
+"No need to worry."
+
+[stg_014a.22720]
+Holland
+"I see..."
+
+[stg_014a.22752]
+Matthieu
+"Then let's get this moonlight party started!"
+
+[stg_014a.22816]
+Holland
+"Night lifting... Not bad at all!"
+
+[stg_014a.22864]
+{HERO}
+"Heh... You guys sure know how to get into the groove."
+
+[stg_014a.22912]
+Holland
+"Let's go, you guys! Show those military scumbags how we lift!!"
+
+[stg_014a.22992]
+{HERO}
+"I get it... It looks like they fly by catching those mystery particles in the air with their boards."
+
+[stg_014a.23072]
+Mel
+"But I've never heard of any particles like that!"
+
+[stg_014a.23136]
+{HERO}
+"Could be that those guys... got thrown here from some world we don't know the first thing about..."
+
+[stg_014a.23232]
+Garrod
+"{HERO}! Don't go charging off on your own!"
+
+[stg_014a.23296]
+Jiron
+"We said that we'd help look for Mel's old man too!"
+
+[stg_014a.23376]
+{HERO}
+"Sorry, sorry. Once I knew a twist was coming, I just couldn't hold myself back!"
+
+[stg_014a.23456]
+Gain
+"And who are the people riding those boards?"
+
+[stg_014a.23520]
+Mel
+"They're called 'Get-Good-State' or something. We're helping them out, it just turned out that way."
+
+[stg_014a.23600]
+Talho
+"It's Gekkostate! Sheesh! What've you got for ears?!"
+
+[stg_014a.23680]
+Federation Captain
+"Damn it! More unidentified machines?!"
+
+[stg_014a.23744]
+Federation Soldier
+"Captain! They appear to be friends of Gekkostate!"
+
+[stg_014a.23824]
+Federation Captain
+"Strike first and win! We're attacking!!"
+
+[stg_014a.23872]
+Jiron
+"Whoa! They're shooting at us, just like that!"
+
+[stg_014a.23920]
+Elchi
+"If that's how you want it, we'll take you on!"
+
+[stg_014a.23984]
+Gainer
+"Please wait! If they were thrown here just like Garrod was..."
+
+[stg_014a.24080]
+Gainer
+"They might stop fighting if we explain the situation!"
+
+[stg_014a.24144]
+{HERO}
+"Nice thinking, Gainer!"
+
+[stg_014a.24192]
+Sara
+"I can't believe it...! He was fighting without even noticing that!"
+
+[stg_014a.24256]
+{HERO}
+"Hey, if somebody shoots at you out of the blue, you get mad. I had to pay 'em back a little..."
+
+[stg_014a.24352]
+Garrod
+"Sheesh... It's 'cause you're like that that you get stuck with lousy nicknames."
+
+[stg_014a.24432]
+{HERO}
+"Heeey, Gekkostate, and you, the boss over there, can you hear me?!"
+
+[stg_014a.24496]
+{HERO}
+"I've got something to say to you! Will you stop fighting?!"
+
+[stg_014a.24560]
+Matthieu
+"Leader, the Repairman's saying something."
+
+[stg_014a.24608]
+Holland
+"...Talho... have you got our position?"
+
+[stg_014a.24656]
+Talho
+"How is it, Gidget?"
+
+[stg_014a.24704]
+Gidget
+"W-well... Neither the sensors nor the compass will work right..."
+
+[stg_014a.24784]
+Hap
+"They don't seem to be broken, so what's going on?"
+
+[stg_014a.24832]
+Holland
+"Something's felt off for a while now... How about you, Eureka?"
+
+[stg_014a.24912]
+Eureka
+"I don't really know... But something's strange..."
+
+[stg_014a.24976]
+Holland
+"Looks like it might be worth listening to that {HERO}..."
+
+[stg_014a.25040]
+Federation Captain
+"...We can't contact headquarters, and we can't grasp our position or the situation... Must we hear out his proposal...?"
+
+[stg_014a.25152]
+Federation Soldier
+"But, sir! It might be a trap..."
+
+[stg_014a.25200]
+Federation Captain
+"Even so, for now we can only listen to what he says..."
+
+[stg_014a.25264]
+Federation Soldier
+"Gunfire! This ship has come under attack!"
+
+[stg_014a.25328]
+Federation Captain
+"What?!"
+
+[stg_014a.25360]
+{HERO}
+"Who the hell fired?! I'm negotiating here, and now it's all ruined!"
+
+[stg_014a.25456]
+Garrod
+"It wasn't me!"
+
+[stg_014a.25488]
+Gain
+"It wasn't me either."
+
+[stg_014a.25520]
+Rag
+"Then who was it?!"
+
+[stg_014a.25568]
+Federation Captain
+"Damn you, so the offer of a ceasefire was a trap! Resume the attack! Consider everyone but ourselves an enemy!!"
+
+[stg_014a.25680]
+Kotsett
+"M-miss! At this rate they'll get us!"
+
+[stg_014a.25760]
+Elchi
+"What do you expect me to do about it?!"
+
+[stg_014a.25792]
+Jiron
+"What'll we do, {HERO}?!"
+
+[stg_014a.25824]
+{HERO}
+"When they've boiled over like that, they ain't gonna hear a word we say! We've gotta fight!"
+
+[stg_014a.25920]
+Gain
+"So it comes to this in the end...!"
+
+[stg_014a.25952]
+Holland
+"Repairman! We'll hear your story later! We're dealing with these guys now!"
+
+[stg_014a.26048]
+{HERO}
+"Right! Much to our regret, there's nothing else for it! We're fighting too!"
+
+[stg_014a.26128]
+Gauli
+"That takes care of it for now."
+
+[stg_014a.26176]
+Bello
+"But man, getting shot at from above like that's more than I can take."
+
+[stg_014a.26272]
+Garrod
+"I've never seen machines like that before. Where on earth did those guys get thrown here from...?"
+
+[stg_014a.26384]
+{HERO}
+"I bet we'll find that out from the talk we're about to have."
+
+[stg_014a.26448]
+Stoner
+"Anyway, thanks. You saved our necks."
+
+[stg_014a.26528]
+Matthieu
+"That was awesome, Repairman. You know... don't you think wrecking things suits you better than fixing 'em?"
+
+[stg_014a.26624]
+{HERO}
+"Huuuh?"
+
+[stg_014a.26640]
+Mel
+"Stop that, Darling!"
+
+[stg_014a.26688]
+Holland
+"Then let's hear it. Where we are, and who you are."
+
+[stg_014a.26768]
+{HERO}
+"Yeah, sure. I've got a few things I wanna ask you too."
+
+[stg_014a.26832]
+Holland
+"First, back to the Gekko-Go. After that, we'll set down someplace where we can relax."
+
+[stg_014a.26912]
+Eureka
+"It's coming..."
+
+[stg_014a.26944]
+Holland
+"What is it, Eureka...?!"
+
+[stg_014a.26992]
+Matthieu
+"Wh-what's this?! What's happening to my ears?!"
+
+[stg_014a.27056]
+Mel
+"This ringing in my ears... Is there gonna be another twist?!"
+
+[stg_014a.27120]
+{HERO}
+"This is bad! Everybody, take shelter in the Iron Gear!"
+
+[stg_014a.27184]
+Holland
+"What's going on, Repairman?!"
+
+[stg_014a.27232]
+{HERO}
+"Sorry! There's no time left to explain! You guys run too!!"
+
+[stg_014a.27312]
+Holland
+"Run?! Where to?! From what?!"
+
+[stg_014a.27376]
+Jiron
+"What do you mean?! What in the world's gonna happen?!"
+
+[stg_014a.27440]
+Garrod
+"A twist! There's gonna be a twist right here!"
+
+[stg_014a.27504]
+Eureka
+"It's here..."
+
+[stg_014a.27536]
+Mel
+"Eeeeeek!!"
+
+[stg_014a.27568]
+{HERO}
+"Damn iiiit! Are we gonna get thrown too?!!"
+
+[stg_014a.27632]
+{HERO}
+"You're good, little lady! That's some skill!"
+
+[stg_014a.27680]
+Eureka
+"......"
+
+[stg_014a.27712]
+{HERO}
+"What the heck...? I'm paying her a compliment, and she ain't exactly friendly."
+
+[stg_014a.27776]
+Holland
+"Sorry about that, Repairman. I'll thank you for her."
+
+[stg_014a.27840]
+{HERO}
+"What, chief? Are you that kid's guardian?"
+
+[stg_014a.27904]
+Holland
+"...Something like that. For now."
+
+[stg_014a.27952]
+{HERO}
+(Kinda strange people...)
+
+[stg_014a.27984]
+Holland
+"I don't know where this is, but if there's trapar, we can lift!"
+
+[stg_014a.28064]
+Holland
+"And I'm not about to lose, whoever I'm up against!"
+
+[stg_014a.28128]
+Matthieu
+"Stoner! Be sure and get some good shots of me lifting!"
+
+[stg_014a.28192]
+Stoner
+"......"
+
+[stg_014a.28224]
+Matthieu
+"What's up? Did you forget to put film in the camera?"
+
+[stg_014a.28288]
+Stoner
+"...I can't explain it well, but this landscape... or rather, the air of this place, something feels off about it..."
+
+[stg_014a.28384]
+Matthieu
+"Off...? What do you mean?"
+
+[stg_014a.28432]
+Stoner
+"Matthieu... We might have come to someplace completely outrageous."
+
+[stg_014a.28528]
+Matthieu
+"Explain it later! For now, let's take care of the military!"
+
+[stg_014a.28592]
+Hilda
+"The military guys have it tough too. Just seeing us is enough to make 'em attack..."
+
+[stg_014a.28688]
+Hilda
+"But if that's how you want it, we'll take you on!"
+
+[stg_014a.28768]
+Talho
+"Ken-Goh! You handle the attacks!"
+
+[stg_014a.28816]
+Ken-Goh
+"Leave it to me, Talho. You concentrate on the flying."
+
+[stg_014a.28880]
+Hap
+"Don't forget, you two. Our wallet's as good as empty, same as ever. So don't waste any ammo."
+
+[stg_014a.28976]
+Talho
+"I know that without you telling me! Okay, here we go!!"
+
+[stg_014a.29056]
+Hap
+"Do they really understand, I wonder..."
+
+[stg_014a.29104]
+Eureka
+"This place... is not where we were...?"
+
+[stg_014a.29152]
+{HERO}
+"Mel! Did you find anything on these guys?!"
+
+[stg_014a.29216]
+Mel
+"No good! There's nothing like that in the memory notebook either!"
+
+[stg_014a.29296]
+{HERO}
+"Which means these guys really did come from a place we don't know a thing about!"
+
+[stg_014a.29392]
+Garrod
+"What the heck?! The way they move's crazy, I can't track 'em at all!"
+
+[stg_014a.29472]
+Garrod
+"Are these guys surfing in the sky?!"
+
+[stg_014a.29520]
+Gainer
+"That machine... It's not an Overman or a Walker Machine...!"
+
+[stg_014a.29600]
+Gainer
+"But I can't afford to lose! If they attack us without a word, we have no choice but to fight!"
+
+[stg_014a.29712]
+Gain
+(The shot that ruined the negotiations wasn't fired by one of us...)
+
+[stg_014a.29792]
+Gain
+(Then who did it? And what is he after...?)
+
+[stg_014a.29856]
+Jiron
+"Damn iiit! They're faster than Dorans!"
+
+[stg_014a.29920]
+Jiron
+"In that case, I'll just have to hang on with sheer guts!!"
+
+[stg_014a.30016]
+Ana
+"Then you'll come with me too, Lioubov?"
+
+[stg_014a.30080]
+Lioubov
+"We've come so far that we can't easily go back to Wulgusk anymore..."
+
+[stg_014a.30160]
+Lioubov
+"And above all, Princess, since you have no thought of returning, I shall accompany you."
+
+[stg_014a.30256]
+Gain
+"A wise decision, madam. You will be received as courteously as Princess Ana."
+
+[stg_014a.30352]
+Lioubov
+"Thank you."
+
+[stg_014a.30400]
+Gain
+"By the way, madam... I hear that you are Princess Ana's tutor."
+
+[stg_014a.30480]
+Gain
+"Might I ask one favor of you, for the sake of us unlearned folk?"
+
+[stg_014a.30560]
+Lioubov
+"Y-yes! If there's anything I can do!!"
+
+[stg_014a.30608]
+Ana
+"Lioubov, your face is bright red..."
+
+[stg_014a.30640]
+{HERO}
+"Why...?! Why's it always Gain who gets the women?!"
+
+[stg_014a.30704]
+Garrod
+"What do you expect? Gain's got a way with words, unlike a certain sweltering somebody."
+
+[stg_014a.30800]
+{HERO}
+"Damn it...! For the sake of beautiful ladies, do I have to retire The Heat...?!"
+
+[stg_014a.30896]
+Mel
+"Don't moan. I know your good points better than anybody, Darling!"
+
+[stg_014a.30976]
+{HERO}
+"Heh heh... You think so...?"
+
+[stg_014a.31008]
+{HERO}
+"Like I'm gonna say that! You're ten years too early, you precocious brat!"
+
+[stg_014a.31072]
+Mel
+"What?! Ten years from now, Darling, you'll be a complete old man!"
+
+[stg_014a.31168]
+{HERO}
+"That sounds like I'm an incomplete old man right now!"
+
+[stg_014a.31248]
+Gain
+"Don't get so worked up, {HERO}. That's not what 'The Heat' means, is it?"
+
+[stg_014a.31344]
+{HERO}
+"...You've got a point..."
+
+[stg_014a.31376]
+Garrod
+"And this is where you see the difference."
+
+[stg_014a.31424]
+Gain
+"More to the point, I have good news. This lady says that she'll help you."
+
+[stg_014a.31512]
+{HERO}
+"Huh...?"
+
+[stg_014a.31536]
+Lioubov
+"{HERO}, Mel, if I will do, please let me help you in the search for the Chief."
+
+[stg_014a.31632]
+Gain
+"The Bachclon's repairs have reached a break too, haven't they? It might be pleasant to let the lady indulge you."
+
+[stg_014a.31776]
+Jiron
+"...So now we're looking into what this twisting of space is, in the Yapan Ceiling's library."
+
+[stg_014a.31888]
+Lioubov
+"My master, Duke Medaiyu, is also a keen collector of books and documents, and he opened part of them to the public as a library."
+
+[stg_014a.32016]
+Mel
+"With this many books, we might really find out something about the twist."
+
+[stg_014a.32112]
+Sara
+"Let's do our best, Mel. We'll help too."
+
+[stg_014a.32176]
+Mel
+"Thanks, Sara!"
+
+[stg_014a.32208]
+Sara
+"{HERO}! This is about your Chief, so please put your heart into it!"
+
+[stg_014a.32304]
+{HERO}
+"I-I know, I know! I ain't asleep!"
+
+[stg_014a.32368]
+Lioubov
+"Um... {HERO}... Please, just don't drool on the books."
+
+[stg_014a.32448]
+{HERO}
+"Yes, ma'am... I'll be careful..."
+
+[stg_014a.32480]
+Jiron
+"Looks like a mountain of books beats even The Heat."
+
+[stg_014a.32544]
+Gainer
+"You're one to talk, Jiron. You don't seem to have read a single one yet either..."
+
+[stg_014a.32624]
+Jiron
+"I've got a different part to play."
+
+[stg_014a.32672]
+Elchi
+"Jiron! Hurry up and bring me the next books! The shelves from C to D this time!"
+
+[stg_014a.32752]
+Jiron
+"Yes, ma'am!"
+
+[stg_014a.32784]
+Garrod
+"Whoa... You like books, Captain Elchi?"
+
+[stg_014a.32832]
+Elchi
+"I have a duty that's even more important than being captain of the Iron Gear."
+
+[stg_014a.32912]
+Gainer
+"What duty is that?"
+
+[stg_014a.32960]
+Elchi
+"To make the flowers of culture bloom in the land of Zora."
+
+[stg_014a.33008]
+Sara
+"C-culture...?"
+
+[stg_014a.33040]
+Elchi
+"That's right! Song, dance, theater, poetry, painting, cooking... Ah... the lovely flowers of culture..."
+
+[stg_014a.33136]
+Elchi
+"I inherited the duty of spreading them in Zora from the Innocent."
+
+[stg_014a.33216]
+Lioubov
+"That's wonderful, Captain Elchi. I'm... deeply moved."
+
+[stg_014a.33280]
+Elchi
+"Thank you, Lioubov. And for that, I have to gather all sorts of knowledge at times like this."
+
+[stg_014a.33392]
+Jiron
+"Spreading culture, huh? Did Arthur... ever say a thing like that...?"
+
+[stg_014a.33472]
+Garrod
+"Who's Arthur?"
+
+[stg_014a.33504]
+Jiron
+"He was the leader of the Innocent. He taught us all sorts of things."
+
+[stg_014a.33584]
+Elchi
+"Come on, Jiron! For Master Arthur's sake too, let's give it our all and study the culture of Siberia!"
+
+[stg_014a.33680]
+{HERO}
+"So, Lioubov, did you find any clues?"
+
+[stg_014a.33744]
+Lioubov
+"Let me see... What about this one, for instance?"
+
+[stg_014a.33808]
+{HERO}
+"Let's have a look... Miss Dorodoro of Kansas, who got carried off by a tornado..."
+
+[stg_014a.33872]
+Mel
+"I think that's a little different..."
+
+[stg_014a.33920]
+Lioubov
+"Then how about this one?"
+
+[stg_014a.33968]
+{HERO}
+"Beyond the tunnel was the snow country, and her parents had turned into pigs... What the heck?"
+
+[stg_014a.34064]
+Lioubov
+"It's an account of people being spirited away, in a fairy tale of Yapan..."
+
+[stg_014a.34128]
+Mel
+"Hmm... It's a little different. In the twist we saw, space itself was really warped."
+
+[stg_014a.34240]
+Lioubov
+"I'll go on looking through the documents, but could you tell me a little more concretely about this twist?"
+
+[stg_014a.34352]
+Garrod
+"Concretely, she says... I just got caught up in it, without knowing what was what..."
+
+[stg_014a.34464]
+{HERO}
+"It's about the same with us, but I still remember that feeling, like a ringing in my ears."
+
+[stg_014a.34560]
+Elchi
+"A ringing in your ears?"
+
+[stg_014a.34592]
+Mel
+"I can't explain it well, but... all of a sudden there's this high whine in your ears..."
+
+[stg_014a.34688]
+Jiron
+"What's this?! Did somebody's speaker break down?!"
+
+[stg_014a.34752]
+Garrod
+"Th-this is...!"
+
+[stg_014a.34784]
+{HERO}
+"Let's go, Mel!!"
+
+[stg_014a.34816]
+Mel
+"Y-yeah!"
+
+[stg_014a.34848]
+Jiron
+"Hey! Wait, {HERO}!"
+
+[stg_014a.34880]
+Gainer
+"Garrod...! That ringing just now, was it...?!"
+
+[stg_014a.34944]
+Garrod
+"No mistake! It's the ringing that comes before a twist! It's gonna happen near here!!"
+
+[stg_014a.35072]
+ 
+                               - Vicinity, Heim mine -
+
+[stg_014a.35120]
+Loran
+(Two years already since I came from the Moon to the Earth... Miss Sochie, the master, Lord Guin, everyone is so good to me...)
+
+[stg_014a.35232]
+Loran
+(And tomorrow is the coming-of-age ceremony...)
+
+[stg_014a.35280]
+Loran
+"Heh heh heh... heh heh heh..."
+
+[stg_014a.35312]
+Loran
+"Heh heh heh... heh heh heh...! Everyone, the Earth is a really wonderful place..."
+
+[stg_014a.35392]
+Loran
+"The Earth is a wonderful place... Everyone, hurry up and come baaaack!!"
+
+[stg_014a.35472]
+Loran
+"......"
+
+[stg_014a.35504]
+Loran
+"Huh? What's..."
+

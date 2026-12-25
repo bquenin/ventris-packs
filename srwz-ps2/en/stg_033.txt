@@ -1,0 +1,2656 @@
+[stg_033.054400]
+Adette
+"All riiight... Let's start the operation around here!"
+
+[stg_033.054448]
+Gainer
+"Can we really catch Skyfish in a place like this?"
+
+[stg_033.054528]
+Garrod
+"I heard it from Stoner. He says that Skyfish live where the Trapar is thick."
+
+[stg_033.054624]
+Gain
+"It's true that the Conflict Zone is thin in Siberia. In other words, it's a place where the Trapar is thick. The conditions fit."
+
+[stg_033.054736]
+Chill
+"And they can make that Reflection Film stuff out of those Skyfish, right?"
+
+[stg_033.054832]
+Jiron
+"So it seems. They say that Gekkostate came to us because they want it."
+
+[stg_033.054928]
+Kei
+"But... we've got none in stock, and now it's a matter of Emaan's merchant spirit that we get our hands on some."
+
+[stg_033.055040]
+Adette
+"That's the story. If we catch a Skyfish, Shaya'll pay us a high price for it!"
+
+[stg_033.055136]
+Adette
+"So put some spirit into it, all of you!"
+
+[stg_033.055184]
+Garrod
+"Right!"
+
+[stg_033.055216]
+Gainer
+"...But why did you come along on the Skyfish hunt too, Gain?"
+
+[stg_033.055312]
+Gain
+"I heard that Gainer was going to show what a man he is, so I came to watch."
+
+[stg_033.055392]
+Kei
+"And {HERO} and Toby?"
+
+[stg_033.055424]
+{HERO}
+"Um... I was worried about Renton..."
+
+[stg_033.055472]
+Toby
+"Heeey, Renton! How does she riiide?!"
+
+[stg_033.055536]
+Renton
+"G-great! It's the best!"
+
+[stg_033.055584]
+{HERO}
+"Your voice is cracking. Are you all right?"
+
+[stg_033.055632]
+Toby
+"Don't push yourself. Wouldn't you be better off as Eureka's sub-pilot?"
+
+[stg_033.055728]
+Renton
+"I'm fine! I'm a man too! When I say I'll do it, I'll do it!"
+
+[stg_033.055808]
+Eureka
+"Tell me if you feel sick. I don't want you to make a mess of Nirvash's cockpit, like that other time."
+
+[stg_033.055920]
+Renton
+"Yes, sir..."
+
+[stg_033.055952]
+Garrod
+"By the way, Renton... Why did Gekkostate come to Gallia?"
+
+[stg_033.056048]
+Gain
+"The Trapar may be thick, sure, but the sky around here is below freezing. It's no place for lifting."
+
+[stg_033.056160]
+Renton
+"I don't really know either, but it looks like Holland came to this continent to look for somebody."
+
+[stg_033.056272]
+Gain
+"Looking for somebody, huh... I wonder if he knows what kind of place this Siberia is..."
+
+[stg_033.056352]
+Adette
+"That's enough chatter! Now, look for those Skyfish!"
+
+[stg_033.056432]
+Garrod
+"I heard it from Stoner. He says that Skyfish live where the Trapar is thick."
+
+[stg_033.056528]
+{HERO}
+"Right, right. I couldn't let a juicy story like that get away."
+
+[stg_033.056592]
+Mel
+"Darling, you've got such bad taste...! I can't wait!"
+
+[stg_033.056656]
+{HERO}
+"Look who's talking. You're brimming over with anticipation yourself."
+
+[stg_033.056720]
+{HERO}
+"And Gainer's not the only thing worth seeing. I've gotta get a good look at Renton's LFO debut too."
+
+[stg_033.056832]
+Renton
+"Y-yeah! Leave it to me, {HERO}...!"
+
+[stg_033.056880]
+Mel
+"Are you all right? Your voice is cracking all over."
+
+[stg_033.056944]
+{HERO}
+"Don't push yourself, Renton. Ain't you better off as Eureka's navigator after all?"
+
+[stg_033.057040]
+Renton
+"I'm fine! I'm a man too! When I say I'll do it, I'll do it!"
+
+[stg_033.057120]
+Garrod
+"...I'm not getting any reading like that."
+
+[stg_033.057168]
+Kei
+"However fast Orguss is, we can't chase something that isn't there."
+
+[stg_033.057248]
+Adette
+"If you've got time to complain, use your legs and search!"
+
+[stg_033.057312]
+Chill
+"Hey, Captain Adette... Didn't you bring any Skyfish bait or anything?"
+
+[stg_033.057392]
+Jiron
+"Couldn't we lure the Skyfish here if we had some?"
+
+[stg_033.057472]
+Adette
+"I just remembered...! They say that what those things love is happy feelings!"
+
+[stg_033.057552]
+Garrod
+"Happy feelings...?"
+
+[stg_033.057584]
+Renton
+"Yeah... When people get together and have fun, the Skyfish come closer."
+
+[stg_033.057680]
+Jiron
+"What a weird creature."
+
+[stg_033.057712]
+Adette
+"Got that, you lot?! Think of something fun, and lure the Skyfish here!"
+
+[stg_033.057808]
+Gainer
+"I-I'll try...!"
+
+[stg_033.057856]
+Garrod
+(Something fun... Something fun...)
+
+[stg_033.057904]
+Kei
+(Well, when you say something fun...)
+
+[stg_033.057952]
+Renton
+(In my case, it's got to be...)
+
+[stg_033.058000]
+Eureka
+"Renton... Do you want to do that sort of thing with me...?"
+
+[stg_033.058064]
+Renton
+"Wh-what are you saying, Eurekaaa?!"
+
+[stg_033.058128]
+Garrod
+"Gainer...! Don't go thinking about Sara's figure at a time like this!"
+
+[stg_033.058224]
+Gainer
+"H-how... did you know that?!"
+
+[stg_033.058272]
+Garrod
+"I heard it. That 'Sara's the type who looks slimmer with her clothes on...'"
+
+[stg_033.058368]
+Gainer
+"Why is it getting through word for word?!"
+
+[stg_033.058432]
+Jiron
+"You're one to talk, Garrod. You've been picturing Tiffa's face when she says 'Thank you' the whole time!"
+
+[stg_033.058544]
+Garrod
+"How did you know that?!"
+
+[stg_033.058592]
+Chill
+"But Jiron, all you think about is how you want to eat a whole roast giant lizard by yourself!"
+
+[stg_033.058688]
+Jiron
+"D-did I say that out loud?!"
+
+[stg_033.058736]
+Gainer
+"Gain...!"
+
+[stg_033.058768]
+Gain
+"...It came across without anyone saying it. Somebody's picking up our thoughts and scattering them all around...!"
+
+[stg_033.058880]
+Toby
+"{HERO}... Um, well, you know..."
+
+[stg_033.058912]
+{HERO}
+"P-please don't ask, Toby! Um... Er... That was just...!"
+
+[stg_033.058992]
+Chill
+"Wow! {HERO}, so you and Toby..."
+
+[stg_033.059056]
+{HERO}
+"Please don't ask! I'm begging yooou!"
+
+[stg_033.059120]
+Toby
+"Y-yes..."
+
+[stg_033.059144]
+Kei
+"......"
+
+[stg_033.059168]
+Eureka
+"Huh...?"
+
+[stg_033.059200]
+Renton
+"E-Eureka! Don't listen to the voice of Kei's heart! You absolutely mustn't!!"
+
+[stg_033.059296]
+Gain
+"If somebody can pull off a trick like this, is it an Overskill?!"
+
+[stg_033.059360]
+Adette
+"! Scatter your bullets all around! We'll smoke out the culprit!"
+
+[stg_033.059424]
+Mel
+"Darling, you lecher! How can you think about Miss Adette's boobs, when you've got me for a wife?!"
+
+[stg_033.059536]
+{HERO}
+"Hold it a second! This is an invasion of privacy! No, it's peeping into people's hearts!"
+
+[stg_033.059616]
+Mel
+"You say that, and now you're picturing Shaya's butt!!"
+
+[stg_033.059696]
+Gain
+"If somebody can pull off a trick like this, is it an Overskill?!"
+
+[stg_033.059760]
+Adette
+"Take this, and this! Take thiiis!"
+
+[stg_033.059808]
+Jiron
+"Adette! Aren't you overdoing it a little?!"
+
+[stg_033.059872]
+Adette
+"If it's who I think it is, then he's here! Even overdoing it isn't enough!"
+
+[stg_033.059968]
+???
+"That's right...!"
+
+[stg_033.060000]
+Kashmir
+"Heh heh heh heh heh..."
+
+[stg_033.060032]
+Adette
+"The Overman Planeta! So it is you, Operations Chief Kashmir!"
+
+[stg_033.060112]
+Chill
+"Eeew! He says he's the Poo-perations Chief!"
+
+[stg_033.060160]
+Jiron
+"A grown man, and he pooped his pants?! That's shameful!"
+
+[stg_033.060224]
+Kashmir
+"I'm the Operations Chief! Honestly, what a vulgar bunch!"
+
+[stg_033.060288]
+Adette
+"Tch... To think that he's finally come out to the front himself...!"
+
+[stg_033.060368]
+Gainer
+"Is that man somebody famous?"
+
+[stg_033.060416]
+Adette
+"That's Kashmir Valle..."
+
+[stg_033.060464]
+Adette
+"A man who'll use any means to keep the Railway running on schedule... They call him the Operations Chief of Ice."
+
+[stg_033.060560]
+Kashmir
+"Thank you for the introduction. Then of course you know why I've come out to the front?"
+
+[stg_033.060656]
+Kashmir
+"An Exodus is nothing but foreign matter that upsets the schedule! I'll crush you flat!"
+
+[stg_033.060752]
+Garrod
+"You mean to do that with just one machine?!"
+
+[stg_033.060800]
+Gain
+"Mr. Operations Chief, I'm sorry when you've only just arrived, but let this one shot see you home!"
+
+[stg_033.060896]
+{HERO}
+"He dodged at that distance?!"
+
+[stg_033.060928]
+Toby
+"What are you doing, Gain?! Aim properly!"
+
+[stg_033.060992]
+Gain
+"Impossible...! Did he... read my aim?"
+
+[stg_033.061056]
+Kashmir
+"It's no use, Black Southern Cross! You people can't put so much as a scratch on my Planeta!"
+
+[stg_033.061152]
+Garrod
+"Damn it! It's my turn next!"
+
+[stg_033.061200]
+Kei
+"I'll cover you, Garrod!"
+
+[stg_033.061248]
+Kashmir
+"I told you, it's no use! First, that brat there! He's going for my feet!"
+
+[stg_033.061344]
+Mel
+"No way! Gain missed!"
+
+[stg_033.061392]
+{HERO}
+"What're you doing, boss man?! That ain't like you!"
+
+[stg_033.061440]
+Garrod
+"What?!"
+
+[stg_033.061472]
+Kashmir
+"Next, that mosquito over there, coming from the right!"
+
+[stg_033.061536]
+Kei
+"What's going on here?! He's reading our moves completely!"
+
+[stg_033.061600]
+Gainer
+"Could it have something to do with our thoughts leaking out all around before?!"
+
+[stg_033.061696]
+Kashmir
+"That's right! You did well to work it out with those puny brains of yours!"
+
+[stg_033.061776]
+Kashmir
+"This Planeta's Overskill can read people's hearts, and spread what's in them all around!"
+
+[stg_033.061888]
+Gain
+"The type they call a Psycho Overman, then...!"
+
+[stg_033.061952]
+Jiron
+"If he can read our hearts... then he knows how we're going to attack!"
+
+[stg_033.062048]
+Renton
+"N-no way! Then our attacks won't hit!"
+
+[stg_033.062112]
+Kei
+"But he's only got one machine! If we all attack at once...!"
+
+[stg_033.062176]
+Kashmir
+"Naive!"
+
+[stg_033.062208]
+Renton
+"A whole lot of them came out!!"
+
+[stg_033.062256]
+Kashmir
+"Ho ho ho ho ho! The beautiful lion gives its all, even when it hunts an ugly rabbit!"
+
+[stg_033.062336]
+Kashmir
+"Listen, you lot! I'll read their thoughts and pass them on! Go at them to your heart's content!"
+
+[stg_033.062416]
+Kejinan
+"Roger, Mr. Operations Chief, sir!"
+
+[stg_033.062464]
+Adette
+"Kejinan! What happened to that Saint Regan bunch?!"
+
+[stg_033.062544]
+Kejinan
+"They kept on failing, so they got taken off the job!"
+
+[stg_033.062624]
+Kejinan
+"Our boss now is Operations Chief Kashmir, sir!"
+
+[stg_033.062688]
+Adette
+"So that Overman's what you got for wagging your tail at him! Same old petty way of getting by!"
+
+[stg_033.062800]
+Kejinan
+"That's far enough, Sis! Let's see if you can still say that when you've seen the power of this Mexbrute!"
+
+[stg_033.062912]
+Gain
+"Watch out, everyone! As long as that Overman's here, he'll read our attacks!"
+
+[stg_033.063008]
+Gain
+"There's probably no point in attacking that Operations Chief's Overman."
+
+[stg_033.063088]
+Renton
+"N-no way...! That I have to fight an enemy this strong in my debut battle...!"
+
+[stg_033.063184]
+Gainer
+"Pull yourself together, Renton...!"
+
+[stg_033.063232]
+Renton
+"Gainer..."
+
+[stg_033.063264]
+Gainer
+"He can read that fear of yours too! You can't fight unless you keep your spirit strong!"
+
+[stg_033.063376]
+Kei
+"I've asked the Iron Gear for reinforcements! We hold out until then!"
+
+[stg_033.063456]
+Renton
+"Y-yes, sir...!"
+
+[stg_033.063488]
+Kashmir
+"Ho ho ho... It looks as if we can count that LFO out as a fighting force."
+
+[stg_033.063552]
+Kashmir
+"Go and get them, you lot! Crush this Exodus that upsets the schedule until there's nothing left of it!"
+
+[stg_033.063664]
+Kejinan
+"Here I come, Sis! Today I'll make you see how strong I am!"
+
+[stg_033.063760]
+Kejinan
+"Not yet, not yeeet!"
+
+[stg_033.063792]
+Renton
+"Wh-what guts!"
+
+[stg_033.063824]
+Adette
+"Give it up and die already, Kejinan!"
+
+[stg_033.063872]
+Kejinan
+"I can't do thaaaat!"
+
+[stg_033.063920]
+Garrod
+"Damn it! He really is reading our attacks!"
+
+[stg_033.064000]
+Jiron
+"At this rate we're in trouble, Captain Adette!"
+
+[stg_033.064064]
+Kejinan
+"That's right, Sis! Please, just surrender already!"
+
+[stg_033.064144]
+Adette
+"No way! Who'd surrender to you lot?!"
+
+[stg_033.064192]
+Kejinan
+"In that case! I'll have to make it hurt a little!"
+
+[stg_033.064256]
+Adette
+"Nwaaaaah!"
+
+[stg_033.064288]
+Gainer
+"Miss Adette!"
+
+[stg_033.064320]
+Adette
+"Don't you come here, Gainer! How would it look if a teacher got rescued by her student?!"
+
+[stg_033.064432]
+Kejinan
+"That's our Sis! That strong will of yours is so attractive!"
+
+[stg_033.064496]
+Adette
+"Damn it! To think that I'm losing to Kejinan, who's leaning on an Overman's power...!"
+
+[stg_033.064576]
+Kejinan
+"The Mexbrute makes illusions, and it can do this kind of trick too, you know."
+
+[stg_033.064656]
+Kejinan
+"Nwuh heh heh heeeh..."
+
+[stg_033.064688]
+Chill
+"What's that?! Enter the fishy old man?!"
+
+[stg_033.064736]
+Kei
+"Is that an illusion made by the Overman...?!"
+
+[stg_033.064784]
+Eureka
+"It's disgusting..."
+
+[stg_033.064816]
+Kejinan
+"Sis... Depending on what you say, I could ask the Operations Chief to let you go, you know."
+
+[stg_033.064928]
+Adette
+"...But not for free, right?"
+
+[stg_033.064976]
+Kejinan
+"Well, of course not! If you want me to save you..."
+
+[stg_033.065040]
+Kejinan
+"Be my wiiife!!"
+
+[stg_033.065088]
+Adette
+"Whaaaaat?!"
+
+[stg_033.065136]
+Garrod
+"Wh-what's he saying?!"
+
+[stg_033.065184]
+Gain
+"Is it a new kind of Overskill attack...?!"
+
+[stg_033.065232]
+Kejinan
+"While Captain Yassaba was around, I held myself back, but..."
+
+[stg_033.065312]
+Kejinan
+"Won't you accept this heart of mine? Miss Adette Kistler."
+
+[stg_033.065392]
+Adette
+"......"
+
+[stg_033.065424]
+Kejinan
+"The flames of my passion, thicker than the ice of the tundra, piercing eternity itself, will burn up your body and soul, Sis!"
+
+[stg_033.065536]
+Kejinan
+"And I'll be burnt up toooo!"
+
+[stg_033.065584]
+Adette
+"K-Kejinan... You..."
+
+[stg_033.065632]
+Kashmir
+"Wh-what are you saying, youuu?! That kind of love talk makes my skin craaawl!"
+
+[stg_033.065728]
+Gain
+"His concentration broke...! Now!!"
+
+[stg_033.065776]
+Kashmir
+"Kuh! Curse you, Black Southern Cross, how dare you! Take this!!"
+
+[stg_033.065856]
+Gain
+"Tch! A direct hit?!"
+
+[stg_033.065888]
+Gainer
+"Gain!"
+
+[stg_033.065920]
+Gain
+"Don't mind me, Gainer! Hit him while you've got the chance!!"
+
+[stg_033.065984]
+Kashmir
+"It's no use!! I can hear every voice in your hearts! I won't let my guard down again!"
+
+[stg_033.066064]
+Kejinan
+"Come on, Sis! Please, listen to the cry of my heart! And marry me!!"
+
+[stg_033.066160]
+Gainer
+"!"
+
+[stg_033.066176]
+Garrod
+"What are you going to do, Gainer?!"
+
+[stg_033.066224]
+Gainer
+"That's it! If you can hear it anyway, then I'll let you hear it!"
+
+[stg_033.066288]
+Kashmir
+"Ohhh! It seems that you've thought of something! One last struggle?!"
+
+[stg_033.066368]
+Kashmir
+"What's with this brat?! We're in the middle of a battle!"
+
+[stg_033.066448]
+Renton
+"G-Gainer...?!"
+
+[stg_033.066496]
+Eureka
+"What is this...? I feel an amazing power...!"
+
+[stg_033.066544]
+Kashmir
+"Ohhh! This level of truth is powerful!"
+
+[stg_033.066608]
+Kei
+"That's it, Gainer! Go, go!!"
+
+[stg_033.066656]
+Kejinan
+"What the hell are you doing, brat?! You're putting my confession in the shade!"
+
+[stg_033.066752]
+Adette
+"That's good, Gainer! You're a man! A strong man!!"
+
+[stg_033.066832]
+Garrod
+"Amazing! You're amazing, Gainer! I can't lose to him either!"
+
+[stg_033.066912]
+Garrod
+"Tiffaaa! No matter what happens, I'll protect youuu!"
+
+[stg_033.066992]
+Jiron
+"Uoooooh! I want to eat a giant lizaaard!!"
+
+[stg_033.067056]
+Kei
+"Tina, Francoise, Madame Rin, all the girls in the world, and Mimsy! Go on a date with meee!!"
+
+[stg_033.067168]
+{HERO}
+"I'm going to complete the Virgola together with Tobyyyyy!!"
+
+[stg_033.067232]
+Toby
+"I'll do my best with {HERO} toooooo!!"
+
+[stg_033.067296]
+Renton
+"Eurekaaa! I... I'm... about youuuuuu!"
+
+[stg_033.067360]
+Kashmir
+"Geeeeeh! It makes my skin craaaawl! I'm cutting off the Overskiiill!"
+
+[stg_033.067456]
+{HERO}
+"Every now and then, I wanna smash things up with all my miiiight!!"
+
+[stg_033.067520]
+Mel
+"I want a bigger bust and hips and a slimmer waaaaaist!"
+
+[stg_033.067600]
+Renton
+"Eurekaaa! I... I'm... about youuuuuuu!"
+
+[stg_033.067664]
+Kashmir
+"Geeeeeh! It makes my skin craaaaawl! I'm cutting off the Overskiiill!"
+
+[stg_033.067760]
+Kashmir
+"Ha ha haaah! Now we can have a serious battle!"
+
+[stg_033.067824]
+Kashmir
+"Hm...? I can't hear the voice of the Black Southern Cross's heart...!"
+
+[stg_033.067904]
+Gain
+"Sorry, but now's the time...!"
+
+[stg_033.067936]
+Kashmir
+"Nwaaaaah!"
+
+[stg_033.067968]
+Gain
+"Nice play, Gainer, my boy. You've shown what a man you are, in two senses of the word."
+
+[stg_033.068048]
+Kashmir
+"Kuuuh! I can't activate my Overskill, because of the damage just now!"
+
+[stg_033.068128]
+Kashmir
+"But don't you take this Planeta lightly! I'll crush you head-on!"
+
+[stg_033.068208]
+Adette
+"Oh no, you don't, Poo-perations Chief!"
+
+[stg_033.068256]
+Renton
+"It's reinforcements!"
+
+[stg_033.068288]
+Kei
+"Now that's luxury. Machines from all sorts of organizations have come for us."
+
+[stg_033.068352]
+Amuro
+"We all agree on hitting the lawless Siberian Railway. We'll lend you a hand here."
+
+[stg_033.068448]
+Marin
+"To think that I'd be lending a hand in a fight between Earthlings..."
+
+[stg_033.068512]
+Raita
+"Don't you complain, Marin! Don't you feel that you owe anything to the people who took care of you?!"
+
+[stg_033.068624]
+Oliver
+"Cooperating with them is Director Tsukikage's order too. Obey it."
+
+[stg_033.068704]
+Marin
+"Yeah, I get it...!"
+
+[stg_033.068736]
+Raita
+"Tch... What a rebellious guy."
+
+[stg_033.068768]
+Gainer
+"All right...! Now we strike back!"
+
+[stg_033.068816]
+Koji
+"Watch me, Duke Fleed! I'm going to protect the Earrrth!!"
+
+[stg_033.068896]
+Toshiya
+"Wait for me, everybody on Io! One day I'll get revenge for you, no matter whaaat!!"
+
+[stg_033.068976]
+Eiji
+"Ayaka! I'm going to find you, no matter whaaaat!"
+
+[stg_033.069040]
+Lunamaria
+"Come on! You shout something too, Shinn!"
+
+[stg_033.069088]
+Shinn
+"Uh... Ah... Yeah!"
+
+[stg_033.069120]
+Shinn
+"I'm going to bring peace back, no matter whaaaat!!"
+
+[stg_033.069184]
+Lunamaria
+"That's boring. It's not a confession of love to somebody."
+
+[stg_033.069248]
+Gainer
+"Wh-what's the matter... with everybody?!"
+
+[stg_033.069296]
+Ana
+"You were amazing, Gainer!"
+
+[stg_033.069344]
+Bello
+"You're really something. I take my hat off to you, truly."
+
+[stg_033.069408]
+Gainer
+"Oh..."
+
+[stg_033.069440]
+Sara
+"......"
+
+[stg_033.069456]
+Ana
+"'I've loved you ever since before the Exodus beeegan!'"
+
+[stg_033.069520]
+Ana
+"'I'm going to hold Sara tight and give her lots and lots of kisseees!!'"
+
+[stg_033.069584]
+Gainer
+"Whaaaaaat?!"
+
+[stg_033.069616]
+Rag
+"That's how it is, Gainer. We heard all of it, evvvery word."
+
+[stg_033.069680]
+Koji
+"That was cool, Gainer! I was telling you to hurry up and tell her, but to think that you'd do it with such a bang!"
+
+[stg_033.069776]
+Kappei
+"Whoo-hoo, big brother! You've got courage!"
+
+[stg_033.069840]
+Toshiya
+"I took you for a beansprout, but you really did it! I've got a new respect for you!"
+
+[stg_033.069920]
+Lunamaria
+"Yeah! It was wonderful!"
+
+[stg_033.069968]
+Eina
+"To have someone tell you in front of everybody is every girl's dream!"
+
+[stg_033.070048]
+Quattro
+"It's because of his youth... I suppose..."
+
+[stg_033.070080]
+Reccoa
+"Isn't it nice? That's the privilege of the young."
+
+[stg_033.070144]
+Gainer
+"U-um, Sara..."
+
+[stg_033.070176]
+Sara
+"We'll talk about that later! First we beat the Railway!!"
+
+[stg_033.070240]
+Gainer
+"Y-yes, ma'am!"
+
+[stg_033.070272]
+Kashmir
+"Eeeh! If that's how you want it, we'll call in our helpers too!"
+
+[stg_033.070352]
+Chill
+"There's a lot of Walker Machines coming out too!"
+
+[stg_033.070416]
+Blume
+"Look! That Landship's an Emperor Custom!"
+
+[stg_033.070480]
+Daiku
+"It's true! It's been ages since I saw such an expensive Landship!"
+
+[stg_033.070544]
+Jiron
+"Wow! The Railway's helpers are pretty luxurious this time!"
+
+[stg_033.070608]
+???
+"Of course they are, kid. This is my ship, after all."
+
+[stg_033.070672]
+Jiron
+"That voice... It can't be!!"
+
+[stg_033.070704]
+Timp
+"It's been a while, kid. I'm relieved to see you're doing well."
+
+[stg_033.070768]
+Jiron
+"So it is you, Timp!"
+
+[stg_033.070816]
+Bello
+"Who's that guy?"
+
+[stg_033.070848]
+Rag
+"Something like Jiron's archenemy. Though it's half just that they can't get rid of each other."
+
+[stg_033.070928]
+Jiron
+"You used to be an agent of the Innocent, and now you're the Railway's hired muscle! You've come down in the world!"
+
+[stg_033.071024]
+Timp
+"Don't get it wrong, kid. I'm not a stopgap hired on the spot like Horla."
+
+[stg_033.071120]
+Timp
+"My title is Special Adviser to the Siberian Railway Guard."
+
+[stg_033.071184]
+Jiron
+"Special Adviser?!"
+
+[stg_033.071216]
+Timp
+"In short, I'm an executive. I get treated differently from some hired muscle."
+
+[stg_033.071296]
+Kashmir
+"Let's do it, Special Adviser! These people are foreign matter that upsets the schedule!"
+
+[stg_033.071376]
+Timp
+"Roger, Operations Chief. There's somebody among them that I owe one, too. I'll take this seriously."
+
+[stg_033.071488]
+Adette
+"All machines of the Adette Team will fight in formation! We're teaming up, Gainer!"
+
+[stg_033.071568]
+Gain
+"Gainer! My Gachiko's taken damage! I'll go and cover you!"
+
+[stg_033.071648]
+Gainer
+"Roger, Gain, Miss Adette!"
+
+[stg_033.071712]
+Kei
+"Garrod, Renton, come on! I'll teach you how to fight in the air!"
+
+[stg_033.071792]
+Garrod
+"OK! Let's go, Renton!"
+
+[stg_033.071840]
+Renton
+(While we're at it, I'd like to hear your tricks for winning girls over too!)
+
+[stg_033.071920]
+Toby
+"Jiron! You're going to take on that Landship's captain, right? We'll lend you a hand!"
+
+[stg_033.072000]
+Jiron
+"Thanks, Toby! I'm counting on you too, {HERO}!"
+
+[stg_033.072048]
+{HERO}
+"Yes, sir!"
+
+[stg_033.072064]
+{HERO}
+"Jiron! If you're up against that Timp, we'll lend you a hand!"
+
+[stg_033.072144]
+Mel
+"It's a hundred years' bad luck for him that we've met here! Let's beat him to a pulp!"
+
+[stg_033.072224]
+Jiron
+"Yeah! I'm counting on you, both of you!"
+
+[stg_033.072272]
+Kejinan
+"Aah, Sis has gone!"
+
+[stg_033.072320]
+Enge
+"...From the looks of you, your proposal ended in failure."
+
+[stg_033.072400]
+Jaboli
+"Of course it did! Take a look at yourself in the mirror!"
+
+[stg_033.072464]
+Kejinan
+"Shut up! The more you love somebody, the more you can hate them! I'm gonna do it!!"
+
+[stg_033.072544]
+Gain
+"Watch out, everyone. An Overman's Overskill can bring about things that nobody would expect."
+
+[stg_033.072656]
+Gain
+"Don't forget to check what Overskill an enemy Overman has!"
+
+[stg_033.072736]
+Kei
+"Roger!"
+
+[stg_033.072752]
+Gain
+"Gainer, it's time for the finishing touch! Show Sara how strong a man you are!"
+
+[stg_033.072832]
+Sara
+"That's right! Take responsibility, Gainer!"
+
+[stg_033.072896]
+Gainer
+"I know! Watch me, Sara!!"
+
+[stg_033.072960]
+Gainer
+"Here I go! King Gainerrrrr!!"
+
+[stg_033.073024]
+Renton
+(S-so cool...!)
+
+[stg_033.073056]
+Holland
+"We ended up getting dragged into trouble again..."
+
+[stg_033.073120]
+Hilda
+"The way things look, Renton and the others... didn't manage to catch any Skyfish."
+
+[stg_033.073216]
+Matthieu
+"Oh well, who cares? We got a whole lot of laughs out of today."
+
+[stg_033.073296]
+Eiji
+"You were cool, Gainer! I took you for just another game maniac, but you're one hot-blooded guy!"
+
+[stg_033.073392]
+Julie
+"Truly. I went right past being appalled and enjoyed it."
+
+[stg_033.073472]
+Gainer
+"U-um... That was..."
+
+[stg_033.073504]
+Tiffa
+"Ah..."
+
+[stg_033.073536]
+Garrod
+"Look, Gainer! Over there!"
+
+[stg_033.073584]
+Holland
+"Skyfish...! And a whole school of them, as huge as that!"
+
+[stg_033.073664]
+Eureka
+"But why...? We couldn't find a single one up to now..."
+
+[stg_033.073744]
+Renton
+"Isn't it obvious...?!"
+
+[stg_033.073776]
+Kei
+"It must be the effect of Gainer's confession. That put every one of us in a happy mood."
+
+[stg_033.073856]
+Adette
+"Come on, Gainer! We'll catch that thing and sell it to Shaya or Gekkostate!"
+
+[stg_033.073968]
+Gainer
+"Yes, ma'am!"
+
+[stg_033.074000]
+Kashmir
+"Eeeh! That brat threw me off my stride today!"
+
+[stg_033.074080]
+Kashmir
+"Remember this! Next time I'll beat you without fail and stop your Exodus!"
+
+[stg_033.074176]
+Kashmir
+"I leave the rest to you, Special Adviser!"
+
+[stg_033.074224]
+Timp
+"Roger, Operations Chief. ...When all's said and done, your job is drawing up timetables."
+
+[stg_033.074304]
+Timp
+"Leave the rough stuff to me. I'm the professional."
+
+[stg_033.074352]
+Kashmir
+"Everybody, we're pulling out! Follow me!"
+
+[stg_033.074416]
+Timp
+"It looks like that kid and his friends are bad luck for me!"
+
+[stg_033.074496]
+Timp
+"But it won't go like this next time! I leave the rest to you, Operations Chief!"
+
+[stg_033.074576]
+Kashmir
+"To back off so easily, when we're paying him such a high salary...!"
+
+[stg_033.074656]
+Kashmir
+"He's only an outsider, after all! I'll protect the Railway's schedule by myself!"
+
+[stg_033.074736]
+Timp
+"But it won't go like this next time! Everybody, pull out!"
+
+[stg_033.074816]
+Kejinan
+"Damn iiiiit! Sis, I'm not giving uuup!"
+
+[stg_033.074880]
+Adette
+"Too bad, Kejinan. Toads aren't to my taste."
+
+[stg_033.074960]
+Kashmir
+"Youuu! How dare you make me listen to such a hideous confession!"
+
+[stg_033.075056]
+Gainer
+"I didn't shout what's in my heart so that somebody like you could hear it!"
+
+[stg_033.075136]
+Gainer
+"That was only for Sara, the one and only Sara in this wooorld!"
+
+[stg_033.075216]
+Kashmir
+"Eeek! You hateful little brat! I'll never forgive you!"
+
+[stg_033.075296]
+Kashmir
+"What do you think you can do with that battered Silhouette Machine?!"
+
+[stg_033.075376]
+Gain
+"With a single bullet, you can take the life of one man. Do you want to try being that one man?"
+
+[stg_033.075472]
+Kashmir
+"Adette Kistler! You betrayed the Railway, and I'll punish you with my own hands!"
+
+[stg_033.075568]
+Adette
+"If you think you can, just try it! Don't imagine that you can do what you like with us, the way you do with the Railway's timetable!"
+
+[stg_033.075680]
+Kejinan
+"Sis, why won't you listen to what I'm saying?!"
+
+[stg_033.075760]
+Adette
+"The cry of Gainer's heart hit me in the chest a lot harder than your fancy confession!"
+
+[stg_033.075856]
+Adette
+"Don't you rely on illusions, either! Try and win with the real thing!"
+
+[stg_033.075936]
+Kashmir
+"So there's another brat here who makes me feel sick!"
+
+[stg_033.076000]
+Garrod
+"Don't make me laugh, old man! If you like, I'll let you hear a lot more about how I feel about Tiffa!!"
+
+[stg_033.076096]
+Kashmir
+"He was scared until just now, and suddenly this one's come back to life!"
+
+[stg_033.076176]
+Renton
+"It's thanks to Gainer... No, to my big brother Gainer! He gave me courage!"
+
+[stg_033.076288]
+Renton
+"I'll do it too, Eureka! Together with the Nirvash and you!"
+
+[stg_033.076368]
+Eureka
+"Renton..."
+
+[stg_033.076400]
+Kei
+"If words of love make your skin crawl, it just proves that you've never had a decent romance...!"
+
+[stg_033.076496]
+Kashmir
+"Silence! I've staked this life of mine on the schedule!"
+
+[stg_033.076560]
+Kei
+"In that case, I'll stake mine on all the girls in the world! That's why I can't afford to lose!"
+
+[stg_033.076672]
+Kashmir
+"Th-this man...! Is he the one who made me hear that cry, vulgar even among all the rest?!"
+
+[stg_033.076752]
+Jiron
+"Is it so funny that I shouted what I want to eat?!"
+
+[stg_033.076816]
+Jiron
+"I eat what I want to eat, and I live how I want to live!"
+
+[stg_033.076880]
+Kashmir
+"That kind of disorder is what I hate mooost!!"
+
+[stg_033.076944]
+Jiron
+"Horla and Geraba were flat broke, but you're doing pretty well for yourself!"
+
+[stg_033.077040]
+Timp
+"Of course I am, kid. I've got my life plan all properly worked out."
+
+[stg_033.077136]
+Timp
+"And my one and only mistake is that I got hung up on a guy like you!"
+
+[stg_033.077232]
+Jiron
+"That's rich, when you killed my dad and my mom!"
+
+[stg_033.077296]
+Timp
+"Are you still out for revenge? You never give up, do you, kid?"
+
+[stg_033.077376]
+Jiron
+"It's true that there's what you did to them! But apart from that, I can't forgive a guy like you!"
+
+[stg_033.077472]
+Timp
+"What a coincidence, kid! I hate your guts just the same!!"
+
+[stg_033.077568]
+{HERO}
+"How dare you...! How dare you peep into my heart!!"
+
+[stg_033.077632]
+Kashmir
+"You must be the one who... with your comrade, that man..."
+
+[stg_033.077680]
+{HERO}
+"Don't say iiiiit!!"
+
+[stg_033.077712]
+Kashmir
+"You... You're hiding something from that girl, aren't you?"
+
+[stg_033.077776]
+Mel
+"Oh..."
+
+[stg_033.077792]
+{HERO}
+"Just you try saying it. ...I won't stop at tearing you down."
+
+[stg_033.077856]
+Kashmir
+"Wh-what is... this...?! Naked bloodlust...?!"
+
+[stg_033.077920]
+{HERO}
+"Don't you underestimate me, you sneaky snake. Even I've got something that I've gotta protect, whatever it costs me!"
+
+[stg_033.078064]
+ 
+                                  - Glomar, hangar -
+
+[stg_033.078112]
+Shaya
+"Reflection Film... you say?"
+
+[stg_033.078160]
+Holland
+"Yeah, that's right. I want you to sell me some."
+
+[stg_033.078224]
+Shaya
+(Hey, Leeg... What's Reflection Film?)
+
+[stg_033.078288]
+Leeg
+(It's a film that reflects Trapar. I hear that the raw material is some creature called a Skyfish.)
+
+[stg_033.078384]
+Leeg
+(They say that the machines from their world have the film stuck on them to reflect the Trapar in the air, and ride its waves.)
+
+[stg_033.078496]
+Holland
+"So, how about it? You're a caravan of the great Emaan, and you haven't got any Reflection Film?"
+
+[stg_033.078608]
+Mimsy
+"Er, well..."
+
+[stg_033.078640]
+Holland
+"The Gekko-Go's taken a whole lot of damage, thanks to getting dragged into your friends' troubles over and over again..."
+
+[stg_033.078752]
+Holland
+"If we don't get the film replaced around now, pretty soon we won't be able to ride the Trapar anymore."
+
+[stg_033.078848]
+Shaya
+"That must be a problem for you..."
+
+[stg_033.078896]
+Holland
+"So, have you got the film? Or haven't you? Give me a straight answer...!"
+
+[stg_033.078992]
+???
+"Hold on, big brother..."
+
+[stg_033.079024]
+Holland
+"Who the hell are you...?"
+
+[stg_033.079056]
+Adette
+"That Reflection Film or whatever it is... You can leave that to me."
+
+[stg_033.079152]
+ 
+                                          - Siberia -
+
+[stg_033.079200]
+Lunamaria
+"Wow! It's cooold! That's Siberia for you!"
+
+[stg_033.079264]
+Reccoa
+"For someone who says that, you seem to be having fun, Lunamaria."
+
+[stg_033.079328]
+Lunamaria
+"In the PLANTs, even the temperature is controlled, you see. It's the first time I've seen natural snow."
+
+[stg_033.079440]
+Kamille
+"It's the same in the Colonies of our world. I know that this is a harsh land, but somehow it makes me happy."
+
+[stg_033.079552]
+Lunamaria
+"Yes, that's the feeling! But it really is cooold!"
+
+[stg_033.079616]
+Meyrin
+"Then you should just wear a longer skirt."
+
+[stg_033.079680]
+Lunamaria
+"This is a matter of spirit!"
+
+[stg_033.079728]
+Meyrin
+(Showing off, just because her waist is slimmer than mine...!)
+
+[stg_033.079808]
+Emma
+(I suppose that's what being young means...)
+
+[stg_033.079856]
+Lunamaria
+"Let's all make snowmen and snow huts later, and have a snowball fight too!"
+
+[stg_033.079936]
+Meyrin
+"Honestly! We may be on standby, but you're way too excited, Sis!"
+
+[stg_033.080016]
+Amuro
+"Meyrin, is Captain Gladys's meeting still going on?"
+
+[stg_033.080096]
+Meyrin
+"Yes, sir... It looks like it'll take a lot more time."
+
+[stg_033.080144]
+Raita
+"We've gathered this much of a force, after all. We can do something big with it, so of course the talks'll take long."
+
+[stg_033.080256]
+Oliver
+"I wonder..."
+
+[stg_033.080288]
+Oliver
+"The people here are a gathering of those who are hostile to the New Federation, can't fit in with its system, or have dropped out of it."
+
+[stg_033.080416]
+Oliver
+"But that doesn't oblige them to cooperate, so it's possible that they'll part without agreeing."
+
+[stg_033.080512]
+Amuro
+"When everyone stands in a different position, that can't be helped, I suppose..."
+
+[stg_033.080592]
+Athrun
+"I think that the talks are probably split over whether to support the Chairman's proposal or not."
+
+[stg_033.080688]
+Rey
+"You mean the matter of heading for Japan together, on top of the request to cooperate with ZAFT?"
+
+[stg_033.080768]
+Athrun
+"Yeah... Now that Orb has formed an alliance with the New Federation, everyone's watching what Japan will do."
+
+[stg_033.080864]
+Amuro
+"Athrun... You're a member of FAITH. Aren't you taking part in the meeting?"
+
+[stg_033.080944]
+Athrun
+"It's true that I have the authority, but for me to take part there..."
+
+[stg_033.081024]
+Shinn
+"Is that how you run away from what you ought to be doing?"
+
+[stg_033.081088]
+Kamille
+"Shinn... Don't talk like that."
+
+[stg_033.081136]
+Athrun
+"No... It's all right, Kamille. What Shinn says is reasonable too."
+
+[stg_033.081216]
+Shinn
+"Then why...?"
+
+[stg_033.081248]
+Athrun
+"I don't think I have the right to it, as I am now. To borrow your words, I spent two years shut away in Orb, after all."
+
+[stg_033.081376]
+Shinn
+"Huh...?"
+
+[stg_033.081392]
+Athrun
+"I think that's why the Chairman urged me to go to the Minerva, too. To learn about the present world on the front line."
+
+[stg_033.081504]
+Athrun
+"And once I've understood the present state of this world, I mean to use my authority as FAITH without holding back."
+
+[stg_033.081616]
+Lunamaria
+"That's admirable, Captain Zala!"
+
+[stg_033.081664]
+Meyrin
+"You really understand the weight of FAITH, don't you, Captain?"
+
+[stg_033.081744]
+Shinn
+"......"
+
+[stg_033.081760]
+Kamille
+"You lose, Shinn."
+
+[stg_033.081808]
+Shinn
+"...It's not like I want to win against him..."
+
+[stg_033.081872]
+Athrun
+"For now, I have to do the job in front of me first... as captain of the Minerva's Mobile Suit team."
+
+[stg_033.081984]
+Athrun
+"I'll be expecting a lot of you, Shinn."
+
+[stg_033.082032]
+Shinn
+"I know. But please don't get so caught up in commanding that you end up being shot down."
+
+[stg_033.082144]
+Athrun
+"I'll be careful."
+
+[stg_033.082176]
+Kamille
+"I wasn't sure how it would go at first, but it looks like those two will get along well..."
+
+[stg_033.082272]
+Amuro
+"Yeah..."
+
+[stg_033.082304]
+Amuro
+(Shinn, with the wounds left in his heart, and Athrun, who's made up his mind even while he hesitates...)
+
+[stg_033.082384]
+Amuro
+(I just hope that they'll make up for what the other lacks, and that good things will come of it...)
+
+[stg_033.082464]
+Lunamaria
+"Then to show how united we ZAFT Reds are, let's challenge some team to a snowball fight!"
+
+[stg_033.082576]
+Shinn
+"You were serious about that?!"
+
+[stg_033.082624]
+Lunamaria
+"What are you saying, Shinn?! They've already started over there!"
+
+[stg_033.082704]
+Sara
+"Team Kodama, chaaarge! Come on, Gainer, you too, quickly!"
+
+[stg_033.082768]
+Gainer
+"Y-yes, ma'am! Gainer Sanga, charging in!"
+
+[stg_033.082832]
+Garrod
+"Oh no, you don't! We're bringing in our trump card!"
+
+[stg_033.082896]
+Jiron
+"We're counting on you, Fatman!!"
+
+[stg_033.082944]
+Fatman
+"!"
+
+[stg_033.082976]
+Maria
+"Eeeeeek!!"
+
+[stg_033.083008]
+Chill
+"Ah ha ha ha! That team's all covered in snow!"
+
+[stg_033.083072]
+Koji
+"Th-that's not fair! Fatman's against the rules!!"
+
+[stg_033.083136]
+Toshiya
+"That's pathetic, Koji! You're covered in snow and still making excuses?!"
+
+[stg_033.083200]
+Toga
+"Heeere! We'll keep on coming while they're flinching!"
+
+[stg_033.083264]
+Eiji
+"Damn you, Toga! We're both in the Gran Knights, so go a little easier on us!"
+
+[stg_033.083360]
+Luna
+"What are you saying?! When you joined Team Kodama to beat Toga to a pulp!"
+
+[stg_033.083456]
+Mizuki
+"That's right! Traitors have to be punished!"
+
+[stg_033.083520]
+Kei
+"I like that line! I'd love you to get even wilder with me!"
+
+[stg_033.083584]
+Captain
+"What are you doing, Kei?! Do not let your guard down just because it is a mock battle!"
+
+[stg_033.083664]
+Loran
+"In the Captain's hands, even a snowball fight's a combat drill, isn't it?"
+
+[stg_033.083728]
+Sochie
+"Don't you stand there in a daze either, Loran! If we're doing it, we're going to win!"
+
+[stg_033.083808]
+Garrod
+"Tiffa, Eureka, Leele, Eina! Make lots and lots of snowballs for us!"
+
+[stg_033.083904]
+Tiffa
+"O-okay...!"
+
+[stg_033.083936]
+Eina
+"Please leave the defense of the home front to us, everyone!"
+
+[stg_033.083984]
+Renton
+"All riiight! We'll concentrate on attacking! Let's win no matter what, Eureka!"
+
+[stg_033.084064]
+Eureka
+"Okay...!"
+
+[stg_033.084096]
+Matthieu
+"Damn iiit, that Renton! He's getting cocky!"
+
+[stg_033.084176]
+Julie
+"This is bad... The enemy's supply unit is excellent. At this rate we'll be beaten...!"
+
+[stg_033.084256]
+Kiraken
+"Hey, Juliiie! Ye won't win a snowball fight with nothin' but commentary!"
+
+[stg_033.084336]
+Slay
+"Prepare yourself, Kei! Here and now, for every grudge I've held...!"
+
+[stg_033.084400]
+Kei
+"Oh no, you don't, Slay! Jabby, melt the snow with your flames!"
+
+[stg_033.084480]
+Jabby
+"Leave it to me!"
+
+[stg_033.084512]
+Kappei
+"Like I'd let you! Chiyonishiki, stop Jabby!!"
+
+[stg_033.084576]
+Chiyonishiki
+"Woof!"
+
+[stg_033.084608]
+Ana
+"Go! Linck, Linna, Lins!"
+
+[stg_033.084672]
+Linxes
+"Kiii!"
+
+[stg_033.084704]
+Leele
+"Do your best, Lolotte."
+
+[stg_033.084736]
+Lolotte
+"Kii?!"
+
+[stg_033.084768]
+Stoner
+"Now this is an amazing sight..."
+
+[stg_033.084816]
+Julie
+"It's chaos...! It's truly Break the World!"
+
+[stg_033.084880]
+Maeter
+"Don't lose, Mamaaa!"
+
+[stg_033.084912]
+Mome
+"Hang in there, Master Keiii!"
+
+[stg_033.084944]
+{HERO}
+"Do your best, Team Kodama and Team Garrooood!"
+
+[stg_033.084992]
+Toby
+"All right! In that case, I'm joining the battle too!"
+
+[stg_033.085056]
+Gavane
+"Too bad. The fight was already settled when they brought in that macho man over there."
+
+[stg_033.085136]
+Mel
+"Hey, aren't you and Gain joining in, Darling?"
+
+[stg_033.085200]
+{HERO}
+"We're peaceful men, you see... Even if it's just for fun, I don't wanna get into a fight in my off time."
+
+[stg_033.085296]
+Gain
+"That's right. Let's enjoy the snow over a stylish drink."
+
+[stg_033.085360]
+{HERO}
+"That's not bad at all... With the cheers of the young folks to go with your drink..."
+
+[stg_033.085424]
+{HERO}
+"Gefh!"
+
+[stg_033.085440]
+Renton
+"Sorry, {HERO}. Did a snowball fly over there?"
+
+[stg_033.085504]
+{HERO}
+"Y-you little brat! Now you've gone and done it!"
+
+[stg_033.085568]
+Mel
+"It always ends up like this..."
+
+[stg_033.085616]
+Gavane
+"No need to worry, ma'am. It looks like it'll be over before your husband can join the battle."
+
+[stg_033.085712]
+Sara
+"W-we give up! We surrender! We surrendeeer!"
+
+[stg_033.085760]
+Renton
+"We did it, Garrod! Their team's waving the white flag!"
+
+[stg_033.085840]
+Garrod
+"All right! Victory is ours!"
+
+[stg_033.085888]
+Lunamaria
+"Enjoy it while you can!"
+
+[stg_033.085936]
+Renton
+"Hm...! A new enemy?!"
+
+[stg_033.085984]
+Lunamaria
+"That's right! Next, we ZAFT Reds will take you on!"
+
+[stg_033.086064]
+Shinn
+"If we're doing it, I'm not going to lose! Get ready!"
+
+[stg_033.086128]
+Garrod
+"That's just what I want! Come on!"
+
+[stg_033.086176]
+Witz
+"Tch... Look at those brats, all worked up."
+
+[stg_033.086224]
+Toniya
+"What's wrong with that? They're just acting their age."
+
+[stg_033.086272]
+Hilda
+"All the same, Garrod and Renton... They've gotten along strangely well ever since they first met in the Pacific."
+
+[stg_033.086384]
+Roybea
+"Well... I guess they're two of a kind. One's head over heels for Tiffa, and the other for Eureka."
+
+[stg_033.086480]
+Maaie
+"Speaking of one-sided love, there's one in the Gallia group too."
+
+[stg_033.086544]
+Lieea
+"But that boy just can't seem to make up his mind..."
+
+[stg_033.086624]
+Sara
+"Honestly, Gainer! If your charge had worked back there, Team Kodama would have won!"
+
+[stg_033.086720]
+Gainer
+"I'm sorry, Sara..."
+
+[stg_033.086768]
+Garrod
+"Hey, Gainer! You do nothing but play games on the UN, that's why your body's gone soft!"
+
+[stg_033.086864]
+Renton
+"Does this guy with the glasses like games?"
+
+[stg_033.086928]
+Bello
+"This is Gainer Sanga. He's famous in the world of Overman Battle... They call him King."
+
+[stg_033.087024]
+Renton
+"Hmmm... That's amazing."
+
+[stg_033.087072]
+Gainer
+"You're Renton, right? Do you play games too?"
+
+[stg_033.087136]
+Renton
+"I'm not interested in that kind of thing. I'm the outdoor type."
+
+[stg_033.087216]
+Gainer
+"I see..."
+
+[stg_033.087248]
+Renton
+"Sorry to say it, but lifting's way more fun than staying shut up in the house playing games."
+
+[stg_033.087344]
+Renton
+"It's like... how do I put it... like you become one with the Trapar and soar up into the sky..."
+
+[stg_033.087440]
+Renton
+"Ah... But I guess you wouldn't understand if I told you that, Gainer."
+
+[stg_033.087536]
+Gainer
+"......"
+
+[stg_033.087568]
+Renton
+"You should get out once in a while too, Gainer. A man's got to be tough, after all."
+
+[stg_033.087680]
+Moondoggie
+"Whadda ya think yer doin', talkin' so big?"
+
+[stg_033.087728]
+Renton
+"Doggie..."
+
+[stg_033.087760]
+Matthieu
+"Doggie's right. Don't go talking so big just because you won some snowball fight."
+
+[stg_033.087872]
+Garrod
+"What the heck...? Are you guys taking it out on Renton because you lost at snowballs?"
+
+[stg_033.087968]
+Matthieu
+"That's not it. I'm saying it's cheeky for a Renton to tell other people what they should do."
+
+[stg_033.088080]
+Renton
+"But, Matthieu, if I just got the chance, I'd do it right too."
+
+[stg_033.088176]
+Renton
+"I've been watching next to Eureka the whole time, so I can even pilot the Nirvash."
+
+[stg_033.088272]
+Matthieu
+"Then show us that you can."
+
+[stg_033.088320]
+Renton
+"I'm telling you, if you just give me the chance, I will...!"
+
+[stg_033.088400]
+Bello
+"Don't let it get to you, Gainer. It's just a game, a game."
+
+[stg_033.088464]
+Sara
+"Bello's right. ...But I think you should fix that habit you have of brooding over things."
+
+[stg_033.088560]
+Gainer
+"Sara..."
+
+[stg_033.088592]
+Sara
+"You're someone who can do it, Gainer. Have more confidence in yourself, and go all out."
+
+[stg_033.088672]
+Gainer
+"Yeah..."
+
+[stg_033.088704]
+Adette
+"Gaaah! You're pathetic! Made fun of by a kid and comforted by a woman, and you call yourself a man?!"
+
+[stg_033.088816]
+Gainer
+"Miss Adette...!"
+
+[stg_033.088848]
+Adette
+"Gainer, I'll give you a chance to show what a man you are."
+
+[stg_033.088912]
+Gainer
+"Huh...?"
+
+[stg_033.088944]
+Adette
+"And that little one there!"
+
+[stg_033.088992]
+Renton
+"You mean me?"
+
+[stg_033.089024]
+Adette
+"You made fun of our Gainer and talked big, so I'll have you show us that skill of yours too."
+
+[stg_033.089152]
+Sochie
+"That's Gainer's voice, right...?!"
+
+[stg_033.089200]
+Loran
+"I don't know why we can hear it all the way out here, but there's no mistaking it!"
+
+[stg_033.089280]
+Stoner
+"That's the great confession of the century."
+
+[stg_033.089328]
+Matthieu
+"He rocks, that guy...!"
+
+[stg_033.089376]
+Bello
+"Gaaah! That's splendid, Gainer!"
+
+[stg_033.089440]
+Sara
+"I-idioooot!"
+
+[stg_033.089472]
+Sara
+"That idiot! What on earth is he shouting?!"
+
+[stg_033.089536]
+Miashei
+"What are you going to do, Sara?"
+
+[stg_033.089584]
+Gavane
+"Be happy together. I'm rooting for you!"
+
+[stg_033.089632]
+Sara
+"!!!!!!!"
+
+[stg_033.089664]
+Minako
+"Have him give you lots and lots of kisses!"
+
+[stg_033.089712]
+Mizuki
+"It's the confession of a lifetime, so you've got to give him a proper answer."
+
+[stg_033.089792]
+Sara
+"I don't know anything about it!!"
+
+[stg_033.089824]
+Gainer
+"...Is your Gachiko done for, Gain?"
+
+[stg_033.089888]
+Gain
+"I pushed it a little too hard. It'll take more than a quick fix to do anything about this."
+
+[stg_033.089984]
+Gain
+"It can't sortie for a while."
+
+[stg_033.090016]
+Gainer
+"Today's enemy... He was weird, but he was tough."
+
+[stg_033.090080]
+Gain
+"Not that tough. An even tougher enemy's here, after all."
+
+[stg_033.090144]
+Sara
+"...Are you ready for this, Gainer?"
+
+[stg_033.090192]
+Gainer
+"S-Sara... Did you really hear it...? But then... shouldn't you be avoiding me, and not be here...?"
+
+[stg_033.090304]
+Sara
+"With guts like yours! If I weren't here, you'd run all over the Yapan Ceiling!!"
+
+[stg_033.090400]
+Sara
+"'Where's Sara?! Where did Sara go?! Let me kiss you! Let's kiss! I'll hold you tight!' That's how you'd look for me, right?!"
+
+[stg_033.090528]
+Sara
+"I didn't want you to do anything that embarrassing, so I swallowed my shame and waited! Bad boyyyyyy!!"
+
+[stg_033.090640]
+Gainer
+"I'm sorry!!"
+
+[stg_033.090672]
+Renton
+"Big brother Gaineeeeer!!"
+
+[stg_033.090720]
+Gainer
+"Renton...?!"
+
+[stg_033.090752]
+Sara
+"What do you mean, big brother?! Get out of the way, Renton!"
+
+[stg_033.090816]
+Renton
+"No, I won't! I fell for your guts, big brother Gainer!"
+
+[stg_033.090912]
+Gainer
+"Huh...?!"
+
+[stg_033.090944]
+Moondoggie
+"I thought I was yer big brother, Renton!"
+
+[stg_033.091024]
+Renton
+"I respect you as you, Doggie. But big brother Gainer gave me courage!"
+
+[stg_033.091136]
+Renton
+"It was amazing, that confession! I respect you! Total respect!"
+
+[stg_033.091216]
+Sara
+"Th-this kid!"
+
+[stg_033.091248]
+Renton
+"You were moved too, weren't you, Sara?! By big brother Gainer's confession!!"
+
+[stg_033.091328]
+Moondoggie
+"She's gone all red, that lady..."
+
+[stg_033.091376]
+Gidget
+"Surprisingly, it looks like he hit the mark."
+
+[stg_033.091424]
+Gainer
+"Sara..."
+
+[stg_033.091456]
+Sara
+"That's enough! We drove the Railway off today and you got yourself a follower, so I'll let you off!"
+
+[stg_033.091552]
+Gainer
+"Aah... Sara..."
+
+[stg_033.091584]
+Garrod
+"Heh... Sara's not honest with herself either."
+
+[stg_033.091632]
+Renton
+"It's okay, big brother Gainer. Sara's just feeling shy."
+
+[stg_033.091712]
+Gainer
+"Is that so...?"
+
+[stg_033.091744]
+Garrod
+"But now Gainer's gone and pulled ahead of us."
+
+[stg_033.091808]
+Gainer
+"Pulled ahead...?"
+
+[stg_033.091840]
+Garrod
+"Let's do our best too, and not lose to big brother Gainer, Renton!"
+
+[stg_033.091920]
+Renton
+"Yeah! I got to fight in the Nirvash, and I'm going to keep on doing it!"
+
+[stg_033.092000]
+Moondoggie
+"Whatever ya say, but we're goin' to help stick on the Reflection Film too."
+
+[stg_033.092112]
+Gidget
+"That's right. If you get carried away, Talho's going to yell at you again."
+
+[stg_033.092192]
+Renton
+"That's it...! I'll go ask Eureka what she thought of what I did today!"
+
+[stg_033.092272]
+Moondoggie
+"He's hopeless... He's floatin' on air..."
+
+[stg_033.092352]
+Gidget
+"At this rate, the Skyfish will come swarming all the way in here..."
+
+[stg_033.092464]
+ 
+                                - Gekko-Go, hangar -
+
+[stg_033.092512]
+Eureka
+(In today's battle... Nirvash was lending Renton its power...)
+
+[stg_033.092592]
+Eureka
+(What is this... this scratchy feeling...?)
+
+[stg_033.092640]
+Linck
+"What's the matter, Mama? Does it hurt somewhere?"
+
+[stg_033.092704]
+Maeter
+"If it hurts somewhere, let's have Mischa take a look at it in the sick bay."
+
+[stg_033.092784]
+Eureka
+"You don't have to worry... Mama's all right..."
+
+[stg_033.092848]
+Tiptory
+"...You've come to be able to make such a gentle face..."
+
+[stg_033.092928]
+Eureka
+"Oh..."
+
+[stg_033.092960]
+Maurice
+"Who's that...?"
+
+[stg_033.092992]
+Tiptory
+"Those children... They are the children from that time, aren't they?"
+
+[stg_033.093040]
+Eureka
+"......"
+
+[stg_033.093072]
+Holland
+"Eureka! Get away from that woman!!"
+
+[stg_033.093120]
+Tiptory
+"......"
+
+[stg_033.093152]
+Holland
+"I came here because I heard that there were Vodarac in this land... and I never thought there'd be one this close to us...!"
+
+[stg_033.093264]
+Holland
+"But I won't let you lay a finger on Eureka!!"
+
+[stg_033.093328]
+Renton
+"Holland, what happened?! Who's that lady...?"
+
+[stg_033.093392]
+Eureka
+"Renton...!"
+
+[stg_033.093424]
+Holland
+"Kids should stay out of this! This is between me and Eureka!"
+
+[stg_033.093504]
+Tiptory
+"Please do not shout so. You will frighten the children."
+
+[stg_033.093584]
+Holland
+"What...?!"
+
+[stg_033.093616]
+Tiptory
+"Besides, I do not think that the boy there has nothing to do with it either."
+
+[stg_033.093680]
+Tiptory
+"That girl has changed because of the children of Del Cielo and that boy, has she not?"
+
+[stg_033.093776]
+Renton
+"Del Cielo... I think that was a holy place of Vodarac..."
+
+[stg_033.093840]
+Tiptory
+"That is right. I am a follower of Vodarac."
+
+[stg_033.093904]
+Holland
+"......"
+
+[stg_033.093936]
+Tiptory
+"After Del Cielo was lost in the military's attack and the worlds were mingled, we chose to journey across this land..."
+
+[stg_033.094048]
+Tiptory
+"And while I was riding aboard the Iron Gear, you people appeared..."
+
+[stg_033.094144]
+Holland
+"Were you looking for us?"
+
+[stg_033.094192]
+Tiptory
+"No. We bear no grudge, either against the red-eyed witch or the white devil..."
+
+[stg_033.094288]
+Renton
+(The red-eyed witch and the white devil... Does she mean Eureka and the Nirvash...?)
+
+[stg_033.094368]
+Tiptory
+"We are only searching for what we can do for the future of this world..."
+
+[stg_033.094464]
+Holland
+"You... You're looking for where Norb is, aren't you?"
+
+[stg_033.094528]
+Tiptory
+"It seems that it is the same with you. And for that, you were looking for an apostle of Vodarac."
+
+[stg_033.094624]
+Eureka
+"Holland..."
+
+[stg_033.094656]
+Tiptory
+"If you wish to pass through the 'Gate of Choice' together with her, learn more about this world."
+
+[stg_033.094768]
+Tiptory
+"I am sure that if Master Norb were here, he would have said the same as I."
+
+[stg_033.094848]
+Holland
+"...What should I do?"
+
+[stg_033.094896]
+Tiptory
+"That is..."
+
+[stg_033.094960]
+ 
+                            - Minerva, briefing room -
+
+[stg_033.095008]
+Heizaemon
+"...Then allow me to state once more what has been decided."
+
+[stg_033.095072]
+Bright
+"......"
+
+[stg_033.095104]
+Jamil
+"......"
+
+[stg_033.095136]
+Heizaemon
+"ZAFT, the AEUG, Emaan's Factory, the Iron Gear and the Inglessa Militia, the Blue Fixer and those who cooperate with it..."
+
+[stg_033.095280]
+Heizaemon
+"and also Gekkostate will support the Exodus of the Yapan Ceiling, and head for Japan in cooperation with each other."
+
+[stg_033.095392]
+Elchi
+"Understood. Let's do our best together, everybody."
+
+[stg_033.095456]
+Elchi
+(Heh heh... I thought we'd be out of work again once the Exodus was over, but I've made some good connections.)
+
+[stg_033.095552]
+Talia
+"Mr. Holland, I thank you all for your cooperation."
+
+[stg_033.095616]
+Holland
+"It's not because you people asked us. We're just joining hands for our own sake."
+
+[stg_033.095712]
+Holland
+(These people are always in the middle of a fight... If we stick with them, maybe we'll understand this thing called the world...)
+
+[stg_033.095840]
+Kazami
+"As there are rumors of an unidentified enemy in Japan, we need to have as large a force as possible ready."
+
+[stg_033.095952]
+Guin
+"But with this much power gathered, we have nothing to fear."
+
+[stg_033.096032]
+Guin
+(And if I am the one to rule over this power, I could do even more than recapture Inglessa.)
+
+[stg_033.096128]
+Elchi
+"But is that all right with you too, Shaya? We're all for it, if you'll help us with the Exodus."
+
+[stg_033.096240]
+Shaya
+"Japan is on our way home to the Emaan homeland. If this force goes with us, there's nothing to be afraid of."
+
+[stg_033.096352]
+Shaya
+(Yes... Now I can take Kei all the way to Emaan in safety.)
+
+[stg_033.096432]
+Heizaemon
+"For the sake of convenience, our group shall be called the 'Z Emergency Union of Terrestrial Human'..."
+
+[stg_033.096560]
+Heizaemon
+"In other words, the union for the emergency relief of the people of Earth, 'ZEUTH.'"
+
+[stg_033.096640]
+Guin
+"I understand a union to relieve the people of Earth in their present situation, but what is the meaning of the 'Z'?"
+
+[stg_033.096752]
+Jamil
+"Neither X nor Y, but a third existence... It may be a fitting name for us."
+
+[stg_033.096848]
+Kazami
+"In algebra, Z stands for the whole set of integers, so there's the meaning of a union in that too."
+
+[stg_033.096944]
+Elchi
+"Whaaat?! But doesn't 'Z' mean the end, too?"
+
+[stg_033.097024]
+Heizaemon
+"Hmm... I put into it the meaning that we will not turn back, but there is that way of seeing it as well."
+
+[stg_033.097104]
+Heizaemon
+"Then, if anyone has another idea, let us adopt that."
+
+[stg_033.097168]
+Heizaemon
+"From now on, then, our group shall be called '{SQUAD}.'"
+
+[stg_033.097232]
+Jamil
+"{SQUAD}... So we who were bound together by strange ties have a name now too."
+
+[stg_033.097312]
+Talia
+"Ties... or would you call it fate? But it's not a bad feeling."
+
+[stg_033.097392]
+Holland
+"Is that so...? I feel like I've been put in a box."
+
+[stg_033.097456]
+Heizaemon
+"Further, we are to make contact with Captain Lowen, who is cooperating with us, at this point."
+
+[stg_033.097536]
+Bright
+"Understood. We'll finish our resupply and repairs in the meantime."
+
+[stg_033.097600]
+Elchi
+"Then we're going to be busy, won't we, Shaya?"
+
+[stg_033.097664]
+Shaya
+"Yes. We'll have to get everyone from ZAFT and the AEUG to buy supplies from us too."
+
+[stg_033.097760]
+Heizaemon
+(A group gathered together amid all sorts of motives, {SQUAD}...)
+
+[stg_033.097824]
+Heizaemon
+(Now, how will it fight its way through...?)
+
+[stg_033.097888]
+Renton
+(Eureka and Holland and Vodarac... There's something there that I don't know about...)
+
+[stg_033.097984]
+Gainer
+"Is something the matter, Renton?"
+
+[stg_033.098032]
+Renton
+"N-no... It's nothing!"
+
+[stg_033.098080]
+Renton
+"I'm sorry for spacing out, when you went to the trouble of inviting me to the bazaar, big brother Gainer."
+
+[stg_033.098192]
+Moondoggie
+"So, Gainer... How come ya invited us?"
+
+[stg_033.098272]
+Gainer
+"Yeah... I don't need this anymore, so I thought I'd sell it..."
+
+[stg_033.098352]
+Renton
+"Is this...?!"
+
+[stg_033.098384]
+Gidget
+"This is the first issue of 'ray=out'! It's a really rare item!"
+
+[stg_033.098464]
+Gainer
+"So it is worth something. I'm glad that I had you take a look at it."
+
+[stg_033.098544]
+Renton
+"Are you going to sell this, big brother Gainer?"
+
+[stg_033.098608]
+Gainer
+"I've done what I bought this magazine for. And in exchange..."
+
+[stg_033.098688]
+Gidget
+"I get it...! You're going to buy Sara some present, right?!"
+
+[stg_033.098768]
+Gainer
+"I-it's not like that... I just thought that I could trade it for some treasure that might be worth something later..."
+
+[stg_033.098896]
+Gidget
+"OK, leave it to us! We'll find you a present for her!"
+
+[stg_033.098976]
+Gainer
+"I'm telling you...! It's not like that!"
+
+[stg_033.099040]
+Gainer
+"U-um, Sara... If you like, would you... listen to this disc?"
+
+[stg_033.099120]
+Sara
+"Lacus Clyne...? That singer who's popular in PLANT?"
+
+[stg_033.099184]
+Vino
+"For real?! This disc's been signed!"
+
+[stg_033.099248]
+Yolant
+"You... How did you manage to get your hands on such a rare item?"
+
+[stg_033.099312]
+Gainer
+"W-well, yeah."
+
+[stg_033.099344]
+Gainer
+(Thank you, Gidget...)
+
+[stg_033.099392]
+Sara
+"But I'm not interested. I saw her on the UN, and I don't like Lacus Clyne, because she goes for the sexy style."
+
+[stg_033.099488]
+Sara
+"Never mind that, come and help, Gainer. We're going to repair the Yapan Ceiling with the Minerva's materials."
+
+[stg_033.099584]
+Gainer
+(It fell flat, when it's such a rare item... I'm out of luck...)
+
+[stg_033.099648]
+Sara
+"Captain Gauli and Bello are waiting too. Let's do our best, Gainer."
+
+[stg_033.099728]
+Gainer
+"Okay."
+
+[stg_033.099760]
+Yolant
+"...The present fell flat, but there's a good mood between them."
+
+[stg_033.099824]
+Vino
+"But I wonder if the Lacus Clyne of now... isn't popular?"
+
+[stg_033.099888]
+Yolant
+"Maybe it's because she changed her image so much. ...But I don't dislike it."
+
+[stg_033.099968]
+Vino
+"Me too, me too! And her figure's had a major power-up too!"
+
+[stg_033.100048]
+Yolant
+"Whatever the general public thinks, she seems to be as popular as ever in PLANT."
+
+[stg_033.100128]
+Vino
+"Aaah... I'm sick of snow already, so I'd love to get worked up at a Lacus Clyne concert..."
+

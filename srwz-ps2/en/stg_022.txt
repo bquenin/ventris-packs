@@ -1,0 +1,2344 @@
+[stg_022.44544]
+Rie
+"Unidentified machine approaching!"
+
+[stg_022.44576]
+Quinstein
+"What does this mean...? It didn't come down from space. It appeared suddenly within radar range..."
+
+[stg_022.44704]
+Kazami
+"Could it have been caught in a transfer caused by a minute Space/Time Oscillation?"
+
+[stg_022.44784]
+Tsukikage
+"We'll have the answer to that soon enough, I expect."
+
+[stg_022.44832]
+Tsukikage
+"So that's the machine?"
+
+[stg_022.44864]
+Rie
+"According to all the databases we've checked, no such model exists."
+
+[stg_022.44944]
+Rie
+"And the pilot isn't responding to our calls either."
+
+[stg_022.45008]
+Kazami
+"The way that machine is behaving... It may be adrift on autopilot..."
+
+[stg_022.45104]
+Tsukikage
+"Oliver, Raita. Capture the unknown and bring it to Trinity City's dock."
+
+[stg_022.45200]
+Oliver
+"Roger, Director."
+
+[stg_022.45232]
+Quinstein
+"At present, we don't know if the pilot is alive, and see no sign that it's being flown by anyone. But do be very careful."
+
+[stg_022.45360]
+Raita
+"No problem. There's only one of 'em."
+
+[stg_022.45424]
+Oliver
+"Looks like there'll be no work for Toshiya and the others today. All right, Raita, let's go!"
+
+[stg_022.45504]
+Raita
+"Right!"
+
+[stg_022.45520]
+Raita
+"Looks like this thing really is adrift."
+
+[stg_022.45568]
+Oliver
+"We're going back. Let's leave the rest to Dr. Quinstein and the others."
+
+[stg_022.45648]
+Rie
+"Unidentified flying objects approaching! There are a lot of them this time!"
+
+[stg_022.45712]
+Tsukikage
+"This is bad! Oliver, Raita, return at once!"
+
+[stg_022.45776]
+Oliver
+"Roger!"
+
+[stg_022.45808]
+Kiraken
+"Th-that's...?!"
+
+[stg_022.45840]
+Rie
+"What's wrong, Kiraken?!"
+
+[stg_022.45888]
+Kiraken
+"That's them! That's the bunch that attacked Io!"
+
+[stg_022.45952]
+Julie
+"Then they're aliens too...! And they broke through the Conflict Zone and came down to the Earth?!"
+
+[stg_022.46048]
+Minako
+"Oh, no! New enemies again?!"
+
+[stg_022.46096]
+Kazami
+"This is bad...! They're clearly out to attack Trinity City!"
+
+[stg_022.46176]
+Tsukikage
+"Heizaemon, please!"
+
+[stg_022.46224]
+Ichitaro
+"Grandfather, Father! All machines have launched!"
+
+[stg_022.46288]
+Gengoro
+"That alien unit is the bunch that attacked Io! All units, be careful!"
+
+[stg_022.46368]
+Toga
+"Roger...!"
+
+[stg_022.46400]
+Eiji
+"It's the same every time, but how come this guy goes all serious the moment he gets in the Gran Kaiser...?"
+
+[stg_022.46512]
+Luna
+"That's what's so good about Toga. Right, Eina?"
+
+[stg_022.46576]
+Eina
+"It's just as you say, Miss Luna!"
+
+[stg_022.46624]
+Mizuki
+"Leele, can you do it?"
+
+[stg_022.46656]
+Leele
+"Yes... I'm all right."
+
+[stg_022.46688]
+Mizuki
+"Okay, everyone? Until Sandman gives the order for the God Combine, we stick to backing up Toga."
+
+[stg_022.46800]
+Luna
+"We can't do the God Combine till the order comes, after all."
+
+[stg_022.46864]
+Eiji
+"We're counting on you, Toga. You take the attacker's role!"
+
+[stg_022.46928]
+Toga
+"I'll simply carry out my own role. You don't need to worry about anything else."
+
+[stg_022.47008]
+Eiji
+"You're no fun at all...!"
+
+[stg_022.47040]
+Koji
+"Maria! Let's do our best, for Daisuke and Hikaru too!"
+
+[stg_022.47120]
+Maria
+"Yeah! I'll protect the Earth that my brother loved with my own hands!"
+
+[stg_022.47200]
+Kappei
+"You're gonna fight too, {HERO}?!"
+
+[stg_022.47248]
+{HERO}
+"You're all fighting. I can't just stand by and watch...!"
+
+[stg_022.47344]
+Toshiya
+"Thanks, {HERO}! We'll be counting on you again!"
+
+[stg_022.47408]
+Kiraken
+"We're countin' on ya, Toshiya! Avenge Io for us!"
+
+[stg_022.47472]
+Toshiya
+"You just watch, Kiraken! I'm gonna get even for everybody on Io, and for my dad!!"
+
+[stg_022.47568]
+Minako
+"Go get 'em, Toshiyaaa!!"
+
+[stg_022.47616]
+Rie
+(Be careful, Toshiya...)
+
+[stg_022.47664]
+Toshiya
+"Here I come, aliens! Have a taste of my anger!!"
+
+[stg_022.47728]
+Kappei
+"You're gonna fight too, {HERO}?!"
+
+[stg_022.47760]
+{HERO}
+"Didn't I tell you, Kappei? I'm fired up too!"
+
+[stg_022.47824]
+Toshiya
+"Thanks, {HERO}! Show us what the Gunleon can do!"
+
+[stg_022.47888]
+Kappei
+"What're those transparent UFOs?! They came out of nowhere!"
+
+[stg_022.47968]
+Uchuta
+"What's going on, Keiko?! Wasn't there anything on the radar?!"
+
+[stg_022.48048]
+Keiko
+"I don't know! It's just like it looks! All I can say is that they came out of nowhere!"
+
+[stg_022.48128]
+Kazami
+"Dr. Quinstein, are these...?"
+
+[stg_022.48176]
+Quinstein
+"Yes... I believe they are the same as the unknown we took in just now."
+
+[stg_022.48256]
+Julie
+"Then those transparent machines are friends of that unknown...?"
+
+[stg_022.48336]
+Maria
+"They're attacking Trinity City!"
+
+[stg_022.48400]
+Toshiya
+"Damn it! So they're enemy reinforcements?!"
+
+[stg_022.48448]
+Koji
+"Wait, Toshiya! If they are, they don't look a thing like the other bunch!"
+
+[stg_022.48528]
+Kazami
+"Rie! Call those machines on an open channel, and ask them their affiliation and their purpose!"
+
+[stg_022.48624]
+Rie
+"It's no use, Doctor! They don't answer at all!"
+
+[stg_022.48688]
+Julie
+"Damn it! So they don't want to talk!"
+
+[stg_022.48752]
+Heizaemon
+"There's no helping it...! We intercept the transparent saucers!"
+
+[stg_022.48816]
+Gengoro
+"You heard him, everyone? We protect Trinity City, whatever it takes!"
+
+[stg_022.48896]
+Kappei
+"Damn it! Two new alien armies turning up at once! This is the worst day ever!!"
+
+[stg_022.48992]
+Rie
+"Dr. Kazami! I've got another unit approaching! I think they're friends of the first aliens!"
+
+[stg_022.49088]
+Kazami
+"Reinforcements...!"
+
+[stg_022.49120]
+Leats
+"So this is the place where the Trinity Energy was detected...!"
+
+[stg_022.49184]
+Leats
+"But to think that the advance party was beaten this badly... The Earthlings are to be feared after all...!"
+
+[stg_022.49264]
+Koji
+"Their mother ship's come out, so that means... they're the main force!"
+
+[stg_022.49328]
+Toshiya
+"Tch! And they've brought some nasty mecha along with 'em again!"
+
+[stg_022.49392]
+Leats
+"That machine... I detect Trinity Energy from it too, if faintly...!"
+
+[stg_022.49472]
+Leats
+"Go, Jerogiras! Crush that one first!!"
+
+[stg_022.49536]
+Toshiya
+"This thing's after the Kuraioh!"
+
+[stg_022.49584]
+Rie
+"Run, Toshiya!!"
+
+[stg_022.49616]
+Toshiya
+"Uwaaaaaah!!"
+
+[stg_022.49648]
+Kiraken
+"Toshiyaaaaa!!"
+
+[stg_022.49680]
+Minako
+"T-Toshiya's going to get killed! They'll kill him!!"
+
+[stg_022.49744]
+Kazami
+"This is bad! Fall back for now, Toshiya!"
+
+[stg_022.49792]
+Toshiya
+"It's no good! I can't shake that thing off!"
+
+[stg_022.49856]
+Raita
+"Leave it to us!"
+
+[stg_022.49888]
+Maria
+"Oliver, Raita!"
+
+[stg_022.49936]
+Koji
+"That's crazy! Your mecha are still being rebuilt!"
+
+[stg_022.50000]
+Oliver
+"Even so, we can at least hold the enemy up!"
+
+[stg_022.50064]
+Raita
+"We're the ones who've been in Blue Fixer from the start. If we don't pull our weight here, we'll look like idiots!"
+
+[stg_022.50160]
+Eiji
+"Well said, you guys!"
+
+[stg_022.50208]
+Luna
+"That's right! They're fighting to protect the Earth just like us!"
+
+[stg_022.50288]
+Toshiya
+"I owe you one, Oliver, Raita!"
+
+[stg_022.50336]
+Kazami
+"Julie, Kiraken! You two get ready as well!"
+
+[stg_022.50400]
+Julie
+"But, Doctor... That's...!"
+
+[stg_022.50448]
+Kazami
+"If we don't do it here and now, then when?! It is the power of our science that will get us out of this!"
+
+[stg_022.50544]
+Julie
+"All right, Doctor...!"
+
+[stg_022.50592]
+Kiraken
+"Yeah! I'm gonna do it too!"
+
+[stg_022.50640]
+Raita
+"Nwoaagh!"
+
+[stg_022.50672]
+Kappei
+"Mop-Top and Crew-Cut!"
+
+[stg_022.50720]
+Oliver
+"Damn it! It's all very well that we got Toshiya away, but now it's us who're in trouble!"
+
+[stg_022.50800]
+Gengoro
+"Ichitaro! Use the Beal as a shield and protect those two!"
+
+[stg_022.50864]
+Ichitaro
+"Wait, Father! Something's happening at Trinity City!"
+
+[stg_022.50944]
+Heizaemon
+"So it's come at last...!"
+
+[stg_022.50976]
+Rie
+"They did it! They did it, Doctor!"
+
+[stg_022.51024]
+Kazami
+"It's a success! Well done, you three!"
+
+[stg_022.51088]
+Raita
+"The Space Emperor?!"
+
+[stg_022.51120]
+Toshiya
+"Oliver, Raita! I'm coming!!"
+
+[stg_022.51168]
+Toshiya
+"Awesome! This power's awesome, God Sigma!"
+
+[stg_022.51232]
+Julie
+"Naturally. This is the super robot that Dr. Kazami and I put our hearts and souls into building."
+
+[stg_022.51328]
+Julie
+"This God Sigma ought to be able to bring out the full power of the Trinity Energy."
+
+[stg_022.51440]
+Koji
+"So you've finished it, the dream that Dr. Kazami and Julie shared!"
+
+[stg_022.51504]
+Eiji
+"All right! Now that's what I call reinforcements!"
+
+[stg_022.51568]
+Kiraken
+"Oliver, Raita! Leave the rest to us and have yourselves a rest!"
+
+[stg_022.51648]
+Raita
+"Heh... Glad to have you along!"
+
+[stg_022.51680]
+Oliver
+"We'll take you up on that! The rest is yours, God Sigma!"
+
+[stg_022.51760]
+Leats
+"The Trinity Energy reading is growing stronger!"
+
+[stg_022.51824]
+Leats
+"Then that robot is the very enemy that we must defeat!"
+
+[stg_022.51904]
+Julie
+"Toshiya! Once per sortie, God Sigma can recharge its Trinity Energy partway through!"
+
+[stg_022.52016]
+Toshiya
+"So basically, we can fill 'er up once, huh?!"
+
+[stg_022.52096]
+Toshiya
+"If that's how it is, we can go wild!"
+
+[stg_022.52160]
+Kiraken
+"Go get 'em, Toshiya!"
+
+[stg_022.52192]
+Julie
+"Do these two really understand what Trinity Energy is worth, I wonder...?"
+
+[stg_022.52288]
+Toshiya
+"Here I come, aliens! With this God Sigma, I'm gonna avenge Io!!"
+
+[stg_022.52368]
+Minako
+"Yaaay! Toshiya and the others won hands down!"
+
+[stg_022.52416]
+Tsukikage
+"So God Sigma is complete at last, Dr. Kazami."
+
+[stg_022.52480]
+Kazami
+"Director Tsukikage, whatever enemy may come, as long as we have God Sigma and Trinity Energy, humanity will not lose."
+
+[stg_022.52592]
+Kazami
+"I'm confident that I have built something that good."
+
+[stg_022.52656]
+Tsukikage
+"We'll be relying on that power."
+
+[stg_022.52704]
+Rie
+"Doctor... In the transmissions we intercepted from that enemy battleship, the word 'Eldar' came up again and again..."
+
+[stg_022.52816]
+Quinstein
+"Eldar... That's probably the name of their organization... or of their planet."
+
+[stg_022.52912]
+Rie
+"As for the transparent saucers, they seem to have been unmanned. We couldn't get any information from them."
+
+[stg_022.53008]
+Tsukikage
+"About those, we'll have to ask the pilot of the machine we took in."
+
+[stg_022.53088]
+Tsukikage
+"According to Oliver and Raita, the person inside, who seems to be the pilot, was indeed unconscious."
+
+[stg_022.53184]
+Koji
+"The Eldar and a mysterious army... So we've got new enemies again."
+
+[stg_022.53248]
+Kiraken
+"No need to worry, Koji! As long as we've got this God Sigma, we ain't gonna lose!"
+
+[stg_022.53344]
+Julie
+"That's how much power God Sigma has."
+
+[stg_022.53408]
+Toshiya
+(Dad... The guys who attacked Io have shown up on the Earth too.)
+
+[stg_022.53472]
+Toshiya
+(But I'm not gonna lose. With this God Sigma, I'll protect the Earth from their evil hands, no matter what.)
+
+[stg_022.53568]
+Toshiya
+(So, Dad... watch over us and the Earth...)
+
+[stg_022.53632]
+Leats
+"S-so the Earthlings' power is dangerous after all! I must report this to Lord Teral!"
+
+[stg_022.53712]
+Kiraken
+"He's run for it!"
+
+[stg_022.53760]
+Toshiya
+"It'd be nice if this made them give up on attacking the Earth."
+
+[stg_022.53824]
+Julie
+"I don't think it'll be that easy, you two..."
+
+[stg_022.53888]
+Julie
+(Their first target in attacking the Earth was Trinity City...)
+
+[stg_022.53984]
+Julie
+(What they're after... Could it be Trinity Energy...?)
+
+[stg_022.54064]
+Luna
+"Did you hear, Toga? Sandman gave the order for the God Combine!"
+
+[stg_022.54128]
+Eiji
+"Man, even with Japan sealed off, that old man never misses a beat, does he?"
+
+[stg_022.54224]
+Eina
+"That is Master Sandman's sense of beauty."
+
+[stg_022.54272]
+Mizuki
+"Toga, I'll leave the timing of God Gravion's God Combine to you."
+
+[stg_022.54352]
+Mizuki
+"But don't forget that after 3 minutes we reach graviton criticality, and the combination comes undone."
+
+[stg_022.54432]
+Toga
+"I know. I'll give the timing. All of you, be ready at any moment."
+
+[stg_022.54512]
+Leele
+"R-roger!"
+
+[stg_022.54544]
+Eiji
+"Man, this guy... He really does turn into somebody else when he gets in the Gran Kaiser..."
+
+[stg_022.54640]
+Toshiya
+"I don't know who the hell you are, but if Kiraken's right, and you're the ones who killed everybody on Io..."
+
+[stg_022.54736]
+Toshiya
+"Then I'm never gonna forgive you!!"
+
+[stg_022.54784]
+Leats
+"I've found you at last, robot that uses Trinity Energy! I will crush you utterly right here!"
+
+[stg_022.54896]
+Julie
+"This one... is clearly targeting God Sigma...?!"
+
+[stg_022.54976]
+Kiraken
+"Who cares about that?! Let's get even for everybody on Io!"
+
+[stg_022.55056]
+Toshiya
+"Let's go, Julie, Kiraken! With God Sigma's power, even a battleship's nothing to be scared of!!"
+
+[stg_022.55168]
+Kappei
+"I don't care if they're Gaizok or whatever! If they're gonna attack the Earth, they'll have to deal with me, Kappei!"
+
+[stg_022.55296]
+Keiko
+"Don't rush in too far, Kappei! We don't know how strong the enemy is yet!"
+
+[stg_022.55392]
+Uchuta
+"Keiko's right! Zambot 3 doesn't belong to you alone!"
+
+[stg_022.55472]
+Kappei
+"Shut up! I can't ever forgive guys like that!"
+
+[stg_022.55552]
+Kappei
+"Because of guys like that, our town got burned, and Aki and Michi and Kozuki and the others lost their homes and families!"
+
+[stg_022.55664]
+Keiko
+"Kappei..."
+
+[stg_022.55680]
+Kappei
+"And on top of that, just because our ancestors were from Planet Beal, people act like we're in with them!"
+
+[stg_022.55792]
+Kappei
+"How can I not get mad about that?! Damn iiiiit!!"
+
+[stg_022.55872]
+Toga
+"To all Gran Divas. I'll start the attack with the Gran Kaiser."
+
+[stg_022.55952]
+Luna
+"Roger! We'll leave the timing of combining into God Gravion to you, Toga!"
+
+[stg_022.56032]
+Eiji
+"That Sandman, though... Even with Japan sealed off, he never fails to send the God Combine order."
+
+[stg_022.56144]
+Toga
+"That's enough idle talk. We begin the attack."
+
+[stg_022.56208]
+Eiji
+"Go for it, Toga! Knock the enemy flat with God Gravion!"
+
+[stg_022.56288]
+Toga
+"I don't need to be told. But I don't intend to fight with emotional tactics like yours."
+
+[stg_022.56384]
+Eiji
+"Wh-what?!"
+
+[stg_022.56416]
+Luna
+"Toga's saying that he'll fight with a cool head and see how strong the enemy is."
+
+[stg_022.56480]
+Leele
+"It certainly makes sense."
+
+[stg_022.56528]
+Eiji
+"All right, all right...! Sorry I opened my mouth!"
+
+[stg_022.56592]
+Mizuki
+"Don't say that, Eiji. Your encouragement does reach Toga."
+
+[stg_022.56672]
+Eina
+"Then, Master Toga... please!"
+
+[stg_022.56720]
+Toga
+"I'll settle this before graviton criticality! Here we go!"
+
+[stg_022.56784]
+Koji
+(Daisuke... no, Duke Fleed... Looks like new invaders from space have shown up again...)
+
+[stg_022.56896]
+Koji
+(I'm waiting for you to come back to us, Duke Fleed...)
+
+[stg_022.56992]
+Koji
+(Till then, I'll protect Maria...! So hurry back!)
+
+[stg_022.57072]
+Heizaemon
+"...Long ago, after the Gaizok destroyed their home planet, our ancestors, the people of Planet Beal, drifted to this Earth..."
+
+[stg_022.57184]
+Heizaemon
+"And fearing just such a situation as this, they must have left us this King Beal and Zambot 3."
+
+[stg_022.57296]
+Umee
+"To be worthy of our ancestors, we of the Jin family have to do our best and fight, too."
+
+[stg_022.57392]
+Hanae
+"Honestly, what a troublesome treasure...!"
+
+[stg_022.57440]
+Gengoro
+"But without this power, the Earth would only be trampled by the invaders! Ichitaro, we fight back!"
+
+[stg_022.57536]
+Ichitaro
+"Yes, Father!! King Beal, commencing attack!!"
+
+[stg_022.57616]
+{HERO}
+"If we allow invasion from other planets, peace will never come to the Earth, however long we wait...!"
+
+[stg_022.57712]
+{HERO}
+"I'm going to fight too...! For no one's sake but my own as I am now... and for the me who lost everything back then!"
+
+[stg_022.57808]
+{HERO}
+"Man, I was surprised when I found out people live in space and on the Moon, but to think there's living things on planets even farther out..."
+
+[stg_022.57920]
+{HERO}
+"Thanks for coming all the way from that faraway planet, but I don't forgive guys who barge into people's houses with their shoes on!"
+
+[stg_022.58032]
+{HERO}
+"It's been a while since I got this mad, no questions asked, so I'm gonna do this like the old days! You'd better be ready!!"
+
+[stg_022.58528]
+ 
+                       - Trinity City, command room -
+
+[stg_022.58576]
+Martino
+"...Dr. Kazami, isn't the Trinity Energy ready for practical use yet?"
+
+[stg_022.58672]
+Kazami
+"I'm sorry, Mr. Martino. At present, the charge system exists only as a working prototype."
+
+[stg_022.58784]
+Martino
+"I don't like to say this, but what I've invested in your research up to now is no trifling sum..."
+
+[stg_022.58896]
+Martino
+"I'm doing this as a business, after all. Sometimes I do wonder if any further investment might not be a waste."
+
+[stg_022.59024]
+Kazami
+"......"
+
+[stg_022.59040]
+Martino
+"In any case, let me see some results. You can leave dealing with the aliens to the New Earth Federation Forces."
+
+[stg_022.59168]
+Martino
+"Now then, if you'll excuse me."
+
+[stg_022.59216]
+Kazami
+"Phew... He's gone home at last..."
+
+[stg_022.59264]
+Rie
+"Dealing with Mr. Martino... You must be tired, Dr. Kazami."
+
+[stg_022.59328]
+Julie
+"Is putting Trinity Energy to practical use nothing but business to him, I wonder?"
+
+[stg_022.59424]
+Julie
+"When human history might change if only we could control that power completely..."
+
+[stg_022.59520]
+Kazami
+"He has his own position to consider. Since he is our sponsor, I can't very well be rude to him."
+
+[stg_022.59616]
+Heizaemon
+"True enough... Whatever becomes of the world, the power of money doesn't change."
+
+[stg_022.59696]
+Kazami
+"The fact is that I've been able to continue my research into Trinity Energy only thanks to Mr. Martino's funding."
+
+[stg_022.59824]
+Tsukikage
+"I'm sorry, Dr. Kazami. If Blue Fixer only had a little more of a budget, we could spare you some funds..."
+
+[stg_022.59952]
+Julie
+"It's not your fault, Director Tsukikage."
+
+[stg_022.60000]
+Julie
+"On the contrary, we're grateful to you for making Blue Fixer fully independent of the New Federation Forces, as an anti-alien body..."
+
+[stg_022.60128]
+Julie
+"And for letting the King Beal and us be a part of it."
+
+[stg_022.60224]
+Tsukikage
+"The credit for that isn't mine. It's owed to the efforts of Mr. Sandman and to those inside the Federation Forces who support us."
+
+[stg_022.60336]
+Rie
+"So there are people in the Federation Forces, too, who act with a broad outlook."
+
+[stg_022.60416]
+Gengoro
+"Has there been any word from Sandman since then?"
+
+[stg_022.60480]
+Quinstein
+"Our communications keep breaking off. After he returned to his castle, that happened to Japan, after all..."
+
+[stg_022.60608]
+Heizaemon
+"But he's a shrewd man. I'm sure that he's managing somehow."
+
+[stg_022.60688]
+Quinstein
+"Yes... Even under these circumstances, he seems to be using his own information network to probe what's happening outside the atmosphere."
+
+[stg_022.60800]
+Heizaemon
+"Hmm... Because of the 《Conflict Zone》, it's become difficult to find out from the Earth what's happening in space..."
+
+[stg_022.60896]
+Heizaemon
+"But as these attacks keep on, if only locally, it's all but certain that they've built a forward base in the Earth Sphere."
+
+[stg_022.61008]
+Julie
+"And that with PLANT and the other colonies in space, and the Moonrace on the Moon, and Anaheim too..."
+
+[stg_022.61120]
+Heizaemon
+"To send attack units to the Earth while dealing with all of them... They are truly fearsome, I'd say."
+
+[stg_022.61232]
+Kazami
+"And then there is the report of that young man who came from Io."
+
+[stg_022.61296]
+Gengoro
+"If the enemy who attacked Io were to strike at the Earth, the situation would become even more confused."
+
+[stg_022.61408]
+Tsukikage
+"But that doesn't mean that we can sit on our hands."
+
+[stg_022.61488]
+Tsukikage
+"It's for that purpose that we are gathering forces and studying measures against the aliens."
+
+[stg_022.61568]
+Quinstein
+"The King Beal and Zambot 3, the Gran Knights and the Kuraioh, and then Koji and the others..."
+
+[stg_022.61664]
+Quinstein
+"They're a team that can hold its own even against aliens that the Federation Forces' regular units can hardly deal with..."
+
+[stg_022.61792]
+Quinstein
+"But considering how fierce the fighting will become, we absolutely need to reinforce our strength."
+
+[stg_022.61888]
+Kazami
+"And is that why you're strengthening the Cataranger and the Baldi Prize, Dr. Quinstein?"
+
+[stg_022.61984]
+Quinstein
+"Yes... But a mere increase in power won't do..."
+
+[stg_022.62064]
+Quinstein
+"To meet an unknown enemy, we'll need something that goes beyond the framework of present technology."
+
+[stg_022.62176]
+Julie
+"A new technology..."
+
+[stg_022.62224]
+Rie
+"Dr. Kazami, Unit 1 of Glory Star is asking to enter the dock."
+
+[stg_022.62320]
+Kazami
+"They applied in advance. I'll leave guiding it in to you."
+
+[stg_022.62384]
+Rie
+"Roger that."
+
+[stg_022.62416]
+Tsukikage
+"That's 2nd Lieutenant {HERO_FULL} of Glory Star, isn't it?"
+
+[stg_022.62464]
+Quinstein
+"That she has appeared here may be some turn of fate too."
+
+[stg_022.62544]
+Tsukikage
+"Yes... Rie... If it suits her, suggest that she drop in here."
+
+[stg_022.62640]
+Rie
+"Roger. I'll have Toshiya and the others go to meet her."
+
+[stg_022.62736]
+Toshiya
+"I see... So that's what happened to you after the battle at Junius Seven..."
+
+[stg_022.62832]
+{HERO}
+"Yes... And so I'm traveling in search of Lieutenant Toby."
+
+[stg_022.62912]
+{HERO}
+"What about all of you, after Break the World?"
+
+[stg_022.62976]
+Mizuki
+"We came to this world just as we were, together with the King Beal."
+
+[stg_022.63056]
+Eiji
+"Seems the Gaizok and that Vega bunch got transferred along with us too..."
+
+[stg_022.63136]
+Eiji
+"So in the end, Blue Fixer got reorganized as an agency for dealing with aliens."
+
+[stg_022.63216]
+Luna
+"And the King Beal and us joined it as cooperators."
+
+[stg_022.63296]
+{HERO}
+"So it's an international defense organization that isn't bound to any country."
+
+[stg_022.63360]
+Maria
+"...But, you see, my brother and Hikaru got separated from us in the Dimension Crash..."
+
+[stg_022.63440]
+{HERO}
+"So Duke Fleed and Hikaru are missing too..."
+
+[stg_022.63520]
+Koji
+"Don't make faces like that, Maria, {HERO}."
+
+[stg_022.63584]
+Koji
+"There's no way Daisuke'd get beaten by a thing like that, and with him around, Hikaru's bound to be safe too."
+
+[stg_022.63712]
+Maria
+"Yeah... I believe that too, Koji."
+
+[stg_022.63760]
+Koji
+"So there you have it, {HERO}. I bet Lieutenant Toby's safe too."
+
+[stg_022.63824]
+{HERO}
+"Thank you, Koji."
+
+[stg_022.63872]
+{HERO}
+"But it seems strange somehow."
+
+[stg_022.63904]
+{HERO}
+"The former Alliance Forces were so eager to use you all as a military force, and yet they approved your independence."
+
+[stg_022.64016]
+Koji
+"Well, with this many worlds all jumbled up, even we aren't such a rare sight anymore."
+
+[stg_022.64128]
+Mizuki
+"They've been quite decent about that... It seems there's someone in the Federation Forces who supports what we do."
+
+[stg_022.64240]
+{HERO}
+"So that's why..."
+
+[stg_022.64272]
+Kappei
+"And that's how for the last half year, we've been fighting aliens here, there and everywhere."
+
+[stg_022.64352]
+Keiko
+"I hear that the Federation Forces have completed a tactical OS for fighting aliens too, from the combat data that we provided."
+
+[stg_022.64448]
+{HERO}
+"But I was surprised. To think that Trinity City, which was in Suruga Bay, is now in the middle of the Pacific..."
+
+[stg_022.64560]
+Toshiya
+"Trinity City's a mobile city on the sea, after all. Though these days it's more like our base than a city."
+
+[stg_022.64672]
+Minako
+"So, Toshiya... Who's this girl?"
+
+[stg_022.64720]
+Toshiya
+"She's a friend who fought together with us in the old world."
+
+[stg_022.64768]
+Minako
+"Hmmm..."
+
+[stg_022.64800]
+{HERO}
+"I'm {HERO_FULL}. Pleased to meet you."
+
+[stg_022.64848]
+Minako
+"I'm Minako Martino. Toshiya's girlfriend."
+
+[stg_022.64912]
+Toshiya
+"Hey, hey! Don't go introducing yourself as something weird!"
+
+[stg_022.64976]
+Minako
+"Why not? I'm sure it'll come to that before long."
+
+[stg_022.65040]
+Kappei
+"There goes Minako, being selfish again."
+
+[stg_022.65104]
+Uchuta
+"Well... With a dad like that, what do you expect?"
+
+[stg_022.65168]
+Kiraken
+"Oh, Toshiya! So this is where ya were!"
+
+[stg_022.65232]
+Toshiya
+"Kiraken...? What's up?"
+
+[stg_022.65280]
+Kiraken
+"Dr. Kazami's callin' ya. Says they're gonna start the test soon."
+
+[stg_022.65360]
+Toshiya
+"And here we were having our touching reunion. No rest for the wicked."
+
+[stg_022.65424]
+Kiraken
+"Don't be like that. And if you're late, you'll have another of Julie's lectures waitin' for ya."
+
+[stg_022.65504]
+Toshiya
+"I'd rather be spared that. His sarcasm really stings."
+
+[stg_022.65584]
+Kiraken
+"So this young lady here's that comrade-in-arms of yours, eh?"
+
+[stg_022.65648]
+{HERO}
+"Um... You are Raita of Blue Fixer, aren't you...?"
+
+[stg_022.65712]
+Kiraken
+"No, no! I'm Kensaku Kira! Toshiya's buddy since our days on Io!"
+
+[stg_022.65792]
+{HERO}
+"Io...? You mean that moon of Jupiter?"
+
+[stg_022.65840]
+Kiraken
+"Seems you come from a different place than us, but in our world, the plan to settle Io had got goin'..."
+
+[stg_022.65968]
+Kiraken
+"And Toshiya's family and mine were openin' up Io, as part of the first group."
+
+[stg_022.66064]
+Toshiya
+"And I'd just come back to the Earth to be the test pilot of the Kuraioh when I ran smack into the Dimension Crash."
+
+[stg_022.66192]
+{HERO}
+"Then, Mr. Kira, you were thrown from Io to the Earth in Break the World?"
+
+[stg_022.66288]
+Kiraken
+"Before I answer that... call me Kiraken."
+
+[stg_022.66368]
+Kiraken
+"When folks call me Mr. Kira, I get all ticklish."
+
+[stg_022.66448]
+{HERO}
+"I understand, Kiraken."
+
+[stg_022.66496]
+Kiraken
+"Now, about how I came here. That was just two months ago."
+
+[stg_022.66576]
+{HERO}
+"Then you broke through the Conflict Zone to the Earth...?!"
+
+[stg_022.66624]
+Kiraken
+"Yep! There was somethin' I had to tell 'em, whatever the danger."
+
+[stg_022.66704]
+{HERO}
+"And what was that...?"
+
+[stg_022.66736]
+Toshiya
+"The settlers on Io were attacked by some unknown aliens and wiped out, he says..."
+
+[stg_022.66816]
+{HERO}
+"Huh...?"
+
+[stg_022.66832]
+Uchuta
+"That alarm... Unidentified flying objects are coming!"
+
+[stg_022.66880]
+Keiko
+"Are aliens attacking?!"
+
+[stg_022.66928]
+Kappei
+"Dunno, but anyway, we're moving out!"
+
+[stg_022.66976]
+Toshiya
+"All right! Let's go, everybody!"
+
+[stg_022.67024]
+Minako
+"Do your best, Toshiyaaa! Everyone!"
+
+[stg_022.67072]
+{HERO}
+"Man, building a town on the sea, now that's thinking big."
+
+[stg_022.67136]
+Toshiya
+"That machine that came into Dock 11, is it yours?"
+
+[stg_022.67200]
+{HERO}
+"Yeah, it is. You need something, pal?"
+
+[stg_022.67248]
+Toshiya
+"I'm Toshiya Dan... I used to run work machines on Io."
+
+[stg_022.67344]
+Toshiya
+"So you see, I'm interested in machines like that."
+
+[stg_022.67408]
+Toshiya
+"That machine of yours... It's great. You can tell it's been worked hard on the job. Brings tears to my eyes!"
+
+[stg_022.67504]
+{HERO}
+"So you fell for my Gunleon, huh? That's music to my ears."
+
+[stg_022.67584]
+{HERO}
+"I'm the sub-leader of Beater Service, the wandering repairmen, {HERO_FULL}..."
+
+[stg_022.67664]
+{HERO}
+"But folks call me The Heat."
+
+[stg_022.67696]
+Toshiya
+(Ugh... He's sweltering...)
+
+[stg_022.67728]
+Toshiya
+"Welcome to Trinity City, Mr. {HERO_SHORT}."
+
+[stg_022.67792]
+{HERO}
+"For what you said about the Gunleon, you can just call me {HERO}. Nice to meet you, Toshiya."
+
+[stg_022.67872]
+{HERO}
+"Do you live in this city?"
+
+[stg_022.67920]
+Toshiya
+"Pretty much. But more than a resident, I guess you'd call me a team member."
+
+[stg_022.68000]
+{HERO}
+"What do you mean?"
+
+[stg_022.68032]
+Toshiya
+"If you're traveling around, you must know. The Gaizok, the Vega and that lot..."
+
+[stg_022.68112]
+{HERO}
+"What they call aliens, huh? They go around picking fights all over the world, I hear."
+
+[stg_022.68192]
+Toshiya
+"We take 'em up on every one of those fights."
+
+[stg_022.68256]
+{HERO}
+"For real...? That's something else."
+
+[stg_022.68304]
+Kappei
+"Toshiya, is he the owner of that robot?"
+
+[stg_022.68384]
+Toshiya
+"Yeah, that's right. This is {HERO}, the repairman."
+
+[stg_022.68448]
+{HERO}
+"Toshiya... Is this little squirt one of your team?"
+
+[stg_022.68512]
+Toshiya
+"His name's Kappei Jin. He's small, but he's pretty good."
+
+[stg_022.68592]
+Kappei
+"That's how it is, pops! Don't you treat me like a kid!"
+
+[stg_022.68656]
+{HERO}
+"Don't call me pops. In return, I won't call you squirt either. Deal, Kappei?"
+
+[stg_022.68768]
+Kappei
+"You got it, {HERO}."
+
+[stg_022.68800]
+Toshiya
+"Kappei here's fighting the aliens too, same as me."
+
+[stg_022.68864]
+{HERO}
+"When I hear a story like that, I get all fired up myself...!"
+
+[stg_022.68944]
+Kappei
+"Then why don't you join us too, {HERO}?"
+
+[stg_022.69008]
+Kappei
+"That machine of yours looks better at smashing things than repairing 'em anyway!"
+
+[stg_022.69088]
+{HERO}
+"K-Kappei... I ain't... I mean, I am not a person who is fond of such conduct..."
+
+[stg_022.69168]
+Toshiya
+"But since you're here, how about letting me take a good look at that machine of yours?"
+
+[stg_022.69248]
+{HERO}
+"OK. But in return, sort of, you help me out with my business too."
+
+[stg_022.69360]
+ 
+                              - Trinity City, Dock 11 -
+
+[stg_022.69408]
+Koji
+"This machine's something... You say it's a work machine, but wouldn't super robot be more like it?"
+
+[stg_022.69520]
+{HERO}
+"Super robot, huh...? I don't mind the sound of that."
+
+[stg_022.69584]
+Koji
+"I'm Koji Kabuto. Over there's Maria Grace Fleed."
+
+[stg_022.69648]
+Maria
+"Nice to meet you, Mr. Repairman."
+
+[stg_022.69696]
+{HERO}
+"Same here. Call me {HERO}, or The Heat."
+
+[stg_022.69776]
+Leele
+"Ah..."
+
+[stg_022.69792]
+{HERO}
+"What's wrong, little lady?! Anemia?!"
+
+[stg_022.69840]
+Mizuki
+"Stay away from her. Your swelteringness seems to be poison to Leele."
+
+[stg_022.69920]
+{HERO}
+"Huhh?!"
+
+[stg_022.69936]
+Mizuki
+"I'm Mizuki Tachibana. A member of the Gran Knights."
+
+[stg_022.70000]
+{HERO}
+"Gran Knights?"
+
+[stg_022.70032]
+Luna
+"The warriors chosen by Sandman to protect the Earth."
+
+[stg_022.70096]
+Luna
+"I'm Luna Gusuku. And the one who collapsed from your sweltering fumes is our teammate Leele."
+
+[stg_022.70208]
+{HERO}
+"The lady and the missy both have such cute faces, but you sure don't pull your punches..."
+
+[stg_022.70288]
+{HERO}
+"So who's this Sandman?"
+
+[stg_022.70336]
+Mizuki
+"A mysterious billionaire who wishes for world peace, I suppose."
+
+[stg_022.70400]
+Toga
+"But I was surprised too."
+
+[stg_022.70448]
+Toga
+"So grown-up men aren't all intelligent and calm, like Sandman and Director Tsukikage and Dr. Kazami."
+
+[stg_022.70560]
+{HERO}
+"H-hey, you..."
+
+[stg_022.70592]
+Eiji
+"Sorry about that. This guy's a genuine, one hundred percent airhead. He doesn't mean any harm."
+
+[stg_022.70672]
+Eiji
+"I'm Eiji Shigure, and the airhead here's Toga Tenkuji."
+
+[stg_022.70768]
+{HERO}
+"One, two, three... So the five of you are the Gran Knights?"
+
+[stg_022.70832]
+Luna
+"Uh-uh... There's one more."
+
+[stg_022.70880]
+Eina
+"Everyone... Tea is ready. Please help yourselves, if you like."
+
+[stg_022.70944]
+{HERO}
+"Thanks, miss. A maid in a dock, though, now that's got style."
+
+[stg_022.71040]
+Eina
+"Thank you very much. I am... Eina."
+
+[stg_022.71104]
+Luna
+"Eina here's the sixth member."
+
+[stg_022.71152]
+{HERO}
+"...For real?"
+
+[stg_022.71168]
+Eina
+"I am embarrassed to say so..."
+
+[stg_022.71200]
+{HERO}
+"Boys, girls and a maid... For a team that takes on aliens, you're awful cute..."
+
+[stg_022.71296]
+Eiji
+"Well, looking at Luna and Eina, I can't blame you for thinking so."
+
+[stg_022.71376]
+Luna
+"What's that?! When you're the greenest of all the Gran Knights!"
+
+[stg_022.71440]
+Eiji
+"Shut up, Luna. You're nobody to go playing the old hand!"
+
+[stg_022.71520]
+Mizuki
+"All right, all right... The usual quarrel. Good job, you two."
+
+[stg_022.71568]
+{HERO}
+"You're fighting aliens with this lineup?"
+
+[stg_022.71616]
+Toshiya
+"No, there's a lot more of us."
+
+[stg_022.71648]
+Chiyonishiki
+"Woof!"
+
+[stg_022.71680]
+{HERO}
+"Well, I'll be! You've even got a mutt!"
+
+[stg_022.71728]
+Kappei
+"Chiyonishiki here's my little brother. He's a proper member of our team."
+
+[stg_022.71792]
+Uchuta
+"Sheesh... You're the only one who thinks of him that way."
+
+[stg_022.71856]
+Kappei
+"What did you say, Uchuta?! Even if you're my cousin, I won't let you make fun of Chiyonishiki!"
+
+[stg_022.71952]
+Uchuta
+"Heh... Did that make you mad, Kappei? That's why you're a kid."
+
+[stg_022.72016]
+Keiko
+"Stop it now, both of you! It's embarrassing in front of a guest..."
+
+[stg_022.72096]
+{HERO}
+"Don't tell me you two are too?"
+
+[stg_022.72128]
+Keiko
+"Yes, I'm Keiko Kamikita... And that's Uchuta Kamie. We're both crew members of the King Beal."
+
+[stg_022.72240]
+{HERO}
+"King Beal?"
+
+[stg_022.72272]
+Uchuta
+"Our mother ship. Though really it belongs to our family, the Jin family."
+
+[stg_022.72352]
+Toshiya
+"Kappei, Uchuta and Keiko are cousins. What's more, Kappei's whole family has joined our team."
+
+[stg_022.72480]
+{HERO}
+"Now that's what I call homey..."
+
+[stg_022.72528]
+Uchuta
+"It's nothing that jolly. It's not like we're fighting because we want to."
+
+[stg_022.72624]
+{HERO}
+"Sounds like there's a story there."
+
+[stg_022.72656]
+Uchuta
+"If you want to know that much, I'll tell you, pops."
+
+[stg_022.72720]
+Keiko
+"Stop it, Uchuta."
+
+[stg_022.72752]
+Uchuta
+"I don't care who knows. That we of the Jin family are descended from people of Planet Beal who came to the Earth way back."
+
+[stg_022.72864]
+{HERO}
+"For real?"
+
+[stg_022.72880]
+Uchuta
+"That's right. The Gaizok, the aliens who're attacking the Earth now, destroyed Planet Beal."
+
+[stg_022.72976]
+Uchuta
+"We're fighting them with the mecha that the people of Beal who escaped to the Earth left behind, in case the Gaizok came."
+
+[stg_022.73088]
+{HERO}
+"I get it... So that's the reason the whole family's fighting..."
+
+[stg_022.73168]
+Toshiya
+"{HERO}... Kappei, Uchuta and Keiko are our friends. Even if they've got alien blood."
+
+[stg_022.73264]
+{HERO}
+"The world's one big mess. You can have that kinda thing too."
+
+[stg_022.73328]
+Kappei
+"You're okay with it, just like that?!"
+
+[stg_022.73360]
+{HERO}
+"If you fuss about small things, you'll end up a small person. ...So that's that, Uchuta."
+
+[stg_022.73456]
+Uchuta
+"Y-yeah..."
+
+[stg_022.73488]
+Kappei
+"Heh heh... You're right, {HERO}!"
+
+[stg_022.73520]
+Toshiya
+"Kiraken and Julie...? What's up?"
+
+[stg_022.73584]
+Julie
+"You seem to have clean forgotten... that today's the day of the Trinity Energy test run."
+
+[stg_022.73696]
+Toshiya
+"Oh, crap! I was so into the Gunleon, it went right out of my head!"
+
+[stg_022.73776]
+Minako
+"It's all right, Toshiya. If Dr. Kazami gets mad at you, I'll ask Papa to scold him instead."
+
+[stg_022.73888]
+{HERO}
+"Toshiya... More of your team?"
+
+[stg_022.73936]
+Toshiya
+"Yeah, that's right. Let me introduce you, {HERO}."
+
+[stg_022.73984]
+Minako
+"Me, me! Me first!"
+
+[stg_022.74032]
+Julie
+"There goes Miss Minako, being selfish again..."
+
+[stg_022.74096]
+Kiraken
+"Well... With a dad like that, whaddaya expect?"
+
+[stg_022.74160]
+{HERO}
+"What's wrong with that, Toshiya? To be honest, I'm jealous."
+
+[stg_022.74224]
+Toshiya
+"It's easy for you to say, it's not your problem."
+
+[stg_022.74288]
+Toshiya
+"Never mind that... The guy with the glasses here is Julie."
+
+[stg_022.74352]
+Julie
+"I'm Julie Noguchi."
+
+[stg_022.74384]
+{HERO}
+"...Are you a navigator on a fighter plane?"
+
+[stg_022.74432]
+Julie
+"No... I'm the assistant of Dr. Kazami, who runs this Trinity City."
+
+[stg_022.74512]
+{HERO}
+"My mistake. You're a little... no, you're a lot like him."
+
+[stg_022.74576]
+Julie
+"I don't know what you're talking about..."
+
+[stg_022.74608]
+Kiraken
+"I'm Kensaku Kira, Kiraken for short. Toshiya's buddy since our days on Io."
+
+[stg_022.74688]
+{HERO}
+"Toshiya mentioned it just now too, but what's Io?"
+
+[stg_022.74736]
+Toshiya
+"It's a moon of Jupiter."
+
+[stg_022.74768]
+Kiraken
+"Toshiya's family and mine were openin' up Io, as part of the first group."
+
+[stg_022.74864]
+{HERO}
+"So that means you and Toshiya got thrown to the Earth in Break the World?"
+
+[stg_022.74960]
+Toshiya
+"No... I had some business here, so I'd come to the Earth from before it happened."
+
+[stg_022.75040]
+Kiraken
+"As for me, it was just two months ago that I came to the Earth."
+
+[stg_022.75104]
+{HERO}
+"Then you broke through the Conflict Zone? That's pretty good."
+
+[stg_022.75168]
+Kiraken
+"Yep! There was somethin' I had to tell 'em, whatever the danger."
+
+[stg_022.75264]
+Toshiya
+"That alarm's...?!"
+
+[stg_022.75296]
+Eiji
+"It means unidentified flying objects are coming!"
+
+[stg_022.75344]
+Luna
+"Is it the Zeravire or the Gaizok attacking?"
+
+[stg_022.75408]
+Koji
+"Dunno, but anyway, we're moving out!"
+
+[stg_022.75488]
+Toshiya
+"Julie! Kiraken! What're you dressed like that for?!"
+
+[stg_022.75552]
+Kiraken
+"Did ya forget, Toshiya? The Kuraioh's Robot No. 1!"
+
+[stg_022.75632]
+Julie
+"And only when all three robots are together can Trinity Energy show its true power."
+
+[stg_022.75728]
+Toshiya
+"So they're finished! The Kaimeioh and the Rikushin'oh!"
+
+[stg_022.75792]
+Kiraken
+"Yep! From here on's the real fight!"
+
+[stg_022.75856]
+Julie
+"Let's go, Toshiya! We'll show the aliens the power of Trinity Energy!"
+
+[stg_022.75952]
+Toshiya
+"Yeah!!"
+
+[stg_022.75984]
+???
+"......"
+
+[stg_022.76016]
+Marin
+"Wait! Who... who on earth are you?!"
+
+[stg_022.76080]
+Marin
+"What were you looking at, in this dead sea?!"
+
+[stg_022.76144]
+Marin
+"You're... You're...!!"
+
+[stg_022.76192]
+ 
+                              - Trinity City, sick bay -
+
+[stg_022.76240]
+Marin
+"Uwaaaaaah!!"
+
+[stg_022.76272]
+Jamie
+"Dr. Quinstein, he's awake."
+
+[stg_022.76336]
+Raita
+"So this guy's one of that transparent saucer army?"
+
+[stg_022.76384]
+Oliver
+"Now that's a surprise. To look at, he's no different from the humans of the Earth."
+
+[stg_022.76464]
+Marin
+"The Earth...?"
+
+[stg_022.76496]
+Quinstein
+"It's the name of our planet. You don't seem to have heard of it."
+
+[stg_022.76576]
+Marin
+"Y-yeah..."
+
+[stg_022.76608]
+Quinstein
+"First, tell us the name of the planet where you were born, and your own name."
+
+[stg_022.76704]
+Marin
+"Marin Reigan... I'm from Planet S-1..."
+
+[stg_022.76768]
+Jamie
+"Planet S-1...? I've never heard of such a planet..."
+
+[stg_022.76832]
+Oliver
+"So those transparent saucers came from this Planet S-1 too."
+
+[stg_022.76896]
+Marin
+"Transparent saucers?! Has the Aldebaran Army come to this planet as well?!"
+
+[stg_022.76976]
+Oliver
+"Looks like that settles it."
+
+[stg_022.77024]
+Raita
+"Yeah... So this Marin bastard's one of them...!"
+
+[stg_022.77104]
+Marin
+"Oh..."
+
+[stg_022.77120]
+Raita
+"You'd better be ready, you bastard! You may be a prisoner, but I've got no mercy to waste on invaders!"
+
+[stg_022.77216]
+Marin
+"What do you mean...?!"
+
+[stg_022.77248]
+Quinstein
+"I'm going to ask you some questions. Depending on your answers, we'll have to put you under restraint."
+
+[stg_022.77376]
+Marin
+"......"
+
+[stg_022.77440]
+ 
+                        - Eldar Army flagship, bridge -
+
+[stg_022.77488]
+Jeela
+"Lord Teral... A report has come in from Leats."
+
+[stg_022.77536]
+Teral
+"Speak, Jeela."
+
+[stg_022.77568]
+Jeela
+"Yes, my lord...! He discovered the Trinity Energy that we seek and a robot that uses it, but..."
+
+[stg_022.77664]
+Jeela
+"He met with resistance from the Earthlings, and was defeated."
+
+[stg_022.77728]
+Teral
+"To inflict defeat on Leats and the pick of our Eldar... The Earthlings... are a dangerous race after all."
+
+[stg_022.77824]
+Jeela
+"What will you do, Lord Teral? Shall we send Leats reinforcements?"
+
+[stg_022.77904]
+Teral
+"No... There are too many uncertainties for us to go on the offensive as things stand. Those transparent saucers trouble me too..."
+
+[stg_022.78016]
+Jeela
+"Then...?"
+
+[stg_022.78048]
+Teral
+"We must also consider what to do with the prisoners we took on that moon. First, we need to establish a base in this region of space."
+
+[stg_022.78160]
+Teral
+"Set course for the Moon. We join up with that group."
+
+[stg_022.78224]
+Jeela
+"The Gaizok... I feel that they are no less dangerous than the Earthlings..."
+
+[stg_022.78304]
+Teral
+"We must make use of even that poison. For the sake of our future..."
+
+[stg_022.78384]
+Teral
+"Orders to the entire army! We, the Eldar Army's fleet for the subjugation of the Earth, head for the Moon!"
+
+[stg_022.78464]
+Teral
+"Our objective is to obtain Trinity Energy, or to annihilate it!"
+
+[stg_022.78544]
+Teral
+"For the future of our homeland, I expect much of your fighting!"
+
+[stg_022.78608]
+Jeela
+"Yes...! Very good, Lord Teral!"
+
+[stg_022.78656]
+Teral
+(My beloved Teral... On that day, the weak Lira died together with you.)
+
+[stg_022.78736]
+Teral
+(Now I am a warrior... One who stakes honor and fights for our homeland... Teral... watch over me...)
+
+[stg_022.78880]
+ 
+              - Saint-Germain Castle, command room -
+
+[stg_022.78928]
+Sandman
+"Dr. Kazami... My congratulations on the completion of God Sigma."
+
+[stg_022.79008]
+Kazami
+"Thank you, Sandman. We owe it to your cooperation."
+
+[stg_022.79072]
+Sandman
+"But the situation, it seems, is falling ever deeper into chaos."
+
+[stg_022.79152]
+Kazami
+"Yes... To think that two new kinds of aliens would appear..."
+
+[stg_022.79216]
+Sandman
+"The Federation Forces will no doubt throw the whole task of settling the matter on Blue Fixer."
+
+[stg_022.79312]
+Kazami
+"In response to that, we intend to advance our strategy to a new stage."
+
+[stg_022.79376]
+Sandman
+"The mobile operation by the King Beal that you have long been planning. It has my approval as well."
+
+[stg_022.79488]
+Sandman
+"With Japan now forbidden all exchange with other regions, I regret to say that we here cannot move."
+
+[stg_022.79584]
+Sandman
+"But the observation data on the aliens, at least, I will continue to send."
+
+[stg_022.79664]
+Kazami
+"It's practically the information you gather that decides our strategy. I'm sorry to trouble you, but please do."
+
+[stg_022.79760]
+Sandman
+"One last thing, Dr. Kazami... The funds that Mr. Martino put into the completion of God Sigma..."
+
+[stg_022.79872]
+Sandman
+"I have taken the liberty of assuming them on my side."
+
+[stg_022.79936]
+Kazami
+"Is that true?!"
+
+[stg_022.79968]
+Sandman
+"Yes... From now on, please devote yourself to your research without having to keep him in good humor."
+
+[stg_022.80064]
+Kazami
+"...Honestly, I'm glad that a man like you is on our side."
+
+[stg_022.80128]
+Sandman
+"Then, Doctor... To Director Tsukikage and the people of Blue Fixer, and to the young ladies and gentlemen of the Gran Knights..."
+
+[stg_022.80240]
+Sandman
+"Please say that I pray for the fortunes of war to be with them."
+
+[stg_022.80288]
+Kazami
+"Understood. I'm grateful for your cooperation from the bottom of my heart."
+
+[stg_022.80352]
+Tuile
+"Master Sandman... You're so wonderful..."
+
+[stg_022.80400]
+Marinia
+"He really is... To be so taken with Dr. Kazami's passion that he pays for his research..."
+
+[stg_022.80496]
+Tesera
+"But this time, it seems the sum was in a different league..."
+
+[stg_022.80560]
+Raven
+"...Sandman."
+
+[stg_022.80592]
+Sandman
+"Do not say it, Raven... I am aware that this matter has tipped our castle's finances."
+
+[stg_022.80688]
+Raven
+"Of course it has. To shut that greedy Martino up, you offered him twice the money he had put in."
+
+[stg_022.80800]
+Raven
+"And to turn down The Storm's offer of help on top of that..."
+
+[stg_022.80864]
+Sandman
+"I do not like borrowing and lending money among friends."
+
+[stg_022.80928]
+Sandman
+"I simply wanted to see it... The sight of God Sigma racing through space..."
+
+[stg_022.81008]
+Raven
+"Sandman..."
+
+[stg_022.81040]
+Tuile
+"Is it Master Sandman's sense of beauty again...?"
+
+[stg_022.81088]
+Tesera
+"Yes... Once he brings that out, not even Raven can say anything..."
+
+[stg_022.81168]
+Tuile
+"Awww... It looks like the side dishes with our rice are going to be poor for a while..."
+
+[stg_022.81248]
+Marinia
+"You can't get hold of anything in Japan these days anyway, so what's the difference?"
+
+[stg_022.81344]
+Tuile
+"That's a separate matter! There really is something wrong with Japan now!"
+
+[stg_022.81424]
+Tesera
+"It's true... In a Japan that's been completely isolated, I wonder what Master Sandman means to do..."
+
+[stg_022.81520]
+Toshiya
+"I see... So you're leaving..."
+
+[stg_022.81568]
+{HERO}
+"I'm sorry... I do understand that the Earth needs your battle now, but..."
+
+[stg_022.81664]
+Koji
+"You're looking for Lieutenant Toby, right? It's fine... Put that first."
+
+[stg_022.81744]
+Eiji
+"I know how you feel. I was looking for Ayaka... for my sister, after all."
+
+[stg_022.81824]
+{HERO}
+"Thank you, Koji, Eiji."
+
+[stg_022.81872]
+Maria
+"And, {HERO}... If you should meet my brother and Hikaru, I want you to tell them about us..."
+
+[stg_022.81984]
+Maria
+"Tell them that we're doing fine here."
+
+[stg_022.82032]
+{HERO}
+"I will, Maria. I promise."
+
+[stg_022.82096]
+Julie
+"A little sister, huh...?"
+
+[stg_022.82128]
+Minako
+"What's wrong, Julie? You've got such a faraway look in your eyes."
+
+[stg_022.82192]
+Julie
+"It's nothing you'd understand if I told you, Miss Minako."
+
+[stg_022.82256]
+Minako
+"Come on! You're making fun of me again!"
+
+[stg_022.82320]
+Julie
+(Jane... Whatever world you're in, I don't mind. I'm praying that you're safe...)
+
+[stg_022.82400]
+Kappei
+"{HERO}, if you like, ride on the King Beal as far as the next place you're going."
+
+[stg_022.82480]
+Eiji
+"We're gonna leave Trinity City too, and fight our way around the world. So it's on the way."
+
+[stg_022.82592]
+Luna
+"On the way...? Without even an OK from Heizaemon, is it all right to decide that?"
+
+[stg_022.82688]
+Eiji
+"It's fine. That old man's a tightwad, but he's got a pretty strong sense of honor."
+
+[stg_022.82784]
+Kappei
+"That's right! Besides, you've fought with us so many times, you're one of us, {HERO}!"
+
+[stg_022.82880]
+{HERO}
+"Thank you, Kappei..."
+
+[stg_022.82912]
+Mizuki
+"Do you have anywhere to go?"
+
+[stg_022.82960]
+{HERO}
+"I'm thinking of going to North Ameria next."
+
+[stg_022.83024]
+Toga
+"If that's decided, let's hurry. The King Beal's setting sail right away."
+
+[stg_022.83104]
+Toshiya
+"Yeah! It's the start of our new battle!"
+
+[stg_022.83168]
+{HERO}
+(Chief... All this time, I resented having been thrown into another world...)
+
+[stg_022.83248]
+{HERO}
+(But now I'm glad that I came to know people like them, and could fight together with them...)
+
+[stg_022.83344]
+{HERO}
+(So I'll find Lieutenant Toby... I'll find my comrade without fail...)
+
+[stg_022.83424]
+{HERO}
+(And I'll carry out the mission of Glory Star, the place where I belong, without fail...)
+
+[stg_022.83520]
+Toshiya
+"What, {HERO}?! You're leaving?!"
+
+[stg_022.83584]
+{HERO}
+"Hey, hey... I'm a drifter. I don't stay in one place."
+
+[stg_022.83648]
+Toshiya
+"I had my eye on your skills, and I was thinking of recruiting you for the King Beal team..."
+
+[stg_022.83744]
+{HERO}
+"Don't get me wrong, Toshiya. My real job's repairman. Smashing things ain't my hobby."
+
+[stg_022.83840]
+Kappei
+"Liar! You were so full of life when you were fighting!"
+
+[stg_022.83920]
+{HERO}
+"Th-that was... I just got carried away on the spot, that's all. Y'know... 'cause I'm The Heat..."
+
+[stg_022.84000]
+Julie
+"That explains nothing at all."
+
+[stg_022.84048]
+Kiraken
+"Ya mean to go on lookin' for this Mel?"
+
+[stg_022.84112]
+{HERO}
+"Pretty much. ...Too bad I couldn't get any leads here either..."
+
+[stg_022.84192]
+{HERO}
+"Sorry, but fighting for one woman suits me better than fighting for the world."
+
+[stg_022.84288]
+{HERO}
+"The only pity is that this one woman's still a little girl who smells of milk."
+
+[stg_022.84368]
+Maria
+"Good luck, {HERO}. ...And, you know... I have one favor to ask..."
+
+[stg_022.84448]
+{HERO}
+"What is it, Maria? If it's a goodbye kiss, I'll have to pass."
+
+[stg_022.84512]
+Maria
+"It's not that... It's about my brother..."
+
+[stg_022.84560]
+Koji
+"Maria and I got separated from people we care about in Break the World too."
+
+[stg_022.84656]
+Maria
+"If on your travels, {HERO}, you should meet someone called Duke Fleed or someone called Hikaru Makiba, tell them..."
+
+[stg_022.84768]
+Maria
+"That we're doing fine too..."
+
+[stg_022.84816]
+{HERO}
+"Got it, Maria. ...Sorry for joking around about it."
+
+[stg_022.84896]
+Maria
+"No, it's fine... I'll be praying that you find Mel, too."
+
+[stg_022.84976]
+Kappei
+"{HERO}! If you like, ride on the King Beal as far as the next place you're going."
+
+[stg_022.85056]
+Kappei
+"That's right! Besides, you've fought with us, so you're one of us, {HERO}!"
+
+[stg_022.85136]
+{HERO}
+"Thanks, Kappei..."
+
+[stg_022.85168]
+{HERO}
+"Let's see... I'm sick of looking at the sea, so maybe I'll try North Ameria next."
+
+[stg_022.85248]
+{HERO}
+(Chief... Maybe it's my age... More and more often, people's kindness gets to me too...)
+
+[stg_022.85328]
+{HERO}
+(I hope that someday Mel will be able to laugh from the heart too, like those guys...)
+
+[stg_022.85408]
+{HERO}
+(I guess that's the thing I've really gotta repair...)
+
+[stg_022.85488]
+Maria
+"What are you doing, Koji?! The King Beal's about to leave!"
+
+[stg_022.85568]
+Koji
+"Hold on, Maria. Let me just drop in at the junk dealer's."
+
+[stg_022.85648]
+Maria
+"The junk dealer's?"
+
+[stg_022.85680]
+Koji
+"Those guys sometimes pick up interesting parts after a battle."
+
+[stg_022.85776]
+Maria
+"Huh... Koji, did you have a hobby like tinkering with machines?"
+
+[stg_022.85856]
+Koji
+"You may have forgotten, but my grandpa and my dad were both scientists, and I studied aerospace engineering myself."
+
+[stg_022.85968]
+Kappei
+"Heeey, Koji! They've got a real find at the junk dealer's!"
+
+[stg_022.86048]
+Koji
+"See? Well, I'll be right back!"
+
+[stg_022.86144]
+Julie
+"Hey, hey, Koji... This great find of yours is parts of the Double Spazer that got damaged in that battle."
+
+[stg_022.86272]
+Koji
+"I can see that for myself."
+
+[stg_022.86320]
+Toshiya
+"What're you gonna do with 'em? The Double Spazer's already been repaired, hasn't it?"
+
+[stg_022.86416]
+Julie
+"Damaged parts they may be, but they're pieces of Super Alloy New-Z. I bet they asked you quite a price."
+
+[stg_022.86528]
+Kiraken
+"Measurin' everything in money. You really are a greedy fella."
+
+[stg_022.86608]
+Julie
+"I'd like you to call me a realist."
+
+[stg_022.86656]
+Julie
+"That money makes the world go round is a fact that even Break the World couldn't change."
+
+[stg_022.86768]
+Eiji
+"So... what's the plan? You gonna use 'em as spare parts?"
+
+[stg_022.86832]
+Koji
+"I'm gonna use them for my hobby."
+
+[stg_022.86880]
+Toga
+"Are you going to make something with them?"
+
+[stg_022.86912]
+Koji
+"With just armor plates, I can't do a thing. But once I've got the other parts..."
+
+[stg_022.86992]
+Koji
+"Just you wait! One of these days I'll show you what Koji Kabuto the scientist can do!"
+
