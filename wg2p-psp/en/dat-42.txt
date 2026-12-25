@@ -1,0 +1,528 @@
+[dat-42.000]
+About Research Mode
+
+[dat-42.001]
+The Research Menu
+
+[dat-42.002]
+Category Chips
+
+[dat-42.003]
+The Development Tree
+
+[dat-42.004]
+Carrying Out Development
+
+[dat-42.005]
+End Tutorial
+
+[dat-42.006]
+For experiments
+
+[dat-42.007]
+The tutorial will now end.
+
+[dat-42.008]
+Go on to the next topic?
+
+[dat-42.009]
+This tutorial topic is finished.
+
+[dat-42.010]
+Go on to the next topic?
+
+[dat-42.011]
+This tutorial topic is finished.
+
+[dat-42.012]
+This tutorial topic is finished.
+
+[dat-42.013]
+Stop the tutorial and quit?
+
+[dat-42.014]
+Stop the tutorial and go back to the menu?
+
+[dat-42.015]
+Stop the tutorial and go back to the menu?
+
+[dat-42.016]
+Start the research tutorial?
+ 
+\#c8666(You can play it at any time from
+"Tutorial" in the research menu.)#C
+
+[dat-42.017]
+\#u80#B2End tutorial  #B50Next  #B3Once more
+
+[dat-42.018]
+\#u80#B2End tutorial  #B3Once more
+
+[dat-42.019]
+\#u80#B2Back to menu  #B50Next  #B3Once more
+
+[dat-42.020]
+\#u80#B2Back to the menu  #B3Once more  
+
+[dat-42.021]
+\#u80#B2Back to menu  #B3Once more
+
+[dat-42.022]
+\#u80#B2End tutorial  #B51Cancel  #B3Once more
+
+[dat-42.023]
+\#u80#B2Back to menu  #B51Cancel  #B50Next  #B3Once more
+
+[dat-42.024]
+\#u80#B2Back to menu  #B51Cancel  #B3Once more
+
+[dat-42.025]
+\#B50Carry out  #B51Cancel
+
+[dat-42.027]
+Message
+
+[dat-42.028]
+Scroll Test 1
+
+[dat-42.029]
+Scroll Test 2
+
+[dat-42.030]
+Scr1
+
+[dat-42.031]
+Scr2
+
+[dat-42.032]
+\#g0400I'll explain "About Research Mode"#b#lIn this mode you develop the#nparts you need to design ships#b#lOnce a part has been developed it#ngoes into production, so from then on#nyou can use it freely in your designs#b#lBut to develop anything you#nneed funds and development time#b#lYou gain funds as a reward#nfor successful operations#b#lDevelopment time passes#nwhen an operation succeeds#b#lPlease note that it does not#npass when you fail an operation#b#lNext, I'll explain what is on the screen
+
+[dat-42.033]
+\#g0400Your current funds are shown at the#ntop right of the screen. You pay the#ncosts out of this to begin development
+
+[dat-42.034]
+\#g0400On the left of the screen is the#n"research menu." You choose an item#nhere, and develop the parts you need
+
+[dat-42.035]
+Open shooting weapons (auto)
+
+[dat-42.036]
+Wait (auto)
+
+[dat-42.037]
+\#g0400When you choose an item from the#nmenu, "category chips" appear#b#l"Category chips" are finer#ndivisions of the parts
+
+[dat-42.038]
+Open the gun tree (auto)
+
+[dat-42.039]
+\#g0400When you choose a category, the#n"development tree" opens. You#nchoose the part to develop from it
+
+[dat-42.040]
+\#W1#g0400While a "category chip" is selected,#nthe bottom right shows details such#nas the progress of the whole category
+
+[dat-42.041]
+Move the cursor down (auto)
+
+[dat-42.042]
+\#W1#g0400While a part is selected, information#non it is shown at the bottom right
+
+[dat-42.043]
+\#W1#g0400At the bottom of the screen is#na list of what you can do now
+
+[dat-42.044]
+Close the development tree (auto)
+
+[dat-42.045]
+\#g0400That is all for "About Research Mode"
+
+[dat-42.046]
+\#g0400I'll explain the "research menu"#b#lYou use the "research menu" to choose#nthe functions of Research Mode#b#lYou can open the "research#nmenu" with the #B3 button#b#lI'll explain each menu
+
+[dat-42.047]
+Open "Status" (auto)
+
+[dat-42.048]
+\#g0400In "Status" you can see the current state#nof development of all the parts together
+
+[dat-42.049]
+\#g0400Parts now under development are shown#nin yellow. The number on the right is#nthe time left until they are finished
+
+[dat-42.050]
+\#g0400Parts whose conditions have newly#nbeen met are shown in green letters
+
+[dat-42.051]
+\#W1#g0400Parts that have newly been#ncompleted are shown in white
+
+[dat-42.052]
+\#g0400Completed parts are no longer shown once#nyou leave Research Mode and enter it again
+
+[dat-42.053]
+\#W1#g0400At the bottom right is information#non the part now selected
+
+[dat-42.054]
+\#W1#g0400Press #B05 to see the progress#nof development as a whole
+
+[dat-42.055]
+Switch from part window to all research (auto)
+
+[dat-42.056]
+Cancel the menu (auto)
+
+[dat-42.057]
+Open "shooting weapons" (auto)
+
+[dat-42.058]
+\#g0400In "Weapons A" you can develop weapons that#nfire shells, such as guns and machine guns
+
+[dat-42.059]
+Open "propelled weapons" (auto)
+
+[dat-42.060]
+\#g0400In "Weapons B" you can develop weapons#nthat move by their own power after#nfiring, such as torpedoes and rockets
+
+[dat-42.061]
+Open "Hull" (auto)
+
+[dat-42.062]
+\#g0400In "Hull" you can develop the#nmost basic part of a ship
+
+[dat-42.063]
+Open "Facility" (auto)
+
+[dat-42.064]
+\#g0400In "Facility" you can develop parts#nthat raise a ship's basic performance,#nsuch as bridges and aircraft launchers
+
+[dat-42.065]
+Open "Engine" (auto)
+
+[dat-42.066]
+\#g0400In "Engine" you can develop the parts that#ndrive a ship, such as boilers and turbines
+
+[dat-42.067]
+Open "Auxiliary" (auto)
+
+[dat-42.068]
+\#g0400In "Auxiliary" you can develop#nparts that help to strengthen a#nship's attack, defense and movement
+
+[dat-42.069]
+Open "Air" (auto)
+
+[dat-42.070]
+\#g0400In "Aircraft" you can develop aircraft#nsuch as fighters and recon planes
+
+[dat-42.071]
+Move to "Help" (auto)
+
+[dat-42.072]
+\#W1#g0400Choose "Help" to see advice on development
+
+[dat-42.073]
+Move to "Tutorial" (auto)
+
+[dat-42.074]
+\#W1#g0400Choose "Tutorial" to see this tutorial
+
+[dat-42.075]
+Move to "End Research" (auto)
+
+[dat-42.076]
+\#W1#g0400Choose "End Research" to#nfinish and return to the dock
+
+[dat-42.077]
+\#g0400That is all for the "research menu"
+
+[dat-42.078]
+\#g0400I'll explain "category chips"
+
+[dat-42.079]
+\#g0400"Category chips" are the items you#nchoose in the "research menu,"#ndivided further by category#b#l"Category chips" are shown as#nchips in a square gray frame
+
+[dat-42.080]
+\#W1#g0400The "category chip" information window is#nshown at the bottom right of the screen
+
+[dat-42.081]
+\#W1#g0400At the very top of the information#nwindow is the name of the category
+
+[dat-42.082]
+\#W1#g0400To the right of the category's name#nare the number of parts that have#nappeared and the number developed
+
+[dat-42.083]
+\#W1#g0400"Items" is the total number of parts#nwhose conditions are met and which have#nappeared in the "development tree"
+
+[dat-42.084]
+\#W1#g0400"Completed" is the total number#nof parts already developed
+
+[dat-42.085]
+\#W1#g0400"Underway" is the number of#nparts now being developed
+
+[dat-42.086]
+\#W1#g0400"Not begun" is the number of parts that have#nappeared but are not developed, for lack of#nfunds, unmet conditions or other reasons
+
+[dat-42.087]
+\#g0400"Category chips" can increase as you#nobtain parts, advance through stages, or#nobtain medals, research papers and so on
+
+[dat-42.088]
+\#g0400That is all for "category chips"
+
+[dat-42.089]
+\#g0400I'll explain the "development tree"#b#lThe "development tree" branches from#nthe top left to the bottom right.#b#lIn general, the further to the#nbottom right, the better the parts
+
+[dat-42.090]
+\#g0400To open the "development tree," press the #B50#nbutton while a "category chip" is selected
+
+[dat-42.091]
+Open "Guns" (auto)
+
+[dat-42.092]
+\#g0400I'll explain the chips in the tree#b#lEach chip on the tree stands#nfor a part to be developed
+
+[dat-42.093]
+\#g0400At the very top of the chip#nis the name of the part
+
+[dat-42.094]
+\#g0400Below the name, on the left, is#nthe "cost" of developing the part
+
+[dat-42.095]
+\#g0400Below the name, on the right, is the#n"time" it takes to develop the part
+
+[dat-42.096]
+\#g0400Chips whose development is complete#nare shown in gray, like this
+
+[dat-42.097]
+\#g0400Chips now being developed are#nshown in yellow, like this
+
+[dat-42.098]
+\#g0400Chips that can be developed,#nbut have not been begun yet,#nare shown in green, like this
+
+[dat-42.099]
+\#g0400Chips whose conditions are met, but#nfor which you don't have the funds,#nare shown in dark blue, like this
+
+[dat-42.100]
+\#g0400Some parts need several conditions#nbefore you can begin to develop them#b#lSuch parts are locked until the conditions#nare met, and can't be developed
+
+[dat-42.101]
+\#g0400Chips that don't meet the#nconditions are shown in dark blue#nwith slanting lines, like this
+
+[dat-42.102]
+\#g0400For some parts the chip isn't#nshown until the conditions are met#b#lWhere a hidden chip follows, the#nline of the tree is shown broken off
+
+[dat-42.103]
+\#g0400Locked chips are unlocked by developing#nother parts, advancing through stages,#nor obtaining medals or rare parts
+
+[dat-42.104]
+\#g0400You can check the meaning of each#nchip under "Help" in the "Function"#nmenu, so please make use of it
+
+[dat-42.105]
+\#g0400I'll explain how to use#nthe "development tree"#b#lTo move the cursor, use the#ndirectional buttons or #B15
+
+[dat-42.106]
+Move the cursor right (auto)
+
+[dat-42.107]
+Move the cursor left (auto)
+
+[dat-42.108]
+Move the cursor up (auto)
+
+[dat-42.109]
+\#g0400When you take the cursor to the edge of#nthe screen, it scrolls automatically
+
+[dat-42.110]
+\#W1#g0400To change the display size of#nthe chips, use the #B6 button
+
+[dat-42.111]
+Change the size (auto)
+
+[dat-42.112]
+\#W1#g0400To see the whole of the "development#ntree," use the #B5 button
+
+[dat-42.113]
+Switch to the overall map (auto)
+
+[dat-42.114]
+\#g0400The part inside the blue lines is#nthe part now shown on the screen
+
+[dat-42.115]
+\#W1#g0400To go back to the very top of#nthe tree, use the #B51 button
+
+[dat-42.116]
+Move to the top of the tree (auto)
+
+[dat-42.117]
+\#g0400To go back to the "category chips,"#npress the #B51 button once more here
+
+[dat-42.118]
+Wait for set frames (auto)
+
+[dat-42.119]
+\#g0400I'll explain the "chain cursor"#b#lYou can't develop a part unless#nyou have "begun" to develop the#npart just before it on the line#b#lBut if you select with the "chain cursor,"#nyou can begin to develop them all at once
+
+[dat-42.120]
+Move the cursor down (auto)
+
+[dat-42.121]
+Move the cursor right (auto)
+
+[dat-42.122]
+\#g0400When you select with the "chain cursor," you#nneed the cost of all the parts in the chain
+
+[dat-42.123]
+\#g0400The total cost is shown at#nthe top right of the screen
+
+[dat-42.124]
+Move to the top of the tree (auto)
+
+[dat-42.125]
+\#g0400I'll explain the part information window
+
+[dat-42.126]
+\#W1#g0400At the bottom right of the screen is the#ninformation window of the part selected
+
+[dat-42.127]
+\#W1#g0400At the very top of the window#nis the name of the part
+
+[dat-42.128]
+\#W1#g0400Below the part's name is its#ncurrent state of development#b#lIt is shown as available,#nunderway, completed or unavailable
+
+[dat-42.129]
+\#W1#g0400Below that are the#nconditions for unlocking it#b#lSome parts have more than one
+
+[dat-42.130]
+\#W1#g0400"Left" is the time needed#nto develop the part
+
+[dat-42.131]
+\#W1#g0400"Cost" is the funds needed#nto develop the part
+
+[dat-42.132]
+\#W1#g0400"Stock" is the number of the part in stock#b#lFor parts not yet developed the number#nis shown, and for those developed, ∞
+
+[dat-42.133]
+\#W1#g0400Below the stock are the#npart's main parameters#b#lAttack is shown for#nweapons, and HP for hulls
+
+[dat-42.134]
+\#W1#g0400"Weight" is the weight of the part
+
+[dat-42.135]
+\#W1#g0400You can show and hide the part#ninformation window with #B03
+
+[dat-42.136]
+\#W1#g0400If you press the #B2 button while a#npart's chip is selected, you can see#ndetailed information on that part
+
+[dat-42.137]
+Open the details (auto)
+
+[dat-42.138]
+\#g0400At the top of the details#nwindow is the name of the part
+
+[dat-42.139]
+\#g0400At the top left of the details#nwindow is a model of the part
+
+[dat-42.140]
+\#g0400Below the part's name is its status#b#lThe parameters shown differ#nwith the type of part
+
+[dat-42.141]
+\#W1#g0400At the bottom of the details window#nis a description of the part
+
+[dat-42.142]
+\#g0400For weapons, the targets it can attack#nare shown at the top left of the model#b#lFrom the left, they show whether the weapon#ncan attack ships, aircraft and submarines#b#l"Auto," to the right of them, shows whether#nit can be used for automatic interception#b#l"Subs" shows whether a submarine#ncan carry it, and whether it can#nattack from under the water
+
+[dat-42.143]
+\#g0400For weapons, the types of ship#nthat can carry it are also shown,#nat the bottom left of the model#b#lFrom the left: destroyer, cruiser,#nbattleship, carrier, aviation#nbattleship, frigate and submarine
+
+[dat-42.144]
+Close the details (auto)
+
+[dat-42.145]
+\#g0400That is all for the "development tree"
+
+[dat-42.146]
+\#g0400I'll explain "Carrying Out Development"#b#lYou develop a part by#ncarrying out its development
+
+[dat-42.147]
+\#g0400To carry it out, put the cursor on the#nchip you want to develop, and press #B50
+
+[dat-42.148]
+Carry out development [Circle] (auto)
+
+[dat-42.149]
+Confirm development [Circle] (auto)
+
+[dat-42.150]
+\#g0400When you are about to begin development,#nyou are asked to confirm it, like this#b#lNext, I'll explain how the#ntree branches and joins
+
+[dat-42.151]
+Open the research menu (auto)
+
+[dat-42.152]
+Move the cursor right (auto)
+
+[dat-42.153]
+Open the "Mines/Depth Charges" tree (auto)
+
+[dat-42.154]
+\#g0400The tree can branch from one chip, or join#b#lA branch is when one chip#nleads on to two or more chips
+
+[dat-42.155]
+\#g0400A join is when you first have to#nbegin to develop several parts
+
+[dat-42.156]
+Close the tree (auto)
+
+[dat-42.157]
+\#g0400I'll explain the special#nstructure of the tree#b#lSome parts of the "development tree"#nare connected in a special way#b#lThey are the guns, high-angle#nguns and machine guns of Weapons#nA, the torpedoes of Weapons B,#b#lhulls, the boilers of Engine, and the#nforward and aft bridges of Facility#b#lI'll explain the structure#nof the "Guns" tree
+
+[dat-42.158]
+Open the "Guns" tree (auto)
+
+[dat-42.159]
+Close the part window (auto)
+
+[dat-42.160]
+\#g0400"Guns" have three elements: caliber,#nbarrel length, and number of barrels
+
+[dat-42.161]
+\#g0400The "10.0cm" is the caliber, which shows#nthe size of the shell fired. The larger it#nis, the greater the power of each shell#b#lThe "45Cal." is the barrel length, which#nshows how many times the caliber the barrel#nis. The larger it is, the longer the range#b#l"Mount" is the number of barrels. The larger#nit is, the more shells you fire at once, and#nthe greater the final attack power
+
+[dat-42.162]
+\#g0400The chips in the left-hand column show#nthe size of the gun (its caliber)
+
+[dat-42.163]
+\#g0400The chips on the right show the barrel#nlength and the number of barrels
+
+[dat-42.164]
+\#g0400Some calibers share their barrel#nlengths and numbers of barrels#b#lFor such parts, developing just one means#nthat you have developed the barrel lengths#nand numbers of barrels of all those calibers#b#lWhen they are shared, they are#nshown joined by a line, like this
+
+[dat-42.165]
+\#g0400The high-angle guns and machine guns of#n"Weapons A" and the torpedoes of "Weapons B"#b#lalso have calibers and mounts,#nand share parts in the tree
+
+[dat-42.166]
+\#g0400I'll explain the structure#nof the "Hull" tree
+
+[dat-42.167]
+Open the "Hull" tree (auto)
+
+[dat-42.168]
+\#g0400"Hull" has two elements:#ntechnology level and type#b#lRaising the technology level alone#ndoes not develop a part; a part is#ndeveloped only when you choose a type
+
+[dat-42.169]
+\#g0400The chips in the left-hand column#nshow the technology level of the hull#b#lYou can't see detailed#ninformation on these chips#b#lEven at the same technology level, hulls#ndiffer in performance and shape by type,#nso please develop them and compare
+
+[dat-42.170]
+\#W1#g0400The chips on the right show the type
+
+[dat-42.171]
+\#g0400The forward and aft bridges of#n"Facility" and the boilers of "Engine"#b#l(boilers only) also have a tree of#ntechnology levels and types, like hulls
+
+[dat-42.172]
+\#g0400I'll explain "special shells"
+
+[dat-42.173]
+Open the "special shells" tree (auto)
+
+[dat-42.174]
+\#g0400Unlike the others, with "special shells"#nyou don't develop parts to carry one by one#b#lBy developing "special shells,"#nyou add special effects to guns#nand some other weapons
+
+[dat-42.175]
+\#g0400Last, development needs "funds" and "time"#b#lDevelop according to a plan, and#ngain the upper hand in the war#b#lThis is the end of the research tutorial
+

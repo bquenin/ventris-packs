@@ -1,0 +1,3341 @@
+[dat-15.0000]
+Weapons
+
+[dat-15.0001]
+Facilities
+
+[dat-15.0002]
+Engine
+
+[dat-15.0003]
+Hull
+
+[dat-15.0006]
+ Gun 
+
+[dat-15.0007]
+ High-Angle Gun 
+
+[dat-15.0008]
+Machine Guns
+
+[dat-15.0009]
+Special Machine Guns
+
+[dat-15.0010]
+ Rapid-Fire Gun 
+
+[dat-15.0011]
+ Torpedo
+
+[dat-15.0012]
+Mines/Charges
+
+[dat-15.0013]
+Rockets
+
+[dat-15.0014]
+Missiles
+
+[dat-15.0015]
+Optical Weapons
+
+[dat-15.0016]
+Special Weapons
+
+[dat-15.0017]
+Forward Bridge
+
+[dat-15.0018]
+Aft Bridge
+
+[dat-15.0019]
+Elevator
+
+[dat-15.0020]
+Launcher
+
+[dat-15.0021]
+Searchlight
+
+[dat-15.0022]
+Helipad
+
+[dat-15.0023]
+Catapult
+
+[dat-15.0024]
+Hangar
+
+[dat-15.0025]
+Boiler
+
+[dat-15.0026]
+Nuclear Reactor
+
+[dat-15.0027]
+Fusion Reactor
+
+[dat-15.0028]
+Gas Turbine
+
+[dat-15.0029]
+Diesel
+
+[dat-15.0030]
+Turbine
+
+[dat-15.0031]
+Motor
+
+[dat-15.0032]
+Funnel
+
+[dat-15.0033]
+Destroyer
+
+[dat-15.0034]
+Cruiser
+
+[dat-15.0035]
+Battleship
+
+[dat-15.0036]
+Carrier
+
+[dat-15.0037]
+Aviation Battleship
+
+[dat-15.0038]
+Submarine
+
+[dat-15.0039]
+Frigate
+
+[dat-15.0062]
+40mm Machine Gun
+
+[dat-15.0063]
+37mm Machine Gun
+
+[dat-15.0064]
+28mm Machine Gun
+
+[dat-15.0065]
+25mm Machine Gun
+
+[dat-15.0066]
+20mm Machine Gun
+
+[dat-15.0067]
+12.7mm Machine Gun
+
+[dat-15.0068]
+7.7mm Machine Gun
+
+[dat-15.0073]
+406mm Gatling Gun
+
+[dat-15.0074]
+381mm Gatling Gun
+
+[dat-15.0075]
+356mm Gatling Gun
+
+[dat-15.0076]
+305mm Gatling Gun
+
+[dat-15.0077]
+254mm Gatling Gun
+
+[dat-15.0078]
+203mm Gatling Gun
+
+[dat-15.0079]
+127mm Gatling Gun
+
+[dat-15.0080]
+88mm Twin Vulcan Gun
+
+[dat-15.0081]
+57mm Vulcan Gun
+
+[dat-15.0082]
+40mm Vulcan Gun
+
+[dat-15.0095]
+Small Mine-Sweeping
+
+[dat-15.0102]
+New Supersonic
+
+[dat-15.0103]
+Supersonic
+
+[dat-15.0105]
+New Anti-Sub
+
+[dat-15.0106]
+Anti-Sub
+
+[dat-15.0107]
+Special Warhead
+
+[dat-15.0108]
+Acoustic
+
+[dat-15.0109]
+Prox. Minelayer Torp.
+
+[dat-15.0110]
+Cont. Minelayer Torp.
+
+[dat-15.0111]
+Long-Range Anti-Sub
+
+[dat-15.0112]
+Sub New Sonic
+
+[dat-15.0113]
+Sub Sonic
+
+[dat-15.0114]
+Sub Acoustic
+
+[dat-15.0115]
+Sub Prox. Minelayer T.
+
+[dat-15.0116]
+Sub Cont. Minelayer T.
+
+[dat-15.0117]
+80cm Sub
+
+[dat-15.0118]
+80cm Turret
+
+[dat-15.0119]
+61cm Sub
+
+[dat-15.0120]
+61cm Turret
+
+[dat-15.0121]
+48.3cm Sub
+
+[dat-15.0122]
+48.3cm Turret
+
+[dat-15.0123]
+Depth Charges
+
+[dat-15.0124]
+Rocket Depth Charge
+
+[dat-15.0125]
+Contact Minelayer
+
+[dat-15.0126]
+Proximity Minelayer
+
+[dat-15.0127]
+Guided Minelayer
+
+[dat-15.0128]
+Sub-Depth Minelayer
+
+[dat-15.0129]
+Decoy Launcher I
+
+[dat-15.0130]
+Decoy Launcher II
+
+[dat-15.0131]
+Sp. Warhead Minelayer
+
+[dat-15.0132]
+Napalm Howitzer
+
+[dat-15.0133]
+Illumination Flare
+
+[dat-15.0134]
+Chaff Grenade
+
+[dat-15.0135]
+Signal Flare
+
+[dat-15.0136]
+Salute Gun
+
+[dat-15.0137]
+Cluster Rocket Gun
+
+[dat-15.0138]
+80cm Rocket Gun
+
+[dat-15.0139]
+60cm Rocket Gun
+
+[dat-15.0140]
+45cm Rocket Gun
+
+[dat-15.0141]
+38cm Rocket Gun
+
+[dat-15.0142]
+30cm Rocket Gun
+
+[dat-15.0143]
+20cm 12-Tube Rocket
+
+[dat-15.0144]
+12cm 30-Tube Rocket
+
+[dat-15.0145]
+Anti-Sub Rocket
+
+[dat-15.0146]
+New Anti-Sub Rocket
+
+[dat-15.0147]
+Anti-Ship Missile L.
+
+[dat-15.0148]
+Anti-Air Missile L.
+
+[dat-15.0149]
+Anti-Sub Missile L.
+
+[dat-15.0150]
+Multi-Purpose Msl. L.
+
+[dat-15.0151]
+Cluster SSM Launcher
+
+[dat-15.0152]
+RAM
+
+[dat-15.0153]
+Cruise Missile L.
+
+[dat-15.0154]
+Super-Long-Range SSM
+
+[dat-15.0155]
+Drill Missile
+
+[dat-15.0156]
+Anti-Ship Missile VLS
+
+[dat-15.0157]
+Anti-Air Missile VLS
+
+[dat-15.0158]
+Anti-Sub Missile VLS
+
+[dat-15.0159]
+Multi-Purpose Msl. VLS
+
+[dat-15.0160]
+Cluster Missile VLS
+
+[dat-15.0161]
+Special Warhead VLS
+
+[dat-15.0162]
+Napalm Missile
+
+[dat-15.0163]
+EMP Missile
+
+[dat-15.0164]
+ASROC Anti-Sub
+
+[dat-15.0165]
+Crab Ray
+
+[dat-15.0166]
+New Crab Ray
+
+[dat-15.0167]
+Cat Beam
+
+[dat-15.0168]
+Kitty Beam
+
+[dat-15.0169]
+Laser Pointer
+
+[dat-15.0170]
+Anti-Air Pulse Laser
+
+[dat-15.0171]
+Particle Gun
+
+[dat-15.0172]
+Diffusion Particle Gun
+
+[dat-15.0173]
+Guided Particle Gun
+
+[dat-15.0174]
+Death Ray Projector
+
+[dat-15.0175]
+Super Death Ray Proj.
+
+[dat-15.0176]
+Krypton Laser
+
+[dat-15.0177]
+New Krypton Laser
+
+[dat-15.0178]
+Electron Laser
+
+[dat-15.0179]
+New Electron Laser
+
+[dat-15.0180]
+α Laser
+
+[dat-15.0181]
+β Laser
+
+[dat-15.0182]
+γ Laser
+
+[dat-15.0183]
+δ Laser
+
+[dat-15.0184]
+ε Laser
+
+[dat-15.0185]
+Squid Ring Laser
+
+[dat-15.0186]
+Dubious Cannon
+
+[dat-15.0187]
+Flamethrower
+
+[dat-15.0188]
+New Flamethrower
+
+[dat-15.0189]
+Plasma Gun
+
+[dat-15.0190]
+New Plasma Gun
+
+[dat-15.0191]
+Diffusion Plasma Gun
+
+[dat-15.0192]
+New Diffusion Plasma
+
+[dat-15.0193]
+Guided Plasma Gun
+
+[dat-15.0194]
+New Guided Plasma Gun
+
+[dat-15.0195]
+Photon Howitzer
+
+[dat-15.0196]
+Antimatter Gun
+
+[dat-15.0197]
+Turret Railgun
+
+[dat-15.0198]
+Railgun
+
+[dat-15.0199]
+Wave Pistol
+
+[dat-15.0200]
+Wave Gun
+
+[dat-15.0201]
+α Wave Gun
+
+[dat-15.0202]
+β Wave Gun
+
+[dat-15.0203]
+Super Wave Gun
+
+[dat-15.0204]
+Squid Ink Wave Gun
+
+[dat-15.0205]
+Destroyer F.Bridge
+
+[dat-15.0206]
+Cruiser F.Bridge
+
+[dat-15.0207]
+Battleship F.Bridge
+
+[dat-15.0208]
+Carrier Bridge
+
+[dat-15.0209]
+Submarine Bridge
+
+[dat-15.0210]
+Mystery F.Bridge
+
+[dat-15.0211]
+Destroyer A.Bridge
+
+[dat-15.0212]
+Cruiser A.Bridge
+
+[dat-15.0213]
+Battleship A.Bridge
+
+[dat-15.0214]
+Elevator
+
+[dat-15.0215]
+Deck-Edge Elevator
+
+[dat-15.0216]
+Launcher
+
+[dat-15.0217]
+Small Launcher A
+
+[dat-15.0218]
+Small Launcher B
+
+[dat-15.0219]
+Large Launcher
+
+[dat-15.0220]
+Searchlight
+
+[dat-15.0221]
+Helipad
+
+[dat-15.0222]
+Large Helipad
+
+[dat-15.0223]
+Catapult
+
+[dat-15.0224]
+Magazine
+
+[dat-15.0225]
+Light Magazine
+
+[dat-15.0226]
+Large Magazine
+
+[dat-15.0227]
+Destroyer Boiler
+
+[dat-15.0228]
+Cruiser Boiler
+
+[dat-15.0229]
+Battleship Boiler
+
+[dat-15.0230]
+Carrier Boiler
+
+[dat-15.0231]
+Reactor
+
+[dat-15.0232]
+Submarine Reactor
+
+[dat-15.0233]
+Fusion Reactor
+
+[dat-15.0234]
+Gas Turbine
+
+[dat-15.0235]
+Submarine Diesel
+
+[dat-15.0236]
+Destroyer Turbine
+
+[dat-15.0237]
+Standard Turbine
+
+[dat-15.0238]
+Submarine Motor
+
+[dat-15.0239]
+Destr. Funnel
+
+[dat-15.0240]
+Cruiser Funnel
+
+[dat-15.0241]
+BB Funnel
+
+[dat-15.0242]
+Destroyer
+
+[dat-15.0243]
+Cruiser
+
+[dat-15.0244]
+Battleship
+
+[dat-15.0245]
+Carrier
+
+[dat-15.0246]
+Aviation Battleship
+
+[dat-15.0247]
+Submarine
+
+[dat-15.0248]
+Frigate
+
+[dat-15.0249]
+Small Destroyer
+
+[dat-15.0250]
+Twin Destroyer
+
+[dat-15.0251]
+Tiny Destroyer
+
+[dat-15.0252]
+Twin Cruiser
+
+[dat-15.0253]
+Special Cruiser
+
+[dat-15.0254]
+Drill Battleship
+
+[dat-15.0255]
+Duck Battleship
+
+[dat-15.0256]
+Small Battleship
+
+[dat-15.0257]
+True Drill Battleship
+
+[dat-15.0258]
+Twin Battleship
+
+[dat-15.0259]
+Giant Carrier
+
+[dat-15.0260]
+Shark Submarine
+
+[dat-15.0261]
+Giant Aviation BB
+
+[dat-15.0262]
+DUMMY
+
+[dat-15.0263]
+160cm Railway Gun
+
+[dat-15.0264]
+Solar Focus Gun
+
+[dat-15.0265]
+Hover Gun
+
+[dat-15.0266]
+Antimatter Gun α
+
+[dat-15.0267]
+20mm Aircraft Cannon
+
+[dat-15.0268]
+30mm Aircraft Cannon
+
+[dat-15.0269]
+40mm Aircraft Cannon
+
+[dat-15.0270]
+57mm Aircraft Cannon
+
+[dat-15.0271]
+20mm Vulcan Gun
+
+[dat-15.0272]
+30mm Vulcan Gun
+
+[dat-15.0273]
+Short-Range AAM
+
+[dat-15.0274]
+Medium-Range AAM
+
+[dat-15.0275]
+Long-Range AAM
+
+[dat-15.0276]
+Air-to-Ship Missile
+
+[dat-15.0277]
+Guided Bomb
+
+[dat-15.0278]
+Aerial Torpedo I
+
+[dat-15.0279]
+2000lb Bomb
+
+[dat-15.0280]
+Super Aerial Bomb
+
+[dat-15.0281]
+Aerial Torpedo II
+
+[dat-15.0282]
+Aerial Torpedo III
+
+[dat-15.0283]
+Aerial Depth Charge I
+
+[dat-15.0284]
+Aerial Depth Charge II
+
+[dat-15.0285]
+Aerial Depth Charge III
+
+[dat-15.0286]
+Anti-Sub Missile I
+
+[dat-15.0287]
+Anti-Sub Missile II
+
+[dat-15.0288]
+Anti-Sub Missile III
+
+[dat-15.0289]
+100lb Bomb
+
+[dat-15.0290]
+500lb Bomb
+
+[dat-15.0291]
+1000lb Bomb
+
+[dat-15.0292]
+1500lb Bomb
+
+[dat-15.0293]
+Cargo Container
+
+[dat-15.0294]
+45Cal. 
+
+[dat-15.0295]
+50Cal. 
+
+[dat-15.0296]
+55Cal. 
+
+[dat-15.0297]
+60Cal. 
+
+[dat-15.0298]
+65Cal. 
+
+[dat-15.0299]
+70Cal. 
+
+[dat-15.0300]
+75Cal. 
+
+[dat-15.0301]
+ I
+
+[dat-15.0302]
+ II
+
+[dat-15.0303]
+ III
+
+[dat-15.0304]
+ IV
+
+[dat-15.0305]
+ V
+
+[dat-15.0306]
+ α
+
+[dat-15.0307]
+ β
+
+[dat-15.0308]
+ VI
+
+[dat-15.0309]
+ VII
+
+[dat-15.0310]
+ γ
+
+[dat-15.0311]
+ δ
+
+[dat-15.0312]
+ VIII
+
+[dat-15.0313]
+ ε
+
+[dat-15.0314]
+ IX
+
+[dat-15.0315]
+ X
+
+[dat-15.0316]
+ Gun 
+
+[dat-15.0317]
+ High-Angle Gun 
+
+[dat-15.0322]
+ Rapid-Fire Gun 
+
+[dat-15.0324]
+ Torpedo
+
+[dat-15.0325]
+ Oxygen Torpedo
+
+[dat-15.0326]
+ Guided Torpedo
+
+[dat-15.0340]
+Jpn. 
+
+[dat-15.0341]
+US 
+
+[dat-15.0342]
+UK 
+
+[dat-15.0343]
+Ger. 
+
+[dat-15.0347]
+Attack Auxiliary
+
+[dat-15.0348]
+Defense Auxiliary
+
+[dat-15.0349]
+Movement Auxiliary
+
+[dat-15.0350]
+System Auxiliary
+
+[dat-15.0351]
+Sonar
+
+[dat-15.0352]
+Radar
+
+[dat-15.0353]
+Fire Control Radar
+
+[dat-15.0354]
+Firing Delay System
+
+[dat-15.0355]
+Auto Reload System
+
+[dat-15.0356]
+Weapons Command System
+
+[dat-15.0357]
+New Weapons Command Sys.
+
+[dat-15.0358]
+Discount Device
+
+[dat-15.0359]
+Night Vision
+
+[dat-15.0360]
+Thermal Vision
+
+[dat-15.0361]
+Digital Vision
+
+[dat-15.0362]
+Auto Intercept System
+
+[dat-15.0363]
+Aegis System
+
+[dat-15.0364]
+ECM System
+
+[dat-15.0365]
+ECCM System
+
+[dat-15.0366]
+GPS Guidance System
+
+[dat-15.0367]
+INS Guidance System
+
+[dat-15.0368]
+\#u90GPS/INS Guidance System#Z
+
+[dat-15.0369]
+Mine Detection System
+
+[dat-15.0370]
+3D Search Radar
+
+[dat-15.0371]
+Gun Command Radar
+
+[dat-15.0372]
+New Gunnery Radar
+
+[dat-15.0373]
+Multi-Purpose Radar
+
+[dat-15.0374]
+Infrared Tracking Device
+
+[dat-15.0375]
+Electro-Optical Director
+
+[dat-15.0376]
+Fish Finder
+
+[dat-15.0377]
+Electromagnetic Shield
+
+[dat-15.0378]
+Gravity Field
+
+[dat-15.0379]
+Jamming System
+
+[dat-15.0380]
+Auto Fire Extinguisher
+
+[dat-15.0381]
+Emergency Pump
+
+[dat-15.0382]
+Flood Insurance
+
+[dat-15.0383]
+Fire Insurance
+
+[dat-15.0384]
+Damage Insurance
+
+[dat-15.0385]
+Good Luck Charm
+
+[dat-15.0386]
+Rapid Accel./Decel.
+
+[dat-15.0387]
+New Steering Gear
+
+[dat-15.0388]
+Bow Thruster
+
+[dat-15.0389]
+Rapid Acceleration
+
+[dat-15.0390]
+Rapid Reverse
+
+[dat-15.0391]
+Rapid Turning
+
+[dat-15.0392]
+Enigmatech
+
+[dat-15.0393]
+Enigma Propulsion
+
+[dat-15.0394]
+Ammo Assembler
+
+[dat-15.0395]
+Super Gravity EM Shield
+
+[dat-15.0396]
+ I
+
+[dat-15.0397]
+ II
+
+[dat-15.0398]
+ III
+
+[dat-15.0399]
+ IV
+
+[dat-15.0400]
+ V
+
+[dat-15.0401]
+ VI
+
+[dat-15.0402]
+ α
+
+[dat-15.0403]
+ β
+
+[dat-15.0404]
+ γ
+
+[dat-15.0405]
+ δ
+
+[dat-15.0406]
+ ε
+
+[dat-15.0407]
+ ζ
+
+[dat-15.0408]
+ η
+
+[dat-15.0409]
+ θ
+
+[dat-15.0410]
+ ι
+
+[dat-15.0411]
+ κ
+
+[dat-15.0412]
+\#B00OK #B03Briefing
+
+[dat-15.0413]
+\#B02Change Hull #B01Back #B00OK #B03Stats
+
+[dat-15.0414]
+\#B01Back  #B00OK
+
+[dat-15.0415]
+\#B02Camera  #B01Back  #B03Stats
+
+[dat-15.0416]
+\#B01Close
+
+[dat-15.0417]
+\#B01Close  #B00OK
+
+[dat-15.0418]
+\#B01Back  #B00Details
+
+[dat-15.0419]
+\#B01Back
+
+[dat-15.0420]
+\#B05Cursor #B02History/Copy #B00Grab #B03Menu #B06Edit Mode #B07Delete #B06+#B07UNDO
+
+[dat-15.0421]
+\#B02Details  #B01Back  #B00OK
+
+[dat-15.0422]
+\#B00Delete
+
+[dat-15.0423]
+\#B01Back  #B00Place  #B03Part Info
+
+[dat-15.0424]
+\#B00Next
+
+[dat-15.0425]
+\#B01Close #B00Save #B03Erase Plan #B06#B07 View
+
+[dat-15.0426]
+\#B01Back  #B00OK  #B03Swap Slots
+
+[dat-15.0427]
+\#B01Back #B00OK #B03Stats
+
+[dat-15.0428]
+\#B00OK
+
+[dat-15.0429]
+\#B17Previous #B19Next #B51Back
+
+[dat-15.0430]
+\#B02Replay Event #B01Back #B50Start Stage #B03Briefing
+
+[dat-15.0431]
+\#B06Previous  #B07Next #B51Back
+
+[dat-15.0432]
+\#B01Back  #B00Place
+
+[dat-15.0433]
+Unused
+
+[dat-15.0434]
+Unused
+
+[dat-15.0435]
+Unused
+
+[dat-15.0436]
+Unused
+
+[dat-15.0437]
+Unused
+
+[dat-15.0438]
+Unused
+
+[dat-15.0439]
+Unused
+
+[dat-15.0440]
+Unused
+
+[dat-15.0441]
+Unused
+
+[dat-15.0442]
+Unused
+
+[dat-15.0443]
+Unused
+
+[dat-15.0444]
+\#B01Back  #B00OK  #B03Swap Slots #B02Weapon Info #B06#B07View
+
+[dat-15.0445]
+\#B01Back  #B00OK  #B02Part Info #B06#B07View
+
+[dat-15.0446]
+\#B01Back  #B03Swap Slots
+
+[dat-15.0447]
+\#B01Back  #B00OK
+
+[dat-15.0448]
+\#B01Back  #B00OK  #B03Swap Slots #B02Aux. Info #B06#B07View
+
+[dat-15.0449]
+\#B01Back  #B03Swap Slots
+
+[dat-15.0450]
+\#B01Back  #B00OK  #B02Part Info #B05Sort
+
+[dat-15.0451]
+\#B01Back  #B00OK  #B02Part Info #B03Compare #B05Sort
+
+[dat-15.0452]
+\#B01Back  #B02Part Info #B05Sort
+
+[dat-15.0453]
+\#B01Back  #B00OK
+
+[dat-15.0454]
+\#B01Back  #B00OK  #B02Aux. Info
+
+[dat-15.0455]
+\#B01Back  #B02Aux. Info
+
+[dat-15.0456]
+\#B01Back  #B00OK  #B03Swap Slots #B02Aircraft Info #B06#B07View
+
+[dat-15.0457]
+\#B01Back  #B03Swap Slots
+
+[dat-15.0458]
+\#B01Back  #B00OK  #B02Aircraft Info #B05Sort
+
+[dat-15.0459]
+\#B01Back  #B00OK  #B02Aircraft Info #B03Compare #B05Sort
+
+[dat-15.0460]
+\#B01Back  #B02Aircraft Info #B05Sort
+
+[dat-15.0461]
+\#B01Back  #B00OK  #B06#B07View
+
+[dat-15.0462]
+\#B01Back  #B00OK  #B03Auto Upgrade #B02Part Info
+
+[dat-15.0463]
+\#B01Back  #B00OK  #B06#B07Info
+
+[dat-15.0465]
+\#B01Back  #B00OK
+
+[dat-15.0466]
+\#B01Back  #B00OK  #B02Ship Info
+
+[dat-15.0467]
+\#B01Back  #B00OK  #B02Flag Info
+
+[dat-15.0468]
+\#B01Back  #B06 #B07 View
+
+[dat-15.0469]
+\#B01Back  #B00OK
+
+[dat-15.0470]
+\#B03Fast Forward  #B04Skip
+
+[dat-15.0471]
+\#B06Previous  #B07Next  #B01Back  #B00OK
+
+[dat-15.0472]
+\#B06Previous  #B07Next  #B01Back
+
+[dat-15.0473]
+\#B04Skip
+
+[dat-15.0474]
+\#B51Close Menu  #B50OK
+
+[dat-15.0475]
+\#B02Details  #B50OK  #B03Menu
+
+[dat-15.0476]
+\#B05#U80Info#Z　#B50#U80Open Tree#Z　#B03#U80Menu#Z
+
+[dat-15.0477]
+\#B05#U80Info#Z　#B16#U70Scroll#Z　#B02#U80Details#Z　#B51#U70Tree Top#Z　#B50#U80OK#Z　#B03#U70Menu#Z　#B07#U80Zoom#Z
+
+[dat-15.0478]
+\#B51Close
+
+[dat-15.0479]
+\#B20Shorten  #B18Restore  #B51Back  #B50OK
+
+[dat-15.0480]
+\#B51Back #B50OK
+
+[dat-15.0481]
+\#B51Back #B50OK
+
+[dat-15.0482]
+\#B51Back #B50OK
+
+[dat-15.0483]
+\#B51Back #B50OK
+
+[dat-15.0484]
+\#B00#COK
+
+[dat-15.0485]
+\#B01#CClose
+
+[dat-15.0486]
+\#B12Select  #B2Delete  #B1Back  #B0OK  #B3Clear
+
+[dat-15.0487]
+\#B12Select  #B2Delete  #B1Back  #B3Clear
+
+[dat-15.0488]
+\#M71#= Sgl.#C#Z
+
+[dat-15.0489]
+\#M71#= Twin#C#Z
+
+[dat-15.0490]
+\#M71#=Triple#C#Z
+
+[dat-15.0491]
+\#M71#=Quad#C#Z
+
+[dat-15.0492]
+\#M71#=Quint#C#Z
+
+[dat-15.0493]
+\#M71#=Sept.#C#Z
+
+[dat-15.0494]
+None
+
+[dat-15.0495]
+vs 10cm
+
+[dat-15.0496]
+vs 12cm
+
+[dat-15.0497]
+vs 14cm
+
+[dat-15.0498]
+vs 15cm
+
+[dat-15.0499]
+vs 20cm
+
+[dat-15.0500]
+vs 25cm
+
+[dat-15.0501]
+vs 31cm
+
+[dat-15.0502]
+vs 36cm
+
+[dat-15.0503]
+vs 38cm
+
+[dat-15.0504]
+vs 41cm
+
+[dat-15.0505]
+vs 43cm
+
+[dat-15.0506]
+vs 46cm
+
+[dat-15.0507]
+vs 51cm
+
+[dat-15.0508]
+vs 56cm
+
+[dat-15.0509]
+vs 61cm
+
+[dat-15.0510]
+vs 80cm
+
+[dat-15.0511]
+\#z80#M67 Foc.#C#Z
+
+[dat-15.0512]
+\#z80#M65 Full#C#Z
+
+[dat-15.0513]
+ I
+
+[dat-15.0514]
+ II
+
+[dat-15.0515]
+ III
+
+[dat-15.0516]
+ α
+
+[dat-15.0517]
+ β
+
+[dat-15.0527]
+\#B50OK
+
+[dat-15.0528]
+\#B51Cancel
+
+[dat-15.0529]
+OK
+
+[dat-15.0530]
+Cancel
+
+[dat-15.0531]
+Yes
+
+[dat-15.0532]
+No
+
+[dat-15.0533]
+\#B50Confirm
+
+[dat-15.0534]
+\#B51Back
+
+[dat-15.0535]
+Dummy
+
+[dat-15.0645]
+Dummy
+
+[dat-15.0646]
+Sea of Okhotsk
+
+[dat-15.0647]
+Schildhafen
+
+[dat-15.0648]
+Sea of Okhotsk
+
+[dat-15.0649]
+Schwannburg
+
+[dat-15.0650]
+Schildhafen
+
+[dat-15.0651]
+Sea of Okhotsk
+
+[dat-15.0652]
+Yokosuka
+
+[dat-15.0653]
+East of Ogasawara
+
+[dat-15.0654]
+East of Ogasawara
+
+[dat-15.0655]
+Hawaii
+
+[dat-15.0656]
+Hawaii
+
+[dat-15.0657]
+Off the US West Coast
+
+[dat-15.0658]
+US West Coast Waters
+
+[dat-15.0659]
+US West Coast Base
+
+[dat-15.0660]
+Galapagos Islands
+
+[dat-15.0661]
+Panama Canal
+
+[dat-15.0662]
+Cuba
+
+[dat-15.0663]
+Cuba
+
+[dat-15.0664]
+Northern Netherlands
+
+[dat-15.0665]
+Strait of Dover
+
+[dat-15.0666]
+Scapa Flow
+
+[dat-15.0667]
+Western Iceland
+
+[dat-15.0668]
+Norwegian Sea
+
+[dat-15.0669]
+Southwest of Britain
+
+[dat-15.0670]
+Brest
+
+[dat-15.0671]
+Northern Netherlands
+
+[dat-15.0672]
+Strait of Gibraltar
+
+[dat-15.0673]
+Scapa Flow
+
+[dat-15.0674]
+Scapa Flow
+
+[dat-15.0675]
+On the North Sea
+
+[dat-15.0676]
+London
+
+[dat-15.0677]
+Strait of Gibraltar
+
+[dat-15.0678]
+Northern Italy
+
+[dat-15.0679]
+Vesuvius
+
+[dat-15.0680]
+Vesuvius
+
+[dat-15.0681]
+Sicily
+
+[dat-15.0682]
+Southeast of Sicily
+
+[dat-15.0683]
+Greece
+
+[dat-15.0684]
+North Shore of Suez
+
+[dat-15.0685]
+Red Sea
+
+[dat-15.0686]
+Bosporus
+
+[dat-15.0687]
+Western Black Sea
+
+[dat-15.0688]
+Eastern Black Sea
+
+[dat-15.0689]
+London
+
+[dat-15.0690]
+Wilhelmshaven
+
+[dat-15.0691]
+Trondheim
+
+[dat-15.0692]
+Western Iceland
+
+[dat-15.0693]
+Northern Iceland
+
+[dat-15.0694]
+Off Jutland
+
+[dat-15.0695]
+Kiel
+
+[dat-15.0696]
+Baltic Sea
+
+[dat-15.0697]
+Cuba
+
+[dat-15.0698]
+El Salvador
+
+[dat-15.0699]
+Galapagos
+
+[dat-15.0700]
+Northwest of Galapagos
+
+[dat-15.0701]
+US West Coast Base
+
+[dat-15.0702]
+Southeast of Hawaii
+
+[dat-15.0703]
+Hawaii
+
+[dat-15.0704]
+Hawaiian Waters
+
+[dat-15.0705]
+Southeast of Ogasawara
+
+[dat-15.0706]
+Ogasawara Islands
+
+[dat-15.0707]
+Ogasawara Islands
+
+[dat-15.0708]
+Yokosuka
+
+[dat-15.0709]
+Off Shikoku
+
+[dat-15.0710]
+Schildhafen
+
+[dat-15.0711]
+Sea of Okhotsk
+
+[dat-15.0712]
+Schwannburg
+
+[dat-15.0713]
+Schwannburg
+
+[dat-15.0714]
+Arctic Ocean
+
+[dat-15.0715]
+Ogasawara Islands
+
+[dat-15.0716]
+Cuba
+
+[dat-15.0717]
+Schildhafen
+
+[dat-15.0718]
+Yokosuka
+
+[dat-15.0719]
+South of Japan
+
+[dat-15.0720]
+Galapagos
+
+[dat-15.0721]
+Antarctic Ocean
+
+[dat-15.0722]
+Port of Yokosuka
+
+[dat-15.0723]
+London
+
+[dat-15.0724]
+Cuba
+
+[dat-15.0725]
+Off Jutland
+
+[dat-15.0726]
+Strait of Gibraltar
+
+[dat-15.0727]
+Panama Canal
+
+[dat-15.0728]
+Off Hawaii
+
+[dat-15.0729]
+Port of Yokosuka
+
+[dat-15.0730]
+Cuba
+
+[dat-15.0731]
+Greece
+
+[dat-15.0732]
+Sea of Okhotsk
+
+[dat-15.0733]
+Antarctic Ocean
+
+[dat-15.0734]
+Ocean 15km
+
+[dat-15.0735]
+Ocean 20km
+
+[dat-15.0736]
+Ocean 30km
+
+[dat-15.0737]
+Port of Yokosuka
+
+[dat-15.0738]
+Hawaiian Islands
+
+[dat-15.0739]
+Panama Canal
+
+[dat-15.0740]
+Cuba
+
+[dat-15.0741]
+Northern Italy
+
+[dat-15.0742]
+Greece
+
+[dat-15.0743]
+Black Sea
+
+[dat-15.0744]
+Jutland Peninsula
+
+[dat-15.0745]
+Kiel
+
+[dat-15.0746]
+Baltic Sea
+
+[dat-15.0747]
+Ogasawara Islands
+
+[dat-15.0748]
+Bosporus
+
+[dat-15.0749]
+Galapagos
+
+[dat-15.0750]
+Vesuvius
+
+[dat-15.0751]
+Off Shikoku
+
+[dat-15.0752]
+Sea of Okhotsk
+
+[dat-15.0753]
+Schwannburg
+
+[dat-15.0754]
+Antarctic Ocean (2P only)
+
+[dat-15.0755]
+Dummy
+
+[dat-15.0756]
+The Wheel of Fate Turns
+
+[dat-15.0757]
+Ship Handling Exercise
+
+[dat-15.0758]
+Fire Control Exercise I
+
+[dat-15.0759]
+Fire Control Exercise II
+
+[dat-15.0760]
+Mock Combat Training
+
+[dat-15.0761]
+The Wandering Fleet
+
+[dat-15.0762]
+The Harbor in Ambush
+
+[dat-15.0763]
+Heartbeat of the Deep
+
+[dat-15.0764]
+Beneath the Wave Crests
+
+[dat-15.0765]
+Fangs of the Sea Wolf
+
+[dat-15.0766]
+Signal Fire of War
+
+[dat-15.0767]
+A Roar at Daybreak
+
+[dat-15.0768]
+The Scorching Ocean
+
+[dat-15.0769]
+The Whirlwind Must Cease
+
+[dat-15.0770]
+Moonlit Cradle, Shadows on the Ripples
+
+[dat-15.0771]
+Beyond the Gatun Locks
+
+[dat-15.0772]
+Assassin of the Blue Sea
+
+[dat-15.0773]
+Sea Demon of Bermuda
+
+[dat-15.0774]
+The Spear of Geirvimul
+
+[dat-15.0775]
+A Long and Perilous Road
+
+[dat-15.0776]
+Assault on Scapa Flow
+
+[dat-15.0777]
+To the Land of Our Distant Forebears
+
+[dat-15.0778]
+The Embrace of Fata Morgana
+
+[dat-15.0779]
+Intercept! The Imperial Southbound Fleet
+
+[dat-15.0780]
+Oath of Little Britain
+
+[dat-15.0781]
+Operation Emden Landing
+
+[dat-15.0782]
+The Rising Sun Climbs from the East
+
+[dat-15.0783]
+The Nightmare Returns
+
+[dat-15.0784]
+The Devil Sneers on the Sea Floor
+
+[dat-15.0785]
+Fierce Battle in the North Sea
+
+[dat-15.0786]
+Beak and Claws of the Archaeopteryx
+
+[dat-15.0787]
+The Pillars of Hercules
+
+[dat-15.0788]
+Dyeing the Tyrrhenian Crimson
+
+[dat-15.0789]
+What Sleeps Beneath the Smoke
+
+[dat-15.0790]
+The Two-Headed Giant
+
+[dat-15.0791]
+Pursuit in the Great Depths
+
+[dat-15.0792]
+Gunfire at the Reunion
+
+[dat-15.0793]
+Where Heroes Sink in Vermilion
+
+[dat-15.0794]
+Aida's Tears of Blood
+
+[dat-15.0795]
+Those Who Come from the Burning Land
+
+[dat-15.0796]
+Surging Waves of the Bosporus
+
+[dat-15.0797]
+Gunsmoke Veils the Black Sea
+
+[dat-15.0798]
+Rusting Sword, Rotting Ideal
+
+[dat-15.0799]
+Battle with No Retreat
+
+[dat-15.0800]
+The Chant of Merseburg
+
+[dat-15.0801]
+Beyond the Phantom Mist
+
+[dat-15.0802]
+Ill Tidings
+
+[dat-15.0803]
+The Iceberg Rumbles
+
+[dat-15.0804]
+Fierce Battle in the Kattegat
+
+[dat-15.0805]
+The Beginning of the End
+
+[dat-15.0806]
+Torrent of Madness
+
+[dat-15.0807]
+Homecoming
+
+[dat-15.0808]
+The Saint's Lament
+
+[dat-15.0809]
+Those Left Behind
+
+[dat-15.0810]
+The Twin Blades Cross
+
+[dat-15.0811]
+The Road of Atonement
+
+[dat-15.0812]
+Raptors Take Wing over the Sea
+
+[dat-15.0813]
+The Nue Cries in the Thundercloud
+
+[dat-15.0814]
+An Ominous Trace
+
+[dat-15.0815]
+The Sunlight Is with Me
+
+[dat-15.0816]
+An Unwanted Reunion
+
+[dat-15.0817]
+Sleep, Friend, Among the Waves
+
+[dat-15.0818]
+Gravestone of a Fallen Nation
+
+[dat-15.0819]
+The Light of Karma
+
+[dat-15.0820]
+The Horn of Liberation
+
+[dat-15.0821]
+The Throne of Heaven
+
+[dat-15.0822]
+Sacrifice of the Apocalypse
+
+[dat-15.0823]
+Laying the Groundwork
+
+[dat-15.0824]
+Machina Incognita
+
+[dat-15.0825]
+Adrift on a Not-So-Desert Island
+
+[dat-15.0826]
+The Roar of the Drill
+
+[dat-15.0827]
+The Invisible Devil
+
+[dat-15.0828]
+The Great Battle of the Three XOs
+
+[dat-15.0829]
+Nagi Wins in the End!
+
+[dat-15.0830]
+Legacy of the Empire
+
+[dat-15.0831]
+The Great King of Terror
+
+[dat-15.0832]
+Inferno 1
+
+[dat-15.0833]
+Inferno 2
+
+[dat-15.0834]
+Inferno 3
+
+[dat-15.0835]
+Inferno 4
+
+[dat-15.0836]
+Inferno 5
+
+[dat-15.0837]
+Inferno 6
+
+[dat-15.0838]
+Inferno 1
+
+[dat-15.0839]
+Inferno 2
+
+[dat-15.0840]
+Inferno 3
+
+[dat-15.0841]
+Inferno 4
+
+[dat-15.0842]
+Inferno 5
+
+[dat-15.0843]
+Inferno 6
+
+[dat-15.0844]
+Versus 1
+
+[dat-15.0845]
+Versus 2
+
+[dat-15.0846]
+Versus 3
+
+[dat-15.0847]
+Versus 4
+
+[dat-15.0848]
+Versus 5
+
+[dat-15.0849]
+Versus 6
+
+[dat-15.0850]
+Versus 7
+
+[dat-15.0851]
+Versus 8
+
+[dat-15.0852]
+Versus 9
+
+[dat-15.0853]
+Versus 10
+
+[dat-15.0854]
+Versus 11
+
+[dat-15.0855]
+Versus 12
+
+[dat-15.0856]
+Versus 13
+
+[dat-15.0857]
+Versus 14
+
+[dat-15.0858]
+Versus 15
+
+[dat-15.0859]
+Versus 16
+
+[dat-15.0860]
+Versus 17
+
+[dat-15.0861]
+Versus 18
+
+[dat-15.0862]
+Versus 19
+
+[dat-15.0863]
+Versus 20
+
+[dat-15.0864]
+Fleet Battle 1
+
+[dat-15.0865]
+Main:
+
+[dat-15.0866]
+Carry out the exercise
+
+[dat-15.0867]
+Leave the battle area
+
+[dat-15.0868]
+Do the ship handling drill
+
+[dat-15.0869]
+Do the fire control drill
+
+[dat-15.0870]
+Do the fire control drill
+
+[dat-15.0871]
+Do the mock battle drill
+
+[dat-15.0872]
+Escape with the main Guard
+
+[dat-15.0873]
+Destroy radar and escape
+
+[dat-15.0874]
+Rescue the German sub
+
+[dat-15.0875]
+Pick up the sub's crew
+
+[dat-15.0876]
+Defend the convoy
+
+[dat-15.0877]
+Hold the line to the death
+
+[dat-15.0878]
+Stop the torpedo squadron
+
+[dat-15.0879]
+Intercept Imperial fleet
+
+[dat-15.0880]
+Sink colossal battleship
+
+[dat-15.0881]
+Raid enemy base by night
+
+[dat-15.0882]
+Break through at Panama
+
+[dat-15.0883]
+Destroy encircling fleet
+
+[dat-15.0884]
+Hold back the superweapon
+
+[dat-15.0885]
+Destroy enemy radar net
+
+[dat-15.0886]
+Escort the convoy
+
+[dat-15.0887]
+Defend Scapa Flow
+
+[dat-15.0888]
+Put the agents ashore
+
+[dat-15.0889]
+Search for missing ship
+
+[dat-15.0890]
+Stop the Imperial advance
+
+[dat-15.0891]
+Defend the Brest fleet
+
+[dat-15.0892]
+Search the superweapon lab
+
+[dat-15.0893]
+Rescue the Italian fleet
+
+[dat-15.0894]
+Beat superweapon lander
+
+[dat-15.0895]
+Find superweapon engine
+
+[dat-15.0896]
+Intercept Imperial fleet
+
+[dat-15.0897]
+Down superweapon bomber
+
+[dat-15.0898]
+Break east through strait
+
+[dat-15.0899]
+Seize ground facilities
+
+[dat-15.0900]
+Silence ground facilities
+
+[dat-15.0901]
+Sink twin-hull superweapon
+
+[dat-15.0902]
+Capture the runaway sub
+
+[dat-15.0903]
+Contact Amagi's fleet
+
+[dat-15.0904]
+Annihilate land forces
+
+[dat-15.0905]
+Annihilate defense fleet
+
+[dat-15.0906]
+Sink superweapon carrier
+
+[dat-15.0907]
+Destroy the gun positions
+
+[dat-15.0908]
+Seize the Black Sea base
+
+[dat-15.0909]
+Raid the ammunition dump
+
+[dat-15.0910]
+Defend friendly air bases
+
+[dat-15.0911]
+Knock out the enemy base
+
+[dat-15.0912]
+Attack Trondheim harbor
+
+[dat-15.0913]
+Recover the agents
+
+[dat-15.0914]
+Stop the iceberg carrier
+
+[dat-15.0915]
+Escape by the SE strait
+
+[dat-15.0916]
+Seize the Kiel base
+
+[dat-15.0917]
+Sink the laser battleship
+
+[dat-15.0918]
+Destroy the enemy fleet
+
+[dat-15.0919]
+Destroy base facilities
+
+[dat-15.0920]
+Destroy long-range missile
+
+[dat-15.0921]
+Drive off Amagi's fleet
+
+[dat-15.0922]
+Sink superweapon carrier
+
+[dat-15.0923]
+Destroy the Pacific Fleet
+
+[dat-15.0924]
+Down superweapon attacker
+
+[dat-15.0925]
+Search the superweapon lab
+
+[dat-15.0926]
+Destroy Kimizuka's fleet
+
+[dat-15.0927]
+Destroy the Japanese fleet
+
+[dat-15.0928]
+Sink the drill battleship
+
+[dat-15.0929]
+Seize the port of Yokosuka
+
+[dat-15.0930]
+Sink superweapon warship
+
+[dat-15.0931]
+Raise the Resistance
+
+[dat-15.0932]
+Advance to the N. strait
+
+[dat-15.0933]
+Stop superweapon startup
+
+[dat-15.0934]
+Catch the superweapon sub
+
+[dat-15.0935]
+Sink ultimate superweapon
+
+[dat-15.0936]
+Shelter mystery castaway
+
+[dat-15.0937]
+Arahabaki, one on one!
+
+[dat-15.0938]
+Beat the unseen enemy, OK?
+
+[dat-15.0939]
+Take the suggested course
+
+[dat-15.0940]
+Talk the XOs round ☆
+
+[dat-15.0941]
+Clean up as punishment!
+
+[dat-15.0942]
+Repel King of Terror
+
+[dat-15.0943]
+Destroy 50 enemy ships
+
+[dat-15.0944]
+Destroy 100 enemy ships
+
+[dat-15.0945]
+Destroy 150 enemy ships
+
+[dat-15.0946]
+Destroy 200 enemy ships
+
+[dat-15.0947]
+Destroy 300 enemy ships
+
+[dat-15.0948]
+Destroy 500 enemy ships
+
+[dat-15.0949]
+Destroy 100 enemy ships
+
+[dat-15.0950]
+Destroy 150 enemy ships
+
+[dat-15.0951]
+Destroy 200 enemy ships
+
+[dat-15.0952]
+Destroy 250 enemy ships
+
+[dat-15.0953]
+Destroy 400 enemy ships
+
+[dat-15.0954]
+Destroy 600 enemy ships
+
+[dat-15.0955]
+Annihilate the enemy ships
+
+[dat-15.0956]
+Annihilate the enemy ships
+
+[dat-15.0957]
+Annihilate the enemy ships
+
+[dat-15.0958]
+Annihilate the enemy ships
+
+[dat-15.0959]
+Annihilate the enemy ships
+
+[dat-15.0960]
+Annihilate the enemy ships
+
+[dat-15.0961]
+Annihilate the enemy ships
+
+[dat-15.0962]
+Annihilate the enemy ships
+
+[dat-15.0963]
+Annihilate the enemy ships
+
+[dat-15.0964]
+Annihilate the enemy ships
+
+[dat-15.0965]
+Annihilate the enemy ships
+
+[dat-15.0966]
+Annihilate the enemy ships
+
+[dat-15.0967]
+Annihilate the enemy ships
+
+[dat-15.0968]
+Annihilate the enemy ships
+
+[dat-15.0969]
+Annihilate the enemy ships
+
+[dat-15.0970]
+Annihilate the enemy ships
+
+[dat-15.0971]
+Annihilate the enemy ships
+
+[dat-15.0972]
+Annihilate the enemy ships
+
+[dat-15.0973]
+Annihilate the enemy ships
+
+[dat-15.0974]
+Annihilate the enemy ships
+
+[dat-15.0975]
+Annihilate the enemy fleet
+
+[dat-15.0976]
+Failure:
+
+[dat-15.0977]
+Your ship is sunk
+
+[dat-15.0978]
+Your ship is sunk
+
+[dat-15.0979]
+Your ship is sunk
+
+[dat-15.0980]
+Your ship is sunk
+
+[dat-15.0981]
+Your ship is sunk
+
+[dat-15.0982]
+Your ship is sunk
+
+[dat-15.0983]
+Your ship is sunk
+
+[dat-15.0984]
+Your ship is sunk
+
+[dat-15.0985]
+The German sub is sunk
+
+[dat-15.0986]
+The 2 German subs are sunk
+
+[dat-15.0987]
+Convoy is badly damaged
+
+[dat-15.0988]
+Enemy breaks defense line
+
+[dat-15.0989]
+Enemy gets past to the E.
+
+[dat-15.0990]
+Your ship is sunk
+
+[dat-15.0991]
+Your ship is sunk
+
+[dat-15.0992]
+Your ship is sunk
+
+[dat-15.0993]
+Your ship is sunk
+
+[dat-15.0994]
+Your ship is sunk
+
+[dat-15.0995]
+Your ship is sunk
+
+[dat-15.0996]
+Your ship is sunk
+
+[dat-15.0997]
+Convoy is badly damaged
+
+[dat-15.0998]
+Base is badly damaged
+
+[dat-15.0999]
+Your ship is sunk
+
+[dat-15.1000]
+DD Ratatosk is sunk
+
+[dat-15.1001]
+Enemy CVs get past south
+
+[dat-15.1002]
+Brest fleet badly damaged
+
+[dat-15.1003]
+Your ship is sunk
+
+[dat-15.1004]
+Italian fleet badly hit
+
+[dat-15.1005]
+Enemy landing force lands
+
+[dat-15.1006]
+Your ship is sunk
+
+[dat-15.1007]
+Your ship is sunk
+
+[dat-15.1008]
+Superweapon gets past
+
+[dat-15.1009]
+Your ship is sunk
+
+[dat-15.1010]
+Targets not hit in time
+
+[dat-15.1011]
+Your ship is sunk
+
+[dat-15.1012]
+Your ship is sunk
+
+[dat-15.1013]
+The sub leaves the area
+
+[dat-15.1014]
+Your ship is sunk
+
+[dat-15.1015]
+Your ship is sunk
+
+[dat-15.1016]
+Your ship is sunk
+
+[dat-15.1017]
+Your ship is sunk
+
+[dat-15.1018]
+Your ship is sunk
+
+[dat-15.1019]
+Your ship is sunk
+
+[dat-15.1020]
+Your ship is sunk
+
+[dat-15.1021]
+Air base is badly damaged
+
+[dat-15.1022]
+Your ship is sunk
+
+[dat-15.1023]
+Your ship is sunk
+
+[dat-15.1024]
+Your ship is sunk
+
+[dat-15.1025]
+Your ship is sunk
+
+[dat-15.1026]
+Your ship is sunk
+
+[dat-15.1027]
+Your ship is sunk
+
+[dat-15.1028]
+Your ship is sunk
+
+[dat-15.1029]
+Your ship is sunk
+
+[dat-15.1030]
+Your ship is sunk
+
+[dat-15.1031]
+Your ship is sunk
+
+[dat-15.1032]
+Your ship is sunk
+
+[dat-15.1033]
+Your ship is sunk
+
+[dat-15.1034]
+Your ship is sunk
+
+[dat-15.1035]
+Your ship is sunk
+
+[dat-15.1036]
+Your ship is sunk
+
+[dat-15.1037]
+Your ship is sunk
+
+[dat-15.1038]
+Your ship is sunk
+
+[dat-15.1039]
+Your ship is sunk
+
+[dat-15.1040]
+Your ship is sunk
+
+[dat-15.1041]
+Your ship is sunk
+
+[dat-15.1042]
+Your ship is sunk
+
+[dat-15.1043]
+Your ship is sunk
+
+[dat-15.1044]
+Your ship is sunk
+
+[dat-15.1045]
+Your ship is sunk
+
+[dat-15.1046]
+Your ship is sunk
+
+[dat-15.1047]
+Your ship is sunk
+
+[dat-15.1048]
+Your ship is sunk
+
+[dat-15.1049]
+Your ship is sunk
+
+[dat-15.1050]
+Your ship is sunk
+
+[dat-15.1051]
+Your ship is sunk
+
+[dat-15.1052]
+Your ship is sunk
+
+[dat-15.1053]
+Your ship is sunk
+
+[dat-15.1054]
+E
+
+[dat-15.1055]
+D
+
+[dat-15.1056]
+C
+
+[dat-15.1057]
+B
+
+[dat-15.1058]
+\#c448 A
+
+[dat-15.1059]
+\#c833S
+
+[dat-15.1060]
+~cNo stage records
+
+[dat-15.1061]
+Start the tactics tutorial?
+ 
+\#c8666(You can play the tactics tutorial from
+ "Tutorial" in the title menu.)#C
+
+[dat-15.1062]
+c#u60March 25, 1939, 1000 hours
+
+[dat-15.1063]
+cDay of the General Maneuvers
+
+[dat-15.1064]
+If you have save data for "Aegis of a Fallen Nation
+2035: Warship Gunner," you can import it under
+[Save Settings] in "Options."
+\#U80-Depending on the state of your "Aegis" save data,
+  you can obtain wonderful bonuses-#Z
+
+[dat-15.1065]
+Your ship has been changed to a destroyer.
+
+[dat-15.1066]
+The shipyard of the dock ship "Skidbladnir" is complete.
+You can now design ships.
+
+[dat-15.1067]
+Start the submarine tutorial?
+ 
+\#c8666(You can play the submarine tutorial from
+ "Tutorial" in the title menu.)#C
+
+[dat-15.1068]
+Lead the Ratatosk and escape to the waters in the south.
+
+[dat-15.1069]
+The operation was a success. Leave this area?
+
+[dat-15.1070]
+Fighter
+
+[dat-15.1071]
+Attacker
+
+[dat-15.1072]
+Bomber
+
+[dat-15.1073]
+Recon
+
+[dat-15.1074]
+Transport
+
+[dat-15.1075]
+Attack Helicopter
+
+[dat-15.1076]
+ASW Helicopter
+
+[dat-15.1077]
+Rescue Helicopter
+
+[dat-15.1078]
+Fighter UFO
+
+[dat-15.1079]
+Bomber UFO
+
+[dat-15.1080]
+OK
+
+[dat-15.1081]
+No
+
+[dat-15.1082]
+OK
+
+[dat-15.1083]
+No
+
+[dat-15.1086]
+Schultz
+
+[dat-15.1087]
+Werner
+
+[dat-15.1088]
+Tsukuba
+
+[dat-15.1089]
+Braun
+
+[dat-15.1090]
+Nagi
+
+[dat-15.1091]
+Amagi
+
+[dat-15.1092]
+Weisenberger
+
+[dat-15.1093]
+Gartner
+
+[dat-15.1094]
+Royal Fleet Sailor
+
+[dat-15.1095]
+Freedom Forces Radio Op.
+
+[dat-15.1096]
+Imperial Officer
+
+[dat-15.1097]
+Japanese Soldier
+
+[dat-15.1098]
+......
+
+[dat-15.1099]
+Silver Swan 15th Class
+
+[dat-15.1100]
+Silver Swan 14th Class
+
+[dat-15.1101]
+Silver Swan 13th Class
+
+[dat-15.1102]
+Silver Swan 12th Class
+
+[dat-15.1103]
+Silver Swan 11th Class
+
+[dat-15.1104]
+Silver Swan 10th Class
+
+[dat-15.1105]
+Silver Swan 9th Class
+
+[dat-15.1106]
+Silver Swan 8th Class
+
+[dat-15.1107]
+Silver Swan 7th Class
+
+[dat-15.1108]
+Silver Swan 6th Class
+
+[dat-15.1109]
+Silver Swan 5th Class
+
+[dat-15.1110]
+Silver Swan 4th Class
+
+[dat-15.1111]
+Silver Swan 3rd Class
+
+[dat-15.1112]
+Silver Swan 2nd Class
+
+[dat-15.1113]
+Silver Swan 1st Class
+
+[dat-15.1114]
+Silver Swan Special Class
+
+[dat-15.1115]
+Ship Training Medal
+
+[dat-15.1116]
+Submariner Training Medal
+
+[dat-15.1117]
+Far East Merit Medal
+
+[dat-15.1118]
+Pacific Merit Medal
+
+[dat-15.1119]
+European Merit Medal
+
+[dat-15.1120]
+Mediterranean Merit Medal
+
+[dat-15.1121]
+European Merit Medal II
+
+[dat-15.1122]
+Pacific Merit Medal II
+
+[dat-15.1123]
+Far East Merit Medal II
+
+[dat-15.1124]
+Wilk Special Honor I
+
+[dat-15.1125]
+Wilk Special Honor II
+
+[dat-15.1126]
+Wilk Special Honor III
+
+[dat-15.1127]
+Naval Gunfire Medal
+
+[dat-15.1128]
+Special Gunfire Medal
+
+[dat-15.1129]
+Special Shipbuilding Medal
+
+[dat-15.1130]
+Submarine Service Medal
+
+[dat-15.1131]
+Special Escort Honor
+
+[dat-15.1132]
+Battle Record Medal
+
+[dat-15.1133]
+Special Battle Record
+
+[dat-15.1134]
+Naval Service Medal
+
+[dat-15.1135]
+Long Naval Service Medal
+
+[dat-15.1136]
+Exercise Merit Medal
+
+[dat-15.1137]
+Carrier Service Medal
+
+[dat-15.1138]
+Lifesaving Medal
+
+[dat-15.1139]
+AA Fire Control Medal
+
+[dat-15.1140]
+Surface Ship Medal
+
+[dat-15.1141]
+Sea Service Medal
+
+[dat-15.1142]
+Long Sea Service Medal
+
+[dat-15.1143]
+Long Campaign Medal
+
+[dat-15.1144]
+Special War Merit Medal
+
+[dat-15.1145]
+Special Long Service Medal
+
+[dat-15.1146]
+Navy Honor Medal
+
+[dat-15.1147]
+Special Honor Medal
+
+[dat-15.1148]
+Special Duty Honor
+
+[dat-15.1149]
+Campaign Honor Medal
+
+[dat-15.1150]
+Special Glory Medal
+
+[dat-15.1151]
+Flag Collection Medal
+
+[dat-15.1152]
+Weapon Development Medal
+
+[dat-15.1153]
+Special Record Glory Medal
+
+[dat-15.1154]
+Navy Supreme Honor Medal
+
+[dat-15.1155]
+Signals 15th Class
+
+[dat-15.1156]
+Signals 14th Class
+
+[dat-15.1157]
+Signals 13th Class
+
+[dat-15.1158]
+Signals 12th Class
+
+[dat-15.1159]
+Signals 11th Class
+
+[dat-15.1160]
+Signals 10th Class
+
+[dat-15.1161]
+Signals 9th Class
+
+[dat-15.1162]
+Signals 8th Class
+
+[dat-15.1163]
+Signals 7th Class
+
+[dat-15.1164]
+Signals 6th Class
+
+[dat-15.1165]
+Signals 5th Class
+
+[dat-15.1166]
+Signals 4th Class
+
+[dat-15.1167]
+Signals 3rd Class
+
+[dat-15.1168]
+Signals 2nd Class
+
+[dat-15.1169]
+Signals 1st Class
+
+[dat-15.1170]
+Signals Special Class
+
+[dat-15.1171]
+Kingdom of Wilkia
+
+[dat-15.1172]
+Hinomaru
+
+[dat-15.1173]
+Stars and Stripes
+
+[dat-15.1174]
+Union Flag
+
+[dat-15.1175]
+Germany
+
+[dat-15.1176]
+Rising Sun Flag
+
+[dat-15.1177]
+Empire of Wilkia
+
+[dat-15.1178]
+US Marine Corps
+
+[dat-15.1179]
+US Navy
+
+[dat-15.1180]
+British Navy
+
+[dat-15.1181]
+Third Reich
+
+[dat-15.1182]
+Mediterranean Force
+
+[dat-15.1183]
+European Union
+
+[dat-15.1184]
+United Nations
+
+[dat-15.1185]
+German Navy
+
+[dat-15.1186]
+Signal Flags
+
+[dat-15.1187]
+Z Flag
+
+[dat-15.1188]
+Teru Teru Bozu
+
+[dat-15.1189]
+Carp Streamer
+
+[dat-15.1190]
+Duck Flag
+
+[dat-15.1191]
+Beginner's Mark
+
+[dat-15.1192]
+Pennant
+
+[dat-15.1193]
+Big Sale
+
+[dat-15.1194]
+Rest Stop
+
+[dat-15.1195]
+Champion's Flag
+
+[dat-15.1196]
+Flag of Odd Power
+
+[dat-15.1197]
+Big Catch Flag
+
+[dat-15.1198]
+Optical Camo Flag
+
+[dat-15.1199]
+AFK
+
+[dat-15.1200]
+Pirate Flag
+
+[dat-15.1201]
+Aegis Flag
+
+[dat-15.1202]
+ECO Flag
+
+[dat-15.1203]
+Bellerophon Class
+
+[dat-15.1204]
+\#u80Invincible Class#Z
+
+[dat-15.1205]
+Lion Class
+
+[dat-15.1206]
+Nelson Class
+
+[dat-15.1207]
+\#u70Queen Elizabeth Class#Z
+
+[dat-15.1208]
+\#u80Royal Sovereign Class#Z
+
+[dat-15.1209]
+Albion Class
+
+[dat-15.1210]
+Furious Class
+
+[dat-15.1211]
+Exeter Class
+
+[dat-15.1212]
+Kent Class
+
+[dat-15.1213]
+Leander Class
+
+[dat-15.1214]
+London Class
+
+[dat-15.1215]
+\#u90Southampton Class#Z
+
+[dat-15.1216]
+\#u90Ark Royal Class#Z
+
+[dat-15.1217]
+Hermes Class
+
+[dat-15.1218]
+Eagle Class
+
+[dat-15.1219]
+\#u90Illustrious Class#Z
+
+[dat-15.1220]
+A Class
+
+[dat-15.1221]
+G Class
+
+[dat-15.1222]
+Tribal Class
+
+[dat-15.1223]
+Triton Class
+
+[dat-15.1224]
+Bismarck Class
+
+[dat-15.1225]
+\#u80Deutschland Class#Z
+
+[dat-15.1226]
+H Class
+
+[dat-15.1227]
+Helgoland Class
+
+[dat-15.1228]
+O Class
+
+[dat-15.1229]
+\#u80Scharnhorst Class#Z
+
+[dat-15.1230]
+Bayern Class
+
+[dat-15.1231]
+Kaiser Class
+
+[dat-15.1232]
+\#u75Admiral Hipper Class#Z
+
+[dat-15.1233]
+\#u90Derfflinger Class#Z
+
+[dat-15.1234]
+Emden Class
+
+[dat-15.1235]
+\#u90Nuernberg Class#Z
+
+[dat-15.1236]
+Leipzig Class
+
+[dat-15.1237]
+Luetzow Class
+
+[dat-15.1238]
+Europa Class
+
+[dat-15.1239]
+\#u60Graf Zeppelin Class#Z
+
+[dat-15.1240]
+Weser Class
+
+[dat-15.1241]
+Seydlitz Class
+
+[dat-15.1242]
+Z1 Class
+
+[dat-15.1243]
+Z23 Class
+
+[dat-15.1244]
+Z52 Class
+
+[dat-15.1245]
+Sachsen Class
+
+[dat-15.1246]
+Fuso Class
+
+[dat-15.1247]
+Iwaki Class
+
+[dat-15.1248]
+Kongo Class
+
+[dat-15.1249]
+Nagato Class
+
+[dat-15.1250]
+Omi Class
+
+[dat-15.1251]
+Satsuma Class
+
+[dat-15.1252]
+Yamato Class
+
+[dat-15.1253]
+Ise Class
+
+[dat-15.1254]
+Improved Ise Class
+
+[dat-15.1255]
+Agano Class
+
+[dat-15.1256]
+Furutaka Class
+
+[dat-15.1257]
+Mogami Class
+
+[dat-15.1258]
+Myoko Class
+
+[dat-15.1259]
+Nagara Class
+
+[dat-15.1260]
+Takao Class
+
+[dat-15.1261]
+Tone Class
+
+[dat-15.1262]
+Yubari Class
+
+[dat-15.1263]
+Taiho Class
+
+[dat-15.1264]
+Ryujo Class
+
+[dat-15.1265]
+Shinano Class
+
+[dat-15.1266]
+Shokaku Class
+
+[dat-15.1267]
+Unryu Class
+
+[dat-15.1268]
+Akizuki Class
+
+[dat-15.1269]
+Kagero Class
+
+[dat-15.1270]
+Kongo Class DDG
+
+[dat-15.1271]
+Shimakaze Class
+
+[dat-15.1272]
+Iowa Class
+
+[dat-15.1273]
+Delaware Class
+
+[dat-15.1274]
+Michigan Class
+
+[dat-15.1275]
+\#u80North Carolina Class#Z
+
+[dat-15.1276]
+New York Class
+
+[dat-15.1277]
+Tennessee Class
+
+[dat-15.1278]
+Delaware Class
+
+[dat-15.1279]
+Florida Class
+
+[dat-15.1280]
+Atlanta Class
+
+[dat-15.1281]
+Baltimore Class
+
+[dat-15.1282]
+\#u90Cleveland Class#Z
+
+[dat-15.1283]
+\#u80New Orleans Class#Z
+
+[dat-15.1284]
+\#u90Northampton Class#Z
+
+[dat-15.1285]
+Omaha Class
+
+[dat-15.1286]
+\#u90Ticonderoga Class#Z
+
+[dat-15.1287]
+Wichita Class
+
+[dat-15.1288]
+Essex Class
+
+[dat-15.1289]
+Kitty Hawk Class
+
+[dat-15.1290]
+Lexington Class
+
+[dat-15.1291]
+Wasp Class
+
+[dat-15.1292]
+Yorktown Class
+
+[dat-15.1293]
+Benson Class
+
+[dat-15.1294]
+Fletcher Class
+
+[dat-15.1295]
+Porter Class
+
+[dat-15.1296]
+Zumwalt Class
+
+[dat-15.1297]
+Japan Escort
+
+[dat-15.1298]
+Not selectable in this version
+

@@ -1,0 +1,360 @@
+[dat-19.000]
+Briefing
+
+[dat-19.001]
+Primary Objective
+
+[dat-19.002]
+Failure if
+
+[dat-19.003]
+Advised Weapons
+
+[dat-19.004]
+Time
+
+[dat-19.005]
+Sky
+
+[dat-19.006]
+Anti-Ship
+
+[dat-19.007]
+Anti-Air
+
+[dat-19.008]
+Anti-Sub
+
+[dat-19.009]
+Anti-Ship/Anti-Sub
+
+[dat-19.010]
+Anti-Ship/Anti-Air
+
+[dat-19.011]
+All-Round
+
+[dat-19.012]
+Fixed Weapons
+
+[dat-19.013]
+Dock
+
+[dat-19.014]
+Funds
+
+[dat-19.015]
+Advised Weapons
+
+[dat-19.016]
+Ship
+
+[dat-19.017]
+Air
+
+[dat-19.018]
+Sub
+
+[dat-19.019]
+Dawn
+
+[dat-19.020]
+Day
+
+[dat-19.021]
+Dusk
+
+[dat-19.022]
+Night
+
+[dat-19.023]
+Submarines can't sortie
+
+[dat-19.024]
+Submarines can sortie
+
+[dat-19.025]
+Submarines only
+
+[dat-19.026]
+Manual Camera
+
+[dat-19.027]
+Start
+
+[dat-19.028]
+Refit
+
+[dat-19.029]
+Research
+
+[dat-19.030]
+Exercise
+
+[dat-19.031]
+Settings
+
+[dat-19.032]
+Setting out for battle.
+
+[dat-19.033]
+Entering refit mode.
+
+[dat-19.034]
+Quit the game and return to the title.
+Are you sure?
+
+[dat-19.035]
+Entering research and development mode.
+
+[dat-19.036]
+You can't set out in a submarine.
+
+[dat-19.037]
+You can set out only in a submarine.
+
+[dat-19.038]
+Scrap this ship.
+Are you sure?
+
+[dat-19.039]
+There are no cleared stages.
+
+[dat-19.040]
+Refit Room
+
+[dat-19.041]
+Laboratory
+
+[dat-19.042]
+Command Room
+
+[dat-19.043]
+Save
+
+[dat-19.044]
+Load
+
+[dat-19.045]
+Captain's Room
+
+[dat-19.046]
+Unit Name
+
+[dat-19.047]
+Options
+
+[dat-19.048]
+To Title
+
+[dat-19.049]
+Difficulty
+
+[dat-19.050]
+Multiplayer
+
+[dat-19.051]
+Total Results
+
+[dat-19.052]
+Stage Records
+
+[dat-19.053]
+Gallery
+
+[dat-19.054]
+Captain's Room
+
+[dat-19.055]
+Refit
+
+[dat-19.056]
+View
+
+[dat-19.057]
+Scrap
+
+[dat-19.064]
+\#Y3           The enemy's durability is greatly reduced.           #n          Recommended if you want to enjoy the story.           #n                  But you can't obtain Rank S.                  
+
+[dat-19.065]
+\#Y3               The enemy's durability is reduced.               #n  A mode for those who want to enjoy exhilarating sea battles.  #n                  But you can't obtain Rank S.                  
+
+[dat-19.066]
+\#Y3#n                     The basic difficulty.                      #n
+
+[dat-19.067]
+\#Y3       The enemy's durability and attack power rise, but        #n              powerful parts are easier to obtain.              #n     Enemies outside radar range don't show on the minimap.     
+
+[dat-19.068]
+\#Y3    The enemy's durability and attack power rise even more.     #n                Just a little further to heaven!                #n
+
+[dat-19.069]
+\#Y3         You have trespassed on the realm of the gods.          #n        Tremble before an onslaught like a raging storm.        #nYou can't use the auxiliaries "Ammo Assembler" and "Enigmatech η."
+
+[dat-19.070]
+Transports
+
+[dat-19.071]
+Small Craft
+
+[dat-19.072]
+Destroyers
+
+[dat-19.073]
+Cruisers
+
+[dat-19.074]
+Battleships
+
+[dat-19.075]
+Carriers
+
+[dat-19.076]
+Aviation Battleship
+
+[dat-19.077]
+Submarines
+
+[dat-19.078]
+Aircraft
+
+[dat-19.079]
+Superweapon
+
+[dat-19.091]
+45Cal. 
+
+[dat-19.092]
+50Cal. 
+
+[dat-19.093]
+55Cal. 
+
+[dat-19.094]
+60Cal. 
+
+[dat-19.095]
+65Cal. 
+
+[dat-19.096]
+70Cal. 
+
+[dat-19.097]
+75Cal. 
+
+[dat-19.098]
+Single
+
+[dat-19.099]
+Twin
+
+[dat-19.100]
+Triple
+
+[dat-19.101]
+Quad
+
+[dat-19.102]
+Quint
+
+[dat-19.103]
+Septuple
+
+[dat-19.104]
+Time Fuse Shell
+
+[dat-19.105]
+Prox. Fuse Shell
+
+[dat-19.106]
+Armor Piercing
+
+[dat-19.107]
+New Armor Piercing
+
+[dat-19.108]
+Warhead Armor
+
+[dat-19.109]
+New Warhead Armor
+
+[dat-19.110]
+Part of the refit of the dock ship "Skidbladnir" is done.
+You gain 2 more design ship slots.
+
+[dat-19.113]
+Part of the refit of the dock ship "Skidbladnir" is done.
+You gain 2 more design ship slots.
+
+[dat-19.116]
+The refit of the dock ship "Skidbladnir" is complete.
+You gain 2 more design ship slots.
+
+[dat-19.117]
+Exercise
+
+[dat-19.118]
+Primary Objective
+
+[dat-19.119]
+End the exercise and
+return to the dock.
+
+[dat-19.120]
+Start the stage.
+
+[dat-19.121]
+Weather
+
+[dat-19.122]
+ Fixed 
+
+[dat-19.123]
+Random
+
+[dat-19.124]
+Settings Done
+
+[dat-19.125]
+Enemy Layout
+
+[dat-19.126]
+1st Playthrough
+
+[dat-19.127]
+2nd or Later
+
+[dat-19.128]
+Adjutant
+
+[dat-19.129]
+T. Tsukuba
+
+[dat-19.130]
+Braun
+
+[dat-19.131]
+Werner
+
+[dat-19.132]
+????
+
+[dat-19.133]
+DD
+
+[dat-19.134]
+CA
+
+[dat-19.135]
+BB
+
+[dat-19.136]
+Air
+
+[dat-19.137]
+BV
+
+[dat-19.138]
+Sub
+

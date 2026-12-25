@@ -1,0 +1,231 @@
+[dat-14.000]
+\#z88Yes
+
+[dat-14.001]
+\#z88No
+
+[dat-14.002]
+%d%% HP restored
+
+[dat-14.003]
+Funds recovered
+
+[dat-14.004]
+All ammo refilled
+
+[dat-14.005]
+Chosen weapon refilled
+
+[dat-14.006]
+Repairs +
+
+[dat-14.007]
+Part recovered
+
+[dat-14.008]
+Crew rescued
+
+[dat-14.009]
+\#z88Start Now
+
+[dat-14.010]
+\#z88Retry
+
+[dat-14.011]
+\#z88Yes
+
+[dat-14.012]
+\#z88No
+
+[dat-14.013]
+\#z88Stop
+
+[dat-14.014]
+\#B50OK
+
+[dat-14.015]
+\#B51Back#B50OK
+
+[dat-14.016]
+\#B50OK
+
+[dat-14.017]
+\#B50Next
+
+[dat-14.018]
+No Ammo
+
+[dat-14.019]
+Off Arc
+
+[dat-14.020]
+Auto-Turn Mode
+
+[dat-14.021]
+Leave the area!
+
+[dat-14.022]
+Aircraft A
+
+[dat-14.023]
+Aircraft B
+
+[dat-14.024]
+Repair
+
+[dat-14.025]
+Precision Fire Mode Off
+
+[dat-14.026]
+Precision Fire Mode
+
+[dat-14.027]
+Zoom Mode Off
+
+[dat-14.028]
+Paused
+
+[dat-14.029]
+Press START to return
+
+[dat-14.030]
+No controller is connected
+
+[dat-14.031]
+Steel Unit
+
+[dat-14.032]
+ Active
+
+[dat-14.033]
+ Changed
+
+[dat-14.034]
+Secondary Objective
+
+[dat-14.035]
+Primary Objective
+
+[dat-14.036]
+Fire Out
+
+[dat-14.037]
+Flooding Stopped
+
+[dat-14.038]
+Deck Damaged
+
+[dat-14.039]
+Fire!
+
+[dat-14.040]
+Flooding!
+
+[dat-14.041]
+Rudder Damaged
+
+[dat-14.042]
+Engine Damaged
+
+[dat-14.043]
+Magazine on fire! Explosion! Ammo lost!
+
+[dat-14.044]
+Engine flooded! Engine damaged!
+
+[dat-14.045]
+Auto-Turn ON 
+
+[dat-14.046]
+Auto-Turn OFF
+
+[dat-14.047]
+Precision Fire: no target in range
+
+[dat-14.048]
+Rescuing
+
+[dat-14.049]
+ Active
+
+[dat-14.050]
+Success
+
+[dat-14.051]
+Failure
+
+[dat-14.052]
+ Changed
+
+[dat-14.054]
+Primary Objective
+
+[dat-14.055]
+Secondary Objective
+
+[dat-14.056]
+Scrap Part
+
+[dat-14.057]
+None
+
+[dat-14.058]
+Plan No.%d
+
+[dat-14.059]
+Digital Plan #j%d
+
+[dat-14.060]
+Rare Plan %s
+
+[dat-14.061]
+Flag: %s
+
+[dat-14.062]
+Research Paper No.%d-%d
+
+[dat-14.063]
+Research Paper: %s
+
+[dat-14.064]
+Complete Ship: %s
+
+[dat-14.065]
+Too deep to fire!
+
+[dat-14.066]
+Aircraft A launching
+
+[dat-14.067]
+Aircraft A returning
+
+[dat-14.068]
+Aircraft B launching
+
+[dat-14.069]
+Aircraft B returning
+
+[dat-14.070]
+Repairs stopped
+
+[dat-14.071]
+No repairs left
+
+[dat-14.072]
+Secondary damage repaired
+
+[dat-14.073]
+No need for repairs
+
+[dat-14.074]
+Mine contact! Heavy damage!
+
+[dat-14.075]
+"
+
+[dat-14.076]
+"
+
+[dat-14.077]
+S
+
