@@ -1,0 +1,2180 @@
+[stg_090b.50688]
+{HERO}
+(At last I have come to the moon... This is where my battle began...)
+
+[stg_090b.50752]
+{HERO}
+(Even without Chief and Toby, I must go on fighting... Carrying on their pride...)
+
+[stg_090b.50864]
+Kamille
+"But I never thought that outer space would be like that..."
+
+[stg_090b.50944]
+Pala
+"It's been that way ever since the Break the World."
+
+[stg_090b.51024]
+Pala
+"Though it's got even worse since I went down to the Earth."
+
+[stg_090b.51104]
+Olson
+"So that's the effect of the Second Break."
+
+[stg_090b.51168]
+Marin
+"That aurora's distortion of the Dimensional Boundary. In outer space you can see it with the naked eye, by the bending of light."
+
+[stg_090b.51264]
+Marin
+"If things go badly, we may see another world through that distortion."
+
+[stg_090b.51344]
+Mel
+"Darling, it's the moon! We've come to the moon!"
+
+[stg_090b.51408]
+{HERO}
+"Y'know, the moon's a whole lot more desolate than I figured."
+
+[stg_090b.51472]
+{HERO}
+"And on top of that, I never dreamed that outer space'd be such a crazy color."
+
+[stg_090b.51568]
+Jiron
+"You couldn't tell lookin' from the Earth, but space sure is flashy."
+
+[stg_090b.51664]
+Kamille
+"No, by rights space is a dark place, with hardly any light."
+
+[stg_090b.51728]
+Pala
+"That aurora thing's because of the Break the World."
+
+[stg_090b.51808]
+Gengoro
+"To all units. We are now at a point 100 kilometers from Skullmoon Base."
+
+[stg_090b.51888]
+Gengoro
+"We'll go on moving in secret for as long as possible, and make a surprise attack on the Skullmoon Alliance."
+
+[stg_090b.51984]
+Toshiya
+"So it's finally the decisive battle with the aliens..."
+
+[stg_090b.52032]
+Kappei
+"Heheheh...! I bet they'll be so shocked, they won't get around to fightin' back!"
+
+[stg_090b.52112]
+Duke
+"But we can't let our guard down. We don't know how big a force is waiting for us."
+
+[stg_090b.52208]
+Garrod
+"And that's why, strike first and win! Once we're a bit closer, the GX and the DX will let them have it with the Satellite Cannons!"
+
+[stg_090b.52320]
+Renton
+"You're all fired up, Garrod."
+
+[stg_090b.52368]
+Gainer
+"Because after we've beaten the aliens, the next ones are Logos on the moon."
+
+[stg_090b.52432]
+Gainer
+"I bet his head's already full of getting Tiffa back."
+
+[stg_090b.52512]
+Sara
+"Garrod, I know how you feel, but concentrate on the battle in front of you."
+
+[stg_090b.52592]
+Garrod
+"I know. If I get beaten in a place like this, I can't go and get Tiffa."
+
+[stg_090b.52688]
+Rag
+"But that Sara's quite something too. Leaving the Freeden to Shingo and the others, and coming to space with us."
+
+[stg_090b.52784]
+Blume
+"For her beloved Jamil, she'll go along to the ends of the world, huh?"
+
+[stg_090b.52864]
+Roybea
+(Even with an attack that strong, he acts like he hasn't noticed...)
+
+[stg_090b.52944]
+Jamil
+"......"
+
+[stg_090b.52976]
+Roybea
+(He may be my rival in love, but it makes me want to complain, it really does...)
+
+[stg_090b.53056]
+Heizaemon
+"{SQUAD}, forward. The target's Skullmoon Base."
+
+[stg_090b.53120]
+Ichitaro
+"Please wait! Something's coming from all around us!"
+
+[stg_090b.53184]
+Heizaemon
+"What?!"
+
+[stg_090b.53216]
+Eiji
+"The Skullmoon Alliance?!"
+
+[stg_090b.53264]
+Toga
+"This formation... So they'd found out about our surprise attack beforehand!"
+
+[stg_090b.53328]
+Dalton
+"Hmph... The Earthlings come flying into the flame, just like moths."
+
+[stg_090b.53392]
+Toshiya
+"What's the meanin' of this?! Did they know what we were gonna do?!"
+
+[stg_090b.53472]
+Dalton
+"What good will it do you to know the answer to that, when you're about to die here?"
+
+[stg_090b.53536]
+Tetsuya
+"Damn it! So much for a surprise attack, now we're the ones in big trouble!"
+
+[stg_090b.53600]
+Banjo
+"Cover each other's blind spots! The enemy's coming from all sides!"
+
+[stg_090b.53664]
+Dalton
+"Hahahahaha! This wasteland of the moon is your grave!"
+
+[stg_090b.53728]
+Dalton
+"All units, begin the attack! Smash these crafty Earthlings right here!"
+
+[stg_090b.53808]
+Dalton
+"Tch! The desperate resistance of a cornered rat!"
+
+[stg_090b.53872]
+Gengoro
+"Ichitaro, charge! We'll finish off the enemy flagship, and settle this!"
+
+[stg_090b.53952]
+Ichitaro
+"Yes, sir! King Beal, charging!"
+
+[stg_090b.54016]
+???
+"I am afraid not."
+
+[stg_090b.54048]
+Hanae
+"Eek!!"
+
+[stg_090b.54080]
+Umee
+"This is terrible, dear! The Ion Engine's blown up!"
+
+[stg_090b.54160]
+Heizaemon
+"What's the cause?! We ain't taken any hits from the enemy!"
+
+[stg_090b.54224]
+Ichitaro
+"It's an intruder! It looks like somebody got into the King Beal and blew up the engine!"
+
+[stg_090b.54320]
+Black Charisma
+"How do you like my present? Have I managed to surprise you?"
+
+[stg_090b.54400]
+{HERO}
+"Black Charisma!"
+
+[stg_090b.54432]
+Banjo
+"When did you get on board the King Beal?!"
+
+[stg_090b.54480]
+Black Charisma
+"It seems that you did not notice. Though I have been with you all the while, since you left Trinity City."
+
+[stg_090b.54592]
+Gengoro
+"You...! Today you're going to tell us who you are and what you're after!"
+
+[stg_090b.54672]
+Black Charisma
+"I am afraid not. For I have come to meet a certain person."
+
+[stg_090b.54752]
+Black Charisma
+"Shall we be on our way, then, Dr. Kazami?"
+
+[stg_090b.54800]
+Kazami
+"Mm."
+
+[stg_090b.54816]
+Rie
+"Doctor, where are you going?!"
+
+[stg_090b.54864]
+Mel
+"Black Charisma!"
+
+[stg_090b.54896]
+{HERO}
+"That bastard! When did he get on board the King Beal?!"
+
+[stg_090b.54960]
+Rie
+"Doctor, where are you going?!"
+
+[stg_090b.55008]
+Kappei
+"That jerk! He's even brought his crow mech in with him!"
+
+[stg_090b.55088]
+Kei
+"One little crow like that! I'll swat it down in no time!!"
+
+[stg_090b.55152]
+Julie
+"Don't! Dr. Kazami's in that thing!"
+
+[stg_090b.55216]
+Black Charisma
+"Sir Dalton of Eldar, I have brought you Dr. Kazami."
+
+[stg_090b.55296]
+Dalton
+"Hmph... You're a bold man. To get in touch with the Skullmoon Alliance with nothing but that tongue of yours."
+
+[stg_090b.55392]
+Black Charisma
+"It is one of my many talents."
+
+[stg_090b.55440]
+Kazami
+"You there, Dalton. Take me to Gagan, while the King Beal can't move."
+
+[stg_090b.55536]
+Dalton
+"We're glad to have you, Dr. Kazami. Eldar welcomes you."
+
+[stg_090b.55616]
+Marin
+"Black Charisma! Do you mean to hand Dr. Kazami over to Eldar?!"
+
+[stg_090b.55680]
+Ryoma
+"So the ambush was because you leaked our information too!"
+
+[stg_090b.55760]
+Black Charisma
+"Please do not misunderstand. What you are saying is as wide of the mark as can be."
+
+[stg_090b.55872]
+Toshiya
+"What did you say, you bastard?!"
+
+[stg_090b.55904]
+Kazami
+"Listen, {SQUAD}! It's by my own will that I'm going to Eldar!"
+
+[stg_090b.55968]
+Julie
+"Doctor?!"
+
+[stg_090b.56000]
+Kazami
+"I'm sick and tired of you, who wave your worthless justice and ethics around and get in my way!"
+
+[stg_090b.56096]
+Kazami
+"I'm going where they'll value my brain more highly!"
+
+[stg_090b.56176]
+Minako
+"Wh-what are you saying, Doctor?!"
+
+[stg_090b.56224]
+Black Charisma
+"Do you still not understand? Dr. Kazami is abandoning you."
+
+[stg_090b.56320]
+Julie
+"You, stop talking nonsense!"
+
+[stg_090b.56368]
+Kazami
+"Hmph... I meant to crush you here so there'd be no loose ends, and then go to Eldar..."
+
+[stg_090b.56480]
+Kiraken
+"Then the one who's been leakin' our movements to Eldar was you, Doctor?!"
+
+[stg_090b.56576]
+Kazami
+"Exactly! It's all your punishment, for getting in the way of my science!"
+
+[stg_090b.56656]
+Apollo
+"Tch! Were you that sore about us takin' the Shadow Angel kid away?!"
+
+[stg_090b.56736]
+Kazami
+"I'll tell you something else while I'm at it. Among the worlds that branched off after the Black History, there's one that you don't know!"
+
+[stg_090b.56832]
+Kazami
+"They say that the Earth of that world is using Trinity Energy, and scheming to conquer the galaxy!"
+
+[stg_090b.56928]
+Toshiya
+"What?!"
+
+[stg_090b.56960]
+Julie
+"Dr. Kazami...! Who did you hear that from?!"
+
+[stg_090b.57024]
+Kazami
+"From Teral!"
+
+[stg_090b.57056]
+Kazami
+"Those Eldar came from the future to strike down the invader, the Earth!"
+
+[stg_090b.57136]
+Toshiya
+"Teral's... the Eldar came from the future...?!"
+
+[stg_090b.57200]
+Dalton
+"Dr. Kazami, if you're done with your goodbyes, let's go."
+
+[stg_090b.57264]
+Kazami
+"Heh heh heh... If Eldar's science of the future is added to my brain, there's nothing for me to fear."
+
+[stg_090b.57360]
+Black Charisma
+"Shall we go, then? For I too have something to deliver to the Skullmoon Alliance."
+
+[stg_090b.57456]
+Julie
+"Doctor! Please come back! It's still not too late!"
+
+[stg_090b.57536]
+Kazami
+"{SQUAD}! I'm giving up on the Earth!"
+
+[stg_090b.57584]
+Kazami
+"As for you, you can share the fate of that planet and its black future!!"
+
+[stg_090b.57664]
+Julie
+"Doctor!!"
+
+[stg_090b.57696]
+Kiraken
+"Damn it...! Damn iiiiiiiiiiit!!"
+
+[stg_090b.57760]
+Toshiya
+"Doc... Are you serious about betrayin' us... and sidin' with the aliens...?"
+
+[stg_090b.57840]
+Rie
+"It cannot be... That kind Dr. Kazami..."
+
+[stg_090b.57904]
+Ichitaro
+"Something on the radar! Another unit is coming into this area!"
+
+[stg_090b.57968]
+Amuro
+"Is it ZAFT?!"
+
+[stg_090b.58000]
+Yzak
+"This is Yzak Jule, captain of ZAFT's Jule Team. I've come to take you with me."
+
+[stg_090b.58096]
+Katz
+"Take us with you...?!"
+
+[stg_090b.58128]
+Quattro
+"Are you telling us to surrender to ZAFT?"
+
+[stg_090b.58176]
+Yzak
+"Our goal is to strike down Logos and the New Federation, defeat the aliens and all other outside enemies, and bring order to the world."
+
+[stg_090b.58288]
+Yzak
+"As a power for that, Chairman Dullindal thinks highly of {SQUAD}."
+
+[stg_090b.58368]
+Matthieu
+"You've got some nerve. When you tried to use the Emaan to catch us!"
+
+[stg_090b.58464]
+Yzak
+"That was because the information was confused."
+
+[stg_090b.58512]
+Yzak
+"Now that it's clear which enemies we have to strike, the Chairman means to formally invite you into ZAFT."
+
+[stg_090b.58608]
+Jamil
+"And what will you do if we refuse that offer?"
+
+[stg_090b.58672]
+Yzak
+"Unfortunately, we'll have to suppress you by force."
+
+[stg_090b.58736]
+Renton
+"Why does it have to come to that?!"
+
+[stg_090b.58800]
+Koji
+"We won't obey ZAFT, but we're not sayin' that we'll fight ZAFT, y'know!"
+
+[stg_090b.58896]
+Yzak
+"But there's a risk that Logos or the New Federation will make use of your strength, so we can't just leave you alone."
+
+[stg_090b.59008]
+Gain
+"If we're not on your side, we're the enemy, huh? That's too simple."
+
+[stg_090b.59072]
+Roger
+"This negotiation is not a fair one. Your offer is what one ought to call blackmail."
+
+[stg_090b.59152]
+Yzak
+"......"
+
+[stg_090b.59184]
+Heizaemon
+"Captain Jule, we don't mean to pick a fight with ZAFT. I ask ye to withdraw."
+
+[stg_090b.59280]
+Yzak
+"All units, prepare to attack...! We will suppress {SQUAD}!"
+
+[stg_090b.59344]
+Apollo
+"So you're gonna do it!"
+
+[stg_090b.59376]
+Sirius
+"Fools...! If mankind crushes itself, that's just what the aliens and the Shadow Angels want!"
+
+[stg_090b.59472]
+Reika
+"Is this the nature of men...?"
+
+[stg_090b.59520]
+Quattro
+"We have no choice! Intercept ZAFT!"
+
+[stg_090b.59584]
+Gengoro
+"But to avoid an all-out clash with ZAFT, concentrate your attacks on the captain's machine!"
+
+[stg_090b.59664]
+Eina
+"Something on the radar! A battleship is approaching this area!"
+
+[stg_090b.59728]
+Mizuki
+"Reinforcements for ZAFT?!"
+
+[stg_090b.59760]
+Yzak
+"The Archangel?!"
+
+[stg_090b.59808]
+{HERO}
+"So they had come up to space too."
+
+[stg_090b.59856]
+Murrue
+"This is Murrue Ramius, captain of the Archangel."
+
+[stg_090b.59936]
+Murrue
+"This ship and its Mobile Suit unit will now support {SQUAD}."
+
+[stg_090b.60032]
+Gainer
+"Do you mean to pay us back for saving Orb?"
+
+[stg_090b.60112]
+Murrue
+"Our goal is to root out conflict from this world."
+
+[stg_090b.60176]
+Murrue
+"And for that, we'll cooperate with you, who have the same goal."
+
+[stg_090b.60240]
+Tetsuya
+"It's a bit late to say that...! How much damage do you think there's been, thanks to your crazy ways?!"
+
+[stg_090b.60352]
+Kira
+"......"
+
+[stg_090b.60368]
+Koji
+"I'm not sayin' it's all your fault, but... It's still not somethin' I can just accept."
+
+[stg_090b.60464]
+Murrue
+"That's..."
+
+[stg_090b.60496]
+Eiji
+"Who needs your help?! You're in the way, so hurry up and go home!"
+
+[stg_090b.60576]
+Quattro
+"...To all units. We cooperate with the Orb forces, and intercept ZAFT."
+
+[stg_090b.60640]
+Kamille
+"Captain Quattro...!"
+
+[stg_090b.60672]
+Quattro
+"To break out of this situation, we need their strength too."
+
+[stg_090b.60752]
+Quattro
+"But as long as their intentions are unclear, don't let your guard down."
+
+[stg_090b.60816]
+Kappei
+"Tch... So there's no way around it...!"
+
+[stg_090b.60864]
+Tetsuya
+"If you make one strange move, we'll shoot you, even from behind. Don't you forget that, Archangel."
+
+[stg_090b.60976]
+Kira
+"...Maybe we've done things that make it only natural for people to think of us like that..."
+
+[stg_090b.61056]
+Athrun
+"Even so, I can't just watch in silence while the world is wrapped in fighting...!"
+
+[stg_090b.61152]
+Athrun
+"To stop that, we're here. Together with the hopes of Cagalli, who's waiting in Orb."
+
+[stg_090b.61248]
+Kira
+"Athrun..."
+
+[stg_090b.61280]
+Athrun
+"Let's go, Kira...! Even if they don't believe us, we just fight our own fight!"
+
+[stg_090b.61376]
+Yzak
+"Athrun, Kira! There's an order to shoot you two down!"
+
+[stg_090b.61440]
+Athrun
+"Yzak..."
+
+[stg_090b.61472]
+Yzak
+"Surrender quietly! I don't want to fight you!"
+
+[stg_090b.61536]
+Athrun
+"Have you lost sight of what's right too...?!"
+
+[stg_090b.61600]
+Yzak
+"Is fighting that throws the world into confusion the right thing you're talking about?!"
+
+[stg_090b.61664]
+Yzak
+"If you've betrayed the Chairman's trust and turned into enemies of PLANT, then I take back what I said!"
+
+[stg_090b.61760]
+Yzak
+"You're my enemies!"
+
+[stg_090b.61792]
+Athrun
+"Yzak! Is there no choice but to fight?!"
+
+[stg_090b.61840]
+Kira
+"Athrun... That's no good. If there's something you want to tell him, let's try to say it all in words."
+
+[stg_090b.61936]
+Athrun
+"Kira..."
+
+[stg_090b.61968]
+Kira
+"If we don't make the effort to tell people our feelings, we'll go and repeat the fighting again."
+
+[stg_090b.62048]
+Athrun
+"All right...! I'll try to do all I can!"
+
+[stg_090b.62112]
+{HERO}
+"So those guys came up to space too!"
+
+[stg_090b.62176]
+Gainer
+"Do you mean to pay us back for saving Orb?"
+
+[stg_090b.62256]
+Hilda
+"The King Beal and Argama people look pretty angry."
+
+[stg_090b.62336]
+Matthieu
+"Well, those Archangel guys did take an awful lot of freedoms."
+
+[stg_090b.62416]
+Stoner
+"I hear that the Minerva and the Argama suffered no small damage because of them."
+
+[stg_090b.62512]
+Athrun
+"Let's go, Kira...! Even if they don't believe us, we just fight our own fight!"
+
+[stg_090b.62608]
+Kira
+"Athrun... That's no good. If there's something you want to tell him, let's try to say it all in words."
+
+[stg_090b.62688]
+Yzak
+"Damn it! Don't think you can stop me with this!!"
+
+[stg_090b.62768]
+Dearka
+"Come back, Yzak. We're seeing suspicious movement at those Colonies."
+
+[stg_090b.62848]
+Yzak
+"That doesn't tell me anything! What's going on?!"
+
+[stg_090b.62912]
+Dearka
+"It's our job to find that out. For now, it seems they keep making small corrections to their orbits."
+
+[stg_090b.63024]
+Yzak
+"Damn that Logos...! What on earth are they thinking...?!"
+
+[stg_090b.63088]
+Dearka
+"Anyway, come back. We've been told to head for the fortress on the moon."
+
+[stg_090b.63152]
+Yzak
+"{SQUAD}, and Athrun, and Kira!"
+
+[stg_090b.63200]
+Yzak
+"As long as you throw the world into confusion, I'll strike at you! Don't you forget that!"
+
+[stg_090b.63296]
+Kappei
+"What's with that guy?! He makes it sound like we're the villains!"
+
+[stg_090b.63376]
+Holland
+"If you're not on our side, you're the enemy... So that's how ZAFT does things."
+
+[stg_090b.63456]
+Banjo
+"After what happened today, I'd say that we're full-fledged targets for ZAFT."
+
+[stg_090b.63536]
+Kei
+"So ZAFT's a new entry on our list of enemies too, huh?"
+
+[stg_090b.63600]
+Roger
+"...And what do they intend to do, I wonder?"
+
+[stg_090b.63648]
+Heizaemon
+"Will ye be goin' now?"
+
+[stg_090b.63696]
+Murrue
+"...We don't mean to make excuses for what we've done."
+
+[stg_090b.63776]
+Murrue
+"But we think that the world we wish for is the same as the one that you wish for."
+
+[stg_090b.63872]
+Mizuki
+"So you want to say that the methods were different, but the goal's the same."
+
+[stg_090b.63952]
+Luna
+"You can say that, but we can't just forget everything that's happened so easily!"
+
+[stg_090b.64048]
+Harry
+"Kira Yamato. To you, those may have been actions based on conviction, but..."
+
+[stg_090b.64144]
+Harry
+"unfortunately, it seems that most of {SQUAD} have no intention of accepting you."
+
+[stg_090b.64224]
+Kira
+"I think that can't be helped..."
+
+[stg_090b.64272]
+Kira
+"The people who lost someone precious to them because of what I did will surely never forgive me."
+
+[stg_090b.64368]
+Harry
+"Then what will you do? Will you stop fighting, for fear of being hated?"
+
+[stg_090b.64464]
+Kira
+"I..."
+
+[stg_090b.64480]
+Kira
+"I'll... go forward. Together with Athrun, and Lacus... and everybody on the Archangel."
+
+[stg_090b.64576]
+{HERO}
+"Please wait...! If your goal is the same, then please let us hear more about you!"
+
+[stg_090b.64672]
+Kamille
+"Miss {HERO}...!"
+
+[stg_090b.64704]
+Katz
+"You want to keep the Archangel here?!"
+
+[stg_090b.64768]
+{HERO}
+"Was it not you who said that if there is something you want to tell, you will try to say it all in words?!"
+
+[stg_090b.64856]
+Kira
+"Huh...?"
+
+[stg_090b.64880]
+{HERO}
+"If you think so, then let us talk."
+
+[stg_090b.64928]
+Athrun
+"{HERO}..."
+
+[stg_090b.64960]
+Heizaemon
+"...We may've been tricked, but we've hurt our own friends too. We're in no position to talk big."
+
+[stg_090b.65056]
+Heizaemon
+"So as not to repeat that mistake, oughtn't we to start by tryin' to understand each other?"
+
+[stg_090b.65168]
+Tetsuya
+"......"
+
+[stg_090b.65184]
+Eiji
+"......"
+
+[stg_090b.65216]
+Banjo
+"It's just as you say, Mr. Heizaemon."
+
+[stg_090b.65264]
+Banjo
+"We're about to fight the aliens, and it's ridiculous for us humans to be fighting each other."
+
+[stg_090b.65360]
+Kappei
+"But y'know! Those ZAFT guys are callin' us the enemy, no questions asked!"
+
+[stg_090b.65456]
+Amuro
+"To go on fighting against people like that too, we have to make the effort to understand each other..."
+
+[stg_090b.65568]
+Kira
+"Everyone..."
+
+[stg_090b.65600]
+Heizaemon
+"If after that ye go down a different road from ours, then that can't be helped."
+
+[stg_090b.65696]
+Heizaemon
+"But we fought side by side, and there must be some bond in that. First, let's talk."
+
+[stg_090b.65776]
+Murrue
+"All right... We'll follow your lead."
+
+[stg_090b.65840]
+{HERO}
+"Let's not have ya just makin' up yer own minds an' then it's bye-bye."
+
+[stg_090b.65920]
+{HERO}
+"There's no way we can understand ya like that."
+
+[stg_090b.65984]
+Gainer
+"You want to keep the Archangel here?!"
+
+[stg_090b.66048]
+{HERO}
+"The Argama folks got burned, but we did stick together, even if it was only for a little while, didn't we?"
+
+[stg_090b.66144]
+{HERO}
+"Kira! If you're gonna try to say it all in words, then talk to us properly!"
+
+[stg_090b.66208]
+Gain
+"It's like {HERO} says. Quit shouldering all the trouble by yourselves, or you'll wear yourselves out."
+
+[stg_090b.66320]
+Renton
+"That's right! Please talk to us properly! About what you're all thinking!"
+
+[stg_090b.66416]
+Murrue
+"Y-yes..."
+
+[stg_090b.66448]
+Banjo
+"We're about to fight the aliens, and it's ridiculous for us humans to be fighting each other."
+
+[stg_090b.66544]
+Athrun
+"Stop fighting, Yzak! We're not enemies of PLANT!"
+
+[stg_090b.66624]
+Yzak
+"You say that now?! You betrayed the Chairman's trust! You think I can listen to a word you say?!"
+
+[stg_090b.66720]
+Yzak
+"What on earth made you do it?! Is it that unforgivable to you, that business with Lacus Clyne?!"
+
+[stg_090b.66832]
+Athrun
+"It's not that! The Chairman won't forgive those who don't follow his will, and that way of his is dangerous!"
+
+[stg_090b.66928]
+Athrun
+"If you look at how he's purging {SQUAD}, you ought to see that!"
+
+[stg_090b.66992]
+Yzak
+"I won't stop for a reason as vague as that! Wake up, Athrun! Think whether this is any time for us to be fighting!"
+
+[stg_090b.67104]
+Athrun
+"Yzak...! That's all that I can tell you right now...!"
+
+[stg_090b.67184]
+Athrun
+"But I'm going down the road that I believe in! So I can't afford to be struck down by you here!"
+
+[stg_090b.67296]
+Yzak
+"If you're prepared to go that far, then come! I won't go easy on you either!"
+
+[stg_090b.67376]
+Toshiya
+"The surprise attack failed, but we're not guys who tuck their tails and run! Get ready!"
+
+[stg_090b.67472]
+Dalton
+"That's the spirit. But this moon's going to be your grave. By my hands!"
+
+[stg_090b.67568]
+Kappei
+"Damn it! You got in the way of us settlin' things with the aliens! I won't let you get away with it!"
+
+[stg_090b.67648]
+Dalton
+"Hahahahaha, the howling of a whipped dog! I'll turn that voice into a scream right now!"
+
+[stg_090b.67744]
+Kappei
+"Damn iiiit! How come our surprise attack got found out?!"
+
+[stg_090b.67824]
+Dalton
+"Marin, traitor of S-1! If I beat you, Supreme Leader Gattler's going to be delighted too!"
+
+[stg_090b.67936]
+Marin
+"I... We can't afford to die in a place like this!"
+
+[stg_090b.68000]
+Marin
+"Gattler! Someday I'll defeat you without fail, and save the people of S-1!"
+
+[stg_090b.68096]
+Eiji
+"Get out of the way! We're gonna go kill off the boss of the aliens in Skullmoon Base!"
+
+[stg_090b.68192]
+Dalton
+"Heh heh heh... Look reality in the face. You're going to be beaten by me here, without ever seeing Skullmoon Base."
+
+[stg_090b.68304]
+Toga
+"We won't stop...! Next time we'll settle it with the invaders, no matter what!"
+
+[stg_090b.68384]
+Luna
+"And for that too, we're not going to lose to the likes of you!!"
+
+[stg_090b.68448]
+Dalton
+"What a disgrace, Duke Fleed! You come charging to the moon all fired up, and it ends like this!"
+
+[stg_090b.68560]
+Duke
+"Ngh...! Why did the enemy know all about our operation...?!"
+
+[stg_090b.68640]
+Kamille
+"This man's fighting spirit...! He's no ordinary pilot!"
+
+[stg_090b.68704]
+Yzak
+"You've got skill! But against me, who fought through the whole last war, you're still short of experience!"
+
+[stg_090b.68800]
+Quattro
+"He's not a captain for nothing...! So this is an opponent who won't be handled easily!"
+
+[stg_090b.68880]
+Yzak
+"I don't wear white, after having worn the red, just for show!"
+
+[stg_090b.68944]
+Yzak
+"As their captain, I'll show my men how it's done!!"
+
+[stg_090b.69008]
+Yzak
+"Tch! He reads every move I make! Who is this guy?!"
+
+[stg_090b.69088]
+Amuro
+"He attacks without hesitation. But that's what makes his path easy to read...! After that, I just have to move better than he does!"
+
+[stg_090b.69200]
+Yzak
+"I take you for the ace of another world! You're a worthy opponent!"
+
+[stg_090b.69264]
+Yzak
+"The Freedom! So it was you in it after all, Kira!"
+
+[stg_090b.69344]
+Kira
+"Yzak...! I..."
+
+[stg_090b.69376]
+Yzak
+"Why do you throw the world into confusion?! Even I, who fought beside you, can't understand you!"
+
+[stg_090b.69472]
+Kira
+"If you won't listen to what we have to say, then I'll just fight too...!"
+
+[stg_090b.69552]
+Kira
+"I'm... going forward too, even while I waver!"
+
+[stg_090b.69600]
+Yzak
+"Athrun...! You're going to pay for having betrayed the Chairman's trust and ours!"
+
+[stg_090b.69680]
+Athrun
+"I'm going down the road that I believe in! Yzak! Even if it's you I'm up against, I'll go forward!"
+
+[stg_090b.69776]
+Garrod
+"Get ready, captain of ZAFT! We're going to beat you, and get past you!"
+
+[stg_090b.69872]
+Yzak
+"If you can do it, go ahead and try! Don't take Yzak Jule lightly!"
+
+[stg_090b.69968]
+Garrod
+(Wait for me, Tiffa...! I'll come and get you, no matter what...!)
+
+[stg_090b.70048]
+Yzak
+"Not bad...! I can see that you've got real skill!"
+
+[stg_090b.70096]
+{HERO}
+"Please stop fighting! If we fight battles like this, we only give the aliens an opening!"
+
+[stg_090b.70192]
+Yzak
+"That's the very reason why the Chairman's thinking of uniting mankind! I won't let you get in the way of that!"
+
+[stg_090b.70320]
+Tsukikage
+"A surprise attack on Skullmoon Base?"
+
+[stg_090b.70368]
+Heizaemon
+"Goin' by that Operation Earth Flood too, we've gotta expect the aliens to come out with a large-scale operation, to settle this."
+
+[stg_090b.70480]
+Heizaemon
+"We oughta take the offensive ourselves, before that happens."
+
+[stg_090b.70544]
+Bright
+"Director Tsukikage, weren't you able to get any information out of Teral and Aphrodia?"
+
+[stg_090b.70640]
+Tsukikage
+"All that we could learn was about the makeup of the Skullmoon Alliance and the like..."
+
+[stg_090b.70720]
+Tsukikage
+"Unfortunately, the enemy's strategy remains unknown."
+
+[stg_090b.70784]
+Quinstein
+"As the matter is so grave, we also tried questioning them in combination with hypnosis, but it had no effect."
+
+[stg_090b.70896]
+Quattro
+"Would that mean that they have exceptional strength of mind?"
+
+[stg_090b.70960]
+Quinstein
+"Teral had been relieved of his post as commander of the Eldar Army, and Aphrodia had become the target of a purge by her own side..."
+
+[stg_090b.71088]
+Quinstein
+"so it appears that they had been removed from the center, where the strategy is decided."
+
+[stg_090b.71168]
+Gengoro
+"It can't be helped. We're prepared for a hard fight anyway."
+
+[stg_090b.71232]
+Holland
+"That's what the surprise attack's for. However many forces they've lined up, I bet they'll panic if we suddenly charge in."
+
+[stg_090b.71344]
+Jamil
+"If we can strike down the enemy's commander in that moment, the war against the aliens will tip in the Earth's favor."
+
+[stg_090b.71424]
+Tsukikage
+"Understood. Let us, too, back you up as far as we possibly can."
+
+[stg_090b.71504]
+Kotsett
+"The Iron Gear and the Freeden will be searching for Overdevil and investigating the Great Singularity."
+
+[stg_090b.71616]
+Elchi
+"I'm counting on you, Kotsett. Even if we strike the aliens, there's no point in it if the Earth gets frozen in ice."
+
+[stg_090b.71728]
+Shaya
+"By the way, what are Mr. Teral and Miss Aphrodia doing now?"
+
+[stg_090b.71808]
+Tsukikage
+"Leaving Aphrodia aside, Teral has shown that he is willing to cooperate with us."
+
+[stg_090b.71888]
+Quinstein
+"Though they are under watch, we allow them to move about freely, as long as they stay within this base."
+
+[stg_090b.72000]
+Quinstein
+"By now they are surely seeing off the members of {SQUAD}."
+
+[stg_090b.72112]
+Teral
+"I see... So you are going to the moon..."
+
+[stg_090b.72160]
+Toshiya
+"It's a funny thing to tell you, bein' from Eldar, but we mean to strike the Skullmoon Alliance."
+
+[stg_090b.72256]
+Teral
+"......"
+
+[stg_090b.72288]
+Jane
+"Mr. Teral..."
+
+[stg_090b.72320]
+Teral
+"Jane, you need not worry about me."
+
+[stg_090b.72368]
+Teral
+"I have doubts about what Eldar has become."
+
+[stg_090b.72432]
+Kiraken
+"Ye mean ye don't like how that new commander Gagan does things?"
+
+[stg_090b.72512]
+Teral
+"It is not only that. ...This war... may have been wrong from the very root."
+
+[stg_090b.72608]
+Toshiya
+"Teral..."
+
+[stg_090b.72640]
+Julie
+"This is a good opportunity, Teral. Let me ask you something that I've been wondering about for a while."
+
+[stg_090b.72720]
+Julie
+"Eldar seems to be after Trinity Energy, but that's something Dr. Kazami discovered."
+
+[stg_090b.72832]
+Julie
+"How did Eldar know that it exists? And what do you mean to do, once you've taken Trinity Energy?"
+
+[stg_090b.72960]
+Teral
+"That's..."
+
+[stg_090b.72992]
+Kazami
+"What are you doing, Julie? Don't listen to anything Teral says."
+
+[stg_090b.73072]
+Julie
+"Dr. Kazami..."
+
+[stg_090b.73104]
+Jane
+"Dr. Kazami... Mr. Teral has doubts about what Eldar has become, and he's trying to help us."
+
+[stg_090b.73216]
+Kazami
+"That's a trap to deceive us. Don't let yourself be fooled."
+
+[stg_090b.73280]
+Kozuki
+"Wait, Doctor! Mr. Teral isn't that kind of person!"
+
+[stg_090b.73344]
+Michi
+"That's right! We were with Mr. Teral, so we know!"
+
+[stg_090b.73424]
+Kazami
+"Deceiving children... You've given yourself away, Teral."
+
+[stg_090b.73472]
+Kazami
+"Toshiya, Julie, Kiraken. God Sigma needs maintenance. Get back to the King Beal."
+
+[stg_090b.73568]
+Toshiya
+"Don't tell me you're comin' to the moon too, Doc?"
+
+[stg_090b.73616]
+Kazami
+"Trinity Base's as good as taken over by Tsukikage and Quinstein, you see."
+
+[stg_090b.73712]
+Kazami
+"...Though my research is about to enter its final stage. It doesn't matter where I do it."
+
+[stg_090b.73808]
+Julie
+"Understood. ...Well then, Jane... I'm off."
+
+[stg_090b.73872]
+Jane
+"Take care, Big Brother. I believe in the victory of {SQUAD}."
+
+[stg_090b.73952]
+Toshiya
+"See you, Teral. Let's meet again."
+
+[stg_090b.74000]
+Teral
+"Yes..."
+
+[stg_090b.74032]
+Teral
+(If I speak of the future of the Earth and Eldar, I may upset Toshiya and the others needlessly...)
+
+[stg_090b.74128]
+Teral
+(I should tell them the truth after they have defeated Gagan.)
+
+[stg_090b.74208]
+Kozuki
+"Um... Mr. Teral... Don't let what Dr. Kazami says get to you."
+
+[stg_090b.74288]
+Michi
+"I'm sure the Doctor was on edge because his research is in its final stage..."
+
+[stg_090b.74368]
+Teral
+"Thank you. ...You believe in me... That is enough."
+
+[stg_090b.74448]
+Kozuki
+"Y-yeah... Sure."
+
+[stg_090b.74480]
+Kappei
+"What's this, Kozuki? Are you blushin'? That's not like you!"
+
+[stg_090b.74544]
+Kozuki
+"Sh-shut up, Kappei! You hurry up and get ready to go to space too!"
+
+[stg_090b.74624]
+Kappei
+"Heheh! I'm gonna, without you tellin' me!"
+
+[stg_090b.74688]
+Kappei
+"I'm so raring to go that my body's burnin' up!"
+
+[stg_090b.74752]
+Michi
+"Oh, really, Kappei!"
+
+[stg_090b.74784]
+Pierre
+"Well... I can't say I don't get it, your heart pounding over Teral."
+
+[stg_090b.74864]
+Uchuta
+"What are you talking about, Pierre?! Teral's a man!"
+
+[stg_090b.74944]
+Tsugumi
+"But... he's so alluring sometimes that it makes your heart skip a beat."
+
+[stg_090b.75024]
+Jun
+"Y-yeah... I'd thought so too."
+
+[stg_090b.75072]
+Sirius
+"A beauty... That word ought to be reserved for a person like him."
+
+[stg_090b.75152]
+{HERO}
+(There is nothing wrong with my eyes today... I will tell myself that that was a passing thing...)
+
+[stg_090b.75232]
+{HERO}
+(Even if the Sphere is drinking my life, and I am ceasing to be human, please let me last just a little longer...)
+
+[stg_090b.75344]
+{HERO}
+(Until every battle has been settled...)
+
+[stg_090b.75392]
+Keiko
+"What's the matter, Miss {HERO}?"
+
+[stg_090b.75440]
+{HERO}
+"Huh...? Um, well..."
+
+[stg_090b.75472]
+{HERO}
+"I was just thinking that Kappei... was able to make up with his friend..."
+
+[stg_090b.75536]
+Keiko
+"I was surprised too. That Kozuki... He used to see the Jin family as his enemies, and yet..."
+
+[stg_090b.75632]
+Keiko
+"And for him to get along so well with Mr. Teral, who's an alien, too..."
+
+[stg_090b.75712]
+Uchuta
+"Well... What's wrong with that? To those kids, Teral's something like the man who saved their lives."
+
+[stg_090b.75808]
+Ichitaro
+"But on the other hand, there are also people who show their distrust openly, like Dr. Kazami."
+
+[stg_090b.75888]
+Reika
+"The people of your world seem to be very wary and hostile toward the unknown."
+
+[stg_090b.75968]
+Ichitaro
+"One theory has it that the history of discord between Naturals and Coordinators is to blame, but..."
+
+[stg_090b.76080]
+Ichitaro
+"If you go on about that in this Multiverse, there'll be no end to it."
+
+[stg_090b.76160]
+Sirius
+"Humans, and those who are not..."
+
+[stg_090b.76208]
+Silvia
+(My brother and I have the blood of the Shadow Angels...)
+
+[stg_090b.76272]
+Silvia
+(Apollo's keeping quiet about it for us, but if everybody found out...)
+
+[stg_090b.76368]
+Sirius
+(When that day comes, we may have to leave {SQUAD}...)
+
+[stg_090b.76448]
+Apollo
+"Quit spacin' out, Sirius, Silvia. We've gotta get ready to go to space too."
+
+[stg_090b.76544]
+Silvia
+"I'm not spacing out!"
+
+[stg_090b.76592]
+Apollo
+"Then get fired up. The boss of the aliens is waitin' for us on the moon."
+
+[stg_090b.76672]
+Silvia
+"Y-yeah..."
+
+[stg_090b.76704]
+Silvia
+(Could it be that Apollo... was being considerate to my brother and me...?)
+
+[stg_090b.76784]
+Sirius
+(With him, of all people, I think that is hardly possible...)
+
+[stg_090b.76864]
+Apollo
+"...Speakin' of enemy aliens, where's Marin?"
+
+[stg_090b.76928]
+Uchuta
+"He's looking at the sea, same as always."
+
+[stg_090b.76992]
+{HERO}
+"Marin... I wonder if he is looking at the Earth's sea, and remembering S-1..."
+
+[stg_090b.77088]
+{HERO}
+"Ya say that, Uchuta, but... are ya sure ya wouldn't bat an eye if Teral thanked ya to yer face?"
+
+[stg_090b.77200]
+Uchuta
+"W-well, that's..."
+
+[stg_090b.77232]
+Tsugumi
+"He's so alluring sometimes that it makes your heart skip a beat."
+
+[stg_090b.77312]
+Mel
+"But I'm so glad... It looks like Kappei was able to make up with his friend."
+
+[stg_090b.77392]
+{HERO}
+"I heard from Toshiya an' Banjo that that Kozuki kid went at it pretty hard with the Jin family."
+
+[stg_090b.77504]
+Keiko
+"I was surprised too."
+
+[stg_090b.77536]
+Keiko
+"Kozuki used to see us as his enemies so much, and for him to get along so well with Mr. Teral, who's an alien, too..."
+
+[stg_090b.77648]
+Ichitaro
+"One theory has it that the history of discord between Naturals and Coordinators is to blame."
+
+[stg_090b.77744]
+{HERO}
+"That's so small-minded... If ya go on about that in this Multiverse, there'll be no end to it."
+
+[stg_090b.77824]
+{HERO}
+"Me, if it's with Teral, I wouldn't even mind goin' on a date."
+
+[stg_090b.77904]
+Reika
+"Isn't that a problem that comes before what star he was born on...?!"
+
+[stg_090b.77952]
+Apollo
+"Quit spacin' out, Sirius, Silvia. We've gotta get ready to go to space too."
+
+[stg_090b.78048]
+Mel
+"Marin... I wonder if he's looking at the Earth's sea, and remembering S-1..."
+
+[stg_090b.78144]
+Marin
+"......"
+
+[stg_090b.78176]
+Aphrodia
+"......"
+
+[stg_090b.78208]
+Marin
+"...It's beautiful..."
+
+[stg_090b.78240]
+Aphrodia
+"Yes... The nature that our home, S-1, has lost is here on this Earth."
+
+[stg_090b.78336]
+Marin
+"You've heard from Dr. Quinstein about what the Earth and S-1 are to each other, haven't you?"
+
+[stg_090b.78416]
+Aphrodia
+"...Yes..."
+
+[stg_090b.78448]
+Marin
+"Aphrodia... I'm going."
+
+[stg_090b.78496]
+Marin
+"Because we stopped Operation Earth Flood, this planet may not become S-1..."
+
+[stg_090b.78592]
+Marin
+"But if the war goes on like this, this beautiful nature will be lost, and the Earth will meet the same fate as S-1."
+
+[stg_090b.78704]
+Aphrodia
+"Marin..."
+
+[stg_090b.78736]
+Marin
+"I've got no words to say to you. But I'm sure this beautiful sea will tell you something."
+
+[stg_090b.78832]
+Marin
+"Let's meet again, Aphrodia. I want to talk with you then."
+
+[stg_090b.78912]
+Marin
+"Think about it once more, while you look at this sea. About what you can do, and what you ought to do."
+
+[stg_090b.78992]
+Aphrodia
+"...Very well..."
+
+[stg_090b.79024]
+Marin
+"So long."
+
+[stg_090b.79056]
+Aphrodia
+"...Do not die, Marin..."
+
+[stg_090b.79120]
+Bright
+"Captain Ramius... First I'd like to hear the reason why you regard Chairman Dullindal as a danger."
+
+[stg_090b.79248]
+Murrue
+"......"
+
+[stg_090b.79280]
+Quattro
+"The New Federation and PLANT..."
+
+[stg_090b.79312]
+Quattro
+"I think your baffling actions came from the very fact that you couldn't agree with either of them."
+
+[stg_090b.79408]
+Murrue
+"It's just as you say."
+
+[stg_090b.79440]
+Murrue
+"But we don't have any firm proof of how dangerous the Chairman is either."
+
+[stg_090b.79552]
+Murrue
+"What's known of the Chairman's actions up to now is something many people can accept, even if he went a little too far."
+
+[stg_090b.79680]
+Holland
+"Even that thing with the songstress's double, if you call it political maneuvering, that's all it is."
+
+[stg_090b.79776]
+Jamil
+"But you showed yourselves opposed to PLANT, and you have fought with just a single ship."
+
+[stg_090b.79856]
+Jamil
+"I don't think that you took action over nothing more than a vague doubt..."
+
+[stg_090b.79936]
+Murrue
+"...We didn't reveal it in that broadcast, but the real Lacus was once attacked by Coordinator assassins."
+
+[stg_090b.80064]
+Sara
+"If they were Coordinator assassins, then..."
+
+[stg_090b.80112]
+Jamil
+"You say that the one behind it was Chairman Dullindal?"
+
+[stg_090b.80160]
+Kira
+"...There's no proof. That's why we couldn't say it there."
+
+[stg_090b.80240]
+Murrue
+"But once you look at the Chairman with doubt, everything he does starts to seem as if there's something behind it."
+
+[stg_090b.80352]
+Holland
+"Isn't that just you being fixated on it?"
+
+[stg_090b.80400]
+Murrue
+"It may be only natural for you to think so."
+
+[stg_090b.80448]
+Murrue
+"But what we feared the most is that people who might become the Chairman's enemies are quietly being disposed of."
+
+[stg_090b.80560]
+Quattro
+"The attempt on Lacus Clyne's life that you just mentioned, and then Athrun's case..."
+
+[stg_090b.80640]
+Murrue
+"That's why we became unable to believe what he says."
+
+[stg_090b.80720]
+Kira
+"As we told you just now, we don't have any firm proof in our hands."
+
+[stg_090b.80800]
+Kira
+"But we couldn't turn our eyes away from that vague anxiety anymore."
+
+[stg_090b.80896]
+Murrue
+"And it was the same not only with Chairman Dullindal, but with the New Federation too."
+
+[stg_090b.80976]
+Murrue
+"We couldn't agree with either of the world's two great camps, so we had no choice but to take action ourselves."
+
+[stg_090b.81104]
+Heizaemon
+"I see... So that's the reason for all those actions o' yers..."
+
+[stg_090b.81168]
+Murrue
+"Yes..."
+
+[stg_090b.81200]
+Bright
+"To be sure, with only what you've told us, I think it's too early to doubt the Chairman's actions."
+
+[stg_090b.81296]
+Heizaemon
+"But we've seen the dark side o' PLANT with our own eyes too."
+
+[stg_090b.81360]
+Heizaemon
+"Even put together with yer story, it's still weak as grounds for convincin' others, but..."
+
+[stg_090b.81472]
+Heizaemon
+"we've sure got doubts too, that go beyond a hunch or a nasty suspicion."
+
+[stg_090b.81552]
+Elchi
+"In fact, Chairman Dullindal had given orders to get rid of us in today's battle."
+
+[stg_090b.81648]
+Elchi
+"That alone makes it certain that he's our enemy, even if the public thinks he's a champion of justice!"
+
+[stg_090b.81744]
+Holland
+"It's like Elchi says. Whatever the public says, as long as that man means to fight, we've got to take him on."
+
+[stg_090b.81856]
+Murrue
+"We're a target of the Chairman's attacks as well."
+
+[stg_090b.81920]
+Murrue
+"And we'll support your fight, for you act for the sake of peace, beyond every organization and nation."
+
+[stg_090b.82032]
+Quattro
+"Understood, Captain Ramius."
+
+[stg_090b.82080]
+Quattro
+"Even if we don't mean to approve of what you did in the past, right now we have one and the same goal."
+
+[stg_090b.82176]
+Heizaemon
+"As I told ye before, we've hurt each other out o' misunderstandin' and prejudice, once."
+
+[stg_090b.82256]
+Heizaemon
+"So as not to repeat that mistake, let's go beyond what's happened till now, and join hands."
+
+[stg_090b.82368]
+Murrue
+"Thank you very much."
+
+[stg_090b.82416]
+Holland
+"...Come to think of it, it's a ridiculous story. We've been thinking about joining hands with the Coralians and the aliens..."
+
+[stg_090b.82544]
+Holland
+"and yet with our own fellow humans, we were looking at each other with eyes that were hard as stone."
+
+[stg_090b.82640]
+Murrue
+"It's the same for us."
+
+[stg_090b.82672]
+Murrue
+"Now I'm painfully aware of how foolish it was to just fight in the name of our convictions, without trying to say it all in words."
+
+[stg_090b.82784]
+Quattro
+"But as long as we can't read Chairman Dullindal's true intentions, picking a fight with ZAFT now isn't a good idea."
+
+[stg_090b.82896]
+Jamil
+"The Spacenoid alliance is moving to defeat Logos and the New Federation, so we may ignore them for now."
+
+[stg_090b.83024]
+Heizaemon
+"The problem's Dr. Kazami."
+
+[stg_090b.83072]
+Heizaemon
+"The surprise attack failed, and he's brought our data to the aliens, so there's no gettin' around a hard fight from here on."
+
+[stg_090b.83200]
+Bright
+"The way Logos, the New Federation and the Spacenoids are fighting each other can be called an opportunity for the aliens too."
+
+[stg_090b.83312]
+Heizaemon
+"If every organization goes on fightin' separately like this, we can't win against the aliens..."
+
+[stg_090b.83424]
+Athrun
+"I see... So the Minerva went back to ZAFT."
+
+[stg_090b.83488]
+Kamille
+"At this rate, someday we may end up fighting Shinn and the others..."
+
+[stg_090b.83584]
+Athrun
+"If he chose that for himself, then I suppose it can't be helped..."
+
+[stg_090b.83664]
+Eiji
+"Athrun! You're gonna settle fighting Shinn with a simple 'it can't be helped'?"
+
+[stg_090b.83760]
+Athrun
+"It's not that."
+
+[stg_090b.83792]
+Athrun
+"Having fought as ZAFT, and as {SQUAD}, and together with Kira and the others, there's something that I've understood..."
+
+[stg_090b.83888]
+Athrun
+"It's that each of them has their own idea of what's right."
+
+[stg_090b.83952]
+Luna
+"You mean that PLANT and the New Federation, they're all justice?"
+
+[stg_090b.84016]
+Athrun
+"To those who believe in it, yes."
+
+[stg_090b.84064]
+Athrun
+"So if Shinn and Lunamaria believe in the Chairman's words, I suppose that we'll have to fight."
+
+[stg_090b.84176]
+Kamille
+"......"
+
+[stg_090b.84208]
+Athrun
+"But Shinn's the same as I once was..."
+
+[stg_090b.84256]
+Athrun
+"He doesn't know what he should believe in anymore, and so he has to cling to something."
+
+[stg_090b.84368]
+Loran
+"Now that you mention it, Shinn... He was like that too when he let that girl Stellar go."
+
+[stg_090b.84464]
+Loran
+"He said that the Chairman had forgiven him, so what he did wasn't wrong..."
+
+[stg_090b.84544]
+Sochie
+"But that time Kamille scolded him, and he thought better of it."
+
+[stg_090b.84624]
+Kamille
+"But too many things have happened to Shinn since then..."
+
+[stg_090b.84688]
+Kamille
+"Stellar's death, and what happened with Orb, and everything about this Multiverse..."
+
+[stg_090b.84768]
+Athrun
+"The last war left scars on Shinn's heart... I hear that he joined ZAFT to escape from the pain of those scars."
+
+[stg_090b.84896]
+Harry
+"Unless he gets over that pain, he will probably not be able to break out of the frame that is ZAFT."
+
+[stg_090b.85008]
+Athrun
+"Maybe the Chairman knows all of that, and deals with Shinn accordingly."
+
+[stg_090b.85104]
+Loran
+"You mean that he's using Shinn?"
+
+[stg_090b.85152]
+Kira
+"If that's so, I don't think I can forgive Chairman Dullindal..."
+
+[stg_090b.85232]
+Amuro
+"You are...?"
+
+[stg_090b.85264]
+Athrun
+"Let me introduce him. This is Kira Yamato."
+
+[stg_090b.85312]
+Kira
+"I'm pleased to meet you."
+
+[stg_090b.85344]
+Kamille
+"So this person's the pilot of the Freedom..."
+
+[stg_090b.85392]
+Kira
+"Kamille... I heard your words from Captain Harry."
+
+[stg_090b.85456]
+Kamille
+"Oh..."
+
+[stg_090b.85488]
+Kira
+"Whether it's right or whether it's not, a person can only do what they must do..."
+
+[stg_090b.85584]
+Kamille
+"That's what I said to Shinn..."
+
+[stg_090b.85632]
+Kira
+"I kept thinking about what it meant... And I finally understood what it is I have to do..."
+
+[stg_090b.85728]
+Kira
+"I'd been running away all this time. From the fact that people get hurt because I fight..."
+
+[stg_090b.85808]
+Kira
+"Even if I don't aim at the cockpit or the engine, somebody gets hurt because I fight... I'd turned my eyes away from that."
+
+[stg_090b.85920]
+Amuro
+"...It's war, after all. I don't mean to settle it with a simple 'it can't be helped,' but it's a fact that there's no other way to put it."
+
+[stg_090b.86032]
+Kira
+"I don't think that I'll be forgiven with those words either, and I'm not going to say that I want to be forgiven..."
+
+[stg_090b.86144]
+Kira
+"But I won't stop walking... Even if it means hurting someone, this is my fight..."
+
+[stg_090b.86256]
+Kira
+"And if someone resents me and hates me for it, I'll keep on walking, with that pain inside me."
+
+[stg_090b.86352]
+Harry
+"So that is the answer that you have found."
+
+[stg_090b.86392]
+Kira
+"Yes."
+
+[stg_090b.86416]
+Harry
+"It is you yourself who will decide whether it is right. But it seems that we can fight together with you as you are now, Kira Yamato."
+
+[stg_090b.86528]
+Kira
+"Thank you very much."
+
+[stg_090b.86560]
+Kamille
+"I'd like Shinn to hear those words of yours..."
+
+[stg_090b.86624]
+Kira
+"Shinn Asuka... He's the pilot of the Impulse, who fought me."
+
+[stg_090b.86704]
+Kamille
+"I think he's lost right now too. That's why I'd like you to meet him, since you say you've found your answer."
+
+[stg_090b.86832]
+Kira
+"All right, Kamille. I'd like to talk with him too."
+
+[stg_090b.86912]
+Athrun
+(Shinn... I came back to {SQUAD}... When we next meet, it'll surely be on the battlefield...)
+
+[stg_090b.87008]
+Athrun
+(I want to talk with you too. I want you and Rey to know what it is that I've found...)
+
+[stg_090b.87104]
+Neo
+"I didn't know how it'd turn out for a while there, but it looks like they'll let us join after all..."
+
+[stg_090b.87184]
+Banjo
+"It's been a while, Colonel Lorrnoke. How's your health?"
+
+[stg_090b.87264]
+Neo
+"I'm doing fine, thanks to you. Though I'm in Orb's military now, so it's an Orb colonel you're talking to."
+
+[stg_090b.87360]
+Gavane
+"Do you know him, Banjo?"
+
+[stg_090b.87408]
+Banjo
+"This is Colonel Neo Lorrnoke. He's the former commander of Phantom Pain."
+
+[stg_090b.87488]
+Eiji
+"Is he the one who was in the purple Windam?"
+
+[stg_090b.87552]
+Neo
+"Well... That's in the past. Spare me the grudges at this point."
+
+[stg_090b.87616]
+Luna
+"Why's he on board the Archangel?"
+
+[stg_090b.87680]
+Banjo
+"Because he wasn't originally Neo Lorrnoke."
+
+[stg_090b.87728]
+Banjo
+"His real name is Mu La Flaga. He's the man who fought together with the Archangel in the war two years ago."
+
+[stg_090b.87824]
+Neo
+"Cut it out. My memory hasn't come back yet."
+
+[stg_090b.87888]
+Eiji
+"You mean this old guy's got amnesia?"
+
+[stg_090b.87936]
+Neo
+"Old guy..."
+
+[stg_090b.87968]
+Neo
+"I guess I'm at the age where it can't be helped if they call me that..."
+
+[stg_090b.88016]
+Banjo
+"The Colonel had lost his memory, and Logos made him over into a person called Neo Lorrnoke, and added him to their forces."
+
+[stg_090b.88128]
+Banjo
+"I was following the movements of Logos, so I had data on him too..."
+
+[stg_090b.88208]
+Banjo
+"I recovered him when he was wounded in the battle with the Chiram, and brought him to the Archangel."
+
+[stg_090b.88288]
+Neo
+"I'm grateful to you for that. Let me thank you once again."
+
+[stg_090b.88352]
+Banjo
+"There's no need for that. From today we're all members of {SQUAD}, after all."
+
+[stg_090b.88432]
+Banjo
+"More importantly, what about that girl?"
+
+[stg_090b.88464]
+Neo
+"She's behind the lines for now. I couldn't very well bring her to the front."
+
+[stg_090b.88560]
+Banjo
+"If that's what you've judged, then it must be for the best."
+
+[stg_090b.88640]
+Luna
+"What are you talking about?"
+
+[stg_090b.88672]
+Banjo
+"I'm sorry, Luna. Let me keep it a secret for a little longer."
+
+[stg_090b.88736]
+Banjo
+"But I believe that the day when I can tell you is sure to come."
+
+[stg_090b.88800]
+Toga
+"If you say so, Banjo, then we'll look forward to that day."
+
+[stg_090b.88880]
+Banjo
+(Shinn... I hope that when it comes, you'll be walking together with us...)
+
+[stg_090b.88960]
+Banjo
+"I was following the movements of Logos, so I had data on him too..."
+
+[stg_090b.89040]
+Neo
+"I've got one question. Is Shinn Asuka here?"
+
+[stg_090b.89104]
+Toga
+"He went back to the main ZAFT force."
+
+[stg_090b.89152]
+Eiji
+"Do you want something from him?"
+
+[stg_090b.89184]
+Neo
+"Yeah, sort of..."
+
+[stg_090b.89216]
+Neo
+(I thought that I could meet him if I came to {SQUAD}, but... Maybe I've lost my chance to apologize...)
+
+[stg_090b.89344]
+Rie
+"...We searched his private room, and found that Dr. Kazami had been leaking {SQUAD}'s information to the outside since quite a while ago."
+
+[stg_090b.89456]
+Gengoro
+"And all of that was being sent to the aliens..."
+
+[stg_090b.89520]
+Minako
+"But if he'd come to hate us, he could've gone to the New Federation or PLANT, so why does he go to the aliens?!"
+
+[stg_090b.89648]
+Minako
+"Is the Doctor abandoning not just us, but the Earth too?!"
+
+[stg_090b.89728]
+Marin
+"Exactly."
+
+[stg_090b.89760]
+Toshiya
+"Marin..."
+
+[stg_090b.89792]
+Marin
+"I'm a scientist of sorts too, so I can tell... The Doctor must have lost his heart by burying himself in his research."
+
+[stg_090b.89904]
+Toshiya
+"Like when he tried to sacrifice the Shadow Angel kid for his research on Space-Time Control..."
+
+[stg_090b.89984]
+Marin
+"The Doctor despaired... At the enormous crisis of the Space-Time Collapse..."
+
+[stg_090b.90064]
+Marin
+"To escape from that, he must have left in search of even more knowledge and technology."
+
+[stg_090b.90160]
+Daisuke
+"So his goal's to get hold of the science and technology of... of aliens from beyond the Earth..."
+
+[stg_090b.90224]
+Minako
+"But I can't believe it... The Doctor fought along with us for the peace of the Earth too..."
+
+[stg_090b.90320]
+Kiraken
+"That Black Charisma put him up to it, that's what changed the Doctor's heart!"
+
+[stg_090b.90416]
+Julie
+"...I'll kill him."
+
+[stg_090b.90448]
+Kappei
+"Wh-what's gotten into you, big bro Julie?!"
+
+[stg_090b.90512]
+Julie
+"Whatever the reason, I can't forgive the Doctor for ignoring the ethics of a scientist, and betraying us."
+
+[stg_090b.90624]
+Rie
+"But..."
+
+[stg_090b.90640]
+Julie
+"Even if Black Charisma did put him up to it, it was the Doctor himself who gave in to the temptation."
+
+[stg_090b.90736]
+Kappei
+"But y'know... You don't have to go talkin' about killin' him all of a sudden..."
+
+[stg_090b.90800]
+Kiraken
+"That's right! Ye looked up to the Doctor more than anybody, didn't ye?!"
+
+[stg_090b.90880]
+Julie
+"......"
+
+[stg_090b.90912]
+Julie
+"Everybody... prepare yourselves for just this one thing. The Doctor's gone over to the Skullmoon Alliance with all of our data."
+
+[stg_090b.91032]
+Toshiya
+"!"
+
+[stg_090b.91056]
+Julie
+"Unless we kill the Doctor... there's no way that we can win against them...!"
+
+[stg_090b.91136]
+Ichitaro
+"Father...! It looks like there's movement around the Logos base on the moon."
+
+[stg_090b.91216]
+Gengoro
+"The generating facility... The place where D.O.M.E. sleeps. What's the situation?"
+
+[stg_090b.91296]
+Ichitaro
+"It looks like the ZAFT forces have begun to advance on the base."
+

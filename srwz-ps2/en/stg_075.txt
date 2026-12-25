@@ -1,0 +1,2300 @@
+[stg_075.49792]
+Federation Captain
+"All units have taken up their positions."
+
+[stg_075.49840]
+Federation Captain
+"Just to be on the safe side, we've also deployed three battalions in the surrounding area."
+
+[stg_075.49920]
+Bloodman
+"I'll command the experiment in person. I can't let Dewey and Scirocco go on acting as if they own the place forever."
+
+[stg_075.50048]
+Roberto
+"Damned New Federation... They burned down the Chiram, and now they act like a friendly nation..."
+
+[stg_075.50128]
+Roberto
+"And on top of that, they invite us here, and run an experiment with the Space-Time Control Device. What are they playing at?"
+
+[stg_075.50224]
+Henry
+"Why don't we just go ahead and destroy that device?"
+
+[stg_075.50288]
+Roberto
+"That's what I feel like doing, but even I know that'd be a bad idea."
+
+[stg_075.50352]
+Henry
+"...Now that we've lost the Singularities and Project D, what's going to become of the Chiram...?"
+
+[stg_075.50448]
+Roberto
+(But no matter what happens, I'll live on, and claw my way up... Even if the Chiram fall...)
+
+[stg_075.50560]
+Bloodman
+"Heh heh heh... You Chiram, I'll soon make you see the Federation's power."
+
+[stg_075.50640]
+Bloodman
+"Once they see our Space-Time Control Technology with their own eyes, even they will give up and submit to the New Federation."
+
+[stg_075.50752]
+Titans
+"A fleet is approaching this area!"
+
+[stg_075.50800]
+Bloodman
+"What...? Is another Chiram unit coming?"
+
+[stg_075.50864]
+Federation Captain
+"No, sir! That's {SQUAD}!"
+
+[stg_075.50912]
+Roberto
+"{SQUAD}! The unit with the Singularity?!"
+
+[stg_075.50960]
+Bloodman
+"Why?! Why did they know about this experiment?!"
+
+[stg_075.51040]
+Bloodman
+"Damned Chiram...! Did they leak the information to them?!"
+
+[stg_075.51120]
+Maaie
+"Hey, is that the New Federation's president, barking away over there?!"
+
+[stg_075.51200]
+Lieea
+"No waaay! That's a real big shot!"
+
+[stg_075.51248]
+Kei
+"So the information was right. Then that Chiram unit must be the audience for the experiment."
+
+[stg_075.51344]
+Olson
+"What shall we do? As I see it, the Space-Time Control Device is loaded on that transport."
+
+[stg_075.51424]
+Elchi
+"Nothing good's going to come of letting those guys have a thing like that!"
+
+[stg_075.51504]
+Holland
+"They're wakin' up the Coralian with the technology to control space-time. We can't just leave it alone."
+
+[stg_075.51616]
+Jamil
+"The New Federation must know that the Chiram's Project D has come to a standstill."
+
+[stg_075.51712]
+Jamil
+"So by showing off their own country's technology, they mean to force the Chiram and the other nations to submit to them."
+
+[stg_075.51808]
+Garrod
+"Do they mean to rule the whole world with that device?!"
+
+[stg_075.51872]
+Jiron
+"All right! Let's go and smash up a dangerous thing like that ourselves!"
+
+[stg_075.51952]
+Gainer
+"But without that device, how are we going to stop Space-Time Collapse?"
+
+[stg_075.52032]
+Gain
+"As far as that goes, all we can do is believe in that Dr. Bear's research."
+
+[stg_075.52112]
+{HERO}
+"If worst comes to worst, we'll have Kei an' Olson, the Singularity duo, do somethin' about it."
+
+[stg_075.52192]
+Kei
+"Is it okay to decide that so easily?"
+
+[stg_075.52240]
+{HERO}
+"I said if worst comes to worst. Don't get too worked up about it."
+
+[stg_075.52304]
+Lowen
+"Right now, stopping the New Federation from running wild comes first...!"
+
+[stg_075.52368]
+Shaya
+"Then it's settled. We're going to destroy the Space-Time Control Device on that transport."
+
+[stg_075.52448]
+Olson
+"Reinforcements will most likely come from the surrounding area too. Let's shoot down the target quickly."
+
+[stg_075.52528]
+Talho
+"We're counting on you, Doggie! Show us how ready for it you are!"
+
+[stg_075.52608]
+Moondoggie
+"Y-yeah! Leave it to me!"
+
+[stg_075.52656]
+Bloodman
+"Intercept them! Protect the Space-Time Control Device, no matter what!"
+
+[stg_075.52736]
+Roberto
+"Heh heh heh... You Singularity! You're the very picture of a moth to the flame!"
+
+[stg_075.52816]
+Roberto
+"If I can only get hold of him, the New Federation won't be able to act so big! We're going to capture the Singularity!"
+
+[stg_075.52928]
+Fudo
+"...So they come."
+
+[stg_075.52960]
+Silvia
+"Hey! Why the Hypno-Sound, at a time like this?!"
+
+[stg_075.53024]
+Jun
+"High-dimensional quantum pattern confirmed! This is...?!"
+
+[stg_075.53088]
+Rena
+"It looks like it isn't just the puppets, a Shadow Angel's coming in person."
+
+[stg_075.53152]
+Apollo
+"This smell... I remember it! It's that guy Toma, who came when the world got smashed!"
+
+[stg_075.53232]
+Toma
+"Solar Wing... Do you, too, abhor that power...?"
+
+[stg_075.53280]
+Apollo
+"What?!"
+
+[stg_075.53312]
+Toma
+"The abominable power that shut us away in the infinite prison..."
+
+[stg_075.53376]
+Toma
+"You Wingless... If you would touch even a part of that forbidden power, then I shall grant you the punishment that befits you."
+
+[stg_075.53472]
+Toma
+"And the demons who dog our steps as well."
+
+[stg_075.53520]
+Michiru
+"There's a response on the radar! The Hyakki Empire is coming!"
+
+[stg_075.53584]
+Gura
+"The Space-Time Control Device... So it uses Dimensional Power in a limited way to cause a local Space/Time Oscillation."
+
+[stg_075.53680]
+Gura
+"To think that those humans had built such a thing."
+
+[stg_075.53760]
+Hidler
+"But Dr. Gura... This information... Can it be trusted?"
+
+[stg_075.53840]
+Gura
+"It's true that the story was brought to us by somebody we know nothing about. It never hurts to be careful."
+
+[stg_075.53936]
+Gura
+"But now that {SQUAD} and the Shadow Angels are on the move as well, there can be no doubt that it's true."
+
+[stg_075.54016]
+Hidler
+"But who is that fellow, who sends a message straight to our Science Fortress Island...?"
+
+[stg_075.54112]
+???
+(Heh heh heh... Heh heh heh heh heh...)
+
+[stg_075.54144]
+???
+(Welcome, Hyakki Empire. I am delighted that you have come.)
+
+[stg_075.54208]
+???
+(And you Shadow Angels as well. It would be no fun otherwise...)
+
+[stg_075.54288]
+Toma
+"...Someone is watching me...? Does a mere Wingless one sense my being...?"
+
+[stg_075.54384]
+Apollo
+"Quit lookin' the other way! If you've come here yourself, that suits me just fine!"
+
+[stg_075.54464]
+Apollo
+"I'm gonna make you give Baron back right here, the guy you took!"
+
+[stg_075.54528]
+Toma
+"Can you do that, I wonder, Solar Wing? You, who do not come even to the feet of your former strength..."
+
+[stg_075.54608]
+Apollo
+"You bastaaaaard!!"
+
+[stg_075.54640]
+Silvia
+"Calm down, Apollo! You can't beat him if you just let your emotions carry you away!!"
+
+[stg_075.54736]
+Shaya
+"The Shadow Angels and the demons too?! What on earth are we supposed to do?!"
+
+[stg_075.54816]
+Ryoma
+"It looks like the Hyakki Empire's after us and the Shadow Angels...!"
+
+[stg_075.54880]
+Sirius
+"But the Shadow Angels will attack everyone."
+
+[stg_075.54944]
+Adette
+"What a pain! At times like this, ya just take on whoever comes at ya first!"
+
+[stg_075.55040]
+Olson
+"But what we're after is the Space-Time Control Device, and nothing else! Don't forget that!"
+
+[stg_075.55120]
+???
+(I pray for your success, {SQUAD}. For they are not the only guests that I have invited.)
+
+[stg_075.55216]
+Gidget
+"There's something on the radar! Something's coming from the sky!"
+
+[stg_075.55280]
+Moondoggie
+"M-more enemies?!"
+
+[stg_075.55328]
+Hikaru
+"The aliens' allied army!"
+
+[stg_075.55360]
+Marin
+"Aldebaran! Is Aphrodia here too?!"
+
+[stg_075.55424]
+Matthieu
+"For real?! Now those are some guests that I'm not happy to see at all!"
+
+[stg_075.55488]
+Butcher
+"Hoooh ho ho, what fun, what fun! To have such a lineup all together... It's a real party!"
+
+[stg_075.55584]
+Teral
+"To think that the head of the Earth's largest organization and one half of {SQUAD}, who stand in our way, are in the same place..."
+
+[stg_075.55680]
+Aphrodia
+"The person who sent the message to Skullmoon Base seems to want them crushed."
+
+[stg_075.55792]
+Teral
+"Then that person... belongs to an organization that is hostile to them."
+
+[stg_075.55856]
+Butcher
+"That doesn't matter in the least. It's a party, after all... Let us enjoy it to the full."
+
+[stg_075.55952]
+Gizzar
+"Then, Lord Butcher... your orders on the target of the attack."
+
+[stg_075.56016]
+Butcher
+"All of them, of course! Smash the army of the Earth, and the demons, and {SQUAD} too!"
+
+[stg_075.56096]
+Gizzar
+"Gyoi, Butcher!"
+
+[stg_075.56144]
+Duke
+"Everybody, be careful! Even among the aliens, the Gaizok attack anything that they set eyes on!"
+
+[stg_075.56256]
+Roger
+"As erratic as ever... It is unpleasant in the extreme."
+
+[stg_075.56320]
+Bloodman
+"What on earth is going on?! Why does one enemy after another keep coming?!"
+
+[stg_075.56416]
+Bloodman
+"Aren't the reinforcements here yet?!"
+
+[stg_075.56464]
+Federation Captain
+"Th-that's just it...! Demons and aliens have appeared in the surrounding area too, and there's fighting there as well!"
+
+[stg_075.56560]
+Bloodman
+"Y-you mean we're cut off?!"
+
+[stg_075.56608]
+???
+(Hmm... At this rate it is the Space-Time Control Device that is in a pinch. Then let us call in a counter.)
+
+[stg_075.56720]
+Mel
+"That goat mecha...! It's Ziene Espio!"
+
+[stg_075.56784]
+{HERO}
+"What the hell's that woman here for, at a time like this?!"
+
+[stg_075.56848]
+Ziene
+"That's some greeting, The Heat. But I haven't got the time to play with you and your wife today."
+
+[stg_075.56944]
+Mel
+"What do ya mean by that?!"
+
+[stg_075.56976]
+{HERO}
+"I told ya before that we ain't husband an' wife!"
+
+[stg_075.57040]
+Matthieu
+"That's what you're picking on?!"
+
+[stg_075.57088]
+Lowen
+"What is your purpose?! Why do you follow {HERO} and Mel around?!"
+
+[stg_075.57184]
+Ziene
+"I'll tell you, boy. A woman's wish is always one and the same..."
+
+[stg_075.57264]
+Ziene
+"To fight for the man she loves...! There's nothing else to it!"
+
+[stg_075.57328]
+{HERO}
+"Is Asakim around here too?!"
+
+[stg_075.57376]
+Ziene
+"Heh heh heh... Are you that ashamed of having screamed, The Heat?"
+
+[stg_075.57456]
+{HERO}
+"Too bad for you, sister...! When ya get to my age, there ain't any shame left in ya!"
+
+[stg_075.57552]
+Gainer
+"Is that how it is, Gain?!"
+
+[stg_075.57600]
+Gain
+"Don't lump Jamil and me together with {HERO}!"
+
+[stg_075.57664]
+{HERO}
+"Tell him from me, sister! No more sneaky tricks, he can come at me head-on!"
+
+[stg_075.57760]
+Ziene
+"That time will come soon enough. For now, just go on spreading that stuffy heat of yours around."
+
+[stg_075.57856]
+Ziene
+"Because the ones that I'm playing with today are our guests from space and the fallen angels."
+
+[stg_075.57936]
+Pierre
+"What's that lady thinking?!"
+
+[stg_075.57984]
+Lowen
+"I do not know her intentions, but it seems that she means to protect the Space-Time Control Device!"
+
+[stg_075.58064]
+Garrod
+"I don't know your story, but I haven't forgotten that you tricked {HERO} and us!"
+
+[stg_075.58160]
+Witz
+"If you're gonna protect that device, then we'll take care of the lot of you!"
+
+[stg_075.58240]
+Bloodman
+"{SQUAD}, the aliens, the Hyakki Empire, the Shadow Angels, and now some mystery group?!"
+
+[stg_075.58320]
+Bloodman
+"Why?! Why do so many enemies gather in this place, that was supposed to be top secret?!"
+
+[stg_075.58416]
+???
+(Pull yourself together, Bloodman. For you are the star of today's party.)
+
+[stg_075.58512]
+???
+(Now, please pop the cracker. For the sake of this world...)
+
+[stg_075.58592]
+Bloodman
+"Grrr...! If it's come to this, then I've got an idea of my own!"
+
+[stg_075.58672]
+Bloodman
+"At this rate the Space-Time Control Device will be stolen!"
+
+[stg_075.58736]
+Bloodman
+"If that's what is going to happen, then I'll cause a Space/Time Oscillation right here!"
+
+[stg_075.58816]
+Federation Captain
+"Mr. President! That's far too dangerous!"
+
+[stg_075.58880]
+Bloodman
+"There's no need to worry! This device is only a prototype, and can only cause a very small Space/Time Oscillation!"
+
+[stg_075.58992]
+Bloodman
+"Only this area will be thrown by the shift!"
+
+[stg_075.59056]
+Bloodman
+"Set the timer, and we escape! Hurry! This is an order!!"
+
+[stg_075.59136]
+Federation Captain
+"R-roger, sir!"
+
+[stg_075.59184]
+Toniya
+"Something's wrong with the transport! It looks like the crew's abandoning it and getting out!"
+
+[stg_075.59264]
+Sara
+"They're giving up the Space-Time Control Device?!"
+
+[stg_075.59312]
+Toma
+"Wingless ones... How foolish..."
+
+[stg_075.59344]
+Apollo
+"Hold it, Toma! I'm gonna slug you, an' get Baron back!"
+
+[stg_075.59424]
+Toma
+"Do you want this filthy Wingless one as much as that...?"
+
+[stg_075.59488]
+Baron
+"Apollo..."
+
+[stg_075.59520]
+Apollo
+"Baron!"
+
+[stg_075.59552]
+Silvia
+"Is that... Apollo's friend, who the Shadow Angels took?!"
+
+[stg_075.59616]
+Toma
+"Solar Wing... If you would save this one, then offer up a sacrifice..."
+
+[stg_075.59680]
+Apollo
+"A sacrifice?!"
+
+[stg_075.59712]
+Toma
+"Yes... Among you there are two who carry the blood of Apollonius and Celiane."
+
+[stg_075.59792]
+Reika
+"The bloodline of Celiane...!"
+
+[stg_075.59824]
+Rena
+"The descendants of Apollonius, the Shadow Angel who sided with the humans, and of Celiane, the one he loved... That's the royal house of Alicia..."
+
+[stg_075.59936]
+Silvia
+"In other words..."
+
+[stg_075.59968]
+Sirius
+"Silvia and I...!"
+
+[stg_075.60016]
+Apollo
+"D... Damn it! Like I could do a thing like that!!"
+
+[stg_075.60080]
+Toma
+"Heh heh... Even when you know what they truly are...?"
+
+[stg_075.60144]
+{HERO}
+"What the hell's goin' on?! What are those guys talkin' about?!"
+
+[stg_075.60208]
+Mel
+"Wait, Darling! The other {SQUAD}'s here!"
+
+[stg_075.60272]
+Toma
+"It would seem that I have played for too long... Yet..."
+
+[stg_075.60320]
+Silvia
+"It regenerated?!"
+
+[stg_075.60352]
+Apollo
+"If you still wanna go on, then I'll take you on till the bitter end!"
+
+[stg_075.60432]
+Apollo
+"I'm gonna beat you, an' get Baron back!"
+
+[stg_075.60496]
+{HERO}
+"What the hell's goin' on?! What are those guys talkin' about?!"
+
+[stg_075.60560]
+Bloodman
+"Damn it all! At this rate the Space-Time Control Device will be stolen!"
+
+[stg_075.60640]
+Mel
+"There's somethin' on the radar! The other {SQUAD}'s here!"
+
+[stg_075.60704]
+Eiji
+"Banjo! Looks like the information from your friend was right!"
+
+[stg_075.60784]
+Banjo
+(Even inside the New Federation, there are people who don't care for the way Bloodman's faction does things...)
+
+[stg_075.60880]
+Banjo
+(Thank you, Mizuki... I'm grateful for your cooperation.)
+
+[stg_075.60944]
+Amuro
+"So the Space-Time Control Device is loaded on that transport...!"
+
+[stg_075.61008]
+Shaya
+"Everybody, please listen! It looks like we've been misunderstanding you!"
+
+[stg_075.61104]
+Elchi
+"But it goes for both of us, so you'll forgive us, right?! Right?!"
+
+[stg_075.61168]
+Talia
+"I know! We're the ones who have to apologize!"
+
+[stg_075.61248]
+Heizaemon
+"Somebody's been makin' us dance to their tune! We found that out too!"
+
+[stg_075.61328]
+Bright
+"We've heard about the Space-Time Control Device too! We'll cover you!"
+
+[stg_075.61408]
+Jabby
+"It's no good anymore! Space-time is starting to warp around that transport!"
+
+[stg_075.61488]
+Shaya
+"What did you say?!"
+
+[stg_075.61520]
+Bloodman
+"You fools! It suits me fine that you've gathered here!"
+
+[stg_075.61584]
+Bloodman
+"The Space-Time Control Device has started up! Be blown away to the ends of the dimensions, the lot of you!"
+
+[stg_075.61680]
+Elchi
+"W-wait a minute! If the device has started up, does that mean this whole area's gonna shift?!"
+
+[stg_075.61776]
+Heizaemon
+"All machines, fall back! Get away as far as ye can!"
+
+[stg_075.61840]
+Jabby
+"I-it's no good! It's not a matter of distance!"
+
+[stg_075.61904]
+Kei
+"What do you mean, Jabby?!"
+
+[stg_075.61952]
+Jabby
+"This feeling...! It's the same as at the time of Break the World!"
+
+[stg_075.62032]
+Jabby
+"The whole world's going to be distorted!"
+
+[stg_075.62080]
+Mel
+"......"
+
+[stg_075.62112]
+{HERO}
+"What's wrong, Mel?! Did ya get hurt somewhere?!"
+
+[stg_075.62176]
+???
+"The Sphere of the Wounded Lion is responding to the Power of the Origin."
+
+[stg_075.62256]
+Renton
+"A person...?! There's somebody standing on the nose of the Garuda-class!"
+
+[stg_075.62320]
+???
+"Can you hear my voice...?"
+
+[stg_075.62368]
+???
+"Welcome, {SQUAD}. I am delighted that you have come to the party that I am hosting."
+
+[stg_075.62448]
+Mel
+"Aah... ah... aah..."
+
+[stg_075.62480]
+{HERO}
+"Mel! Hang in there, Mel!!"
+
+[stg_075.62528]
+Mel
+"Help me, Darling... Papa's... Papa's..."
+
+[stg_075.62592]
+Mel
+"It's gonna happen again, just like that time... Darling... help me..."
+
+[stg_075.62656]
+???
+"Yes...! Once more the world will be wrapped in confusion! In a chaos where all things are mixed together!!"
+
+[stg_075.62752]
+Lowen
+"Who are you?!"
+
+[stg_075.62784]
+Black Charisma
+"The Black Charisma..."
+
+[stg_075.62816]
+{HERO}
+"The Black Charisma?!"
+
+[stg_075.62848]
+Black Charisma
+"The world turns with you at its center. Let us meet again, {SQUAD}!"
+
+[stg_075.62928]
+Mel
+"Ah..."
+
+[stg_075.62944]
+{HERO}
+"MEEEEEEEEL!!"
+
+[stg_075.62976]
+Hidler
+"Blast it! To think that {SQUAD} would get the better of us yet again!"
+
+[stg_075.63040]
+Gura
+"We have no choice! Let us fall back here, Marshal Hidler!"
+
+[stg_075.63104]
+Ryoma
+"The Hyakki Empire's been chasing the Shadow Angels, and poking around the Innocent's domes..."
+
+[stg_075.63200]
+Ryoma
+"What are they after...? Does their coming here today have something to do with that, too...?"
+
+[stg_075.63280]
+Butcher
+"The Earthlings are getting to be not so bad, aren't they?"
+
+[stg_075.63360]
+Butcher
+"Perhaps I'll take them a little more seriously the next time I play with them."
+
+[stg_075.63440]
+Duke
+"Killer the Butcher... A terrible enemy, who toys with people's lives as if it were a game..."
+
+[stg_075.63520]
+Duke
+"What do the Gaizok attack the Earth for...?"
+
+[stg_075.63584]
+Aphrodia
+"Damn you, Earthlings...! Damn you, Marin!"
+
+[stg_075.63648]
+Aphrodia
+"If you people go on resisting, then we've got our own ideas! Don't you underestimate Aldebaran!"
+
+[stg_075.63760]
+Marin
+"Aphrodia... As long as you people fight out of hatred, you'll only make the people of S-1 unhappy."
+
+[stg_075.63856]
+Marin
+"Until you admit your own mistakes, I'm going to go on fighting you...!"
+
+[stg_075.63936]
+Teral
+"The Earthlings' fighting strength is still growing...!"
+
+[stg_075.64000]
+Teral
+"At this rate the galaxy will be wrapped in the flames of war! Can I not change history?!"
+
+[stg_075.64096]
+Ziene
+"Heh heh heh... What a pointless fight you've gone and fought..."
+
+[stg_075.64160]
+Lowen
+"What do you mean?!"
+
+[stg_075.64192]
+Ziene
+"You'll understand it all one day. But you can't get off the palm of his hand anymore."
+
+[stg_075.64288]
+{HERO}
+"Hold it, sister! We ain't done talkin'!"
+
+[stg_075.64352]
+Ziene
+"Don't be so impatient, we'll meet again! That is, if you don't get thrown beyond the dimensions!"
+
+[stg_075.64464]
+Lowen
+"What is that woman...?"
+
+[stg_075.64512]
+{HERO}
+"Asakim... What the hell are you thinkin'...?"
+
+[stg_075.64592]
+Roberto
+"You Singularity! I'll capture you without fail!"
+
+[stg_075.64656]
+Roberto
+"That's the way to save the Chiram!"
+
+[stg_075.64720]
+Olson
+"Captain Roberto... This isn't a problem of just one country..."
+
+[stg_075.64800]
+Olson
+"As long as you don't understand that, both the Chiram and the world will be destroyed."
+
+[stg_075.64880]
+Ryoma
+"Marshal Hidler, what are you people after?! Why do you chase the Shadow Angels?!"
+
+[stg_075.64960]
+Hidler
+"There's no need to tell the likes of you that!"
+
+[stg_075.65024]
+Hidler
+"But once that power is in our hands, this world will belong to the Hyakki Empire in the blink of an eye!"
+
+[stg_075.65120]
+Hidler
+"And you, who get in the way of that, will be disposed of right here!!"
+
+[stg_075.65200]
+Duke
+"Killer the Butcher! You devil, who toys with people's lives for your own desires! I'm your opponent!"
+
+[stg_075.65296]
+Butcher
+"So it's Grendizer... I'll take that head to King Vega, who is minding the house, as a present."
+
+[stg_075.65408]
+Duke
+"You people think that fighting's a game, and you're a menace to this universe! Your existence can't be forgiven!"
+
+[stg_075.65504]
+Roger
+"I have heard about your outrages from Kappei. And that you do not possess the intelligence to understand words, either."
+
+[stg_075.65616]
+Butcher
+"What's this? Here comes a noisy one... Dispose of him at once."
+
+[stg_075.65696]
+Roger
+"Unfortunately for you, I have not fallen so low that I would yield to a hedonist like you...!"
+
+[stg_075.65792]
+Roger
+"I shall deal with you in my own style!"
+
+[stg_075.65856]
+Marin
+"Aphrodia, stop fighting! Gattler's ambitions will make every last S-1er unhappy!"
+
+[stg_075.65952]
+Aphrodia
+"Shut up, Marin! Supreme Leader Gattler is the one who will give us a new home planet!"
+
+[stg_075.66048]
+Marin
+"Think about what you people are doing! It's built on the unhappiness of the people of Earth!"
+
+[stg_075.66144]
+Marin
+"Haven't the S-1ers got any pride?! Do you think that a method like invasion can be forgiven?!"
+
+[stg_075.66240]
+Aphrodia
+"I'm a soldier of Aldebaran! Everything I do is for the people of S-1!"
+
+[stg_075.66336]
+Marin
+"As if people could be happy with something that you got like that! That's why I'm going to fight you!"
+
+[stg_075.66448]
+Marin
+"For the people of two planets, of Earth and S-1!!"
+
+[stg_075.66512]
+Aphrodia
+"Grendizer! So this is the one that Princess Rubina loves!"
+
+[stg_075.66576]
+Duke
+(So this woman's Aphrodia... The commander of Aldebaran, whose secretary Rubina is...!)
+
+[stg_075.66672]
+Aphrodia
+"Princess Rubina...! As a soldier, I have to fight this man!"
+
+[stg_075.66752]
+Duke
+(Rubina... You're secretly fighting for peace too, at Skullmoon Base...)
+
+[stg_075.66832]
+Duke
+(What I aim for is the same. I'll stake this life of mine, and fight for the peace of the universe...!)
+
+[stg_075.66912]
+Teral
+"Duke Fleed! There is something that I will tell you too!"
+
+[stg_075.66976]
+Teral
+"I have kept my promise to Toshiya Dan! The prisoners who were to be made into Human Bombs are under my protection now!"
+
+[stg_075.67088]
+Duke
+"Commander Teral. I respect your sincerity."
+
+[stg_075.67152]
+Duke
+"But as long as you people attack the Earth, I'm going to fight you!"
+
+[stg_075.67216]
+Teral
+"That is just what I want! I too will fight for the future, as a soldier of Eldar!"
+
+[stg_075.67296]
+Teral
+"You, who abandoned your home planet! I do not accept the likes of you!"
+
+[stg_075.67376]
+Marin
+"I'm fighting for what I believe in!"
+
+[stg_075.67440]
+Marin
+"Teral, commander of Eldar! Can you be proud of the way you fight?!"
+
+[stg_075.67536]
+Teral
+"I can! My fight is a fight to protect the future of Eldar!"
+
+[stg_075.67616]
+Toma
+"On that day, twelve thousand years ago..."
+
+[stg_075.67648]
+Toma
+"On the crown of clouds that rose to the stratosphere, at dusk, as we gazed together at the prominences crossing the spots of the sun..."
+
+[stg_075.67760]
+Apollo
+"Wh-what are you saying?!"
+
+[stg_075.67808]
+Toma
+"And the morning when we gave ourselves up to the earth's love, and listened for the memories of the sea, written in a single drop of the falling rain..."
+
+[stg_075.67904]
+Toma
+"And the days when we gave ourselves up to the echoes of the world's beginning, beneath the Tree of Life..."
+
+[stg_075.67984]
+Apollo
+"Shut up! Quit talkin' nonsense!"
+
+[stg_075.68048]
+Toma
+"...So it is true, I am not reflected... in your eyes..."
+
+[stg_075.68112]
+Gainer
+"They say that Overdevil and the Early Overmen fought the Shadow Angels!"
+
+[stg_075.68208]
+Toma
+"You who use the kin of the devil... Have you touched upon the records of old...?"
+
+[stg_075.68272]
+Gainer
+"Why?! They're supposed to be different worlds, so why are the Shadow Angels in the Black History?!"
+
+[stg_075.68368]
+Toma
+"The answer to that has long since passed into oblivion... For us, it was the beginning of abominable days."
+
+[stg_075.68464]
+Toma
+"You who govern the laws of the world... Do you mean to shut us away once more in the infinite prison?"
+
+[stg_075.68544]
+Roger
+"What are you saying...?! Do you Shadow Angels know something...?!"
+
+[stg_075.68640]
+Toma
+"So you, too, are a cursed sinner, held captive in the prison..."
+
+[stg_075.68704]
+Toma
+"Then I shall bury you in the darkness, before that power intervenes."
+
+[stg_075.68768]
+Ziene
+"You're as handsome as ever, The Heat."
+
+[stg_075.68832]
+{HERO}
+"Outta my way, sister! It's Asakim I've got business with!"
+
+[stg_075.68896]
+Ziene
+"What a pity. That man's got all sorts of things to do!"
+
+[stg_075.68960]
+Ziene
+"But since you've come at me like this, today I'll be the one who makes you cry out."
+
+[stg_075.69056]
+{HERO}
+"Sorry, sister! I'm The Heat! I don't give a damn about pain!"
+
+[stg_075.69136]
+{HERO}
+"When I roar, it's hot enough to set your soul on fire!!"
+
+[stg_075.69200]
+Roberto
+"I've found you, Singularity! If I capture you here, I'll be the hero who saves the Chiram!"
+
+[stg_075.69296]
+Kei
+"This isn't the time to be talking about that!"
+
+[stg_075.69360]
+Kei
+"Quit thinking about nothing but your own promotion, and take a look at the world for once!!"
+
+[stg_075.69440]
+Olson
+"Stop fighting, Captain Roberto!"
+
+[stg_075.69488]
+Roberto
+"Olson D. Verne! So you're with Kei Katsuragi, are you?!"
+
+[stg_075.69584]
+Olson
+"It's dangerous to let the New Federation have the Space-Time Control Device! Stop helping them!"
+
+[stg_075.69680]
+Roberto
+"It's all for the survival of the Chiram! I won't have you butting in, when you abandoned your home country!"
+
+[stg_075.69776]
+Roberto
+"You won't get away, traitor! I'll shoot you down here, and capture you along with Kei Katsuragi!"
+
+[stg_075.69904]
+ 
+                            - Aboard the Archangel -
+
+[stg_075.69952]
+Kira
+"......"
+
+[stg_075.69968]
+Cagalli
+"How are you feeling, Kira?"
+
+[stg_075.70000]
+Kira
+"I'm all right now... I'm sorry I worried you."
+
+[stg_075.70048]
+Cagalli
+"Thank goodness... They say that even you would've been in danger if we'd found you a little later."
+
+[stg_075.70144]
+Kira
+"But the Freedom..."
+
+[stg_075.70176]
+Cagalli
+"Oh..."
+
+[stg_075.70192]
+Kira
+"Now that I've gone and lost it, I..."
+
+[stg_075.70240]
+Cagalli
+"What are you saying, Kira?! Never mind that now..."
+
+[stg_075.70304]
+Neo
+"'Scuse me."
+
+[stg_075.70336]
+Kira
+"Mu..."
+
+[stg_075.70368]
+Neo
+"Hey, hey... How many times do I have to tell you? I'm Neo Lorrnoke."
+
+[stg_075.70432]
+Neo
+"Well... I am borrowing these clothes from you guys."
+
+[stg_075.70480]
+Cagalli
+(So his memory still hasn't come back...)
+
+[stg_075.70528]
+Neo
+"So, I hear the Impulse got you."
+
+[stg_075.70576]
+Neo
+"Serves you right."
+
+[stg_075.70600]
+Kira
+"Huh...?"
+
+[stg_075.70624]
+Neo
+"The pilot of the Impulse's a kid who looks like the straight, never-say-die type... He's getting better and better."
+
+[stg_075.70720]
+Kira
+"...Have you met him?"
+
+[stg_075.70768]
+Neo
+"Yeah, once."
+
+[stg_075.70800]
+Neo
+"Having said that, I didn't keep my promise to him. So the next time we meet, I don't suppose I'll get off lightly."
+
+[stg_075.70896]
+Neo
+"But what's this ship up to? First you fight us, and now ZAFT's your enemy..."
+
+[stg_075.70992]
+Neo
+"On top of that, {SQUAD}'s split into friend and foe, and is having one big fight. I can't make head or tail of it..."
+
+[stg_075.71072]
+Kira
+"...I'm the same as you there..."
+
+[stg_075.71104]
+Neo
+"So, where's this ship headed next?"
+
+[stg_075.71152]
+Cagalli
+"Orb. We've got to repair the Archangel there."
+
+[stg_075.71232]
+Neo
+"Well, that's a surprise. You escaped from Orb, and now you're going back?"
+
+[stg_075.71312]
+Cagalli
+"Now that it's come out that the Seiran family is part of Logos and cooperated with the Sage Council, Orb has fallen into great confusion."
+
+[stg_075.71424]
+Cagalli
+"There's something I've got to do there..."
+
+[stg_075.71488]
+Neo
+"And what's that?"
+
+[stg_075.71520]
+Cagalli
+"Like I could tell you a thing like that...!"
+
+[stg_075.71568]
+Cagalli
+"You may be allowed to move freely aboard the ship, but if you insist that you're a Federation soldier, we'll have to treat you as one."
+
+[stg_075.71696]
+Neo
+"Oops, so you see right through me. I took you for a figurehead of a Representative, but you're better than I thought."
+
+[stg_075.71792]
+Cagalli
+"It's about time you left. There's an injured person in here."
+
+[stg_075.71856]
+Neo
+"Roger that. Now that I've put the princess in a bad mood, I'll make myself scarce."
+
+[stg_075.71936]
+Cagalli
+"Honestly... You can't let your guard down around him...! That side of him's just like Major Flaga!"
+
+[stg_075.72016]
+Cagalli
+"Kira... Are you bothered by what that man said?"
+
+[stg_075.72080]
+Kira
+"The pilot of that machine, the Impulse..."
+
+[stg_075.72144]
+Kira
+"It looks like he knew the pilot of the black machine that I fought at the Chiram's place..."
+
+[stg_075.72224]
+Cagalli
+"Stop thinking about it already...! You couldn't help beating that thing...!"
+
+[stg_075.72320]
+Kira
+"...But he couldn't forgive me... That feeling was giving him power..."
+
+[stg_075.72400]
+Kira
+"I thought that I mustn't fight like that, in a way where hatred calls up more hatred..."
+
+[stg_075.72496]
+Kira
+"But maybe the truth is... that I was only afraid of getting caught up in it myself..."
+
+[stg_075.72592]
+Cagalli
+"Kira..."
+
+[stg_075.72624]
+Kira
+"I take somebody's life, and then somebody bears a grudge against me, and I fight that person..."
+
+[stg_075.72704]
+Kira
+"Like the time when Athrun and I took the lives of each other's friends..."
+
+[stg_075.72784]
+Cagalli
+"......"
+
+[stg_075.72816]
+Kira
+"That's why I... fought without taking people's lives... or I meant to. But I couldn't do it after all..."
+
+[stg_075.72928]
+Kira
+"Even in the battles up to now, I think there were people who lost their lives indirectly, because of what I did..."
+
+[stg_075.73024]
+Kira
+"I'm sure that things like this will go on happening... What... should I do...?"
+
+[stg_075.73152]
+Murrue
+"Oh my... Did you come to visit Kira?"
+
+[stg_075.73200]
+Neo
+"That was the plan... But when I look at him, somehow... I can't help wanting to tease him..."
+
+[stg_075.73312]
+Murrue
+"And so you made Cagalli angry, and she threw you out. Is that about it?"
+
+[stg_075.73392]
+Neo
+"You see right through me... You're a captain, all right."
+
+[stg_075.73456]
+Neo
+"So, this Mu La Flaga..."
+
+[stg_075.73504]
+Murrue
+"Huh...?"
+
+[stg_075.73536]
+Neo
+"What is he to you?"
+
+[stg_075.73568]
+Murrue
+"......"
+
+[stg_075.73600]
+Murrue
+"...A comrade in arms... One who can't be replaced. But... he's gone now."
+
+[stg_075.73664]
+Neo
+"I see... I shouldn't have asked..."
+
+[stg_075.73712]
+Murrue
+"It's all right now..."
+
+[stg_075.73744]
+Neo
+(Mu La Flaga... huh...?)
+
+[stg_075.73808]
+ 
+                    - Chiram - Office of the President -
+
+[stg_075.73856]
+President
+"...Then you're saying that you'll formally apologize for the invasion of Chiram, as the representative of the New Earth Federation?"
+
+[stg_075.73952]
+Bloodman
+"On that matter, it's just as I've already stated in my inaugural speech."
+
+[stg_075.74016]
+Bloodman
+"The invasion of Chiram was the Sage Council's own decision, and the reorganized government means to build the same friendly relations with you as before."
+
+[stg_075.74144]
+President
+"And in return for that, you want our country's Space-Time Control Technology?"
+
+[stg_075.74208]
+Bloodman
+"Don't misunderstand me, please. It was also the old men's own decision to press your country to hand that over."
+
+[stg_075.74304]
+Bloodman
+"We, too, are going ahead with measures of our own against the danger of the Space-Time Collapse."
+
+[stg_075.74384]
+Bloodman
+"In fact, the New Federation too has completed a prototype of a device that causes a new Space/Time Oscillation to stabilize the Dimensional Boundary."
+
+[stg_075.74512]
+President
+"What...?"
+
+[stg_075.74528]
+Bloodman
+"I'll show you the experiment of running it. I'd like to raise the level of the device by exchanging our technologies."
+
+[stg_075.74656]
+President
+"You're saying that you'll provide Chiram with the Federation's Space-Time Control Technology?"
+
+[stg_075.74720]
+Bloodman
+"We owe Chiram something, too. And above all, if we're to save the world, this is no time to be concerned with a nation's face."
+
+[stg_075.74832]
+Bloodman
+"Am I wrong in what I say?"
+
+[stg_075.74896]
+President
+"......"
+
+[stg_075.74912]
+President
+"President Bloodman, we accept your proposal."
+
+[stg_075.74976]
+Bloodman
+"Then I formally invite Chiram to the experiment. We'll inform you of the date and time later."
+
+[stg_075.75088]
+President
+"Understood. Wishing for the prosperity of us both, I'll pray for the success of your country's experiment."
+
+[stg_075.75168]
+President
+"The prosperity of us both..."
+
+[stg_075.75200]
+Wesley
+"Mr. President... As long as the New Federation has a way to control space-time, we haven't got a moment to lose!"
+
+[stg_075.75296]
+Wesley
+"We should capture the deserters, Olson D. Verne and Kei Katsuragi, at once, put them under mind control, and carry out Space-Time Repair by the Singularities!"
+
+[stg_075.75424]
+Wesley
+"Now that Project D has collapsed, there's no other way to save the Chiram! Mr. President, please give the order to capture the Singularities!"
+
+[stg_075.75536]
+President
+"...There is another way to save the Chiram, too."
+
+[stg_075.75584]
+Wesley
+"What do you mean by that, sir?"
+
+[stg_075.75632]
+President
+"To come under the New Federation's umbrella."
+
+[stg_075.75664]
+Wesley
+"That's...!"
+
+[stg_075.75696]
+President
+"The New Federation wants fighting strength, for its war with PLANT too."
+
+[stg_075.75760]
+President
+"They must be showing us that experiment because they hope to annex us without bloodshed, by making a show of their national power."
+
+[stg_075.75888]
+President
+"It may even be that it was agents of the New Federation, with that in mind, who destroyed our country's Space-Time Control Device."
+
+[stg_075.76000]
+Wesley
+"Mr. President... What do you intend to do?"
+
+[stg_075.76048]
+President
+"If we go on with an endless war with the New Federation, it will be of no benefit to the nation..."
+
+[stg_075.76128]
+President
+"Above all, if the two of us go on crushing each other, it's possible that everything in the world will vanish."
+
+[stg_075.76224]
+Wesley
+"Then, Mr. President, you mean to let the Chiram..."
+
+[stg_075.76272]
+President
+"I haven't decided yet... ...But if no effective means of saving the world can be found..."
+
+[stg_075.76368]
+President
+"it can't be helped if we submit to the New Federation..."
+
+[stg_075.76416]
+Wesley
+"......"
+
+[stg_075.76448]
+President
+"First, we'll have them show us the New Federation's experiment. Send a company."
+
+[stg_075.76528]
+Wesley
+"Roger, sir."
+
+[stg_075.76560]
+President
+(Olson... It seems that I was wrong to trust you.)
+
+[stg_075.76624]
+President
+(It's all my responsibility. I have to make a decision, to protect the people of the Chiram...)
+
+[stg_075.76736]
+Renton
+"Then you met Gramps in Bellforest, Mr. Hayato?"
+
+[stg_075.76816]
+Hayato
+"Director Morita respects Mr. Axel from the bottom of his heart, you see."
+
+[stg_075.76896]
+Hayato
+"That's why he asked him for the Nirvash's board, and I took on the job of placing the order and transporting it."
+
+[stg_075.77008]
+Renton
+"So that's how it was... The Director could have told me..."
+
+[stg_075.77088]
+Hayato
+"The board isn't the only thing that I brought. ...This is a letter to you from Mr. Axel."
+
+[stg_075.77184]
+Renton
+"From Gramps, to me..."
+
+[stg_075.77232]
+Axel
+(...I'll skip the greetings. First of all, are you well...? Mr. Hayato's told me about what you've... or rather, what all of you have been doing.)
+
+[stg_075.77360]
+Axel
+(It seems that you've been through all sorts of things, but everything's still only halfway. Go at it as hard as you can, until you find the answer.)
+
+[stg_075.77472]
+Axel
+(I'm waiting in Bellforest. I'll be waiting the whole time for you to come home, together with that young lady...)
+
+[stg_075.77600]
+Renton
+"...Thank you, Gramps... I'll do my best..."
+
+[stg_075.77664]
+Renton
+"On the board that you made for me, together with Eureka and the Nirvash..."
+
+[stg_075.77760]
+Hayato
+"It's a fine thing, isn't it, family...?"
+
+[stg_075.77808]
+Hayato
+"Renton, my son is in the other {SQUAD}."
+
+[stg_075.77872]
+Renton
+"Have you got a child as big as that, Mr. Hayato?"
+
+[stg_075.77952]
+Hayato
+"I say my child, but he's adopted."
+
+[stg_075.78000]
+Hayato
+"His name's Katz... If you ever meet him, I'd like you to tell him that I'm doing fine, too."
+
+[stg_075.78096]
+Renton
+"All right, Mr. Hayato. ...I haven't talked much with Katz, but I'll tell him without fail."
+
+[stg_075.78192]
+Hayato
+"Karaba will look for Master Norb, whose whereabouts are unknown. I pray for your success."
+
+[stg_075.78272]
+Renton
+"Yes...!"
+
+[stg_075.78304]
+???
+"Renton..."
+
+[stg_075.78336]
+Renton
+"Wha...?!"
+
+[stg_075.78368]
+???
+"I've got something to say... Get everybody together on the Gekko-Go."
+
+[stg_075.78432]
+Renton
+"Y-yes, ma'am! Roger!!"
+
+[stg_075.78496]
+Garrod
+"Whoooa..."
+
+[stg_075.78528]
+Gainer
+"Wh-what does it mean, what Talho's done...?"
+
+[stg_075.78592]
+Bello
+"How would I know...?!"
+
+[stg_075.78640]
+Witz
+"So does that mean... that she got her heart broken after all...?"
+
+[stg_075.78704]
+Toniya
+"What century are you from?!"
+
+[stg_075.78752]
+Ennil
+"Only she knows how she feels... But I don't think that it's a small thing."
+
+[stg_075.78832]
+Talho
+"......"
+
+[stg_075.78864]
+Eureka
+"...You've changed... Talho, you've changed..."
+
+[stg_075.78928]
+Talho
+"No... I've gone back."
+
+[stg_075.78976]
+Eureka
+"......"
+
+[stg_075.79008]
+Talho
+"You know... I thought that maybe I'd just throw it all away... since a lot of it was hard..."
+
+[stg_075.79104]
+Talho
+"But when I tried this, it struck me. I hadn't really changed at all."
+
+[stg_075.79184]
+Talho
+"The way I thought back then, the way I felt back then... I've only gone back to that. It's funny, isn't it, really funny..."
+
+[stg_075.79280]
+Eureka
+"I think it's fine."
+
+[stg_075.79312]
+Eureka
+"Because to me it looks like you've changed, Talho. I'd changed too, before I noticed it myself."
+
+[stg_075.79424]
+Eureka
+"You've changed too, Talho... But that's not a scary thing. Tiffa and Rena and everybody else said so."
+
+[stg_075.79552]
+Talho
+"...Honestly... I'm no match for you. I really do envy you."
+
+[stg_075.79632]
+Holland
+"...So what are you up to? You got everybody together for the unveilin'?"
+
+[stg_075.79712]
+Gauli
+"I've heard that in Yapan, when somebody retires, they gather people and cut off their hair... Could it be that...?"
+
+[stg_075.79824]
+Benkei
+"Captain Gauli... That's the haircutting ceremony of the sumo wrestlers...!"
+
+[stg_075.79888]
+Adette
+"Too bad, Gauli. Looks like ya guessed wrong."
+
+[stg_075.79968]
+Talho
+"Actually, he's not that far off..."
+
+[stg_075.80016]
+Gauli
+"What do you mean?"
+
+[stg_075.80048]
+Holland
+"Don't tell me that you...! You're gonna quit Gekkostate?!"
+
+[stg_075.80128]
+Talho
+"Calm down. What I'm retiring from is the job of the Gekko-Go's main pilot."
+
+[stg_075.80224]
+Holland
+"Just like that...?! What's the reason?!"
+
+[stg_075.80272]
+Talho
+"For the sake of the future that you gave me. You see? There's a life in here..."
+
+[stg_075.80352]
+Holland
+"By a life, in your belly... You... You mean..."
+
+[stg_075.80400]
+Talho
+"It's your child."
+
+[stg_075.80432]
+Holland
+"...For real...?"
+
+[stg_075.80464]
+Papty
+"That's right... Talho has a baby in her tummy."
+
+[stg_075.80544]
+Papty
+"And that's why I told her that she'd better stop showing her navel, too."
+
+[stg_075.80624]
+Hap
+"I get it. So it's not just a new look."
+
+[stg_075.80688]
+Linck
+"What does it mean, Mome?"
+
+[stg_075.80736]
+Mome
+"Holland's going to be a papa soon. Though I don't really understand it, as I'm a robot."
+
+[stg_075.80832]
+Maeter
+"Mama's the mama, and Holland's the papa?!"
+
+[stg_075.80896]
+Maurice
+"That's not it. Holland's the papa, and Talho's the mama."
+
+[stg_075.80976]
+Holland
+"W-wait a second! A papa... I mean... This is a bit sudden..."
+
+[stg_075.81056]
+Mel
+"If ya don't like papa, then what are ya gonna have the kid call ya?! Huh? Huh?!"
+
+[stg_075.81136]
+Holland
+"H-how should I know...? I never even thought about it..."
+
+[stg_075.81184]
+Norman
+"Father... Sire... Daddy... Papan..."
+
+[stg_075.81232]
+Dorothy
+"Dad..."
+
+[stg_075.81264]
+Holland
+"Don't say it in that voice!"
+
+[stg_075.81296]
+Roger
+"Please forgive her, mister. Dorothy must have wanted to try out a word that she has learned."
+
+[stg_075.81392]
+Gain
+"But still..."
+
+[stg_075.81424]
+{HERO}
+"Well... how should I put it...?"
+
+[stg_075.81456]
+Holland
+"Y-you guys! What's with those faces?! What's with those eyes?!"
+
+[stg_075.81520]
+Gain
+"Oh, nothing... Thanks for having been such a good friend up to now, Holland."
+
+[stg_075.81600]
+{HERO}
+"Take care o' yourself over there. We ain't gonna forget ya."
+
+[stg_075.81664]
+Holland
+"What the hell's that?! Over where?!"
+
+[stg_075.81728]
+{HERO}
+"First of all, congratulations! Let's make that treat ya promised us the toast to your departure!"
+
+[stg_075.81824]
+Gain
+"'Popular model expecting. The father is her colleague, charismatic boarder Mr. H...' This is really going to liven things up."
+
+[stg_075.81936]
+Sara
+"Is that... supposed to be how they congratulate him?!"
+
+[stg_075.81984]
+Fudo
+"I suppose that they have mixed feelings about it."
+
+[stg_075.82032]
+Fudo
+"They are still green..."
+
+[stg_075.82064]
+Gainer
+(But in Gain's case... I'm pretty sure that he's got a child...)
+
+[stg_075.82144]
+Jamil
+"Congratulations, Holland. Let me give you my blessing."
+
+[stg_075.82208]
+Holland
+"You're the only one, Jamil, who just congratulates me like that..."
+
+[stg_075.82288]
+Jamil
+"It's the future that's made by you, who got over your pasts. I'm sure that it will be a hope for us."
+
+[stg_075.82384]
+Holland
+"Heh... Never mind the congratulations... You oughta take a look around you, too."
+
+[stg_075.82464]
+Holland
+"The way that girl feels about you... I won't let you say that you haven't noticed."
+
+[stg_075.82544]
+Jamil
+"......"
+
+[stg_075.82576]
+Hilda
+"Congratulations, Talho. ...But I wish you'd told us sooner."
+
+[stg_075.82656]
+Talho
+"I'm sorry, Hilda. I felt sort of shy about it..."
+
+[stg_075.82720]
+Shaya
+"Congratulations, Talho. That style suits you too."
+
+[stg_075.82800]
+Talho
+"Thank you, Shaya. ...And thank you for all the advice, Papty."
+
+[stg_075.82880]
+Papty
+"Please go on asking me anything you like. We'll all help."
+
+[stg_075.82960]
+Holland
+"I'm glad you feel that way, but there's no need for that."
+
+[stg_075.83008]
+Talho
+"Holland..."
+
+[stg_075.83040]
+Holland
+"Talho... Get off the Gekko-Go. From here on, our fight's gonna get even rougher... If anythin' happens..."
+
+[stg_075.83152]
+Talho
+"Then where should I go? Where's a safe place in this world...?"
+
+[stg_075.83232]
+Holland
+"That's..."
+
+[stg_075.83264]
+Talho
+"There's no such place anywhere. So I'm going to create a world... To protect this child..."
+
+[stg_075.83360]
+Talho
+"And not only this child. Maeter, and Maurice, and Linck, and Renton, and Eureka, I'll protect them all."
+
+[stg_075.83472]
+Holland
+"That's a whole lot of kids."
+
+[stg_075.83504]
+Talho
+"That's right... So you can't die. No matter what happens..."
+
+[stg_075.83584]
+Holland
+"I won't die. ...And I'm gonna protect 'em too."
+
+[stg_075.83648]
+Holland
+"The free liftin' that we love, and this world that we can go liftin' in. From the guys who're tryin' to smash it..."
+
+[stg_075.83760]
+Talho
+"Yeah..."
+
+[stg_075.83792]
+Holland
+"And you, who keep on lovin' an uncool guy like me, who's good for nothin' but liftin'."
+
+[stg_075.83872]
+Hap
+"But realistically speaking, Talho can't be the main pilot. What do we do?"
+
+[stg_075.83968]
+Ken-Goh
+"The Gekko-Go flies by catching the Trapar. There's a special knack to it, so we won't find a stand-in that easily..."
+
+[stg_075.84080]
+Moondoggie
+"I-I'll..."
+
+[stg_075.84112]
+Renton
+"Doggie..."
+
+[stg_075.84144]
+Moondoggie
+"I-I'll do it... I've got a ship's license, y'know."
+
+[stg_075.84208]
+Talho
+"That's news to me..."
+
+[stg_075.84240]
+Holland
+"Come to think of it, I feel like I might've heard about that..."
+
+[stg_075.84304]
+Moondoggie
+"I-I... Up to now, there wasn't a thing I could do durin' battles..."
+
+[stg_075.84384]
+Moondoggie
+"So anythin' will do! I wanna be of use... to everybody and to the world too!"
+
+[stg_075.84480]
+Gidget
+"I'll support Doggie too! Please let him do it!"
+
+[stg_075.84560]
+Hap
+"Well... why not...? With Doggie's skill at lifting, it might work out somehow..."
+
+[stg_075.84656]
+Ken-Goh
+"But the situation's what it is. I won't have you try it and then say that you can't do it. Are you ready for that?"
+
+[stg_075.84752]
+Moondoggie
+"Y-yes, sir!"
+
+[stg_075.84784]
+Talho
+"For the time being, I'll be right behind you, and I'll train you good and hard."
+
+[stg_075.84864]
+Kei
+(A child, huh...?)
+
+[stg_075.84880]
+Mimsy
+"Were you... thinking about that girl Athena, by any chance...?"
+
+[stg_075.84944]
+Kei
+"I guess so... It doesn't feel real, but I'm a father too, aren't I...?"
+
+[stg_075.85008]
+Mimsy
+"Kei..."
+
+[stg_075.85040]
+Olson
+"What's all this commotion?"
+
+[stg_075.85088]
+Mome
+"They say that Holland and Talho are going to have a baby."
+
+[stg_075.85152]
+Olson
+"That's happy news. ...And is it because he's thinking about Athena that Kei's got mixed feelings on his face?"
+
+[stg_075.85248]
+Kei
+"I can't hide anything from you... By the way, where have you been?"
+
+[stg_075.85328]
+Olson
+"I got a transmission from that very Athena. ...They say the New Earth Federation is going to test a Space-Time Control Device in North Ameria."
+
+[stg_075.85440]
+Kei
+"What?!"
+
+[stg_075.85472]
+Apollo
+"What is this place...?! What the hell happened?!"
+
+[stg_075.85536]
+Toma
+"This is the world in between... The corridor that leads to the infinite prison has opened, for but an instant..."
+
+[stg_075.85616]
+Toma
+"Yes... For the great law has mingled the darkness and the light of chaos once more..."
+
+[stg_075.85696]
+Apollo
+"Quit talkin' nonsense! Now that we've met, your luck's run out! Give Baron back!"
+
+[stg_075.85776]
+Toma
+"If it is that Wingless one, he is here..."
+
+[stg_075.85824]
+Baron
+"Apollo...!"
+
+[stg_075.85856]
+Apollo
+"Baron! You're here too, huh?!"
+
+[stg_075.85920]
+Toma
+"And so are they..."
+
+[stg_075.85952]
+Silvia
+"Toma! The Shadow Angel who set a trap for Apollonius and Celiane, twelve thousand years ago!"
+
+[stg_075.86048]
+Sirius
+"So it is this man...!"
+
+[stg_075.86080]
+Toma
+"I am glad... To think that there was one who remembered..."
+
+[stg_075.86144]
+Silvia
+"As if I'd forget! No matter how many times I'm reborn!"
+
+[stg_075.86224]
+Apollo
+"Silvia! Sirius!"
+
+[stg_075.86272]
+Toma
+"I shall ask once more. If you would have your friend back, then deliver up those two!"
+
+[stg_075.86368]
+Apollo
+"Don't screw with me! Like I could do that!"
+
+[stg_075.86432]
+Toma
+"Heh heh... Even when you know what they truly are?"
+
+[stg_075.86480]
+Sirius
+"!"
+
+[stg_075.86496]
+Toma
+"Come... Let us take wing together. Spread those wings..."
+
+[stg_075.86560]
+Sirius
+"Uhh... nngh... aaah!"
+
+[stg_075.86608]
+Silvia
+"N-nooooooo!!"
+
+[stg_075.86656]
+Apollo
+"What the hell's that...?! Are those a Shadow Angel's wings...?!"
+
+[stg_075.86720]
+Toma
+"Yes... They are ones who have inherited the same wings as ours."
+
+[stg_075.86768]
+Apollo
+"What?!"
+
+[stg_075.86800]
+Toma
+"The descendants of the traitor Apollonius, and of that Wingless one called Celiane..."
+
+[stg_075.86880]
+Toma
+"Yes... These two are of the same clan as we..."
+
+[stg_075.86928]
+Apollo
+"Y-you're lyin'..."
+
+[stg_075.86960]
+Toma
+"They are not human... Why do you hesitate to make a sacrifice of them?"
+
+[stg_075.87024]
+Sirius
+"Ngh... uhh..."
+
+[stg_075.87056]
+Silvia
+"...Don't look... Please... Don't look..."
+
+[stg_075.87120]
+Toma
+"Now... If you would save your friend, offer them up."
+
+[stg_075.87184]
+Apollo
+"...I... I'm..."
+
+[stg_075.87216]
+Baron
+"You can't, Apollo! They're your friends too, aren't they?!"
+
+[stg_075.87296]
+Apollo
+"Baron..."
+
+[stg_075.87328]
+Baron
+"I'm already dead! They sucked the life out of me, and now I'm just moving on a fake life!"
+
+[stg_075.87424]
+Baron
+"So never mind about me! Think of the ones who are alive, not of somebody who's dead!!"
+
+[stg_075.87520]
+Apollo
+"But... but...!"
+
+[stg_075.87552]
+Baron
+"You're the sun! So live straight ahead, hotter and higher than anybody!"
+
+[stg_075.87648]
+Baron
+"You're Apollo, aren't you?!"
+
+[stg_075.87688]
+Apollo
+"!"
+
+[stg_075.87712]
+Toma
+"Now decide... Deliver up those two."
+
+[stg_075.87760]
+Apollo
+"These guys..."
+
+[stg_075.87792]
+Apollo
+"These guys aren't any clan o' yours..."
+
+[stg_075.87856]
+Silvia
+"Apollo...!"
+
+[stg_075.87888]
+Apollo
+"They're mine! They're my comraaades!!"
+
+[stg_075.87936]
+Baron
+"That's right... That's how it should be, Apollo..."
+
+[stg_075.87984]
+Baron
+"...That's... fine..."
+
+[stg_075.88016]
+Apollo
+"Baron...!"
+
+[stg_075.88048]
+Toma
+"You fool... You have cut off your friend's life, by your own will."
+
+[stg_075.88112]
+Baron
+"...Don't... let him... fool you... He's... only... been... using me..."
+
+[stg_075.88192]
+Apollo
+"Baron...! Baron!!"
+
+[stg_075.88240]
+Baron
+"Thank... you... A... po..."
+
+[stg_075.88288]
+Apollo
+"BAROOOOOOOON!!"
+
+[stg_075.88336]
+Toma
+"Drown in the sea of regret... That is the punishment that is handed down to you..."
+
+[stg_075.88416]
+Apollo
+"Hold it, Toma! You're the one guy! You're the one guy I'll never forgive!!"
+
+[stg_075.88496]
+Toma
+"The time has come... Yet the folly of the Wingless has aided us..."
+
+[stg_075.88576]
+Toma
+"Soon the door of the infinite prison will open. We shall meet again then... That will be the day on which a new world begins."
+
+[stg_075.88688]
+Apollo
+"TOMAAAAAAAAAA!!"
+
+[stg_075.88736]
+Black Charisma
+"......"
+
+[stg_075.88768]
+Black Charisma
+"Schlan..."
+
+[stg_075.88800]
+Schlan
+"It appears that {SQUAD} has remained in this world."
+
+[stg_075.88848]
+Black Charisma
+"As I would expect of them. And so they have become new Singularities."
+
+[stg_075.88928]
+Schlan
+"Are you sure about this? In that force there are also the Singularities of the previous Dimension Crash."
+
+[stg_075.89024]
+Schlan
+"And so great a concentration of fighting strength will become a presence that cannot be taken lightly."
+
+[stg_075.89104]
+Black Charisma
+"Oh...?"
+
+[stg_075.89136]
+Schlan
+"...That was a presumptuous remark."
+
+[stg_075.89184]
+Black Charisma
+"No... I do not mind. Without an uncertain element of that degree, things would develop far too tediously."
+
+[stg_075.89296]
+Black Charisma
+"Yes... It would be no fun."
+
+[stg_075.89344]
+Schlan
+"......"
+
+[stg_075.89376]
+Black Charisma
+"And with this, the world has been wrapped in a new chaos. Now then... who will move next?"
+
+[stg_075.89456]
+Black Charisma
+"The aliens, the Hyakki, the Shadow Angels, the Chiram, the Emaan, the New Federation, PLANT..."
+
+[stg_075.89536]
+Black Charisma
+"And the Coralian..."
+
+[stg_075.89584]
+Schlan
+"But to leave that alone would invite the danger of the world's end."
+
+[stg_075.89664]
+Black Charisma
+"Let us leave that to Dewey Novac. As for the battle between the Earth and space, Paptimus Scirocco will surely see to it for us."
+
+[stg_075.89792]
+Black Charisma
+"And so I shall enjoy the world. This ugly, distorted, wonderful world..."
+

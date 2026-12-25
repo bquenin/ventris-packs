@@ -1,0 +1,3322 @@
+[stg_082.065152]
+Lowen
+"According to Schlan's message, Asakim should be somewhere around here."
+
+[stg_082.065232]
+{HERO}
+"Thank you very much, Captain Lowen."
+
+[stg_082.065280]
+Lowen
+"If it's thanks, please give them to Schlan, not to me."
+
+[stg_082.065360]
+Lowen
+"He is not the type to show his feelings much, but I am sure he will be glad."
+
+[stg_082.065440]
+{HERO}
+"You and Captain Schlan get along well, do you not?"
+
+[stg_082.065504]
+Lowen
+"At first sight Schlan gives a cold impression, but at heart he has something burning in him."
+
+[stg_082.065600]
+Lowen
+"We have only known each other since Break the World, but he is like a friend of many years."
+
+[stg_082.065696]
+{HERO}
+"So the two of you met when the New Federation Forces were formed."
+
+[stg_082.065760]
+Lowen
+"We are comrades, who gathered because we were struck by Brigadier General Edel's ideals."
+
+[stg_082.065840]
+Lowen
+"Though if it comes to that, the same is true of everyone in {SQUAD}."
+
+[stg_082.065920]
+{HERO}
+"Do you think of me in that way too?"
+
+[stg_082.065968]
+Lowen
+"Of course I do."
+
+[stg_082.066000]
+Lowen
+"Um... Just so you know, I don't mean to say that I'm bad with you because you're a woman, or anything like that."
+
+[stg_082.066112]
+{HERO}
+"Have you always been bad with women, Captain Lowen?"
+
+[stg_082.066176]
+Lowen
+"Er... well... yes... I am ashamed to say."
+
+[stg_082.066224]
+{HERO}
+"Is there some reason for it?"
+
+[stg_082.066256]
+Lowen
+"Well... that is... when I was young, I was once cruelly betrayed by a woman, you see..."
+
+[stg_082.066352]
+{HERO}
+"I am sorry...! I asked you about something private!"
+
+[stg_082.066416]
+Lowen
+"No, it's all right. I don't mind if it is you who knows."
+
+[stg_082.066496]
+Lowen
+"And... just for the record, my friendship with Schlan and my fear of women have nothing to do with each other."
+
+[stg_082.066592]
+{HERO}
+"Oh..."
+
+[stg_082.066608]
+Lowen
+"...Wait, Miss {HERO}! Here he comes!"
+
+[stg_082.066672]
+Asakim
+"{HERO_FULL}... So you have come, though you know that you will be hurt..."
+
+[stg_082.066736]
+Asakim
+"Or is it that your grief is turning into pleasure?"
+
+[stg_082.066800]
+{HERO}
+"Asakim...!"
+
+[stg_082.066832]
+Asakim
+"It has been a while, {HERO}. First let me apologize. Preparing to welcome you took me longer than I thought."
+
+[stg_082.066928]
+{HERO}
+"......"
+
+[stg_082.066944]
+Asakim
+"What is the matter? Has the Sphere robbed you even of your voice?"
+
+[stg_082.067024]
+Lowen
+"What do you mean by that?!"
+
+[stg_082.067072]
+Asakim
+"The Sphere drinks the life of the one who rides with it. And little by little, the two melt into one..."
+
+[stg_082.067152]
+{HERO}
+"The Sphere..."
+
+[stg_082.067184]
+Asakim
+"Each time that you are drowned in tears, the Sorrowful Maiden draws nearer to the Great Ultimate."
+
+[stg_082.067248]
+Asakim
+"You have noticed it already, have you not? That little by little you are ceasing to be human."
+
+[stg_082.067344]
+{HERO}
+"So that is what Rand was talking about... That I lost my sense of taste is one part of it as well..."
+
+[stg_082.067424]
+Lowen
+"Miss {HERO}, you must not fight! I will strike that man down!"
+
+[stg_082.067504]
+{HERO}
+"No... Captain Lowen... In my heart I am already prepared."
+
+[stg_082.067584]
+{HERO}
+"If Virgola turns sorrow into strength, then I will seek that strength, even if I must offer up this life...!"
+
+[stg_082.067680]
+{HERO}
+"And I will fight with the power of Virgola, so that nobody else has to feel this way!"
+
+[stg_082.067776]
+Lowen
+"Miss {HERO}..."
+
+[stg_082.067808]
+Asakim
+"That resolve is what makes you fight... And that is why you can never climb out of the depths of sorrow."
+
+[stg_082.067904]
+{HERO}
+"Do you mean to run away, Asakim?!"
+
+[stg_082.067952]
+Asakim
+"It is not I who will serve as your opponent."
+
+[stg_082.068000]
+Asakim
+"I have already summoned an opponent worthy of you."
+
+[stg_082.068064]
+Lowen
+"Virgolas...?!"
+
+[stg_082.068096]
+Denzel
+"Asakim Dowen. So that Virgola lookalike is the cause of it all?"
+
+[stg_082.068176]
+Asakim
+"That is so, Captain Denzel Hammer. The one who rides that machine is the one who summoned us to this world."
+
+[stg_082.068288]
+Toby
+"Tch...! Dragging us into a Space-Time Shift for her own ends!"
+
+[stg_082.068368]
+{HERO}
+"Chief! Toby!!"
+
+[stg_082.068400]
+Denzel
+"So she's already looked up our names too...!"
+
+[stg_082.068448]
+Toby
+"Don't you call us like you know us! You picked a fight with Glory Star, so you'll get no mercy just because you're a woman!"
+
+[stg_082.068560]
+Denzel
+"Asakim has told us everything. We know that you're the cause of the Dimension Crash phenomenon."
+
+[stg_082.068656]
+Toby
+"That's one twisted character. Calling us to another world just because she doesn't like us...!"
+
+[stg_082.068768]
+Denzel
+"But if we beat her, it's all settled...! Let's show her the power of our Virgolas!"
+
+[stg_082.068864]
+Toby
+"Roger, Chief! Let's show her how Glory Star fights!"
+
+[stg_082.068944]
+{HERO}
+"Please wait, both of you! I may be a person from a different world from yours, but..."
+
+[stg_082.069040]
+{HERO}
+"I am Glory Star too!"
+
+[stg_082.069088]
+Denzel
+"We already understand that Parallel Worlds exist."
+
+[stg_082.069152]
+Denzel
+"But to me, the Glory Star is a team of two, Toby and me...!"
+
+[stg_082.069232]
+Toby
+"If you want to call yourself Glory Star, go right ahead. But as long as you're our enemy..."
+
+[stg_082.069328]
+Toby
+"we're gonna crush you!"
+
+[stg_082.069360]
+{HERO}
+"Please listen to me! There is no reason for us to fight!"
+
+[stg_082.069424]
+Asakim
+"Ah... but there is, {HERO_FULL}!"
+
+[stg_082.069472]
+Asakim
+"Unless we defeat you, we cannot go back to our own world."
+
+[stg_082.069552]
+Lowen
+"It's no good, Miss {HERO}! They have been completely taken in by Asakim Dowen!"
+
+[stg_082.069648]
+Lowen
+"To make them listen, we have no choice but to take away their power to fight!"
+
+[stg_082.069720]
+{HERO}
+"But..."
+
+[stg_082.069744]
+Lowen
+"They are not the two that you know! They are different people!"
+
+[stg_082.069824]
+Lowen
+"If you do not fight, they will kill you!"
+
+[stg_082.069888]
+{HERO}
+"The Chief and Toby... will kill me..."
+
+[stg_082.069920]
+Lowen
+"I will fight too...! It is my mission to protect you!"
+
+[stg_082.070000]
+{HERO}
+"...Captain Lowen... Please do not lay a hand on them."
+
+[stg_082.070064]
+{HERO}
+"Even if they are people of another world... they are the Chief and Toby."
+
+[stg_082.070128]
+{HERO}
+"So I will be the one to fight them. As Glory Star..."
+
+[stg_082.070208]
+Toby
+"Don't you use that name. The Glory Star isn't a sign that the likes of you can carry."
+
+[stg_082.070288]
+Denzel
+"Asakim, we need no support. We'll take that woman down ourselves...!"
+
+[stg_082.070352]
+Denzel
+"On the pride of Glory Star!"
+
+[stg_082.070416]
+Toby
+"Come on, lookalike. You're the one who started this, so I won't have you talking about handicaps!"
+
+[stg_082.070512]
+{HERO}
+"...Yes, sir..."
+
+[stg_082.070528]
+Asakim
+(If you wander through many worlds, such things often happen... It was so for me as well.)
+
+[stg_082.070608]
+Asakim
+(But you will not be able to stop it, the sorrow that is born from your heart.)
+
+[stg_082.070688]
+Asakim
+(Now, {HERO}... Drown in it, in the power that you wished for.)
+
+[stg_082.070752]
+Denzel
+"Let's do it, Toby! Glory Star, begin the attack!"
+
+[stg_082.070816]
+Toby
+"Roger, Chief!"
+
+[stg_082.070848]
+{HERO}
+"Chief... Toby...! I will cast away my hesitation...!"
+
+[stg_082.070912]
+Asakim
+"Heh heh heh... You seem to be drawing out the power well."
+
+[stg_082.070976]
+Asakim
+"That is how it should be, {HERO}."
+
+[stg_082.071008]
+{HERO}
+"Toby... Chief... Please do not die..."
+
+[stg_082.071072]
+{HERO}
+"Even if you are people of another world, you are still dear to me... So I will tell you everything, without fail..."
+
+[stg_082.071184]
+{HERO}
+"once I have defeated Asakim Dowen...!"
+
+[stg_082.071232]
+Asakim
+"Heh... How spirited of you."
+
+[stg_082.071280]
+{HERO}
+"It is no good...! At this rate, sooner or later I will be beaten...!"
+
+[stg_082.071344]
+Asakim
+"It seems that you are not able to draw out the power well."
+
+[stg_082.071408]
+Asakim
+"Then let me lend you a hand."
+
+[stg_082.071456]
+Lowen
+"Miss {HERO}! Asakim is coming!"
+
+[stg_082.071504]
+Denzel
+"Nuaaaaaaaah!!"
+
+[stg_082.071552]
+Toby
+"What do you think you're doing, Asakim?!"
+
+[stg_082.071600]
+Asakim
+"{HERO}... It is your softness that killed those two."
+
+[stg_082.071664]
+Asakim
+"With this you have stood by and let your comrades die for the second time."
+
+[stg_082.071728]
+{HERO}
+"Asakim!!"
+
+[stg_082.071760]
+Lowen
+"Miss {HERO}...!"
+
+[stg_082.071792]
+Lowen
+"Now you, DIIIIIIIE!!"
+
+[stg_082.071840]
+{HERO}
+"Oh, no!"
+
+[stg_082.071856]
+Lowen
+"Tch! What a stubborn woman! Just looking at you pisses me off!!"
+
+[stg_082.071936]
+{HERO}
+"Captain Lowen... what are you...?"
+
+[stg_082.071968]
+Lowen
+"Can't even understand what's going on! That's why women aren't even worth existing!"
+
+[stg_082.072056]
+{HERO}
+"Captain..."
+
+[stg_082.072080]
+Lowen
+"Hahahahahaha! You poor thing, {HERO}! I'm your enemy!"
+
+[stg_082.072160]
+Lowen
+"It's what they call an undercover job, to crush you people from the inside!!"
+
+[stg_082.072224]
+{HERO}
+"No, it's..."
+
+[stg_082.072240]
+{HERO}
+"It can't beeee!!"
+
+[stg_082.072272]
+Lowen
+"So you've come, Schlan, Ziene."
+
+[stg_082.072320]
+Schlan
+"Asakim Dowen. We have granted your request."
+
+[stg_082.072384]
+Asakim
+"Well done. ...Her existence denied by her comrades, and those comrades lost to her once again..."
+
+[stg_082.072480]
+Asakim
+"betrayed even by the one she believed in, {HERO_FULL} falls into the infinite prison..."
+
+[stg_082.072560]
+Ziene
+"Hahahahahaha! Serves you right, {HERO}!"
+
+[stg_082.072624]
+Schlan
+"Good work, Lowen. Brigadier General Edel is satisfied with what you have done, too."
+
+[stg_082.072704]
+Lowen
+"Brigadier General Edel is...!"
+
+[stg_082.072736]
+Ziene
+"Same as ever. Just hearing your goddess's name does that to you?"
+
+[stg_082.072816]
+Lowen
+"Heh heh... You bet it does!"
+
+[stg_082.072848]
+Schlan
+"......"
+
+[stg_082.072880]
+{HERO}
+"You were... comrades...?!"
+
+[stg_082.072928]
+Schlan
+"How pitiful..."
+
+[stg_082.072960]
+Schlan
+"If only you had followed the route that I laid out and destroyed each other, you would not have had to suffer this much."
+
+[stg_082.073072]
+{HERO}
+"Then that manipulation of information on the UN was...!"
+
+[stg_082.073120]
+Schlan
+"It was a trap that I set. I had Lowen assist me with it."
+
+[stg_082.073216]
+Lowen
+"We planted a virus in the UN line you people use, and I steered what you did while I was at it! That's how it came out!"
+
+[stg_082.073328]
+Lowen
+"That's Schlan, the friend of my heart! Your plan was perfect!"
+
+[stg_082.073408]
+Schlan
+"But thanks to an interruption, it was not carried through to the end."
+
+[stg_082.073472]
+Ziene
+"Oh, that's good enough. The seeds of war and chaos are scattered all over the world, and the citizens are as good as poor little lambs."
+
+[stg_082.073584]
+Ziene
+"Now all we have to do is control it, and the world will belong to the Chimera."
+
+[stg_082.073664]
+Lowen
+"That's right! None but Brigadier General Edel can rule this world!"
+
+[stg_082.073744]
+{HERO}
+"The Chimera... Brigadier General Edel was using us...?"
+
+[stg_082.073808]
+Lowen
+"Don't get so familiar, woman!!"
+
+[stg_082.073840]
+{HERO}
+"Aah!"
+
+[stg_082.073856]
+Lowen
+"The likes of you have no business letting that lady's name pass your lips so lightly!"
+
+[stg_082.073936]
+Schlan
+"You are as ready as ever to lay your feelings bare..."
+
+[stg_082.074000]
+Ziene
+"But you used to be so kind to this woman, didn't you?"
+
+[stg_082.074064]
+Lowen
+"It was all for Brigadier General Edel!"
+
+[stg_082.074112]
+Lowen
+"Besides, as long as this woman was sniveling, she was kinda cute, in her way."
+
+[stg_082.074208]
+Lowen
+"So I went easy on her, and she got above herself! A woman like this ought to just die!"
+
+[stg_082.074304]
+{HERO}
+"Captain Lowen..."
+
+[stg_082.074336]
+Schlan
+"Dimensional Boundary distortion is rising... Is this the power of the Sphere, Asakim?"
+
+[stg_082.074416]
+Asakim
+"It is still no more than a fragment. But these waves... It seems that the Sorrowful Maiden has awakened."
+
+[stg_082.074512]
+Ziene
+"So this woman... All we have to do is kill her?"
+
+[stg_082.074560]
+Ziene
+"Then you'll be one step closer to freedom?"
+
+[stg_082.074640]
+Asakim
+"That is so, Ziene. Will you deal her the finishing blow?"
+
+[stg_082.074720]
+Ziene
+"Asakim... It's all to set you free..."
+
+[stg_082.074784]
+Asakim
+"And you too will be released..."
+
+[stg_082.074832]
+Asakim
+"from the despair that you tasted on the day of the Dimension Crash... from the sorrow and pain of losing everything."
+
+[stg_082.074912]
+Ziene
+"The pain and the sorrow of losing my men... If you'll make me forget all of that..."
+
+[stg_082.074992]
+{HERO}
+"CHIEF... TOBY... EVERYONE..."
+
+[stg_082.075040]
+Ziene
+"The names of your comrades, huh...?"
+
+[stg_082.075072]
+{HERO}
+"MY HEART IS ALREADY..."
+
+[stg_082.075120]
+Lowen
+"Ziene! If you won't do it, let me!!"
+
+[stg_082.075200]
+Lowen
+"Die, {HERO}!! I'll shove your corpse in {SQUAD}'s face, in place of a declaration of war!!"
+
+[stg_082.075296]
+Lowen
+"Tch! It's them!"
+
+[stg_082.075328]
+Schlan
+"So you have come, {SQUAD}."
+
+[stg_082.075360]
+Lowen
+"Schlan, Ziene! We're regrouping!"
+
+[stg_082.075424]
+Kappei
+"You were taking so long that we came to have a look, but what the heck's going on here?!"
+
+[stg_082.075504]
+Toshiya
+"Captain Lowen! What're you doin' with Asakim and his lot?!"
+
+[stg_082.075584]
+Lowen
+"Looks like that woman's not the only happy fool around here!"
+
+[stg_082.075648]
+Koji
+"What?!"
+
+[stg_082.075680]
+Schlan
+"Disposing of them is also our duty. Let us consider this a good opportunity, Lowen."
+
+[stg_082.075760]
+Lowen
+"You're right! Let's declare war right here!"
+
+[stg_082.075824]
+Gainer
+"The crow mecha and Federation Forces machines!"
+
+[stg_082.075872]
+Heizaemon
+"And that Asakim Dowen... What's the meanin' o' this...?!"
+
+[stg_082.075952]
+Ziene
+"Listen up, {SQUAD}!"
+
+[stg_082.075984]
+Schlan
+"We are the Chimera, the special unit under the direct command of Brigadier General Edel Bernal of the New Earth Federation Forces."
+
+[stg_082.076080]
+Lowen
+"You people have worked real well for us up to today...!"
+
+[stg_082.076144]
+Lowen
+"Taking on the aliens, cornering what's left of the Sage Council... You fought like lions!"
+
+[stg_082.076256]
+Lowen
+"But that's over now! Brigadier General Edel says you're getting to be an eyesore!"
+
+[stg_082.076368]
+Shinn
+"Captain Lowen...! You were our enemy?!"
+
+[stg_082.076432]
+Amuro
+"He showed us those articles on the UN, and then led us on until doubt turned into certainty..."
+
+[stg_082.076512]
+Amuro
+"To set {SQUAD} fighting itself, somebody close to us had to be pulling the strings... And that was your doing!"
+
+[stg_082.076608]
+Lowen
+"Exactly! And you people stirred up the world, just the way Brigadier General Edel wanted!"
+
+[stg_082.076720]
+Lowen
+"Thanks to you, we could sweep away Logos too, and they were a real thorn in our side!"
+
+[stg_082.076800]
+Toga
+"Then Brigadier General Edel didn't go missing in the coup d'etat..."
+
+[stg_082.076880]
+Kamille
+"She was the one behind it?!"
+
+[stg_082.076928]
+Julie
+"I see... She was involved in laying the UN. Manipulating information with it would be child's play for her."
+
+[stg_082.077040]
+Marin
+"So you posed as someone who was helping us, and used us!"
+
+[stg_082.077104]
+Schlan
+"Once the coup d'etat succeeded, your role was over, and you were supposed to die fighting each other..."
+
+[stg_082.077216]
+Schlan
+"Instead you survived, and what is more, you became one again."
+
+[stg_082.077296]
+Holland
+"Too bad for you...! Don't think everythin's gonna go just the way you want!"
+
+[stg_082.077392]
+Schlan
+"When a plan goes off course, one simply corrects it."
+
+[stg_082.077456]
+Ziene
+"And that's why we're going to take you on, like this."
+
+[stg_082.077536]
+Kei
+"Weren't you one of Asakim's underlings?"
+
+[stg_082.077600]
+Ziene
+"Before that, I'm a member of the Chimera. I was the go-between with Asakim, who cooperates with us."
+
+[stg_082.077696]
+Asakim
+"Ziene, I leave the rest to you. Give my regards to Dr. Jie as well."
+
+[stg_082.077776]
+Ziene
+"All right, Asakim. I'll pray that we meet again."
+
+[stg_082.077840]
+Schlan
+"We will make good use of the Space-Time Control Technology that you have brought us."
+
+[stg_082.077920]
+Asakim
+"Yes. I will pray that it goes well for you."
+
+[stg_082.077968]
+Asakim
+"If I should meet you again, I will accept those feelings of yours."
+
+[stg_082.078048]
+Asakim
+"But soon you will be a being beyond the human. By becoming one with the Sorrowful Maiden."
+
+[stg_082.078144]
+Athena
+"Does that man mean to run away?!"
+
+[stg_082.078176]
+Olson
+"Don't go after him! The Chimera in front of us comes first!"
+
+[stg_082.078240]
+Gengoro
+"All units, intercept the Chimera while covering {HERO}!"
+
+[stg_082.078304]
+Lowen
+"I'll tell you now, don't think what you saw of me while I was with you was me in earnest!"
+
+[stg_082.078400]
+Schlan
+"It is a pity. You made the perfect toys, running this way and that, made to dance by the UN."
+
+[stg_082.078496]
+Ziene
+"Well, now... It's been a while, so let's do some work as captain of the 3rd Unit..."
+
+[stg_082.078576]
+Ziene
+"Not that my aim's any different! I'm going to crush you!"
+
+[stg_082.078656]
+{HERO}
+"CAPTAIN LOWEN, AND CAPTAIN SCHLAN... AND BRIGADIER GENERAL EDEL... THEY WERE OUR ENEMIES..."
+
+[stg_082.078752]
+{HERO}
+"MY ENEMIES... I WILL FIGHT... I MUST FIGHT..."
+
+[stg_082.078800]
+Schlan
+"Are you all right, Lowen?!"
+
+[stg_082.078848]
+Lowen
+"Don't worry, Schlan. I just played around a little too much."
+
+[stg_082.078912]
+Ziene
+"That'll do for today."
+
+[stg_082.078960]
+Ziene
+"They'll stick their own necks into their ruin anyway, without us lifting a finger."
+
+[stg_082.079072]
+Duke
+"What's that supposed to mean?!"
+
+[stg_082.079120]
+Ziene
+"Hahahahahaha! Go and die in a battle that'll never reward you, {SQUAD}!"
+
+[stg_082.079200]
+Ziene
+"One day you'll find out too! That everything you're doing is wasted effort, without any meaning at all!"
+
+[stg_082.079312]
+Schlan
+"Ngh...!"
+
+[stg_082.079344]
+Lowen
+"Are you all right, Schlan?! I'm coming to help you!"
+
+[stg_082.079408]
+Schlan
+"Thank you, Lowen. But there is no need to worry."
+
+[stg_082.079472]
+Ziene
+"One day you'll find out too! That everything you're doing is wasted effort, without any meaning at all!"
+
+[stg_082.079584]
+Ziene
+"Tch! What a hateful bunch!"
+
+[stg_082.079632]
+Schlan
+"Fall back, Ziene. Lowen and I will do the rest."
+
+[stg_082.079696]
+Lowen
+"When Schlan and I team up, there's nothing at all to fear!"
+
+[stg_082.079776]
+Ziene
+"You two get on as well as ever. But that'll do for today."
+
+[stg_082.079856]
+Ichitaro
+"The enemy machines are falling back!"
+
+[stg_082.079904]
+Heizaemon
+"No need to go after 'em. First we've got to sort out what we know."
+
+[stg_082.079968]
+Fa
+"{HERO}... Are you all right?"
+
+[stg_082.080000]
+{HERO}
+"Yes..."
+
+[stg_082.080016]
+Amuro
+"There are things I want to ask you. About Captain Lowen, about Virgola..."
+
+[stg_082.080096]
+Amuro
+"And about your body."
+
+[stg_082.080144]
+Luna
+"...Everybody knows already... That something's gone wrong with your body, {HERO}..."
+
+[stg_082.080240]
+Adette
+"Hold it! Something's coming from over there!"
+
+[stg_082.080288]
+Gainer
+"Is that...?!"
+
+[stg_082.080320]
+Enge
+"There they are, Kejinan! It's {SQUAD}!"
+
+[stg_082.080368]
+Kejinan
+"Tch! They butt in when you don't wanna see 'em, but when you go looking for 'em, it's nothing but trouble!"
+
+[stg_082.080464]
+Sara
+"Bowlegs and Eyepatch from the Railway?!"
+
+[stg_082.080512]
+Adette
+"What are you two here for?! Don't tell me you mean to pick a fight with all of us, just the pair of you!"
+
+[stg_082.080608]
+Kejinan
+"N-nothing like that, Sis! We came here to ask you all a favor!"
+
+[stg_082.080704]
+Gauli
+"A favor?"
+
+[stg_082.080736]
+Enge
+"We heard you've got Arthur Rank of the Innocent with you!"
+
+[stg_082.080832]
+Kejinan
+"Our President says he wants to talk with him!"
+
+[stg_082.080912]
+Gain
+"Kizz Munt does?"
+
+[stg_082.080944]
+Jiron
+"What does the Railway want with Arthur, now that it's on its last legs...?"
+
+[stg_082.081008]
+Denzel
+"Ngh! You mean this pilot's even better than we are?!"
+
+[stg_082.081088]
+{HERO}
+"I am very sorry, Chief... ...Right now... there was nothing else I could do..."
+
+[stg_082.081168]
+Toby
+"You bastard! How could you do that to the Chief?!"
+
+[stg_082.081216]
+{HERO}
+"Toby..."
+
+[stg_082.081232]
+Toby
+"Don't you call people by their names like you know them! This is for the Chief! Get ready, you fake!!"
+
+[stg_082.081328]
+{HERO}
+"...I have no choice but to fight... I have no choice but to fight..."
+
+[stg_082.081392]
+Toby
+"You're kidding... This has gotta be... a bad dream..."
+
+[stg_082.081456]
+{HERO}
+"Toby... I am sorry... I..."
+
+[stg_082.081504]
+Denzel
+"Damn you! How dare you do that to the lieutenant?!"
+
+[stg_082.081568]
+{HERO}
+"Chief...!"
+
+[stg_082.081600]
+Denzel
+"The only one who gets to call me Chief is Toby!"
+
+[stg_082.081664]
+Denzel
+"You fake! In the name of Glory Star, I'll take you down!"
+
+[stg_082.081744]
+{HERO}
+"...Chief..."
+
+[stg_082.081776]
+Asakim
+"I went to the trouble of preparing opponents for you, {HERO}. Are they not to your liking?"
+
+[stg_082.081840]
+Asakim
+"You must fight them. And then offer that sorrow up to me."
+
+[stg_082.081920]
+{HERO}
+"It is no good... There is no way but to fight the Chief and Toby..."
+
+[stg_082.081984]
+{HERO}
+"If that is how it is, I must somehow take away their power to fight!"
+
+[stg_082.082048]
+Denzel
+"The way this woman shoots... It has the quirks of the ones I've taught myself...!"
+
+[stg_082.082128]
+{HERO}
+"With the way of fighting that you taught me, Chief, and the way I have fought until now, I will defeat you...!"
+
+[stg_082.082224]
+Denzel
+"It looks like you've come through some pretty tough scrapes!"
+
+[stg_082.082304]
+Denzel
+"But we're the proud Glory Star! No matter where, no matter who we're up against, we aren't allowed to lose!"
+
+[stg_082.082416]
+{HERO}
+"Chief! It is the same for me!"
+
+[stg_082.082464]
+{HERO}
+"Because I am Glory Star too!"
+
+[stg_082.082512]
+Toby
+"Whoever it is, once it's close combat, there's no way I'll lose!"
+
+[stg_082.082592]
+{HERO}
+"This way of fighting... It really is Toby...!"
+
+[stg_082.082640]
+Toby
+"Don't talk like you know me! I don't know you!"
+
+[stg_082.082720]
+Toby
+"Glory Star is the Chief's and my team!!"
+
+[stg_082.082784]
+{HERO}
+"...Even if there is no place for me beside you and the Chief, I cannot lose..."
+
+[stg_082.082880]
+{HERO}
+"Because I am Glory Star too!"
+
+[stg_082.082928]
+Lowen
+"Don't get cocky, woman! You may have gotten a little better, but don't think you're a match for me when I'm serious!"
+
+[stg_082.083024]
+Lowen
+"Seeing that mopey face of yours gives me a real kick!"
+
+[stg_082.083104]
+Lowen
+"Get ready! In Asakim's place, I'm gonna knock you down into despair!!"
+
+[stg_082.083200]
+Schlan
+"I have no feelings toward you at all, but it is Asakim Dowen's request. I will dispose of you."
+
+[stg_082.083296]
+{HERO}
+"Captain Schlan! What are you working with Asakim for?!"
+
+[stg_082.083392]
+Schlan
+"What good would it do you to know, when you are about to die here?"
+
+[stg_082.083456]
+Schlan
+"Vanish. With your riddles unsolved, and your regrets for this world left behind."
+
+[stg_082.083536]
+{HERO}
+"Ziene Espio! To think that Captain Lowen and Captain Schlan were your comrades!"
+
+[stg_082.083632]
+Ziene
+"Heh heh heh... Did it feel good to have those two waiting on you, {HERO}?"
+
+[stg_082.083712]
+Ziene
+"Too bad for you! Everybody who helps you either dies or leaves!"
+
+[stg_082.083808]
+{HERO}
+"Ngh...!"
+
+[stg_082.083824]
+Ziene
+"If you haven't got the strength to live alone, then die! There's no place for you in this world!"
+
+[stg_082.083920]
+Koji
+"Captain Lowen! How dare you fool us all this time?!"
+
+[stg_082.083984]
+Lowen
+"Don't make me laugh, Koji Kabuto! That's the kind of world this is! It's the ones who get fooled, the weak ones, who are to blame!"
+
+[stg_082.084080]
+Koji
+"Damn iiiiit! Then don't you go complaining when we beat you!!"
+
+[stg_082.084176]
+Tetsuya
+"I took you for a warrior who fought fair and square, but you're nothing but a coward!"
+
+[stg_082.084256]
+Lowen
+"I'll do anything for Brigadier General Edel!"
+
+[stg_082.084320]
+Lowen
+"To make that lady's wishes come true, putting on a smile for you people wasn't worth a fart!!"
+
+[stg_082.084432]
+Duke
+"You fooled us and made us fight each other. How low will you stoop?!"
+
+[stg_082.084512]
+Lowen
+"You seem to have taken a real liking to my friend Schlan's plan!"
+
+[stg_082.084592]
+Lowen
+"But now there are no tricks! I'll crush you head-on and offer the victory to Brigadier General Edel!"
+
+[stg_082.084704]
+Ryoma
+"Up to today we trusted you and Brigadier General Edel, and swore to work with you...!"
+
+[stg_082.084800]
+Lowen
+"I'm grateful for that. Let me thank you in the Brigadier General's place!"
+
+[stg_082.084880]
+Lowen
+"But you're no use anymore! The one who makes her ideals come true is me!!"
+
+[stg_082.084976]
+Kappei
+"Damn iiit!! How dare you... how dare you go and fool us all this time?!"
+
+[stg_082.085056]
+Lowen
+"Remember this, kid! The world goes round on fooling and being fooled!"
+
+[stg_082.085136]
+Lowen
+"The only things you can believe in in this world are Brigadier General Edel and my loyalty to her!!"
+
+[stg_082.085232]
+Banjo
+"Captain Lowen! I never thought that you were the viper in our bosom!"
+
+[stg_082.085312]
+Lowen
+"Banjo Haran! If you hadn't gone and meddled, Schlan's plan would have worked!"
+
+[stg_082.085408]
+Banjo
+"I'll have you shut that glib mouth of yours! I've no mind to listen to you any longer!"
+
+[stg_082.085504]
+Banjo
+"We will smash Edel Bernal's ambitions, no matter what!"
+
+[stg_082.085584]
+Julie
+"I thought that our actions were being used a little too conveniently. So there was a spy after all...!"
+
+[stg_082.085696]
+Lowen
+"You were slow to notice! But now that I've shown who I am, I'll just crush you head-on!"
+
+[stg_082.085808]
+Kiraken
+"Damn iiit! We don't think of the likes of ye as a comrade no more!"
+
+[stg_082.085872]
+Toshiya
+"Here we come, spy! We're gonna make you feel how mad we are, us and {HERO} too!!"
+
+[stg_082.085968]
+Lowen
+"Thanks for your trouble, S-1er! Risking your life to fight for the Earth!"
+
+[stg_082.086048]
+Raita
+"Shut up, traitor! Marin's our comrade!!"
+
+[stg_082.086112]
+Oliver
+"A man like you has no right to say a thing about our comrade!"
+
+[stg_082.086192]
+Lowen
+"Born on different stars, but one at heart, huh?! Playing at friendship! You make me laugh!"
+
+[stg_082.086272]
+Marin
+"Laugh if you want to! We're friends who've come through hell for the same goal!"
+
+[stg_082.086368]
+Marin
+"You think a coward who pretended to be our comrade could ever understand the bonds between us?!"
+
+[stg_082.086448]
+Leele
+"To think that you were deceiving us all this time..."
+
+[stg_082.086496]
+Luna
+"We won't forgive you, Captain Lowen!"
+
+[stg_082.086544]
+Mizuki
+"You aren't one of us anymore, so I won't go easy on you!"
+
+[stg_082.086608]
+Eina
+"Please prepare yourself!"
+
+[stg_082.086640]
+Lowen
+"Shut your traps, women! Chirp, chirp, chirp!! I'm gonna exterminate the whole bunch of you!"
+
+[stg_082.086736]
+Eiji
+"Wh-what...?! That's no fear of women... This guy hates women!"
+
+[stg_082.086816]
+Lowen
+"The only woman this world needs is Brigadier General Edel! The rest can all be slaughtered!"
+
+[stg_082.086896]
+Toga
+"We don't intend to forgive someone who fights for such a selfish reason! Here we come, Lowen General!"
+
+[stg_082.086992]
+Apollo
+"It's my own mistake that I didn't sniff you out! I'm gonna pay you back for that!"
+
+[stg_082.087088]
+Lowen
+"Stray dog! You think I'd let you grab my tail that easily?!"
+
+[stg_082.087152]
+Lowen
+"I'm fighting for Brigadier General Edel's ideals! I've got no time for a filthy brat!!"
+
+[stg_082.087264]
+Roger
+"Manipulating public opinion and us from the shadows... You are quite the schemers, you of the Chimera."
+
+[stg_082.087344]
+Lowen
+"The plans of Brigadier General Edel and Schlan are a lot more precise than those negotiations of yours, that are all talk!"
+
+[stg_082.087456]
+Roger
+"So a villain spits out nothing but abuse after all...! To a despicable outlaw like you, I have no more words to say!"
+
+[stg_082.087568]
+Roger
+"With my law I shall judge you and your mistress!"
+
+[stg_082.087632]
+Kamille
+"To think we were pushed around by a man like this, and fought among ourselves...!"
+
+[stg_082.087712]
+Lowen
+"Hahahahaha! Aren't Newtypes supposed to be able to understand each other?!"
+
+[stg_082.087808]
+Lowen
+"You didn't notice who I was! That innovation of humanity's a long, long way off!!"
+
+[stg_082.087888]
+Quattro
+"That Edel Bernal should be the one behind the coup d'etat...!"
+
+[stg_082.087968]
+Lowen
+"Who'd leave the Federation to those old men?! The one worthy of ruling this world is my own Brigadier General Edel!"
+
+[stg_082.088080]
+Quattro
+"So in the end she just replaced the head, to sit in that seat herself...!"
+
+[stg_082.088160]
+Quattro
+"Edel Bernal...! So she's nothing but a vulgar soul, ruled by greed!"
+
+[stg_082.088240]
+Lowen
+"Amuro Ray! I've got a use for you!"
+
+[stg_082.088304]
+Lowen
+"Come with me to the Chimera, and I might let you live!"
+
+[stg_082.088384]
+Amuro
+"This man's ego and malice surge at me as pressure..."
+
+[stg_082.088464]
+Amuro
+"Edel Bernal, who makes this man worship her so... She's far too dangerous."
+
+[stg_082.088560]
+Loran
+"Captain Lowen! We believed in you and Brigadier General Edel, and fought together with you!"
+
+[stg_082.088656]
+Lowen
+"Then go on and worship her! That lady's the one who's worthy to rule this world!"
+
+[stg_082.088752]
+Lowen
+"That Dianna Soriel you adore is a mere slip of a girl next to her!"
+
+[stg_082.088848]
+Loran
+"Lady Dianna would never deceive people! Somebody who does that could never lead everyone!"
+
+[stg_082.088960]
+Lowen
+"Is this all right with you, Garrod Ran?! That beloved Tiffa Adill of yours is on the Moon by now!"
+
+[stg_082.089072]
+Garrod
+"Shut up! I don't need you to tell me! I'm gonna save Tiffa!"
+
+[stg_082.089168]
+Lowen
+"No need to hurry so...! There's something we need that little girl to do for us!"
+
+[stg_082.089264]
+Jamil
+"To have met Edel Bernal face to face, and not seen through her...!"
+
+[stg_082.089344]
+Lowen
+"Naturally! The Brigadier General grieves for this world from the bottom of her heart!"
+
+[stg_082.089440]
+Lowen
+"She means to take the ruler's seat in order to guide this world rightly!"
+
+[stg_082.089536]
+Jamil
+"Someone who tries to profit by deceiving and using others has no such right!"
+
+[stg_082.089632]
+Lowen
+"ZAFT did good work for Brigadier General Edel too! I'll thank you for it, for what it's worth!"
+
+[stg_082.089728]
+Shinn
+"You people! You didn't just fool us, you fooled Chairman Dullindal too?!"
+
+[stg_082.089808]
+Lowen
+"That one's give and take! That man must mean to use Brigadier General Edel as well!"
+
+[stg_082.089920]
+Shinn
+"Damn it! As if we'd let people like this do what they want with PLANT and the Earth!!"
+
+[stg_082.090000]
+Holland
+"Tch! You mean that woman had me completely fooled? Me, of all people?!"
+
+[stg_082.090080]
+Lowen
+"Gekkostate! You're the ones Dewey Novac's so hostile to! I'll crush you here!"
+
+[stg_082.090176]
+Holland
+"So behind the scenes that woman was in with Dewey too...!"
+
+[stg_082.090256]
+Holland
+"Then there's no need to hold back! You're our enemy, through and through!!"
+
+[stg_082.090336]
+Lowen
+"Come on, Nirvash brat! I'll teach you how powerless you are!"
+
+[stg_082.090448]
+Renton
+"I won't lose to someone like you! To protect Eureka too, no way am I gonna lose to youuu!!"
+
+[stg_082.090560]
+Lowen
+"Eureka, my foot! My feelings for Brigadier General Edel are a thousand times stronger than yours!"
+
+[stg_082.090656]
+Lowen
+"You Civilian who broke the law of the Innocent! In the world that Brigadier General Edel rules, there's no need for the likes of you!"
+
+[stg_082.090784]
+Jiron
+"I'm not alive by somebody's permission! I'm alive 'cause I want to live!"
+
+[stg_082.090880]
+Jiron
+"And tell that pretty general! We won't forgive anybody who uses dirty tricks to get people killed!"
+
+[stg_082.090992]
+Lowen
+"The real world isn't soft like a game! Learn that, game champ!"
+
+[stg_082.091072]
+Gainer
+"Is that something you people should be saying, when you use people like pieces in a game?!"
+
+[stg_082.091152]
+Gainer
+"Neither the world nor we are so soft that it'll all go the way that people like you want!!"
+
+[stg_082.091232]
+Gain
+"That's quite something, Captain Lowen. Playing the inside man all this time without letting us catch on."
+
+[stg_082.091328]
+Lowen
+"You people are too good-natured! That made it real easy for me!"
+
+[stg_082.091424]
+Gain
+"Maybe you're right about that..."
+
+[stg_082.091488]
+Gain
+"But I like the good-natured better than cowards! So you'd better be ready!"
+
+[stg_082.091584]
+Lowen
+"Singularity, come with me! We'll keep you two alive, as insurance in case something happens!"
+
+[stg_082.091696]
+Kei
+"No, thank you...! I don't mind being fooled by a woman, but I hate lies that aren't funny!"
+
+[stg_082.091792]
+Kei
+"Captain Lowen...! You don't seem to fear women so much as have a sick hatred of them..."
+
+[stg_082.091888]
+Kei
+"And if you swear loyalty to a woman like that, it looks like you've got no eye for women, either!"
+
+[stg_082.091968]
+Lowen
+"You bastard! I won't let anybody mock Brigadier General Edeeel!!"
+
+[stg_082.092064]
+Medaiyu
+"...Lord Guin, I have entrusted the article in question to your messenger. It should be in your hands within a few days."
+
+[stg_082.092160]
+Guin
+"Thank you very much, Duke Medaiyu. I am most grateful for your cooperation."
+
+[stg_082.092240]
+Medaiyu
+"I have kept my promise. Now it is your turn."
+
+[stg_082.092304]
+Guin
+"I understand. I guarantee the safety of your daughter, Princess Ana."
+
+[stg_082.092400]
+Medaiyu
+"I do not know what you will use that book for, but excessive ambition is a man's undoing. That much I will tell you."
+
+[stg_082.092496]
+Guin
+"Thank you for your advice. But I too know my place..."
+
+[stg_082.092608]
+Guin
+"and the role that I must play in this world."
+
+[stg_082.092672]
+Medaiyu
+"I cannot take the measure of you..."
+
+[stg_082.092720]
+Medaiyu
+"It may be that, for love of my daughter, I have committed a mistake that cannot be undone..."
+
+[stg_082.092832]
+Guin
+"Please rest assured. All that I must do is to guide this world in the right direction."
+
+[stg_082.092944]
+Maria
+"...It looks like Captain Gladys and Captain Bright have been talking about what comes next all this time."
+
+[stg_082.093040]
+Sayaka
+"But I hear that the order from ZAFT to present ourselves was left hanging."
+
+[stg_082.093120]
+Jun
+"With all that commotion over Lacus Clyne, PLANT must have no time for that."
+
+[stg_082.093216]
+Beauty
+"It's the very first scandal of Chairman Dullindal, who's led the world up to now..."
+
+[stg_082.093312]
+Beauty
+"I bet the Chairman's fans all over the world got a shock."
+
+[stg_082.093392]
+Reika
+"But not holding some clumsy press conference to explain himself, that's where the Chairman is clever."
+
+[stg_082.093472]
+Reika
+"Gossip lasts but seventy-five days... With his achievements to shield him, the confusion may die down by itself."
+
+[stg_082.093568]
+Garrison
+"It would appear, however, that matters are not so simple."
+
+[stg_082.093616]
+Banjo
+"Have you found something out, Garrison?"
+
+[stg_082.093664]
+Garrison
+"In their anxiety the citizens turned to the UN as their source of information, and as a result the confusion seems to have grown worse."
+
+[stg_082.093792]
+Kei
+"Confusion on the UN... You don't mean..."
+
+[stg_082.093824]
+Norman
+"I do indeed. That Black Charisma has appeared and is scattering all manner of information."
+
+[stg_082.093936]
+Norman
+"I have taken the liberty of printing out several pieces of it."
+
+[stg_082.094000]
+Roger
+"...The Lacus Clyne who is with the Chairman is the Lacus of a Parallel World, and may be called another real one... it says."
+
+[stg_082.094112]
+Olson
+"This one says that the Lacus Clyne in Orb is one of the clones that were made during the last war."
+
+[stg_082.094224]
+Kei
+"This one's something too... It says the Chairman, an authority on DNA control, is researching a way to rule humanity through its genes."
+
+[stg_082.094336]
+Athena
+"Who in the world is he, this person called the Black Charisma...?!"
+
+[stg_082.094416]
+Olson
+"It looks like he isn't only hostile to us. His aim seems to be to throw society into chaos..."
+
+[stg_082.094512]
+Boss
+"That bastard... Ain't he thinkin' of conquerin' the world in all the confusion?!"
+
+[stg_082.094608]
+Toga
+"How?"
+
+[stg_082.094640]
+Boss
+"Well, um... He makes this huge army of evil, and..."
+
+[stg_082.094704]
+Toga
+"If a force like that were on the move, I think the Federation Forces or ZAFT would notice right away."
+
+[stg_082.094784]
+Mizuki
+"Toga's doubts are quite right. If you're thinking of conquest, in the end you need the forces for it..."
+
+[stg_082.094896]
+Mizuki
+"But that Black Charisma only seems to be moving around alone."
+
+[stg_082.094976]
+Banjo
+"If he were thinking of world conquest, he'd show it a little more."
+
+[stg_082.095056]
+Eiji
+"Then what's he after...? Don't tell me he's just some crank doing it for fun!"
+
+[stg_082.095136]
+Roger
+"From what he has done so far, there is no way to judge. ...But his existence is becoming one that we cannot ignore."
+
+[stg_082.095248]
+Banjo
+"Black Charisma... What is he plotting, provoking us like this...?"
+
+[stg_082.095312]
+Shinn
+"......"
+
+[stg_082.095328]
+Rey
+"Put it behind you, Shinn. It seems that Lord Djibril has gone up to the Moon."
+
+[stg_082.095424]
+Shinn
+"To the Moon...?"
+
+[stg_082.095456]
+Rey
+"Yes. Logos is gathering its forces on the Moon."
+
+[stg_082.095520]
+Katz
+"Those people... Do they still mean to go on resisting?"
+
+[stg_082.095568]
+Emma
+"But you can't take their strength lightly."
+
+[stg_082.095616]
+Emma
+"After all, the Titans and Blue Cosmos had stationed forces of quite some size in space, against the Spacenoids."
+
+[stg_082.095744]
+Kamille
+"But why on the Moon...? The Moonrace are there, and there's an alien base too..."
+
+[stg_082.095856]
+Harry
+"They are using the large-scale power generating system on the Moon as their base."
+
+[stg_082.095920]
+Kamille
+"Captain Harry..."
+
+[stg_082.095952]
+Sochie
+"Did the Moonrace just look on while the Federation Forces built a base on the Moon?"
+
+[stg_082.096048]
+Harry
+"That facility was built before the age called the Black History, and to the Moonrace it is held to be forbidden ground."
+
+[stg_082.096176]
+Jiron
+"Could that be the thing they call D.O.M.E.?"
+
+[stg_082.096272]
+Harry
+"That is so. How do you know of it?"
+
+[stg_082.096336]
+Jiron
+"I heard it from Arthur. He said that everything about the Black History should be recorded there."
+
+[stg_082.096432]
+Harry
+"...Lady Dianna too is heading for the Moon, in search of the truth of the Black History."
+
+[stg_082.096512]
+Loran
+"Oh..."
+
+[stg_082.096528]
+Guin
+"Dianna Soriel seeks the Black History...? For what purpose?"
+
+[stg_082.096608]
+Harry
+"Lady Dianna believes that if the fighting goes on like this, the age called the Black History will one day come again."
+
+[stg_082.096720]
+Harry
+"To prevent that, she means to bring everything to light, and to sound the alarm to all people."
+
+[stg_082.096832]
+Rag
+"But that facility's been taken over by Logos, hasn't it?"
+
+[stg_082.096896]
+Guin
+"This is a situation that cannot be overlooked."
+
+[stg_082.096944]
+Guin
+"If things go badly, they will make use of a power like Overdevil, one that is called a legacy of the Black History."
+
+[stg_082.097056]
+Jamil
+"That's not all. The enormous energy which that facility produces is a mighty power."
+
+[stg_082.097152]
+Witz
+"The Satellite System of the GX and the DX, huh?"
+
+[stg_082.097200]
+Roybea
+"I get it. That explains why the Logos bunch are still so cocky."
+
+[stg_082.097296]
+Harry
+"There is no need to worry. It is impossible for them to master the power of D.O.M.E."
+
+[stg_082.097392]
+Harry
+"For the power of that facility has been sealed."
+
+[stg_082.097456]
+Guin
+"Sealed...?"
+
+[stg_082.097488]
+Harry
+"Yes. In the lore of the Moonrace, it is said that that facility is alive."
+
+[stg_082.097584]
+Lunamaria
+"Alive...? You mean the facility itself is a living thing?!"
+
+[stg_082.097664]
+Harry
+"It is said that somebody's will sleeps there."
+
+[stg_082.097744]
+Amuro
+"The will of a Newtype...?"
+
+[stg_082.097792]
+Harry
+"In our lore they are called 'the one who will be the forerunner of a new humanity.'"
+
+[stg_082.097872]
+Harry
+"And the will of that person keeps most of the facility's functions asleep."
+
+[stg_082.097952]
+Jiron
+"So the Sage Council people can't do what they like with this D.O.M.E. thing either."
+
+[stg_082.098048]
+Roybea
+"I don't quite follow the logic, but for now that's a relief."
+
+[stg_082.098112]
+Jamil
+"......"
+
+[stg_082.098144]
+Carris
+"What is it, Captain...?"
+
+[stg_082.098192]
+Jamil
+"Carris... When you reached the Freeden, the Frost Brothers were just making off with Tiffa, weren't they...?"
+
+[stg_082.098320]
+Garrod
+"......"
+
+[stg_082.098352]
+Carris
+"While many of the autonomous cities were being annexed by force, under the pressure of the Federation..."
+
+[stg_082.098432]
+Carris
+"I was on my way to Orb, to find out the true intentions of PLANT, which could stand up against it."
+
+[stg_082.098528]
+Witz
+"And there you came across the Freeden, being attacked by those freak Gundams, huh?"
+
+[stg_082.098624]
+Carris
+"As they dodged my pursuit, they said this."
+
+[stg_082.098688]
+Carris
+"That the time had finally come to use the power of Tiffa Adill..."
+
+[stg_082.098768]
+Loran
+"Tiffa's...? Do they mean her power as a Newtype...?"
+
+[stg_082.098832]
+Jamil
+"Garrod... I know where Tiffa has been taken."
+
+[stg_082.098896]
+Garrod
+"Huh...?!"
+
+[stg_082.098928]
+Jamil
+"Tiffa is on the Moon... She must be going to be used to break the seal of D.O.M.E."
+
+[stg_082.099024]
+Amuro
+"They mean to have Tiffa resonate with the will of the Newtype that's locked up there?"
+
+[stg_082.099104]
+Jamil
+"The experiment at Zonder Epta, when she resonated with Lucille, must have been a test for that too."
+
+[stg_082.099216]
+Jamil
+"And Tiffa said that she once had a dream like this..."
+
+[stg_082.099296]
+Jamil
+"One day I will touch the truth together with the Queen of the Moon... And the butterfly will take wing into the future..."
+
+[stg_082.099392]
+Guin
+"I think we may take that to mean that she will touch the truth of the Black History together with Dianna Soriel."
+
+[stg_082.099488]
+Garrod
+"Damn it! As if I'd let them use Tiffa's power for that!!"
+
+[stg_082.099568]
+Ennil
+"Calm down, Garrod. You getting angry here won't change a thing."
+
+[stg_082.099664]
+Garrod
+"But...!"
+
+[stg_082.099696]
+Carris
+"I understand how you feel, Garrod. But you can't save Tiffa just by fighting blindly."
+
+[stg_082.099808]
+Garrod
+"I know that... I know that, but..."
+
+[stg_082.099872]
+Jamil
+"And as for the enemies that we must fight... Tiffa's not the only problem we have to think about."
+
+[stg_082.099984]
+Amuro
+"A war among humans for supremacy, and battles with the aliens, the Shadow Angels, the Hyakki Empire... And the danger of Space-Time Collapse..."
+
+[stg_082.100112]
+Amuro
+"Against all these problems, we've got to think about what we of {SQUAD} can do..."
+
+[stg_082.100208]
+{HERO}
+"Kamille... What is Captain Quattro doing?"
+
+[stg_082.100272]
+Kamille
+"Ever since he met that man called Kai, he seems to have been by himself."
+
+[stg_082.100352]
+Katz
+"Kai hasn't changed one bit since the One Year War either! He's so selfish...!"
+
+[stg_082.100432]
+Katz
+"As soon as his own business was done, he said he had more reporting to do and went right off."
+
+[stg_082.100528]
+Emma
+"He was covering the AEUG in space, and I hear he was at Brigadier General Blex's side when he breathed his last."
+
+[stg_082.100640]
+Kamille
+"Yes... They say that at that moment he left a message for Captain Quattro."
+
+[stg_082.100736]
+{HERO}
+"And that man, Kai, came to deliver it to the captain."
+
+[stg_082.100800]
+Emma
+"There's been no official announcement and no instructions from the AEUG's leadership, so it seems that by rights we aren't supposed to know of this..."
+
+[stg_082.100912]
+Kamille
+"I hear they don't know who assassinated the Brigadier General, either. The situation in space seems to be more complicated than we think."
+
+[stg_082.101024]
+Rey
+"There is no need to worry. As long as the cooperation with ZAFT does not change, PLANT will support the AEUG."
+
+[stg_082.101136]
+Kamille
+"......"
+
+[stg_082.101168]
+Rey
+"Kamille... Do you distrust the Chairman too?"
+
+[stg_082.101232]
+Kamille
+"Rey... What about you? What do you think of that Lacus Clyne in Orb?"
+
+[stg_082.101328]
+Rey
+"What do I think... in what way?"
+
+[stg_082.101360]
+Shinn
+"You know... like... which one's the real one..."
+
+[stg_082.101408]
+Rey
+"What, even you...? How ridiculous..."
+
+[stg_082.101456]
+Rey
+"To confuse us like that is what the enemy is after."
+
+[stg_082.101520]
+{HERO}
+"The enemy..."
+
+[stg_082.101536]
+Shinn
+"Orb is the enemy..."
+
+[stg_082.101568]
+Rey
+"Everyone will probably worry about true and false like that. It is quite a shrewd plan."
+
+[stg_082.101648]
+Rey
+"...But I wonder why... Why do people worry about it...?"
+
+[stg_082.101712]
+Rey
+"Because they think that the real one is right in everything, and the fake is evil...?"
+
+[stg_082.101776]
+Shinn
+"Huh...?"
+
+[stg_082.101792]
+Rey
+"To me it does not matter. ...The Chairman is right. That is enough for me."
+
+[stg_082.101872]
+Rey
+"What we have to think about instead is what Orb will do."
+
+[stg_082.101936]
+Rey
+"They have a new Freedom, and Athrun Zala."
+
+[stg_082.102000]
+Lunamaria
+"If he's alive, I wonder if Meyrin's alive too..."
+
+[stg_082.102080]
+{HERO}
+"If she is alive, there is a good chance that she is aboard the Archangel."
+
+[stg_082.102160]
+{HERO}
+"I do not know how it will be between us and them from now on, but there is still hope for Meyrin... For now, let us think of it that way."
+
+[stg_082.102288]
+Lunamaria
+"Yes..."
+
+[stg_082.102320]
+Eina
+"Thank you for waiting, everyone. The cookies are done!"
+
+[stg_082.102384]
+Brigitta
+"This time I'm really proud of them! Now, everybody, help yourselves!"
+
+[stg_082.102448]
+Eiji
+"Wow... How thoughtful. I was just getting hungry."
+
+[stg_082.102528]
+{HERO}
+"Thank you very much, all of you in the Maid Corps."
+
+[stg_082.102592]
+Anya
+"W-well, when you thank us like that, we..."
+
+[stg_082.102656]
+Lowen
+"Miss {HERO}...! A message has come from Schlan! He has found Asakim!"
+
+[stg_082.102752]
+Toga
+"Asakim Dowen... Is that man sniffing around us...?"
+
+[stg_082.102848]
+Kappei
+"Hey, maybe that jerk's the Black Charisma!"
+
+[stg_082.102928]
+Ryoma
+"We can't rule that out either."
+
+[stg_082.102976]
+Tetsuya
+"But we know his face. That doesn't explain why he'd wear a mask."
+
+[stg_082.103056]
+{HERO}
+"Everything will become clear once I defeat that man..."
+
+[stg_082.103120]
+Shinn
+"{HERO}... If you're going to fight him, we'll come too...!"
+
+[stg_082.103184]
+{HERO}
+"Thank you, Shinn. ...But I want to settle things with that man by my own hand."
+
+[stg_082.103264]
+Loran
+"But it's dangerous to go alone."
+
+[stg_082.103312]
+Lowen
+"Then I will go with her. If anything happens, I will get in touch right away, so please stand by here, everyone."
+
+[stg_082.103424]
+Kappei
+"We're counting on you, Lowen! If anything happens to {HERO}, I won't let you get away with it!"
+
+[stg_082.103520]
+Lowen
+"Leave it to me, Kappei. On the pride of a lion, I will protect Miss {HERO}."
+
+[stg_082.103616]
+{HERO}
+"Let us go, Captain Lowen...!"
+
+[stg_082.103664]
+Eina
+"Please be careful, Miss {HERO}."
+
+[stg_082.103712]
+{HERO}
+"Thank you very much. ...I will take some of these cookies."
+
+[stg_082.103792]
+Eina
+"Oh... Those are...!"
+
+[stg_082.103824]
+{HERO}
+"They are sweet and delicious. They have given me energy."
+
+[stg_082.103872]
+Eina
+"!"
+
+[stg_082.103888]
+{HERO}
+"Then I am launching...!"
+
+[stg_082.103920]
+Eina
+"Miss {HERO}..."
+
+[stg_082.103952]
+Cecile
+"No, it can't be..."
+
+[stg_082.103984]
+Eiji
+"Captain Lowen's with her, so there's nothing to worry about. ...I'm having a cookie too."
+
+[stg_082.104080]
+Eiji
+"Ugh! Wh-what the heck is this?!"
+
+[stg_082.104128]
+Anya
+"Please spit it out, Master Eiji...! For these cookies... we mixed up the salt and the sugar!"
+
+[stg_082.104240]
+Brigitta
+"We brought out the failed batch, because we thought we'd give everybody a surprise..."
+
+[stg_082.104320]
+Lunamaria
+"{HERO} ate that... without even making a face..."
+
+[stg_082.104384]
+Eiji
+"What's going on...?! Has something gone wrong with her tongue?!"
+
+[stg_082.104464]
+Amuro
+"She's ceasing to be human..."
+
+[stg_082.104512]
+Loran
+"That's what that man called Rand said..."
+
+[stg_082.104576]
+Amuro
+"Don't tell me {HERO}'s body is..."
+
+[stg_082.104640]
+ 
+  - The President's Train, Chernobog - Reception room -
+
+[stg_082.104688]
+Jiron
+"...Then Overdevil we beat was incomplete?!"
+
+[stg_082.104768]
+Kizz
+"That's right. Next to the true Overdevil, a thing like that is a mere baby."
+
+[stg_082.104848]
+Sara
+"Don't brag about it! That monster's swallowed Cynthia and is running wild, isn't it?!"
+
+[stg_082.104944]
+Gainer
+"Why?! Why's Cynthia in Overdevil?!"
+
+[stg_082.105024]
+Kizz
+"She had a fine Oversense."
+
+[stg_082.105072]
+Kizz
+"She was supposed to play the part of controlling Overdevil, but to think that she'd be swallowed..."
+
+[stg_082.105184]
+Gainer
+"That's just too irresponsible! Cynthia's like a daughter to you, isn't she?!"
+
+[stg_082.105264]
+Kizz
+"That's why I've swallowed my shame and come here to ask for your help."
+
+[stg_082.105328]
+Jiron
+"It sure doesn't look to me like you've swallowed any."
+
+[stg_082.105392]
+Adette
+"It's no use saying it. This man wouldn't bow his head to anyone, not even if Space-Time Collapse were to happen."
+
+[stg_082.105504]
+Arthur
+"However, we cannot leave Overdevil alone."
+
+[stg_082.105584]
+Arthur
+"If it is in its complete form, as President Kizz says, this world will be locked in ice."
+
+[stg_082.105696]
+Birin
+"What do you mean, Master Arthur?"
+
+[stg_082.105744]
+Arthur
+"I have heard that Overdevil's Overskill freezes everything."
+
+[stg_082.105840]
+Arthur
+"It is said that this is not only a physical freezing, but that it reaches even into people's hearts."
+
+[stg_082.105920]
+Kizz
+"Nngh... So the power that's sung of in the legends is real after all..."
+
+[stg_082.106000]
+Maria
+"People's hearts being frozen... I can't even imagine it..."
+
+[stg_082.106064]
+Gainer
+(Cynthia... Has your heart been frozen by it too...?)
+
+[stg_082.106144]
+Kizz
+"Overdevil still seems to be storing up its power, and is lying low somewhere."
+
+[stg_082.106240]
+Gain
+"And the one who runs the show is Asuham Boone, right?"
+
+[stg_082.106320]
+Kizz
+"He's been bewitched by Overdevil, and has become a servant to its power."
+
+[stg_082.106400]
+Kizz
+"He hired the Breakers who were under me, and he's putting together an army with Overdevil at its center."
+
+[stg_082.106512]
+Gain
+"Tch... If that man's mixed up in it, I can't very well look the other way either..."
+
+[stg_082.106608]
+Ryoma
+"......"
+
+[stg_082.106624]
+Sirius
+"What is it, Ryo?"
+
+[stg_082.106656]
+Ryoma
+"The Hyakki Empire was once investigating the ruins of an Innocent dome..."
+
+[stg_082.106736]
+Ryoma
+"Could it be that they're after a legacy of the Black History too?"
+
+[stg_082.106800]
+Jun
+"That's quite possible!"
+
+[stg_082.106848]
+Jun
+"In that age there were any number of outrageous powers, starting with Overdevil and the Shadow Angels."
+
+[stg_082.106960]
+Hayato
+"And at the very end of it there even seems to have been a Dimension Crash."
+
+[stg_082.107024]
+Hayato
+"Maybe there was something there that goes even further beyond what we can imagine."
+
+[stg_082.107104]
+Apollo
+"We can't leave Overdevil or that Hyakki lot alone... I'm gonna smash 'em as soon as I find 'em...!"
+
+[stg_082.107216]
+Guin
+"President Kizz, I will inform the Federation and PLANT of the matter of Overdevil too."
+
+[stg_082.107312]
+Kizz
+"That would be awkward. If the Siberian Railway is held responsible, I'll lose my position."
+
+[stg_082.107392]
+Kejinan
+"That's why we're forgetting all our old grudges and asking you lot for help, see?!"
+
+[stg_082.107488]
+Jiron
+"Do you people understand how serious this is?!"
+
+[stg_082.107552]
+Kejinan
+"Th-that's... Um..."
+
+[stg_082.107584]
+Guin
+"A legacy of the Black History might destroy humanity."
+
+[stg_082.107648]
+Guin
+"This is no time to be clinging to such things as one man's honor."
+
+[stg_082.107728]
+Kizz
+"...All right... I'll leave how to deal with it to you."
+
+[stg_082.107792]
+Kizz
+"After all, I came here because I thought myself that it has to be stopped."
+
+[stg_082.107888]
+Guin
+(If it cannot be controlled, and does nothing but rampage, Overdevil is too dangerous... There will be no choice but to destroy it.)
+
+[stg_082.108016]
+Jiron
+"First, you people track down where Overdevil's gone. As soon as you find it, we'll make our move too."
+
+[stg_082.108112]
+Kizz
+"I believe that it's probably in North Ameria. We'll begin the search at once."
+
+[stg_082.108208]
+Gainer
+"Please, President. I want to save Cynthia."
+
+[stg_082.108272]
+Adette
+"As if we didn't have a mountain of problems already, now there's another tough one..."
+
+[stg_082.108352]
+Gauli
+"They say that {SQUAD} is going to sort out the situation in Trinity City."
+
+[stg_082.108416]
+Gain
+"Overdevil running wild... And the Chimera, led by Edel Bernal..."
+
+[stg_082.108528]
+Bright
+"...To think that Brigadier General Edel was behind that coup d'etat..."
+
+[stg_082.108608]
+Jamil
+"To borrow Captain Lowen's words, it seems that she's after the seat of ruler of a New World."
+
+[stg_082.108704]
+Talia
+"Putting it together with what Holland and Kamille say, the ones running the New Earth Federation Forces now must be three people."
+
+[stg_082.108816]
+Bright
+"Paptimus Scirocco and Dewey Novac... And Edel Bernal?"
+
+[stg_082.108912]
+Heizaemon
+"The alliance o' PLANT, Axis and the Revolutionary Army... And the Federation Forces, and the Sage Council's lot that split off from 'em..."
+
+[stg_082.109024]
+Heizaemon
+"So the war among humans has turned into a three-way fight..."
+
+[stg_082.109088]
+Holland
+"Talia, Bright... Have you two decided what you're gonna do?"
+
+[stg_082.109168]
+Bright
+"...I'm not the one to decide what the Argama... no, what the AEUG will do from now on."
+
+[stg_082.109264]
+Bright
+"Captain Quattro... if you please."
+
+[stg_082.109312]
+Quattro
+"It's Brigadier General Blex's dying wish... I can't treat it lightly."
+
+[stg_082.109376]
+Shaya
+"What do you mean?"
+
+[stg_082.109408]
+Bright
+"As of today, Captain Quattro Bajeena has taken office as the representative of the AEUG. It was Brigadier General Blex's wish."
+
+[stg_082.109536]
+Quattro
+"That's how it is. I'm still inexperienced, but I look forward to your help."
+
+[stg_082.109600]
+Holland
+"Quite the promotion, Quattro. So you get to order Bright around now?"
+
+[stg_082.109680]
+Bright
+"If it's Captain Quattro, I've no choice but to obey."
+
+[stg_082.109744]
+Quattro
+"Please don't. I'm the representative, nothing more. The one in command of the Argama is the captain."
+
+[stg_082.109840]
+Jamil
+"But steering the AEUG is your job. With that in mind, I'd like to hear what comes next."
+
+[stg_082.109936]
+Quattro
+"......"
+
+[stg_082.109968]
+Quattro
+"The AEUG will dissolve its alliance with ZAFT, and act on its own strategy."
+
+[stg_082.110048]
+Talia
+"...!"
+
+[stg_082.110064]
+Arthur
+"D-does that mean that you're going to fight ZAFT after all?"
+
+[stg_082.110144]
+Quattro
+"If it's necessary, we'll do just that."
+
+[stg_082.110192]
+Talia
+"The way you put it... You mean that you don't intend to for now?"
+
+[stg_082.110256]
+Quattro
+"...There's certainly something suspicious about what Chairman Dullindal does, but for now I see no clear danger in it."
+
+[stg_082.110368]
+Quattro
+"But Axis and the Space Revolutionary Army are different. Judging by the battle at Orb, they'll take a hard line against the Earth."
+
+[stg_082.110496]
+Talia
+"So you can't go along with PLANT, which has joined hands with them..."
+
+[stg_082.110592]
+Quattro
+"You may take it that way."
+
+[stg_082.110640]
+Holland
+"Talia... It's your turn. What're you gonna do with the Minerva?"
+
+[stg_082.110720]
+Talia
+"......"
+
+[stg_082.110752]
+Talia
+"Talia chooses"
+"1. Fight as part of {SQUAD}"
+"2. Return to ZAFT"
+
+[stg_082.110816]
+Talia
+"...What's right in this world, and what we should be fighting, I don't know either, not now..."
+
+[stg_082.110912]
+Talia
+"So I too will stay with {SQUAD} until the very last moment, and see for myself what state this world is in."
+
+[stg_082.111008]
+Arthur
+"C-Captain...! But that's..."
+
+[stg_082.111056]
+Talia
+"Calm down, Arthur. As long as there's no order for us to present ourselves, I'm only using my authority as a member of FAITH."
+
+[stg_082.111168]
+Talia
+"So this decision doesn't go against PLANT, either."
+
+[stg_082.111232]
+Holland
+"Roger. Then for the time bein' we're all in the same boat."
+
+[stg_082.111312]
+Talia
+"That's what I intend. I look forward to working with you again."
+
+[stg_082.111376]
+Jamil
+"Then what do we do from here? There are many problems that we have to face."
+
+[stg_082.111472]
+Holland
+"...About that, I've got an idea."
+
+[stg_082.111520]
+Shaya
+"And that is?"
+
+[stg_082.111552]
+Holland
+"I'm goin' with Norb to Vodara Palace, the head temple of the Vodarac."
+
+[stg_082.111632]
+Holland
+"Accordin' to him, there's a hint there for talkin' with the Coralian."
+
+[stg_082.111712]
+Jamil
+"To stop the Space-Time Collapse too, we must hurry and gather information on the Coralian."
+
+[stg_082.111808]
+Heizaemon
+"Got it. It seems everybody's all right with that too."
+
+[stg_082.111872]
+Kihel
+"I will accompany you there as well."
+
+[stg_082.111920]
+Bright
+"Kihel Heim... When did you get here?"
+
+[stg_082.111984]
+Kihel
+"I arrived from Orb just now."
+
+[stg_082.112032]
+Kihel
+"Now that I have conveyed Dianna Soriel's will, what I must do next is to see and hear this world, and tell Lady Dianna of it."
+
+[stg_082.112160]
+Corin
+"That is admirable, Miss Kihel."
+
+[stg_082.112208]
+Corin
+"I, Corin Nander... will protect you, just as I serve Lady Dianna."
+
+[stg_082.112320]
+Kihel
+"Thank you, Corin."
+
+[stg_082.112368]
+Shaya
+"And who's this?"
+
+[stg_082.112400]
+Arthur
+"This person... He's the one who helped us at the Lohengrin Turret!"
+
+[stg_082.112480]
+Corin
+"My name is Corin Nander."
+
+[stg_082.112528]
+Corin
+"Miss Kihel Heim's words the other day reminded me of my mission, and I hastened to Orb."
+
+[stg_082.112640]
+Bright
+"What mission is that?"
+
+[stg_082.112672]
+Corin
+"To see to it that the Black History is never repeated."
+
+[stg_082.112720]
+Kihel
+"Corin is one of the Moonrace. He went into cold sleep before the Black History, and I hear that he has dim memories of those days."
+
+[stg_082.112848]
+Corin
+"A butterfly of destruction, dancing in a sky dyed in rainbow colors... That is the Black History in my memory, and I mean to fight to stop it."
+
+[stg_082.112976]
+Elchi
+"So you're a living witness of the Black History. We'll be counting on you, Corin!"
+
+[stg_082.113056]
+Corin
+"Yes...! I look forward to serving with you."
+
+[stg_082.113120]
+Corin
+"In that regard, it would be a help if you could prepare a machine for me to ride..."
+
+[stg_082.113200]
+Bright
+"I'll arrange for that. Only, we've none to spare either, so we'll have to put one together out of spare parts."
+
+[stg_082.113328]
+Corin
+"That is quite enough! Let me help with it at once!"
+
+[stg_082.113408]
+Jamil
+(A butterfly of destruction... Could it have to do with the butterfly wings that Tiffa spoke of...?)
+
+[stg_082.113504]
+Jamil
+(Everything will become clear once we go up to the Moon... Tiffa... Wait for us until that day...)
+
+[stg_082.113600]
+Talia
+"...We are members of ZAFT, and the Minerva is part of ZAFT's forces."
+
+[stg_082.113680]
+Talia
+"The Minerva will join up with the main force, and ask for Chairman Dullindal's instructions."
+
+[stg_082.113760]
+Arthur
+"Then...?"
+
+[stg_082.113792]
+Talia
+"Arthur... Notify the crew. The Minerva will break away from {SQUAD} and head for Carpentaria Base."
+
+[stg_082.113888]
+Arthur
+"Roger, Captain."
+
+[stg_082.113920]
+Holland
+"...It's gonna get lonely, Talia."
+
+[stg_082.113968]
+Talia
+"Holland... You hate the military, but I'm proud of ZAFT, which protects PLANT, my homeland."
+
+[stg_082.114080]
+Talia
+"So this answer too is a conclusion I came to after thinking in my own way, and I can say it with my head held high."
+
+[stg_082.114176]
+Holland
+"I see... I'll pray we never have to fight you. I've had enough of what happened on that snowy mountain."
+
+[stg_082.114288]
+Talia
+"I feel the same way. I believe that one day we'll be able to fight alongside you all again."
+
+[stg_082.114384]
+Quattro
+"Captain Gladys... I pray for the fortunes of war of the Minerva's crew."
+
+[stg_082.114464]
+Talia
+"Thank you, Captain Quattro. I'll be hoping for wise decisions from you, as the representative of the AEUG."
+
+[stg_082.114576]
+Talia
+"Then Arthur and I will take our leave."
+
+[stg_082.114640]
+Bright
+"What do you mean to do about Shinn and the others?"
+
+[stg_082.114688]
+Talia
+"...I don't think that making a great fuss would be good for them, or for {SQUAD}."
+
+[stg_082.114784]
+Talia
+"The Minerva will depart after everyone has been given a short time to themselves."
+
+[stg_082.114864]
+Bright
+"Understood. We don't mean to interfere with that time, either."
+
+[stg_082.114944]
+Talia
+"I'm grateful for your cooperation. ...Now then, all of you take care too."
+
+[stg_082.115008]
+Heizaemon
+"...So it's come to this in the end..."
+
+[stg_082.115056]
+Jamil
+"As long as there was distrust of Chairman Dullindal among us, it would have come to this sooner or later."
+
+[stg_082.115168]
+Holland
+"No jokin', I can only pray we don't run into 'em on the battlefield..."
+
+[stg_082.115248]
+Elchi
+"So... what do we do now?"
+
+[stg_082.115296]
+Jamil
+"I'm concerned about what Logos is doing... We too ought to go up to space, after all."
+
+[stg_082.115376]
+Elchi
+"To s-space...?!"
+
+[stg_082.115408]
+Jamil
+"In the meantime, let's have the Iron Gear and the Freeden take charge of investigating the situation on the ground and searching for Overdevil."
+
+[stg_082.115536]
+Elchi
+"Oh! I'm going to space, you know. We can just leave the Iron Gear to Kotsett."
+
+[stg_082.115648]
+Holland
+"We ain't goin' there to play, Miss Elchi."
+
+[stg_082.115712]
+Elchi
+"What are you saying, Holland? Going to space means going to the Moon too, right?"
+
+[stg_082.115792]
+Elchi
+"I'm going to see the truth of the Black History with my own eyes!"
+
+[stg_082.115856]
+Heizaemon
+"He's the one who helped us at the Lohengrin Turret, I believe."
+
+[stg_082.115936]
+Talia
+"Putting it together with what Holland and Kamille say, the ones running the New Earth Federation Forces now must be 3 people."
+
+[stg_082.116048]
+Quattro
+"It's Brigadier General Blex's dying wish. I can't treat it lightly."
+
+[stg_082.116112]
+Talia
+"Thank you, Captain Quattro. I'll be hoping for sensible decisions from you, as the representative of the AEUG."
+
+[stg_082.116240]
+Renton
+"...This LFO, was it sent here from Tresor Laboratories?"
+
+[stg_082.116320]
+Jobs
+"The Terminus 303, commonly called the Devilfish. It's what they call a negative legacy of the dawn of humanoid mobile machines."
+
+[stg_082.116448]
+Moondoggie
+"A negative legacy...? Sounds like a mighty dangerous thing."
+
+[stg_082.116512]
+Jobs
+"This machine has no limiter, and it puts an excessive burden on its rider."
+
+[stg_082.116608]
+Renton
+"A burden?"
+
+[stg_082.116640]
+Jobs
+"To bring out its extraordinary maneuverability, the rider needs treatment such as the administration of drugs."
+
+[stg_082.116752]
+Renton
+"What's a machine like that doing here?!"
+
+[stg_082.116800]
+Holland
+"I asked Morita for it. I'd heard this thing was sleepin' at Tresor."
+
+[stg_082.116896]
+Renton
+"But, Holland..."
+
+[stg_082.116928]
+Holland
+"Don't you say anythin' you don't need to, Renton. I'm just gonna do what I've gotta do too."
+
+[stg_082.117024]
+Holland
+"Even if it costs me my life."
+
+[stg_082.117056]
+Renton
+"......"
+
+[stg_082.117088]
+Holland
+"Don't make that face. I've got no mind to die without seein' my own kid."
+
+[stg_082.117184]
+Holland
+"Besides, I've gotta give Gekkostate's rookie a little coachin' in liftin'."
+
+[stg_082.117296]
+Renton
+"Holland..."
+
+[stg_082.117328]
+Holland
+"So you make up your mind too, Renton. ...Don't beg for it..."
+
+[stg_082.117408]
+Renton
+"Win it. Then it shall be given..."
+
+[stg_082.117456]
+Holland
+"That's right... We can't ever forget that, us two."
+
+[stg_082.117536]
+Renton
+"Okay...!"
+
+[stg_082.117584]
+Rand
+"I see... So that bastard Asakim went an' used a trick like that..."
+
+[stg_082.117664]
+Rand
+"Well, y'know... I ain't got any fine words to give ya, but..."
+
+[stg_082.117728]
+Rand
+"Don't let it beat ya, sister."
+
+[stg_082.117760]
+{HERO}
+"There is nothing more that I could lose..."
+
+[stg_082.117824]
+{HERO}
+"All that is left is to settle everything before the Sphere drinks up the last of my life."
+
+[stg_082.117904]
+Rand
+"So ya can't stop anymore, huh...?"
+
+[stg_082.117952]
+{HERO}
+"If I should lose to Asakim, please take care of the rest."
+
+[stg_082.118016]
+Rand
+"Don't go sayin' unlucky stuff like that. {SQUAD}'s got other things to do too, right?"
+
+[stg_082.118112]
+Rand
+"I'm gonna crush him. Then ya can live a whole lot freer too, sister."
+
+[stg_082.118192]
+{HERO}
+"Thank you very much, Rand."
+
+[stg_082.118240]
+Rand
+"Don't go fallin' for me, sister. ...Well, once we've beat him, let's go for a drink."
+
+[stg_082.118320]
+{HERO}
+"I... do not drink alcohol, so if a parfait is all right with you..."
+
+[stg_082.118384]
+Rand
+"Oh, got a visitor? I'll remember about the parfait, then. See ya!"
+
+[stg_082.118464]
+{HERO}
+"Please take care too, Rand."
+
+[stg_082.118496]
+Emma
+"...I'm coming in, {HERO}."
+
+[stg_082.118528]
+{HERO}
+"Lieutenant Emma... And all of you too..."
+
+[stg_082.118576]
+Emma
+"Since when have you lost your sense of taste?"
+
+[stg_082.118624]
+{HERO}
+"Since about the time when the Gunnery Carver changed."
+
+[stg_082.118672]
+{HERO}
+"At first it was only after a fierce battle, but now it is completely gone..."
+
+[stg_082.118752]
+Amuro
+"Do you know the cause?"
+
+[stg_082.118784]
+{HERO}
+"Asakim said that it is the result of the Sphere drinking my life."
+
+[stg_082.118864]
+{HERO}
+"I do not know the details, but Asakim's aim seems to be to awaken the power of that Sphere."
+
+[stg_082.118960]
+Kamille
+"The Sphere...? What in the world is that?"
+
+[stg_082.119024]
+{HERO}
+"I do not know either... But it seems to be a power hidden in Virgola."
+
+[stg_082.119104]
+Amuro
+"It must have to do with Virgola... or rather, with the black box of the Gunnery Carver."
+
+[stg_082.119200]
+{HERO}
+"The Chief once said it. That the Gunnery Carver of Unit 1 is a special one..."
+
+[stg_082.119296]
+{HERO}
+"Because I was riding in Unit 1, Asakim let me live, and the Chief and Toby were killed..."
+
+[stg_082.119376]
+{HERO}
+"In order to awaken the power of that Sphere... In order to make me taste sorrow..."
+
+[stg_082.119456]
+Lunamaria
+"Stop it already, {HERO}! If you go on fighting like this, {HERO}, you're really going to break!"
+
+[stg_082.119552]
+Shinn
+"Luna's right! Leave the fighting to us, and rest!"
+
+[stg_082.119632]
+{HERO}
+"...Shinn... If you became like me, would you stop fighting?"
+
+[stg_082.119712]
+Shinn
+"That's..."
+
+[stg_082.119744]
+{HERO}
+"Now I have power... I want to use it for what I wish for..."
+
+[stg_082.119808]
+{HERO}
+"I will end the fighting, so that nobody else has to feel this way... It is for that that I fight."
+
+[stg_082.119904]
+Fa
+"But... that's... just too sad..."
+
+[stg_082.119952]
+{HERO}
+"It is all right... Because that will become my strength... Virgola's strength..."
+
+[stg_082.120016]
+Kamille
+"Are you saying that you'll sacrifice yourself to fight?"
+
+[stg_082.120080]
+{HERO}
+"...I do not want to think of it that way... I only do what I wish to do."
+
+[stg_082.120160]
+Koji
+"{HERO}... You..."
+
+[stg_082.120192]
+Kappei
+"Don't push yourself! If it hurts, then don't fight anymore!"
+
+[stg_082.120272]
+{HERO}
+"I cannot stop... Because this is my battle..."
+
+[stg_082.120336]
+Toshiya
+"Y'know... There's prob'ly nothin' we can do, but let us do somethin', even if it's just a little..."
+
+[stg_082.120432]
+Loran
+"We can at least listen to you."
+
+[stg_082.120496]
+Luna
+"Don't try to carry it all by yourself... Promise, {HERO}."
+
+[stg_082.120560]
+{HERO}
+"Thank you very much..."
+
+[stg_082.120592]
+{HERO}
+"I have lost the Chief and Toby, and now Captain Lowen is gone too..."
+
+[stg_082.120672]
+{HERO}
+"But I still have all of you... So... I am all right."
+
+[stg_082.120752]
+Shinn
+"That's right...! So please... rely on us!"
+
+[stg_082.120816]
+{HERO}
+"Yes..."
+
+[stg_082.120832]
+Amuro
+"...Tomorrow we set out for Vodara Palace in South Ameria. {HERO}... You get some rest too."
+
+[stg_082.120944]
+{HERO}
+"Roger, sir."
+
+[stg_082.120960]
+Emma
+"Well then... Good night, {HERO}."
+
+[stg_082.121008]
+Loran
+"Call us if anything happens. We'll come right away."
+
+[stg_082.121072]
+{HERO}
+"Yes... Good night to all of you too."
+
+[stg_082.121120]
+{HERO}
+"...I am sorry, Chief, Toby... I... was not able to save you, once again..."
+
+[stg_082.121216]
+{HERO}
+"I..."
+
+[stg_082.121232]
+{HERO}
+"My eyes... my eyes..."
+
+[stg_082.121264]
+{HERO}
+"I cannot... see anything..."
+
+[stg_082.121296]
+{HERO}
+"I heard. They say that the Minerva will go its own way..."
+
+[stg_082.121360]
+{HERO}
+"But I am sure that you will be all right, Shinn... You are someone who has a reason to fight."
+
+[stg_082.121456]
+{HERO}
+"I will end the fighting, so that nobody else has to feel this way... It is for that that I fight too."
+
+[stg_082.121552]
+{HERO}
+"It is all right... Because that will become my strength... Virgola's strength..."
+
+[stg_082.121632]
+Shinn
+"That's right...! Luna and I will be gone, but you still have Kamille and everyone else!"
+
+[stg_082.121728]
+Lunamaria
+"So please, {HERO}... Don't try to carry it all by yourself."
+
+[stg_082.121808]
+Amuro
+"We're heading for Trinity City to get ready to go up to space. {HERO}... You get some rest too."
+
+[stg_082.121920]
+Emma
+"...Good night, {HERO}."
+
+[stg_082.121952]
+Shinn
+"Take care and do your best, {HERO}..."
+
+[stg_082.122000]
+{HERO}
+"You too, Shinn, Lunamaria... And give my best to Rey, Vino and the others."
+
+[stg_082.122096]
+Shinn
+"Well... goodbye..."
+
+[stg_082.122128]
+{HERO}
+"...Goodbye... is it...?"
+
+[stg_082.122192]
+ 
+                               - Edel Bernal's Office -
+
+[stg_082.122240]
+Scirocco
+"...Then I will go up to space, and watch what end Lord Djibril comes to."
+
+[stg_082.122336]
+Edel
+"Understood, Paptimus Scirocco. I leave the battle with the space emigrants to you."
+
+[stg_082.122448]
+Edel
+"Colonel Dewey, how is the Ageha Plan coming along?"
+
+[stg_082.122512]
+Dewey
+"The bombing by means of the Oranges has cleared more than 75% of the plan. It will not be long before we find the central core."
+
+[stg_082.122624]
+Dewey
+"After that we will shift operations swiftly, and annihilate the Coralian."
+
+[stg_082.122704]
+Edel
+"And with that the Space-Time Collapse will be prevented, and this world will be stable."
+
+[stg_082.122784]
+Scirocco
+"That is so. And the humanity that is left will need superior leaders."
+
+[stg_082.122864]
+Edel
+"Paptimus Scirocco... Do you intend to be that leader?"
+
+[stg_082.122944]
+Scirocco
+"Both Dewey and I are doing no more than to help with that."
+
+[stg_082.123008]
+Scirocco
+"For I believe that society ought to be ruled by the hand of a woman."
+
+[stg_082.123104]
+Scirocco
+"And I already have my eye on a person who is worthy of it."
+
+[stg_082.123184]
+Edel
+"I understand."
+
+[stg_082.123216]
+Scirocco
+"By the way, Bloodman says that he will go up to space too. That man must be desperate to save himself."
+
+[stg_082.123312]
+Edel
+"I leave him to you. Depending on the situation, a glorious death in battle would also be a means of stirring the citizens."
+
+[stg_082.123424]
+Scirocco
+"Once we have dealt with the remnants of the Sage Council, it will at last be the decisive battle with PLANT."
+
+[stg_082.123504]
+Edel
+"After that, let us gather the strength of all humanity and sweep away the enemies from outside."
+
+[stg_082.123584]
+Dewey
+"The management of the schedule and the manipulation of public opinion... Edel Bernal, we will leave them to you."
+
+[stg_082.123680]
+Dewey
+"But do not forget to be prudent. A Third Break, which would destroy the world we must protect, cannot be allowed."
+
+[stg_082.123792]
+Edel
+"I am well aware of it..."
+
+[stg_082.123824]
+Scirocco
+"The next time that we meet will be when humanity moves on to a new step. I look forward to the efforts of us all."
+
+[stg_082.123920]
+Edel
+"......"
+
+[stg_082.123952]
+Jie
+"Thanks for all your hard work, Lady Edel, meow. My, my, Scirocco and Dewey are as high and mighty as ever!"
+
+[stg_082.124064]
+Jie
+"And it's thanks to you and Dullindal working together that the coup d'etat was a success!"
+
+[stg_082.124160]
+Jie
+"Even Dewey's Oranges only exist because there's my Space-Time Control Technology, and still those two..."
+
+[stg_082.124256]
+Edel
+"Silence, you maggot!!"
+
+[stg_082.124304]
+Jie
+"Owaah!"
+
+[stg_082.124336]
+Edel
+"You dolt! You imbecile! You insect! It was the new Space/Time Oscillation Bomb that you made that caused the Second Break!"
+
+[stg_082.124464]
+Jie
+"Th-that was just a teeny little slip, meow..."
+
+[stg_082.124528]
+Edel
+"Thanks to you, my position has suffered! Apologize with your death! You incompetent!!"
+
+[stg_082.124624]
+Jie
+"F-forgive me! Forgive me, Lady Edeeel!"
+
+[stg_082.124688]
+Edel
+"Do not open your mouth, you filthy thing! Because of you... because of you, I have put myself in their debt!!"
+
+[stg_082.124800]
+Edel
+"I, the ruler of the New World! I, Edel Bernal!!"
+
+[stg_082.124896]
+Jie
+"Ah... ahhn! M-more! Please hit me more! The violence of a purge upon this ugly old man!!"
+
+[stg_082.125008]
+Edel
+"I told you not to open your mouth! Do not fawn on me, you dirty piece of filth!!"
+
+[stg_082.125088]
+Jie
+"I love yuuu! Now stop, please, Lady Edel!"
+
+[stg_082.125152]
+Edel
+"...Jie, what is the situation of Lowen and the others?"
+
+[stg_082.125200]
+Jie
+"Yes! Lowen, Schlan and Ziene, all three of them, will arrive here tomorrow, meow!"
+
+[stg_082.125296]
+Jie
+"They say that the declaration of war went off perfectly, meow! Now {SQUAD} is sure to see the New Federation as a danger!"
+
+[stg_082.125392]
+Edel
+"Everything is going according to plan. There are no mistakes in what I do."
+
+[stg_082.125472]
+Jie
+"But is it all right, meow? Bringing Ziene back here from Asakim's side..."
+
+[stg_082.125568]
+Edel
+"...The basis of our Space-Time Control Technology was brought to us by that man..."
+
+[stg_082.125664]
+Edel
+"and I am also aware that he has made use of us in return."
+
+[stg_082.125760]
+Jie
+"He... might become our enemy one day, meow."
+
+[stg_082.125824]
+Edel
+"It is because there is that danger that we keep our distance, and go our own way."
+
+[stg_082.125904]
+Edel
+"Jie, you will complete Lemures without a moment's delay. That is what will be our trump card."
+
+[stg_082.126016]
+Jie
+"Can't I make... a Space/Time Oscillation Bomb?"
+
+[stg_082.126064]
+Edel
+"...I once permitted you to build one as insurance against the unexpected, but the result was that it caused the Second Break."
+
+[stg_082.126192]
+Edel
+"Dimensional Power is, after all, more than we can handle."
+
+[stg_082.126256]
+Jie
+"Th-that... was just a teeny little slip..."
+
+[stg_082.126320]
+Edel
+"Through that little slip Mercury and Venus were lost, and this planet changed even the shape of its continents!"
+
+[stg_082.126432]
+Jie
+"S-sorry, Lady Edel!"
+
+[stg_082.126480]
+Edel
+"Leave the Space-Time Collapse to Dewey. You will concentrate on completing Lemures."
+
+[stg_082.126576]
+Jie
+"Yes, ma'am..."
+
+[stg_082.126608]
+Edel
+"Consider yourself fortunate, Jie. For you have been entrusted with the throne of the ruler of the New World."
+
+[stg_082.126720]
+Jie
+"Hee heee...!"
+
+[stg_082.126752]
+Edel
+"I cannot hand over this world to Scirocco, nor to Dewey, nor to Dianna, nor to Dullindal, nor to the aliens, nor to the legacies of the Black History..."
+
+[stg_082.126896]
+Edel
+"For everything exists in order that I... Edel Bernal... may rule over it."
+
