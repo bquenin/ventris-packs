@@ -1,0 +1,369 @@
+[dat-27.002]
+$002#U80- WARSHIP GUNNER 2 PORTABLE#Z -
+
+[dat-27.003]
+$002STAFF
+
+[dat-27.004]
+$002Producers
+
+[dat-27.005]
+    Hisashi Koinuma
+
+[dat-27.006]
+    Koji Yokota
+
+[dat-27.007]
+$002Director
+
+[dat-27.008]
+    Kunihiro Shirahata
+
+[dat-27.009]
+$002Main Programmer
+
+[dat-27.010]
+    Yukio Takahashi
+
+[dat-27.011]
+$002Chief Planner
+
+[dat-27.012]
+    Kazuyuki Ogawa
+
+[dat-27.013]
+$002Chief Graphic Artist
+
+[dat-27.014]
+    Isamu Someya
+
+[dat-27.015]
+$002Graphics
+
+[dat-27.016]
+    Takao Shimoeda
+
+[dat-27.017]
+    Hisayasu Takada
+
+[dat-27.018]
+    Ayako Takagi
+
+[dat-27.019]
+$002Sound Directors
+
+[dat-27.020]
+    Masatoshi Yoshida
+
+[dat-27.021]
+    Masanori Hikichi
+
+[dat-27.022]
+$002Software Manual
+
+[dat-27.023]
+    Miyuki Kamei
+
+[dat-27.024]
+$002Public Relations
+
+[dat-27.025]
+    Mariko Tamura
+
+[dat-27.026]
+$002Project Manager
+
+[dat-27.027]
+    Jiro Ichinose
+
+[dat-27.028]
+Production Assistance
+
+[dat-27.029]
+    SHADE Inc.
+
+[dat-27.031]
+Original Concept
+
+[dat-27.032]
+    Micro Cabin Corp.
+
+[dat-27.033]
+Planning, Development, Publishing
+
+[dat-27.034]
+    KOEI Co., Ltd.
+
+[dat-27.035]
+Original Work
+
+[dat-27.036]
+- WARSHIP GUNNER 2: KUROGANE NO HOUKOU -
+
+[dat-27.037]
+STAFF
+
+[dat-27.038]
+Producer
+
+[dat-27.039]
+    Takeshi Matsuda
+
+[dat-27.040]
+    Koji Yokota
+
+[dat-27.041]
+Main Programmer
+
+[dat-27.042]
+    Yukio Takahashi
+
+[dat-27.043]
+Chief Planner
+
+[dat-27.044]
+    Kazuyuki Ogawa
+
+[dat-27.045]
+Chief Graphic Artist
+
+[dat-27.046]
+    Shingo Nakai
+
+[dat-27.047]
+Sound Director
+
+[dat-27.048]
+    Masanori Hikichi
+
+[dat-27.049]
+Project Manager
+
+[dat-27.050]
+    Takaaki Muramatsu
+
+[dat-27.051]
+Programmers
+
+[dat-27.052]
+    Kazuhiro Nagano
+
+[dat-27.053]
+    Hideki Koyama
+
+[dat-27.054]
+    Tetsutaro Hoshino
+
+[dat-27.055]
+    Hiroaki Kagota
+
+[dat-27.056]
+Planning
+
+[dat-27.057]
+    Hideyuki Shibamoto
+
+[dat-27.058]
+    Jiro Tsubakihara
+
+[dat-27.059]
+    Shuhei Watanabe
+
+[dat-27.060]
+    Keitaro Hanai
+
+[dat-27.061]
+World Setting, Scenario
+
+[dat-27.062]
+    Togo Nogi
+
+[dat-27.063]
+    Manabu Murata
+
+[dat-27.064]
+    Shun Tachibana
+
+[dat-27.065]
+Character Design
+
+[dat-27.066]
+    Koichiro Yonemura
+
+[dat-27.067]
+Graphics
+
+[dat-27.068]
+    Isamu Someya
+
+[dat-27.069]
+    Sota Nakamura
+
+[dat-27.070]
+    Kenji Miki
+
+[dat-27.071]
+    Takashi Nakamoto
+
+[dat-27.072]
+    Yoshimi Sato
+
+[dat-27.073]
+    Atsushi Kanao
+
+[dat-27.074]
+    Teruyuki Ishiko
+
+[dat-27.075]
+    Kei Shimura
+
+[dat-27.076]
+    Toshikuni Matsumae
+
+[dat-27.077]
+    Ayako Takagi
+
+[dat-27.078]
+    Shun Ri
+
+[dat-27.079]
+    Hajime Kawaguchi
+
+[dat-27.080]
+    Yasuhiro Sora
+
+[dat-27.081]
+    Wataru Yanagawa
+
+[dat-27.082]
+    Takahito Amada
+
+[dat-27.083]
+    Hiroshi Otake
+
+[dat-27.084]
+    Daigoro Kikuta
+
+[dat-27.085]
+    Takashige Shichijo
+
+[dat-27.086]
+    Hideaki Ebihara
+
+[dat-27.087]
+Opening Movie
+
+[dat-27.088]
+    Yoko Hamaguchi
+
+[dat-27.089]
+Sound
+
+[dat-27.090]
+    Masatoshi Yoshida
+
+[dat-27.091]
+    Kazuho Igarashi
+
+[dat-27.093]
+    Junichi Yanagisawa
+
+[dat-27.094]
+    Taiyo Asari
+
+[dat-27.095]
+Cast
+
+[dat-27.096]
+    Reinhard Schultz            Eiji Takemoto
+
+[dat-27.097]
+    Klaus Werner                Jun Kisaichi
+
+[dat-27.098]
+    Takashige Tsukuba           Daisuke Gori
+
+[dat-27.099]
+    Ernestine Braun             Mariko Suzuki
+
+[dat-27.100]
+    Nagi                        Ake Sato
+
+[dat-27.101]
+    Hitoshi Amagi
+
+[dat-27.102]
+    #U82Friedrich Weisenberger#Z          Takahiro Fujimoto
+
+[dat-27.103]
+    Albert Gartner              Michitaka Kobayashi
+
+[dat-27.104]
+Software Manual
+
+[dat-27.105]
+    Miyuki Kamei
+
+[dat-27.106]
+Public Relations
+
+[dat-27.107]
+    Misuzu Endo
+
+[dat-27.108]
+Sound Direction
+
+[dat-27.109]
+    Kaoru Machida
+
+[dat-27.110]
+Sound Production
+
+[dat-27.111]
+    Sachiko Sekine
+
+[dat-27.112]
+Recording, Mixing
+
+[dat-27.113]
+    Masayoshi Shimano
+
+[dat-27.114]
+Production Assistance
+
+[dat-27.115]
+    SHADE Inc.
+
+[dat-27.116]
+    Codex Ltd.
+
+[dat-27.117]
+    Procyon Inc.
+
+[dat-27.118]
+    Digiplanet Ltd.
+
+[dat-27.119]
+    Access Inc.
+
+[dat-27.120]
+    noisycroak Co., Ltd.
+
+[dat-27.121]
+    Aoni Production Co., Ltd.
+
+[dat-27.122]
+    MIT Gathering Inc.
+
+[dat-27.124]
+Original Concept
+
+[dat-27.125]
+    Micro Cabin Corp.
+
+[dat-27.126]
+Planning, Development, Publishing
+
+[dat-27.127]
+    KOEI Co., Ltd.
+

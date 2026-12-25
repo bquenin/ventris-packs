@@ -1,0 +1,839 @@
+[dat-18.000]
+Kanji
+
+[dat-18.001]
+ABC
+
+[dat-18.002]
+Hira.
+
+[dat-18.003]
+Kata.
+
+[dat-18.004]
+Signs
+
+[dat-18.005]
+Random
+
+[dat-18.006]
+Done
+
+[dat-18.064]
+Register the unit's name.
+Please choose the letters to enter.
+
+[dat-18.065]
+Register the ship's name.
+Please choose the letters to enter.
+
+[dat-18.066]
+Edit the introduction.
+Please choose the letters to enter.
+
+[dat-18.067]
+Is [ ~tSs0 ] all right
+as the unit's name?
+
+[dat-18.068]
+Is [ ~tSs0 ] all right
+as the ship's name?
+
+[dat-18.069]
+No name has been entered.
+
+[dat-18.070]
+No introduction has been entered.
+
+[dat-18.071]
+Stop entering.
+Are you sure?
+
+[dat-18.072]
+Clear the name entered.
+Are you sure?
+
+[dat-18.073]
+Is [ ~tSs0 ] all right
+as the introduction?
+
+[dat-18.074]
+Shigure
+
+[dat-18.075]
+Sanae
+
+[dat-18.076]
+Hayate
+
+[dat-18.077]
+Mochizuki
+
+[dat-18.078]
+Samidare
+
+[dat-18.079]
+Ayanami
+
+[dat-18.080]
+Shiranui
+
+[dat-18.081]
+Tokitsukaze
+
+[dat-18.082]
+Maikaze
+
+[dat-18.083]
+Mangetsu
+
+[dat-18.084]
+Somers
+
+[dat-18.085]
+Bagley
+
+[dat-18.086]
+Sims
+
+[dat-18.087]
+Benson
+
+[dat-18.088]
+Livermore
+
+[dat-18.089]
+Gearing
+
+[dat-18.090]
+Fletcher
+
+[dat-18.091]
+Buckley
+
+[dat-18.092]
+Cannon
+
+[dat-18.093]
+Edsall
+
+[dat-18.094]
+Ambuscade
+
+[dat-18.095]
+Codrington
+
+[dat-18.096]
+Keith
+
+[dat-18.097]
+Saguenay
+
+[dat-18.098]
+Skeena
+
+[dat-18.099]
+Hereward
+
+[dat-18.100]
+Hero
+
+[dat-18.101]
+Lance
+
+[dat-18.102]
+Weapon
+
+[dat-18.103]
+Onslow
+
+[dat-18.104]
+Type Z1
+
+[dat-18.105]
+Type Z5
+
+[dat-18.106]
+Type Z17
+
+[dat-18.107]
+Type Z23
+
+[dat-18.108]
+Type Z35
+
+[dat-18.109]
+Type Z46
+
+[dat-18.110]
+Type Z52
+
+[dat-18.111]
+ZH1
+
+[dat-18.112]
+ZF2
+
+[dat-18.113]
+ZG3
+
+[dat-18.114]
+Schwert
+
+[dat-18.115]
+Espada
+
+[dat-18.116]
+Waffe
+
+[dat-18.117]
+Tueuse Lance
+
+[dat-18.118]
+Eroberung
+
+[dat-18.119]
+Marie Panzer
+
+[dat-18.120]
+Gladius
+
+[dat-18.121]
+Duellus
+
+[dat-18.122]
+Exploit Soldado
+
+[dat-18.123]
+Navy Fighter
+
+[dat-18.124]
+Haguro
+
+[dat-18.125]
+Mikuma
+
+[dat-18.126]
+Jintsu
+
+[dat-18.127]
+Ashigara
+
+[dat-18.128]
+Natori
+
+[dat-18.129]
+Chikuma
+
+[dat-18.130]
+Tatsuta
+
+[dat-18.131]
+Kiso
+
+[dat-18.132]
+Atago
+
+[dat-18.133]
+Maya
+
+[dat-18.134]
+Pensacola
+
+[dat-18.135]
+Wichita
+
+[dat-18.136]
+Alaska
+
+[dat-18.137]
+Brooklyn
+
+[dat-18.138]
+Atlanta
+
+[dat-18.139]
+Cleveland
+
+[dat-18.140]
+Flash Dagger
+
+[dat-18.141]
+Gridley
+
+[dat-18.142]
+Porter
+
+[dat-18.143]
+Baltimore
+
+[dat-18.144]
+Adelaide
+
+[dat-18.145]
+Cavendish
+
+[dat-18.146]
+Curacoa
+
+[dat-18.147]
+Dragon
+
+[dat-18.148]
+Durban
+
+[dat-18.149]
+Enterprise
+
+[dat-18.150]
+Swiftsure
+
+[dat-18.151]
+Ontario
+
+[dat-18.152]
+Minotaur
+
+[dat-18.153]
+Hermione
+
+[dat-18.154]
+Admiral Hipper
+
+[dat-18.155]
+Emden
+
+[dat-18.156]
+Koenigsberg
+
+[dat-18.157]
+Leipzig
+
+[dat-18.158]
+Nuernberg
+
+[dat-18.159]
+Admiral Makarov
+
+[dat-18.160]
+Innsbruck
+
+[dat-18.161]
+Breslau
+
+[dat-18.162]
+Stuttgart
+
+[dat-18.163]
+Saarbruecken
+
+[dat-18.164]
+Jugement
+
+[dat-18.165]
+Justice Law
+
+[dat-18.166]
+Trial
+
+[dat-18.167]
+Last Ordeal
+
+[dat-18.168]
+Sentence
+
+[dat-18.169]
+Giustizia Lei
+
+[dat-18.170]
+Sauber Recht
+
+[dat-18.171]
+L'enforcement
+
+[dat-18.172]
+Fulfillment
+
+[dat-18.173]
+Vsemogushchestvo
+
+[dat-18.174]
+Mutsu
+
+[dat-18.175]
+Kirishima
+
+[dat-18.176]
+Haruna
+
+[dat-18.177]
+Hiei
+
+[dat-18.178]
+Yamato
+
+[dat-18.179]
+Nagato
+
+[dat-18.180]
+Kongo
+
+[dat-18.181]
+Fuso
+
+[dat-18.182]
+Musashi
+
+[dat-18.183]
+Yamashiro
+
+[dat-18.184]
+New York
+
+[dat-18.185]
+Pennsylvania
+
+[dat-18.186]
+Nevada
+
+[dat-18.187]
+New Mexico
+
+[dat-18.188]
+Tennessee
+
+[dat-18.189]
+Colorado
+
+[dat-18.190]
+North Carolina
+
+[dat-18.191]
+South Dakota
+
+[dat-18.192]
+Iowa
+
+[dat-18.193]
+Montana
+
+[dat-18.194]
+Nelson
+
+[dat-18.195]
+Lion
+
+[dat-18.196]
+Vanguard
+
+[dat-18.197]
+Renown
+
+[dat-18.198]
+Hood
+
+[dat-18.199]
+Valiant
+
+[dat-18.200]
+Resolution
+
+[dat-18.201]
+Provence
+
+[dat-18.202]
+Bretagne
+
+[dat-18.203]
+Barham
+
+[dat-18.204]
+Luetzow
+
+[dat-18.205]
+Atlantic Bow
+
+[dat-18.206]
+Gneisenau
+
+[dat-18.207]
+Tirpitz
+
+[dat-18.208]
+Schlesien
+
+[dat-18.209]
+S. Holstein
+
+[dat-18.210]
+Friedrich der Grosse
+
+[dat-18.211]
+Grossdeutschland
+
+[dat-18.212]
+Deutschland
+
+[dat-18.213]
+Bismarck
+
+[dat-18.214]
+Riesendaemon
+
+[dat-18.215]
+Larva
+
+[dat-18.216]
+Gigas Drakos
+
+[dat-18.217]
+Devil
+
+[dat-18.218]
+Dinosaur
+
+[dat-18.219]
+Yaoguai
+
+[dat-18.220]
+Monstra Dino
+
+[dat-18.221]
+Kriegsraubtier
+
+[dat-18.222]
+Gale Fogue
+
+[dat-18.223]
+Bellum Iustus
+
+[dat-18.224]
+Zuikaku
+
+[dat-18.225]
+Katsuragi
+
+[dat-18.226]
+Ibuki
+
+[dat-18.227]
+Kasagi
+
+[dat-18.228]
+Ikoma
+
+[dat-18.229]
+Zuiho
+
+[dat-18.230]
+Kamoi
+
+[dat-18.231]
+Mizuho
+
+[dat-18.232]
+Nisshin
+
+[dat-18.233]
+Sagara Maru
+
+[dat-18.234]
+Langley
+
+[dat-18.235]
+Lexington
+
+[dat-18.236]
+Ranger
+
+[dat-18.237]
+Yorktown
+
+[dat-18.238]
+Saratoga
+
+[dat-18.239]
+Midway
+
+[dat-18.240]
+Saipan
+
+[dat-18.241]
+Harlem
+
+[dat-18.242]
+Charger
+
+[dat-18.243]
+Casablanca
+
+[dat-18.244]
+Argus
+
+[dat-18.245]
+Hermes
+
+[dat-18.246]
+Eagle
+
+[dat-18.247]
+Furious
+
+[dat-18.248]
+Courageous
+
+[dat-18.249]
+Unicorn
+
+[dat-18.250]
+Majestic
+
+[dat-18.251]
+Centaur
+
+[dat-18.252]
+Audacity
+
+[dat-18.253]
+Pretoria Castle
+
+[dat-18.254]
+Graf Zeppelin
+
+[dat-18.255]
+Seydlitz
+
+[dat-18.256]
+Poltava
+
+[dat-18.257]
+Weser
+
+[dat-18.258]
+Wesel
+
+[dat-18.259]
+Werner Voss
+
+[dat-18.260]
+Pacifica
+
+[dat-18.261]
+Indica
+
+[dat-18.262]
+Hermann Goering
+
+[dat-18.263]
+Albe
+
+[dat-18.264]
+Lantian Kong
+
+[dat-18.265]
+Paran Haneul
+
+[dat-18.266]
+Blaue Luft
+
+[dat-18.267]
+Azul Ceu
+
+[dat-18.268]
+Azraq Sama
+
+[dat-18.269]
+Sineye Nebo
+
+[dat-18.270]
+Caeruleum Caelum
+
+[dat-18.271]
+Azul Cielo
+
+[dat-18.272]
+Blau Himmel
+
+[dat-18.273]
+Caeruleum
+
+[dat-18.274]
+Type I-121
+
+[dat-18.275]
+Type I-152
+
+[dat-18.276]
+Type I-156
+
+[dat-18.277]
+Type I-61
+
+[dat-18.278]
+Type I-400
+
+[dat-18.279]
+Type I-201
+
+[dat-18.280]
+Type RO-35
+
+[dat-18.281]
+Type RO-100
+
+[dat-18.282]
+Type HA-101
+
+[dat-18.283]
+Type HA-201
+
+[dat-18.284]
+Argonaut
+
+[dat-18.285]
+Dolphin
+
+[dat-18.286]
+Cachalot
+
+[dat-18.287]
+Porpoise
+
+[dat-18.288]
+Salmon
+
+[dat-18.289]
+Barracuda
+
+[dat-18.290]
+Narwhal
+
+[dat-18.291]
+Mackerel
+
+[dat-18.292]
+Tambor
+
+[dat-18.293]
+Gato
+
+[dat-18.294]
+Parthian
+
+[dat-18.295]
+Rainbow
+
+[dat-18.296]
+River
+
+[dat-18.297]
+Oberon
+
+[dat-18.298]
+Grampus
+
+[dat-18.299]
+Undine
+
+[dat-18.300]
+Triton
+
+[dat-18.301]
+Thames
+
+[dat-18.302]
+Swordfish
+
+[dat-18.303]
+Proteus
+
+[dat-18.304]
+Type IA
+
+[dat-18.305]
+Type VIIA
+
+[dat-18.306]
+Type VIIB
+
+[dat-18.307]
+Type VIIC
+
+[dat-18.308]
+Type IXC
+
+[dat-18.309]
+Type XB
+
+[dat-18.310]
+Type V80
+
+[dat-18.311]
+Type Wa201
+
+[dat-18.312]
+Type XXI
+
+[dat-18.313]
+Type XXIII
+
+[dat-18.314]
+Shark
+
+[dat-18.315]
+Lukan
+
+[dat-18.316]
+Squalo
+
+[dat-18.317]
+Tiburon
+
+[dat-18.318]
+Pistrix
+
+[dat-18.319]
+Galeos
+
+[dat-18.320]
+Akula
+
+[dat-18.321]
+Shayu
+
+[dat-18.322]
+Sangeo
+
+[dat-18.323]
+Samakat al-Qirsh
+
+[dat-18.324]
+Steel Unit
+
+[dat-18.325]
+Steel Roar Unit
+
+[dat-18.326]
+Wilkian Defense Force
+
+[dat-18.327]
+1st Wilk Royal Guard
+
+[dat-18.328]
+Swan Unit
+
+[dat-18.329]
+Wilkian Marines
+
+[dat-18.330]
+Wilkian Defense Force
+
+[dat-18.331]
+Alpha Unit
+
+[dat-18.332]
+VIRKIA NAVY
+
+[dat-18.333]
+NAVAL FORCE
+

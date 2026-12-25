@@ -1,0 +1,1692 @@
+[dat-38.001]
+Basics of Refit Mode
+
+[dat-38.002]
+Commands and Advanced Use
+
+[dat-38.003]
+End Tutorial
+
+[dat-38.004]
+For experiments
+
+[dat-38.005]
+Basic: About Refit Mode
+
+[dat-38.006]
+Basic: Basic Operation
+
+[dat-38.007]
+Basic: Handy Functions
+
+[dat-38.008]
+Back
+
+[dat-38.009]
+Command: Engine
+
+[dat-38.010]
+Command: Facility
+
+[dat-38.011]
+Command: Weapons
+
+[dat-38.012]
+Command: Auxiliary
+
+[dat-38.013]
+Command: Defense
+
+[dat-38.014]
+Command: Aircraft
+
+[dat-38.015]
+Command: Simple
+
+[dat-38.016]
+Command: Function
+
+[dat-38.017]
+Advanced: Swapping Parts
+
+[dat-38.018]
+Advanced: Part Palette
+
+[dat-38.019]
+Go on to the next topic?
+
+[dat-38.020]
+\#u80#B2End tutorial  #B50Next  #B3Once more
+
+[dat-38.021]
+This tutorial topic is finished.
+
+[dat-38.022]
+\#u80#B2End tutorial  #B3Once more
+
+[dat-38.023]
+Go on to the next topic?
+
+[dat-38.024]
+\#u80#B2Back to menu  #B50Next  #B3Once more
+
+[dat-38.025]
+The basic operation topics are finished.
+
+[dat-38.026]
+\#u80#B2Back to menu  #B3Once more
+
+[dat-38.027]
+The topics on commands and advanced use are finished.
+
+[dat-38.028]
+\#u80#B2Back to menu  #B3Once more
+
+[dat-38.029]
+Go on to the next topic?
+
+[dat-38.030]
+\#u80#B2End tutorial  #B51Cancel  #B3Once more
+
+[dat-38.031]
+Stop the tutorial and go back to the menu?
+
+[dat-38.032]
+\#u80#B2Back to menu  #B51Cancel  #B50Next #B3Once more
+
+[dat-38.033]
+Stop the tutorial and go back to the menu?
+
+[dat-38.034]
+\#u80#B2Back to menu  #B51Cancel  #B3Once more
+
+[dat-38.035]
+The tutorial will now end.
+
+[dat-38.036]
+Automatic operation
+
+[dat-38.044]
+Erase
+
+[dat-38.046]
+Show menu
+
+[dat-38.047]
+Choose Air
+
+[dat-38.048]
+Air chosen
+
+[dat-38.049]
+Choose slot 2
+
+[dat-38.050]
+Slot 2
+
+[dat-38.051]
+Fighter
+
+[dat-38.052]
+Fighter
+
+[dat-38.053]
+???
+
+[dat-38.054]
+Top
+
+[dat-38.055]
+2 planes, group B
+
+[dat-38.056]
+2 B
+
+[dat-38.057]
+Aircraft placed
+
+[dat-38.061]
+Error
+
+[dat-38.062]
+Grab
+
+[dat-38.063]
+Error
+
+[dat-38.064]
+Change direction etc.
+
+[dat-38.065]
+Error
+
+[dat-38.066]
+Change height etc.
+
+[dat-38.067]
+Error
+
+[dat-38.068]
+Put
+
+[dat-38.069]
+Undo ON
+
+[dat-38.071]
+Left input
+
+[dat-38.073]
+Right input
+
+[dat-38.075]
+Undo OFF
+
+[dat-38.077]
+Show menu
+
+[dat-38.078]
+Menu
+
+[dat-38.079]
+Choose "Function"
+
+[dat-38.080]
+Function
+
+[dat-38.081]
+Choose "Clear Bad Pt"
+
+[dat-38.082]
+Clear Bad Pt
+
+[dat-38.083]
+Choose in dialog
+
+[dat-38.084]
+Delete
+
+[dat-38.086]
+Erase
+
+[dat-38.087]
+Choose Simple
+
+[dat-38.088]
+Simple
+
+[dat-38.089]
+Choose Auto Design
+
+[dat-38.090]
+Auto Design
+
+[dat-38.091]
+Choose Anti-Air
+
+[dat-38.092]
+Anti-Air
+
+[dat-38.093]
+Weight
+
+[dat-38.095]
+\#g0400I'll explain "About Refit Mode"#b#lIn this mode you change the#nequipment of your ships#b#lThere are several basic#nrules in designing a ship#b#lTo refit a ship, you need at#nleast the following four parts
+
+[dat-38.097]
+Choose "Engine" and OK → cursor on "Boiler" (auto)
+
+[dat-38.099]
+\#g0400"Boiler"#n(A part that generates the heat that#npowers the ship, such as a steam boiler)
+
+[dat-38.101]
+Choose "Turbine" (auto)
+
+[dat-38.103]
+\#g0400"Turbine"#n(Machinery, such as a turbine,#b#lthat turns the boiler's heat#ninto power to move the ship)
+
+[dat-38.105]
+Choose "Funnel" (auto)
+
+[dat-38.107]
+\#g0400"Funnel"#n(Lets out the smoke from#nboilers that burn fuel)
+
+[dat-38.109]
+Close the menu (auto)
+
+[dat-38.111]
+Choose Facility and OK → cursor on forward bridge (auto)
+
+[dat-38.113]
+\#g0400"Forward Bridge"#n(The control tower that#ncommands the whole ship)
+
+[dat-38.115]
+Close the menu (auto)
+
+[dat-38.117]
+\#g0400You can't leave "Refit Mode" with a#nhull on which these parts have not#nbeen placed, so please take care#b#lHowever, a "Gas Turbine" is a#npart that serves as both "Boiler"#b#land "Turbine," so you don't need a#nseparate Standard Turbine as the "Turbine"#b#lAlso, "Gas Turbines" and#n"Reactors" don't need to let out#nsmoke, so no "Funnel" is needed#b#lAnd carrier bridges have a certain#namount of exhaust capacity of their own
+
+[dat-38.119]
+Close the menu (auto)
+
+[dat-38.121]
+\#W1#g0400Each ship has a limit on its#ntotal weight, set by its hull,#nand can't carry parts beyond it
+
+[dat-38.123]
+\#W1#g0400Also, as the weight carried#nincreases, the ship's speed drops
+
+[dat-38.125]
+\#W1#g0400You need to place each part with the balance#nof the ship's speed and weight in mind
+
+[dat-38.127]
+\#g0400What's more, where on the hull a part#ncan be placed is fixed for each type
+
+[dat-38.129]
+\#W1#g0400The space between the part placed furthest#nforward and the part placed furthest aft#nis called the armored section (VP)#b#lHowever, some small parts, such as#nmachine guns and searchlights, don't#ncount toward this armored section
+
+[dat-38.131]
+\#g0400That is all for "About Refit Mode"
+
+[dat-38.133]
+\#g0400I'll now explain the "basic#noperation of Refit Mode"#b#lThe point where the light blue lines cross#non the screen is called the "cursor"#b#lYou can move the cursor with #B12 or #B15#b#lWhen you press #B05, the speed of#nthe cursor changes in the order#n"slow" → "medium" → "fast"#b#lWhen you put the cursor on a part#nand press #B50, you select that part#b#lNow let's try selecting a part
+
+[dat-38.135]
+Close the menu (auto)
+
+[dat-38.137]
+\#g0400Please select the flashing#npart, "10cm Gun," with #B50
+
+[dat-38.139]
+\#g0402Please select the flashing#npart, "10cm Gun," with #B50
+
+[dat-38.140]
+Selecting a part
+
+[dat-38.141]
+\#g0400The part has been selected
+
+[dat-38.143]
+\#g0400When you select a part, its name is#nshown at the top right of the screen#b#lIf you move the cursor in this#nstate, you can move the part
+
+[dat-38.145]
+\#g0400Now let's place the part somewhere else#b#lPlease move the part to the flashing#nplace and put it down with #B50
+
+[dat-38.147]
+\#g0402Please move the part to the flashing#nplace and put it down with #B50
+
+[dat-38.148]
+Placing a part
+
+[dat-38.149]
+\#g0400The part has been moved#b#lNext, let's copy a part#b#lWhen you put the cursor on a part#nand press #B02, you can copy that part
+
+[dat-38.151]
+\#g0400Now please copy the flashing part with #B02
+
+[dat-38.153]
+\#g0402Please copy the flashing part with #B02
+
+[dat-38.154]
+Copying a part
+
+[dat-38.155]
+\#g0400The selected part has been copied#b#lNext, let's place the copied part
+
+[dat-38.157]
+\#g0400Please move the copied part and#nplace it at the flashing place
+
+[dat-38.159]
+\#g0402Please move the part to the flashing#nplace and put it down with #B50
+
+[dat-38.160]
+Placing the copied part
+
+[dat-38.161]
+\#g0400The copied part has been placed#b#lNext, let's delete a part#b#lWith no part selected, hold #B07#nand press #B50 to delete a part#b#lFirst, please press #B51 to#nlet go of the selected part
+
+[dat-38.163]
+\#g0402Please let go of the selected part with #B51
+
+[dat-38.164]
+Letting go of a part
+
+[dat-38.165]
+\#g0400The part is no longer selected
+
+[dat-38.167]
+\#g0400Next, put the cursor on the flashing#npart and, holding #B07, delete it with #B50
+
+[dat-38.169]
+\#g0402Please put the cursor on the flashing#npart and delete it with #B07 and #B50
+
+[dat-38.170]
+Deleting a part
+
+[dat-38.171]
+\#g0400The part has been deleted#b#lNext, we'll adjust the#ndirection and height of a part#b#lThere are certain parts, mainly weapons,#nwhose height and direction can be changed#b#lYou adjust a part's direction and#nheight in the "placement menu"#b#lThe "placement menu" opens when#nyou press #B03 with a part selected
+
+[dat-38.173]
+\#g0400Please put the cursor on the#nflashing part and select it with #B50
+
+[dat-38.175]
+\#g0402Please put the cursor on the#nflashing part and select it with #B50
+
+[dat-38.176]
+Selecting a part
+
+[dat-38.177]
+\#g0400The part has been selected#b#lNext, please open the#n"placement menu" with #B03
+
+[dat-38.179]
+\#g0402Please open the "placement menu" with #B03
+
+[dat-38.180]
+Opening the placement menu
+
+[dat-38.181]
+\#g0400The "placement menu" has opened#b#lYou adjust the direction of a part with #B13#b#lAnd you adjust the height of a part with #B14#b#lWhen you press #B50 after changing the#ndirection or height, the change is confirmed#b#lNow, first let's change#nthe direction with #B20
+
+[dat-38.183]
+\#g0402Please change the direction with #B20
+
+[dat-38.184]
+Changing the direction
+
+[dat-38.185]
+\#g0400Next, please change the height with #B17
+
+[dat-38.187]
+\#g0402Please change the height with #B17
+
+[dat-38.188]
+Changing the height
+
+[dat-38.189]
+\#g0400Please confirm the change with #B50
+
+[dat-38.191]
+\#g0402Please confirm the change with #B50
+
+[dat-38.192]
+Confirming the change
+
+[dat-38.193]
+Placement (auto)
+
+[dat-38.195]
+\#g0400The direction and height of#nthe part have been changed#b#lBy adjusting the direction and#nheight of parts, you can place#nthem on the ship efficiently#b#lPlease note that what can be#nadjusted differs from part to part#b#lNext, I'll explain error placement#b#lError placement means putting a part#nin a place where it can't be placed#b#lYou can put a part down anywhere#non the design screen, but parts in#nerror placement are shown in red#b#lThis is handy for putting parts aside for a#nwhile when you are arranging several of them#b#lHowever, please note that parts in error#nplacement are removed automatically when#nyou leave "Refit Mode"
+
+[dat-38.197]
+\#g0400Next, I'll explain how to#nchoose and place parts#b#lYou place a part by choosing the#none you want from the "design menu"#b#lThe "design menu" opens when you#npress #B03 with no part selected#b#lNow, let's open the "design menu"#b#lPlease open the "design menu" with #B03
+
+[dat-38.199]
+\#g0402Please open the "design menu" with #B03
+
+[dat-38.200]
+Opening the design menu
+
+[dat-38.201]
+\#g0400The "design menu" has opened#b#lYou choose commands from this "design#nmenu" to place all kinds of parts#b#l"Simple" is a handy command for#ndesigning a ship in fewer steps
+
+[dat-38.203]
+Move the cursor to "Facility" (auto)
+
+[dat-38.205]
+\#g0400"Weapons," "Engine" and "Facility" are#ncommands for choosing the parts to place
+
+[dat-38.207]
+Move the cursor to "Aux" (auto)
+
+[dat-38.209]
+\#g0400In "Aux" you can choose devices#nthat give the ship extra abilities
+
+[dat-38.211]
+Move the cursor to "Defense" (auto)
+
+[dat-38.213]
+\#g0400In "Defense" you can set the ship's defenses
+
+[dat-38.215]
+Move the cursor to "Air" (auto)
+
+[dat-38.217]
+\#g0400In "Air" you can set the#naircraft the ship carries
+
+[dat-38.219]
+Move the cursor to "Function" (auto)
+
+[dat-38.221]
+\#g0400In "Function" you can use various#nfunctions connected with Refit Mode
+
+[dat-38.223]
+\#g0400Next, I'll explain the specs table#b#lYou can check the specs table#nwith "Specs" under "Function"
+
+[dat-38.225]
+Open "Function" (auto)
+
+[dat-38.227]
+Open "Specs" (auto)
+
+[dat-38.229]
+\#g0400Here you can check the#nperformance of the ship
+
+[dat-38.231]
+Move the cursor to "Air" (auto)
+
+[dat-38.233]
+\#g0400Move the cursor to "Hull," "Engine,"#n"Facility," "Weapons," "Aux" or "Air," and#nyou can check the details of that item
+
+[dat-38.235]
+Move the cursor to "Arcs" (auto)
+
+[dat-38.237]
+\#g0400In "Arcs" you can check the arcs#nof fire of your weapons: the range#nof angles at which they can fire
+
+[dat-38.239]
+OK on "Arcs" → arcs shown (auto)
+
+[dat-38.241]
+\#g0400The part shown in red is#neach weapon's arc of fire
+
+[dat-38.243]
+\#g0400Please note that, because of the#nway they are built, torpedoes#nonly have arcs to the sides
+
+[dat-38.245]
+Close the arcs (auto)
+
+[dat-38.247]
+\#g0400Next, I'll explain the rating#nof a ship's performance
+
+[dat-38.249]
+Move the cursor to "Specs" (auto)
+
+[dat-38.251]
+\#g0400You can check the performance rating under#n"Specs" and "Rating" on the specs screen
+
+[dat-38.253]
+\#g0400In "Specs" you can check the performance#nof the ship you are now designing
+
+[dat-38.255]
+Move the cursor to "Rating" (auto)
+
+[dat-38.257]
+\#g0400In "Rating" you can check the#noverall rating of the ship you are#nnow designing, and advice on it
+
+[dat-38.259]
+Move the cursor to "Exercise" (auto)
+
+[dat-38.261]
+\#g0400And in "Test" you can actually steer#nthe ship you are now designing, and#ncheck how it performs
+
+[dat-38.263]
+Close the menu (auto)
+
+[dat-38.265]
+Close the menu (auto)
+
+[dat-38.267]
+Close the menu (auto)
+
+[dat-38.269]
+\#g0400That is all for the "basic#noperation of Refit Mode"
+
+[dat-38.271]
+\#g0400I'll explain the "handy#nfunctions of Refit Mode"#b#l"Refit Mode" has various functions#nto make your work more efficient#b#lFirst, I'll introduce the ones that#nare handy for editing the engine
+
+[dat-38.273]
+Choose Engine and OK (auto)
+
+[dat-38.275]
+Choose Boiler and OK (auto)
+
+[dat-38.277]
+Choose Move All (auto)
+
+[dat-38.279]
+\#g0400"Move All" is a function that#nmoves all of the engine at once
+
+[dat-38.281]
+Choose Place All (auto)
+
+[dat-38.283]
+\#g0400"Place All" is a function that places#nthe number of "Boilers" and "Turbines"#nyou set, all together at one time
+
+[dat-38.285]
+\#g0400"Move All" and "Place All" are functions#nshared by "Boiler" and "Turbine"
+
+[dat-38.287]
+Close the menu (auto)
+
+[dat-38.289]
+Close the menu (auto)
+
+[dat-38.291]
+Close the menu (auto)
+
+[dat-38.293]
+\#g0400When you press the #B06 button on the design#nscreen, it switches to "Engine Edit Mode"
+
+[dat-38.295]
+Press the L1 button (auto)
+
+[dat-38.297]
+\#g0400In "Engine Edit Mode" only#nengine parts can be selected#b#lIt is very handy when the parts on the#nhull have increased and the engine#nparts have become hard to select#b#lPress the #B06 button once more to#ngo back to the normal edit mode
+
+[dat-38.299]
+Press the L1 button (auto)
+
+[dat-38.301]
+\#g0400Next, I'll explain the#nshortcut keys for "UNDO"
+
+[dat-38.303]
+Undo mode on (auto)
+
+[dat-38.305]
+\#g0400When you press #B06 and #B07 together,#n#B20 "UNDO" and #B18 "REDO" are shown#nat the bottom of the screen
+
+[dat-38.307]
+\#g0400Hold #B06 and #B07 together and press the#n#B20 key to "UNDO" (go back one step)
+
+[dat-38.309]
+\#g0400Hold #B06 and #B07 together and press#nthe #B18 key to "REDO" (do it again)
+
+[dat-38.311]
+Undo mode off (auto)
+
+[dat-38.313]
+\#g0400Next, I'll explain the "Simple" command#b#lWith the "Simple" command you can#ndesign or refit a ship in fewer steps
+
+[dat-38.315]
+Open the menu (auto)
+
+[dat-38.317]
+Open the Simple command (auto)
+
+[dat-38.319]
+\#g0400"Upgrade" is a command that automatically#nrefits the ship with the newest equipment
+
+[dat-38.321]
+Open the newest command (auto)
+
+[dat-38.323]
+\#g0400There are two kinds of upgrade:#n"Auto Upgrade" and "manual upgrade"
+
+[dat-38.325]
+\#g0400When you press the #B03 button, you#ncan carry out an "Auto Upgrade"#b#l"Auto Upgrade" automatically replaces#nall the parts with the newest ones
+
+[dat-38.327]
+\#g0400In a "manual upgrade" you select#nand replace the parts one by one#b#lWith #B06 and #B07 you can switch#nthe "part slot" to be replaced
+
+[dat-38.329]
+Switch the part slot (auto)
+
+[dat-38.331]
+Switch the part slot (auto)
+
+[dat-38.333]
+Switch the part slot (auto)
+
+[dat-38.335]
+Close the menu (auto)
+
+[dat-38.337]
+Choose Auto Design (auto)
+
+[dat-38.339]
+\#g0400"Auto Design" is a mode that#ndesigns a ship automatically
+
+[dat-38.341]
+Open Auto Design (auto)
+
+[dat-38.343]
+\#g0400When you choose "Auto Design," a#nship is designed automatically#nwith the parts you now own
+
+[dat-38.345]
+Close Auto Design (auto)
+
+[dat-38.347]
+Move the cursor to Save Plan (auto)
+
+[dat-38.349]
+\#g0400"Save Plan" is a mode for saving the ship#nyou are now editing to "Auto Design"#b#lBy obtaining "Digital Plans," you#nbecome able to save up to 10 plans
+
+[dat-38.351]
+Close the menu (auto)
+
+[dat-38.353]
+\#g0400Now let's do an "Auto Design"#b#lYou now have the parts that#nyou need for "Auto Design"#b#lPlease use those parts to make an#n"Anti-Ship destroyer" with "Auto Design"
+
+[dat-38.355]
+\#g0402Please choose "Simple" and press #B50
+
+[dat-38.356]
+Auto Design
+
+[dat-38.357]
+\#g0402Please choose "Auto Design" and press #B50
+
+[dat-38.358]
+Auto Design
+
+[dat-38.359]
+\#g0402Please choose "Destroyer" and press #B50
+
+[dat-38.360]
+Auto Design
+
+[dat-38.361]
+\#g0402Please choose "Japanese#nDestroyer I" and press #B50
+
+[dat-38.362]
+Auto Design
+
+[dat-38.363]
+\#g0402Please choose "Anti-Ship"#nand confirm with #B50
+
+[dat-38.364]
+Auto Design
+
+[dat-38.365]
+\#g0402Please confirm with #B50
+
+[dat-38.366]
+Auto Design
+
+[dat-38.367]
+\#g0400The ship has been designed automatically#b#l"Auto Design" basically chooses the#nmost advanced of the parts you own
+
+[dat-38.369]
+Close the menu (auto)
+
+[dat-38.371]
+\#g0400That is all for the "handy#nfunctions of Refit Mode"#b#lThis is the end of the whole#nof "Basics of Refit Mode"
+
+[dat-38.373]
+\#g0400Here I'll explain each command#nwhile we actually design a ship#b#lNow, first of all, let me explain "Engine"
+
+[dat-38.375]
+Show the design window (auto)
+
+[dat-38.377]
+Move the cursor to Engine (auto)
+
+[dat-38.379]
+\#g0400In "Engine" you can place the#nboilers, turbines and funnels#nthe ship needs for power
+
+[dat-38.381]
+Open Facility (auto) → cursor on Boiler
+
+[dat-38.383]
+\#g0400"Boiler" is the command for#nchoosing the ship's power generator
+
+[dat-38.385]
+Move the cursor to Turbine (auto)
+
+[dat-38.387]
+\#g0400"Turbine" is the command for choosing#nthe device (the turbine) that turns the#noutput of the boilers into driving power#b#lHowever, a gas turbine is a part that#nserves as both boiler and turbine,#b#lso if you have chosen a gas turbine as#nthe boiler, you don't choose a turbine
+
+[dat-38.389]
+Move the cursor to Funnel (auto)
+
+[dat-38.391]
+\#g0400"Funnel" is what you need to let#nout the smoke the engine makes
+
+[dat-38.393]
+\#g0400If your boilers are of#nthe steam boiler type,#b#lyou need to place funnels with a#ntotal exhaust capacity at least#nequal to the number of boilers
+
+[dat-38.395]
+Close the menu (auto)
+
+[dat-38.397]
+\#g0400Now let's actually place the#nengine parts, "Boiler," "Turbine"#nand "Funnel," on the ship
+
+[dat-38.399]
+\#g0400Please place a "Destroyer Boiler I" as the#nboiler, at the position of the flashing part
+
+[dat-38.401]
+\#g0400Please choose "Engine" and press #B50
+
+[dat-38.402]
+Placing the boiler
+
+[dat-38.403]
+\#g0400Please choose "Boiler" and press #B50
+
+[dat-38.404]
+Placing the boiler
+
+[dat-38.405]
+\#g0400Please choose "Normal" and press #B50
+
+[dat-38.406]
+Placing the boiler
+
+[dat-38.407]
+\#g0400Please choose "Destroyer#nBoiler I" and press #B50
+
+[dat-38.408]
+Placing the boiler
+
+[dat-38.409]
+\#g0400Please move to the flashing#nplace and put it down with #B50
+
+[dat-38.410]
+Placing the boiler
+
+[dat-38.411]
+\#g0400The "Boiler" has been placed#b#lNext, let's place the "Turbine"
+
+[dat-38.413]
+\#g0400Please place two "Destroyer#nTurbine I" engines, one after#nthe other, at the flashing place
+
+[dat-38.415]
+\#g0400Please let go of the selected part with #B51
+
+[dat-38.416]
+Placing the engine
+
+[dat-38.417]
+\#g0400Please open the "design menu" with #B03
+
+[dat-38.418]
+Placing the engine
+
+[dat-38.419]
+\#g0400Please choose "Engine" and press #B50
+
+[dat-38.420]
+Placing the engine
+
+[dat-38.421]
+\#g0400Please choose "Turbine" and press #B50
+
+[dat-38.422]
+Placing the engine
+
+[dat-38.423]
+\#g0400Please choose "Normal" and press #B50
+
+[dat-38.424]
+Placing the engine
+
+[dat-38.425]
+\#g0400Please choose "Destroyer#nTurbine I" and press #B50
+
+[dat-38.426]
+Placing the engine
+
+[dat-38.427]
+\#g0400Please move the part to the flashing#nplace and put it down with #B50
+
+[dat-38.428]
+Placing the engine
+
+[dat-38.429]
+\#g0400Please move the part to the flashing#nplace and put it down with #B50
+
+[dat-38.430]
+Placing the engine
+
+[dat-38.431]
+\#g0400The "Turbine" has been placed
+
+[dat-38.433]
+\#W1#g0400The ship can now make speed#b#lThe speed shown at the bottom#nright of the screen has changed
+
+[dat-38.435]
+\#W1#g0400Even with the same boilers and turbines,#nthe speed changes when you add other#nparts and the ship becomes heavier#b#lThe heavier the ship, the lower#nits speed, so when you want a#nfast ship, let's watch the weight
+
+[dat-38.437]
+\#g0400Let's place the "Funnel" in the same way
+
+[dat-38.439]
+\#g0400Please place the funnel "Jpn. Destr.#nFunnel I" at the flashing place
+
+[dat-38.441]
+\#g0400Please let go of the selected part with #B51
+
+[dat-38.442]
+Placing the funnel
+
+[dat-38.443]
+\#g0400Please open the "design menu" with #B03
+
+[dat-38.444]
+Placing the funnel
+
+[dat-38.445]
+\#g0400Please choose "Engine" and press #B50
+
+[dat-38.446]
+Placing the funnel
+
+[dat-38.447]
+\#g0400Please choose "Funnel" and press #B50
+
+[dat-38.448]
+Placing the funnel
+
+[dat-38.449]
+\#g0400Please choose "Jpn. Destr.#nFunnel I" and press #B50
+
+[dat-38.450]
+Placing the funnel
+
+[dat-38.451]
+\#g0400Please move the part to the flashing#nplace and put it down with #B50
+
+[dat-38.452]
+Placing the funnel
+
+[dat-38.453]
+\#g0400The "Jpn. Destr. Funnel I" has been placed
+
+[dat-38.455]
+Let go of the part (auto)
+
+[dat-38.457]
+\#g0400That is all for "Engine"
+
+[dat-38.459]
+\#g0400I'll explain "Facility"
+
+[dat-38.461]
+Move the cursor to Facility (auto)
+
+[dat-38.463]
+\#g0400In "Facility" you can place the forward#nbridge, aft bridge and searchlights the#nship needs in order to function
+
+[dat-38.465]
+Open Facility (auto) → move the cursor to forward bridge
+
+[dat-38.467]
+\#g0400"Forward Bridge" is what commands the#nship, and every type of ship must have one#b#lIt affects the ship's command and detection
+
+[dat-38.469]
+Move the cursor to Aft Bridge (auto)
+
+[dat-38.471]
+\#g0400"Aft Bridge" assists the forward bridge#b#lIt raises command and detection,#nbut you don't have to carry one#b#lPlease note that the aft bridge#ncan't be placed further forward#nthan the forward bridge
+
+[dat-38.473]
+Move the cursor to Searchlight (auto)
+
+[dat-38.475]
+\#g0400"Searchlight" is a light that#nlights up the area around the ship#b#lIt affects the performance of radar at night#b#lThey are produced automatically when you#nplace them. A destroyer can carry up#nto 4, and other types of ship up to 6
+
+[dat-38.477]
+Move the cursor to Launcher (auto)
+
+[dat-38.479]
+\#g0400"Launcher" is what cruisers and#nbattleships need to carry aircraft#b#lIf you place many "Launchers," the#ntime from the order to launch until#nthe aircraft take off gets shorter#b#lCarriers and aviation battleships#ncan carry aircraft without special#nfacilities, but placing "Elevators"#b#land "Catapults" shortens the launch time
+
+[dat-38.481]
+Move the cursor to Helipad (auto)
+
+[dat-38.483]
+\#g0400"Helipad" is what a ship needs to#ncarry helicopters and VTOL aircraft
+
+[dat-38.485]
+Move the cursor to the hangar (auto)
+
+[dat-38.487]
+\#g0400With "Magazine" you can place magazines,#nwhich increase the ship's ammunition
+
+[dat-38.489]
+Close the menu (auto)
+
+[dat-38.491]
+\#g0400Now let's actually place the "Forward#nBridge," "Aft Bridge" and#n"Searchlights" as the ship's "Facility"
+
+[dat-38.493]
+\#g0400Please place the forward bridge "Jpn.#nCruiser F.Bridge I" at the flashing place
+
+[dat-38.495]
+\#g0400Please choose "Facility" and press #B50
+
+[dat-38.496]
+Placing the forward bridge
+
+[dat-38.497]
+\#g0400Please choose "Forward Bridge" and press #B50
+
+[dat-38.498]
+Placing the forward bridge
+
+[dat-38.499]
+\#g0400Please choose "Jpn. Cruiser#nF.Bridge I" and press #B50
+
+[dat-38.500]
+Placing the forward bridge
+
+[dat-38.501]
+\#g0400Please move the part to the flashing#nplace and put it down with #B50
+
+[dat-38.502]
+Placing the forward bridge
+
+[dat-38.503]
+\#g0400The "Forward Bridge" has been placed
+
+[dat-38.505]
+\#g0400Next, please place the aft bridge "Jpn.#nCruiser A.Bridge I" at the flashing part
+
+[dat-38.507]
+\#g0400Please open the "design menu" with #B03
+
+[dat-38.508]
+Placing the aft bridge
+
+[dat-38.509]
+\#g0400Please choose "Facility" and press #B50
+
+[dat-38.510]
+Placing the aft bridge
+
+[dat-38.511]
+\#g0400Please choose "Aft Bridge" and press #B50
+
+[dat-38.512]
+Placing the aft bridge
+
+[dat-38.513]
+\#g0400Please choose "Jpn. Cruiser#nA.Bridge I" and press #B50
+
+[dat-38.514]
+Placing the aft bridge
+
+[dat-38.515]
+\#g0400Please move the part to the flashing#nplace and put it down with #B50
+
+[dat-38.516]
+Placing the aft bridge
+
+[dat-38.517]
+\#g0400The "Aft Bridge" has been placed
+
+[dat-38.519]
+\#g0400Next, please place two "Searchlights"#nat the flashing places
+
+[dat-38.521]
+\#g0400Please open the "design menu" with #B03
+
+[dat-38.522]
+Placing the searchlights
+
+[dat-38.523]
+\#g0400Please choose "Facility" and press #B50
+
+[dat-38.524]
+Placing the searchlights
+
+[dat-38.525]
+\#g0400Please choose "Searchlight" and press #B50
+
+[dat-38.526]
+Placing the searchlights
+
+[dat-38.527]
+\#g0400Please choose "Searchlight" and press #B50
+
+[dat-38.528]
+Placing the searchlights
+
+[dat-38.529]
+\#g0400Please move the part to the flashing#nplace and put it down with #B50
+
+[dat-38.530]
+Placing the searchlights
+
+[dat-38.531]
+\#g0400Please move the part to the flashing#nplace and put it down with #B50
+
+[dat-38.532]
+Placing the searchlights
+
+[dat-38.533]
+\#g0400Two "Searchlights" have been placed
+
+[dat-38.535]
+Let go of the part (auto)
+
+[dat-38.537]
+\#g0400That is all for "Facility"
+
+[dat-38.539]
+\#g0400I'll explain "Weapons"#b#l"Weapons" is the command for choosing#nthe weapons to place on the ship
+
+[dat-38.541]
+Open Weapons (auto)
+
+[dat-38.543]
+\#g0400You can register weapons in up to 7 slots#b#lDuring battle you can switch weapons in#nthe order of the slots as you attack#b#lAnd if you choose "Swap Slots," you can#nchange the order in which they switch
+
+[dat-38.545]
+Open Wpn 1 (auto)
+
+[dat-38.547]
+\#g0400"Weapons" come in various types, such#nas guns, machine guns and torpedoes#b#lEach attacks in its own way, so please#nuse the ones that suit the operation
+
+[dat-38.549]
+Choose Gun (auto)
+
+[dat-38.551]
+\#g0400With guns and some other weapons, after#nselecting the part you choose the#n"barrel length (shown as so many Cal.)"#b#land the "mount"
+
+[dat-38.553]
+Choose 10.0cm Gun (auto)
+
+[dat-38.555]
+\#g0400Even with the same gun, a longer barrel#n(for example, 50Cal. rather than 45Cal.)#ngives longer range and better accuracy
+
+[dat-38.557]
+Choose 45Cal. (auto)
+
+[dat-38.559]
+\#g0400The "mount" is the number#nof barrels in one turret#b#lWith more barrels, you can fire that many#nmore shells at once, and attack power rises#b#lHowever, please note that if you increase#nthe number of weapons or barrels, the#nship becomes that much heavier and slower#b#lAlso, when you increase the number of#nbarrels, the turret itself may become#nmuch larger or change its shape
+
+[dat-38.561]
+Cancel (auto)
+
+[dat-38.563]
+Cancel (auto)
+
+[dat-38.565]
+Cancel (auto)
+
+[dat-38.567]
+Cancel (auto)
+
+[dat-38.569]
+Cancel (auto)
+
+[dat-38.571]
+\#g0400Now let's place a weapon in slot 1
+
+[dat-38.573]
+\#g0400Please place the following#nweapon at the flashing place:#n"10cm Gun, 45Cal., Twin"
+
+[dat-38.575]
+\#g0400Please choose "Weapons" and press #B50
+
+[dat-38.576]
+Placing a weapon
+
+[dat-38.577]
+\#g0400Please choose "Wpn 1" and press #B50
+
+[dat-38.578]
+Placing a weapon
+
+[dat-38.579]
+\#g0400Please choose "Gun" and press #B50
+
+[dat-38.580]
+Placing a weapon
+
+[dat-38.581]
+\#g0400Please choose "10cm Gun" and press #B50
+
+[dat-38.582]
+Placing a weapon
+
+[dat-38.583]
+\#g0400Please choose "45Cal." and press #B50
+
+[dat-38.584]
+Placing a weapon
+
+[dat-38.585]
+\#g0400Please choose "Twin" and press #B50
+
+[dat-38.586]
+Placing a weapon
+
+[dat-38.587]
+\#g0400Please move the part to the flashing#nplace and put it down with #B50
+
+[dat-38.588]
+Placing a weapon
+
+[dat-38.589]
+\#g0400A "Gun" has been placed in weapon slot 1
+
+[dat-38.591]
+\#g0400That is all for "Weapons"
+
+[dat-38.593]
+\#g0400I'll explain "Aux"
+
+[dat-38.595]
+Choose Aux (auto)
+
+[dat-38.597]
+Choose Aux 1 (auto) → cursor on Attack Auxiliary
+
+[dat-38.599]
+\#g0400"Aux" has three categories: "Attack#nAuxiliary," "Defense Auxiliary" and#n"Movement Auxiliary"#b#lThe parts that belong to them are#ntogether called "auxiliaries"#b#l"Attack Auxiliary" holds parts#nconnected with the ship's attack power,#b#lwhich improve the detection of#nenemies, the accuracy of weapons,#nthe speed of fire and so on
+
+[dat-38.601]
+Move the cursor to Defense Auxiliary (auto)
+
+[dat-38.603]
+\#g0400"Defense Auxiliary"#b#lholds parts connected with defense, which#nreduce damage, help the ship recover from#nit, lower the enemy's detection and so on
+
+[dat-38.605]
+Move the cursor to Movement Auxiliary (auto)
+
+[dat-38.607]
+\#g0400"Movement Auxiliary" holds parts connected#nwith the ship's movement, which improve#nrudder response, turning, speed and so on
+
+[dat-38.609]
+Move the cursor to List (auto)
+
+[dat-38.611]
+\#g0400In "List" you can choose the#npart to place from a list of all#nthe "auxiliaries" you now own
+
+[dat-38.613]
+Close the menu (auto)
+
+[dat-38.615]
+Close the menu (auto)
+
+[dat-38.617]
+\#g0400Now let's actually install#nan auxiliary on the ship#b#lPlease install a "Sonar#nI" in auxiliary slot 1
+
+[dat-38.619]
+\#g0400Please choose "Aux" and press #B50
+
+[dat-38.620]
+Installing an auxiliary
+
+[dat-38.621]
+\#g0400Please choose "Aux 1" and press #B50
+
+[dat-38.622]
+Installing an auxiliary
+
+[dat-38.623]
+\#g0400Please choose "Attack#nAuxiliary" and press #B50
+
+[dat-38.624]
+Installing an auxiliary
+
+[dat-38.625]
+\#g0400Please choose "Sonar I" and press #B50
+
+[dat-38.626]
+Installing an auxiliary
+
+[dat-38.627]
+\#g0400The "auxiliary" has been installed#b#lIn "Aux" you don't need#nto say where it is placed#b#lThe most "auxiliaries" a ship can#ncarry differs from hull to hull#b#lAlso, please note that you can carry#nonly one "auxiliary" of the same type
+
+[dat-38.629]
+\#g0400That is the end of the explanation of "Aux"
+
+[dat-38.631]
+\#g0400I'll explain "Defense"#b#lIn "Defense" you set the ship's defenses
+
+[dat-38.633]
+Open Defense (auto)
+
+[dat-38.635]
+\#g0400Here you set the ship's defense#b#lThicker armor raises defense,#nbut the ship becomes that much#nheavier, and its speed drops
+
+[dat-38.637]
+Move the cursor to vs 36cm defense (auto)
+
+[dat-38.639]
+\#g0400If the ship's weight is shown in red,#nit means the weight is over the limit,#b#lso you need to reduce the number#nof parts or lower "Defense"
+
+[dat-38.641]
+Close the menu (auto)
+
+[dat-38.643]
+\#g0400Now let's actually set "Defense"#b#lPlease set the armor to "vs 15cm"
+
+[dat-38.645]
+\#g0400Please choose "Defense" and press #B50
+
+[dat-38.646]
+Setting defense
+
+[dat-38.647]
+\#g0400Please choose "vs 15cm" and press #B50
+
+[dat-38.648]
+Setting defense
+
+[dat-38.649]
+\#g0400"Defense" has been set#b#lIn "Defense" you don't need#nto say where it is placed#b#lPlease note that strengthening "Defense"#b#lraises the ship's defense, but#nthe ship becomes that much#nheavier, and its speed drops
+
+[dat-38.651]
+\#g0400There are two ways of armoring a ship:#n"focused armor" and "full armor"#b#lWhich one it is depends on the#nproportion of the ship's VP#n(vital part: the armored section)#b#lIf the VP is less than 54% of the#nwhole ship, it is "focused armor."#b#lThe total weight is kept down, but#ndefense at the bow and stern is lower#b#lIf, on the other hand, the VP is 54% of#nthe whole or more, it is "full armor."#b#lDefense improves, but the weight increases#nfar more than with focused armor
+
+[dat-38.653]
+\#g0400That is all for "Defense"
+
+[dat-38.655]
+\#g0400I'll explain "Air"#b#l"Air" is the command for#nputting aircraft on the ship#b#lTo carry aircraft on cruisers and#nbattleships, you need a "Launcher"
+
+[dat-38.657]
+Open "Air" (auto)
+
+[dat-38.659]
+\#g0400With aircraft, unlike weapons, the#norder of the slots doesn't matter#b#lThey work by the placement#ngroup you give them
+
+[dat-38.661]
+\#g0400You can register aircraft in up to 7 slots#b#lThe most aircraft a ship can#ncarry differs from hull to hull
+
+[dat-38.663]
+Open "Air 1" (auto)
+
+[dat-38.665]
+\#g0400There are various types of aircraft,#nand each differs in what it can#nattack and which ships can carry it
+
+[dat-38.667]
+\#g0400"Fighters" are powerful against#naircraft, but they can't attack#nany enemy that isn't an aircraft
+
+[dat-38.669]
+Move to "Attacker" (auto)
+
+[dat-38.671]
+\#g0400"Attackers" are powerful against ships,#nbut they can't attack submarines
+
+[dat-38.673]
+Move to "Bomber" (auto)
+
+[dat-38.675]
+\#g0400"Bombers" are powerful#nagainst ground targets#nLike attackers, they can't attack submarines
+
+[dat-38.677]
+Move to "Recon" (auto)
+
+[dat-38.679]
+\#g0400"Recon" planes are powerful#nagainst submarines#nThey can't attack ground targets or ships
+
+[dat-38.681]
+Open "Fighter" (auto)
+
+[dat-38.683]
+\#g0400The aircraft called seaplanes can be#ncarried by cruisers and battleships#b#lYou can check the type of aircraft#nin the details window with #B2
+
+[dat-38.685]
+Open "A6M2-N Type 2" (auto)
+
+[dat-38.687]
+\#g0400When you put aircraft on a ship, you can#nset their number and placement group
+
+[dat-38.689]
+Close the menu (auto)
+
+[dat-38.691]
+Close the menu (auto)
+
+[dat-38.693]
+Close the menu (auto)
+
+[dat-38.695]
+Close the menu (auto)
+
+[dat-38.697]
+\#g0400Now let's actually put aircraft on the ship#b#lPlease put "Fighter, A6M2-N Type 2, 1#nplane, group B" in aircraft slot 1
+
+[dat-38.699]
+\#g0400Please choose "Air" and press #B50
+
+[dat-38.700]
+Loading aircraft
+
+[dat-38.701]
+\#g0400Please choose "Air 1" and press #B50
+
+[dat-38.702]
+Loading aircraft
+
+[dat-38.703]
+\#g0400Please choose "Fighter" and press #B50
+
+[dat-38.704]
+Loading aircraft
+
+[dat-38.705]
+\#g0400Please choose "A6M2-N Type 2" and press #B50
+
+[dat-38.706]
+Loading aircraft
+
+[dat-38.707]
+\#g0400Please choose "1 plane,#ngroup B" and press #B50
+
+[dat-38.708]
+Loading aircraft
+
+[dat-38.709]
+\#g0400"Fighter, A6M2-N Type 2, 1 plane,#ngroup B" is now in aircraft slot 1
+
+[dat-38.711]
+\#g0400Aircraft are expendable. Please note#nthat aircraft shot down during an#noperation are not replaced automatically
+
+[dat-38.713]
+\#g0400That is all for "Air"
+
+[dat-38.715]
+\#g0400I'll explain the "Simple" command#b#lWith the "Simple" command you can#ndesign or refit a ship in fewer steps
+
+[dat-38.717]
+Open Simple (auto)
+
+[dat-38.719]
+\#g0400"Upgrade" is a command that refits#nthe ship with the newest equipment
+
+[dat-38.721]
+Open the newest command (auto)
+
+[dat-38.723]
+\#g0400There are two kinds of upgrade:#n"Auto Upgrade" and "manual upgrade"
+
+[dat-38.725]
+\#g0400When you press the #B3 button, you#ncan carry out an "Auto Upgrade"#b#l"Auto Upgrade" automatically replaces#nall those parts with the newest ones
+
+[dat-38.727]
+\#g0400In a "manual upgrade" you yourself#nchoose which part to replace it with#b#lWith #B06 and #B07 you can switch#nthe "part slot" to be replaced
+
+[dat-38.729]
+Switch the part slot (auto)
+
+[dat-38.731]
+Switch the part slot (auto)
+
+[dat-38.733]
+Switch the part slot (auto)
+
+[dat-38.735]
+Close the menu (auto)
+
+[dat-38.737]
+Choose Auto Design (auto)
+
+[dat-38.739]
+\#g0400"Auto Design" is a mode that#ndesigns a ship automatically
+
+[dat-38.741]
+Open Auto Design (auto)
+
+[dat-38.743]
+\#g0400When you choose "Auto Design," a#nship is designed automatically#nwith the parts you now own
+
+[dat-38.745]
+Close the menu (auto)
+
+[dat-38.747]
+Move the cursor to Save Plan (auto)
+
+[dat-38.749]
+\#g0400"Save Plan" is a mode for saving the ship#nyou are now editing to "Auto Design"#b#lBy obtaining "Digital Plans," you#nbecome able to save up to 10 plans
+
+[dat-38.751]
+Move the cursor to Save Multi (auto)
+
+[dat-38.753]
+\#g0400"Save Multi" is a command that#nlets you use the ship you are#nnow editing in "Multiplayer" too#b#lIn multiplayer you can only use#nships with [50 parts or fewer]#b#lIf a ship carries 51 parts or#nmore, you can't save it as a plan#b#lAlso, please note that the "Auto#nReload System," the "Ammo Assembler"#b#land "Enigmatech η" don't work in#nmultiplayer even if you carry them
+
+[dat-38.755]
+Close the menu (auto)
+
+[dat-38.757]
+\#g0400Now let's do an "Auto Upgrade"#b#lYou now have several of the newest parts#b#lPlease change to the newest#nequipment with "Auto Upgrade"
+
+[dat-38.759]
+\#g0400Please choose "Simple" and press #B50
+
+[dat-38.760]
+Auto Upgrade
+
+[dat-38.761]
+\#g0400Please choose "Upgrade" and press #B50
+
+[dat-38.762]
+Auto Upgrade
+
+[dat-38.763]
+\#g0400Please press the #B3 button
+
+[dat-38.764]
+Auto Upgrade
+
+[dat-38.765]
+\#g0400Please confirm with #B50
+
+[dat-38.766]
+Auto Upgrade
+
+[dat-38.767]
+\#g0400The "Auto Upgrade" is complete#b#lPlease note that where several of#na part are placed, "Auto Upgrade"#b#lonly covers parts of which you own#nat least as many as are now placed
+
+[dat-38.769]
+\#g0400That is all for "Simple"
+
+[dat-38.771]
+\#g0400I'll explain "Function"#b#lIn "Function" you can use various#nfunctions that help you refit parts
+
+[dat-38.773]
+Open Function (auto)
+
+[dat-38.775]
+\#g0400"Specs" is a function that shows the#ndetailed performance of the ship
+
+[dat-38.777]
+Move the cursor to Weapon List (auto)
+
+[dat-38.779]
+\#g0400"Weapon List" is the command for looking#nat a list of the weapons you now own
+
+[dat-38.781]
+Move the cursor to Ship Name (auto)
+
+[dat-38.783]
+\#g0400"Ship Name" is the command for changing#nthe name of the ship you are now editing
+
+[dat-38.785]
+Move the cursor to Flag (auto)
+
+[dat-38.787]
+\#g0400"Flag" is the command for changing the#nflag flown by the ship you are now editing
+
+[dat-38.789]
+Move the cursor to Hull (auto)
+
+[dat-38.791]
+\#g0400"Hull" is the command for swapping the#nhull part itself, such as "Destroyer I,"#b#l"Cruiser I" or "Battleship I,"#nof the ship you are now editing
+
+[dat-38.793]
+Move the cursor to Help (auto)
+
+[dat-38.795]
+\#g0400In "Help" you can see advice on design
+
+[dat-38.797]
+Move the cursor to Tutorial (auto)
+
+[dat-38.799]
+\#g0400In "Tutorial" you can see this tutorial
+
+[dat-38.801]
+Move the cursor to Clear Bad Pt (auto)
+
+[dat-38.803]
+\#W1#g0400"Clear Bad Pt" is a function that removes#nall the parts in error placement at once
+
+[dat-38.805]
+Close the menu (auto)
+
+[dat-38.807]
+Close the menu (auto)
+
+[dat-38.809]
+\#g0400Now let's actually carry out "Clear Bad Pt"#b#lFirst, we'll place a part in error#b#lPlease select the flashing part
+
+[dat-38.811]
+\#g0400Please put the cursor on the#nflashing part and select it with #B50
+
+[dat-38.812]
+Placing a part in error
+
+[dat-38.813]
+\#g0400The part has been selected#b#lPlease move the part to the flashing place
+
+[dat-38.815]
+\#g0400Please move the part to the flashing#nplace and put it down with #B50
+
+[dat-38.816]
+Placing a part in error
+
+[dat-38.817]
+\#g0400The part has been moved
+
+[dat-38.819]
+\#g0400Next, let's carry out "Clear Bad Pt"#b#lPlease open the design menu and, with#n"Clear Bad Pt" under Function, remove the#nparts in error from the design screen
+
+[dat-38.821]
+\#g0400Please open the "design menu" with #B03
+
+[dat-38.822]
+Removing parts in error
+
+[dat-38.823]
+\#g0400Please choose "Function" and press #B50
+
+[dat-38.824]
+Removing parts in error
+
+[dat-38.825]
+\#g0400Please choose "Clear Bad Pt" and press #B50
+
+[dat-38.826]
+Removing parts in error
+
+[dat-38.827]
+\#g0400Please choose "Yes" and press #B50
+
+[dat-38.828]
+Removing parts in error
+
+[dat-38.829]
+\#g0400The parts in error have been removed
+
+[dat-38.831]
+\#g0400That is all for "Function"
+
+[dat-38.833]
+\#g0400Here I'll explain how to swap parts#nthat have already been placed
+
+[dat-38.835]
+Open Weapons (auto)
+
+[dat-38.837]
+Choose Wpn 1 (auto)
+
+[dat-38.839]
+\#g0400When you choose a slot in which#na part has already been placed,#nthe "swap parts window" opens#b#l"Place" is a function that#nplaces more of the present part
+
+[dat-38.841]
+Move the cursor to Remove (auto)
+
+[dat-38.843]
+\#g0400"Remove" is a function that takes#naway all of the parts in question
+
+[dat-38.845]
+Move the cursor to Swap (auto)
+
+[dat-38.847]
+\#g0400"Swap" is a function that exchanges#nthe parts in question for parts#nthat can take their place
+
+[dat-38.849]
+Close the menu (auto)
+
+[dat-38.851]
+Close the menu (auto)
+
+[dat-38.853]
+\#g0400Now let's actually swap a part#b#lPlease swap the "10cm Gun, 50Cal., Twin"#nin weapon slot 1 for a "45cm Torpedo"
+
+[dat-38.855]
+\#g0400Please choose "Weapons" and press #B50
+
+[dat-38.856]
+Swapping parts
+
+[dat-38.857]
+\#g0400Please choose "Wpn 1" and press #B50
+
+[dat-38.858]
+Swapping parts
+
+[dat-38.859]
+\#g0400Please choose "Swap" and press #B50
+
+[dat-38.860]
+Swapping parts
+
+[dat-38.861]
+\#g0400Please choose "45cm Torpedo" and press #B50
+
+[dat-38.862]
+Swapping parts
+
+[dat-38.863]
+\#g0400The old part has been removed,#nand the new part has been placed
+
+[dat-38.865]
+\#g0400That is all for "Swapping Parts"
+
+[dat-38.867]
+\#g0400The "Part Palette" is a function that#nlets you easily call up parts you have#nused in a design when you need them#b#lNow let's actually use the "Part Palette"#b#lFirst, we'll place a part so that it#nis registered in the "Part Palette"
+
+[dat-38.869]
+\#g0400Please place the boiler "Destroyer#nBoiler I" at the flashing place
+
+[dat-38.871]
+\#g0400Please choose "Engine" and press #B50
+
+[dat-38.872]
+Placing a part
+
+[dat-38.873]
+\#g0400Please choose "Boiler" and press #B50
+
+[dat-38.874]
+Placing a part
+
+[dat-38.875]
+\#g0400Please choose "Place" and press #B50
+
+[dat-38.876]
+Placing a part
+
+[dat-38.877]
+\#g0400Please move the part to the flashing#nplace and put it down with #B50
+
+[dat-38.878]
+Placing a part
+
+[dat-38.879]
+\#g0400The part has been placed#b#lWhen you press #B02 with no part#nselected, the "Part Palette" opens#b#lPlease let go of the part with #B51,#nthen press #B02 to open the Part Palette
+
+[dat-38.881]
+\#g0400Please let go of the part with #B51
+
+[dat-38.882]
+Showing the Part Palette
+
+[dat-38.883]
+\#g0400Please move the cursor to a place with no#npart and open the Part Palette with #B02
+
+[dat-38.884]
+Showing the Part Palette
+
+[dat-38.885]
+\#g0400The "Part Palette" has opened#b#lThe part you placed just now is on the list#b#lThe parts you use are added to#nthe "Part Palette" in order#b#lBy choosing parts from here,#nyou can design efficiently
+
+[dat-38.887]
+\#g0400That is all for the "Part Palette"#b#lThis is the end of the whole#nof "Commands and Advanced Use"
+

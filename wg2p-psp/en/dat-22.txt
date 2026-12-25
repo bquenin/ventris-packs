@@ -1,0 +1,183 @@
+[dat-22.000]
+Repair
+
+[dat-22.001]
+Stop Repair
+
+[dat-22.002]
+Auto Wpn
+
+[dat-22.003]
+Aircraft
+
+[dat-22.004]
+Retreat
+
+[dat-22.005]
+\#c881Leave
+
+[dat-22.006]
+End Test
+
+[dat-22.007]
+Vision Aid
+
+[dat-22.008]
+Options
+
+[dat-22.009]
+Auto-Turn
+
+[dat-22.010]
+View
+
+[dat-22.011]
+Full Radar
+
+[dat-22.012]
+\#B51Back #B50OK
+
+[dat-22.013]
+\#B51Back #B50Switch
+
+[dat-22.014]
+\#B51Back #B50Change Group
+
+[dat-22.015]
+\#B51Back
+
+[dat-22.016]
+\#B50OK
+
+[dat-22.017]
+Full
+
+[dat-22.018]
+Quick
+
+[dat-22.019]
+Drop Repair Box
+
+[dat-22.020]
+Drop 10% Box
+
+[dat-22.021]
+Drop 25% Box
+
+[dat-22.022]
+Drop 50% Box
+
+[dat-22.023]
+Time
+
+[dat-22.024]
+Weather
+
+[dat-22.025]
+Event
+
+[dat-22.026]
+Dawn
+
+[dat-22.027]
+Day
+
+[dat-22.028]
+Dusk
+
+[dat-22.029]
+Night
+
+[dat-22.030]
+\#c378 Done
+
+[dat-22.031]
+\#c813 Fail
+
+[dat-22.032]
+Trial Run
+
+[dat-22.033]
+Prim.
+
+[dat-22.034]
+Sec.
+
+[dat-22.035]
+Not Set
+
+[dat-22.036]
+%d s
+
+[dat-22.037]
+Auto Wpn
+
+[dat-22.038]
+No Vision Aid
+
+[dat-22.039]
+Night Vision
+
+[dat-22.040]
+Thermal Vision
+
+[dat-22.041]
+Digital Vision
+
+[dat-22.042]
+Weapons
+
+[dat-22.043]
+Aircraft
+
+[dat-22.044]
+Event
+
+[dat-22.045]
+Repairs stopped
+
+[dat-22.046]
+End the trial run?
+
+[dat-22.047]
+The operation was a success. Leaving the area!
+
+[dat-22.048]
+Abandon the mission and retreat?
+
+[dat-22.049]
+Yes
+
+[dat-22.050]
+No
+
+[dat-22.051]
+\#M19Fi
+
+[dat-22.052]
+\#M19At
+
+[dat-22.053]
+\#M19Bo
+
+[dat-22.054]
+\#M19Re
+
+[dat-22.055]
+\#M19Tr
+
+[dat-22.059]
+Auto-Turn ON
+
+[dat-22.060]
+Auto-Turn OFF
+
+[dat-22.061]
+Camera Distance "Near"
+
+[dat-22.062]
+Camera Distance "Medium"
+
+[dat-22.063]
+Camera Distance "Far"
+

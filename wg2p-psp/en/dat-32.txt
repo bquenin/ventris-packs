@@ -1,0 +1,1888 @@
+[dat-32.000]
+Hull
+
+[dat-32.001]
+Engine
+
+[dat-32.002]
+Facility
+
+[dat-32.003]
+Weapons
+
+[dat-32.004]
+Auxiliary
+
+[dat-32.005]
+Aircraft
+
+[dat-32.006]
+ Gun 
+
+[dat-32.007]
+HA Guns
+
+[dat-32.008]
+MGs
+
+[dat-32.009]
+Special Machine Guns
+
+[dat-32.010]
+Rapid-Fire
+
+[dat-32.011]
+Torpedoes
+
+[dat-32.012]
+Mines/DC
+
+[dat-32.013]
+Rockets
+
+[dat-32.014]
+Missiles
+
+[dat-32.015]
+Optical Weapons
+
+[dat-32.016]
+Special Weapons
+
+[dat-32.017]
+Boilers
+
+[dat-32.018]
+Turbines
+
+[dat-32.019]
+Funnels
+
+[dat-32.020]
+Boiler
+
+[dat-32.021]
+Nuclear
+
+[dat-32.022]
+Fusion Reactor
+
+[dat-32.023]
+\#U75Gas Turbine
+
+[dat-32.024]
+\#U80Diesel
+
+[dat-32.025]
+Turbine
+
+[dat-32.026]
+\#U70Sub Motor
+
+[dat-32.027]
+Forward Bridge
+
+[dat-32.028]
+Aft Bridge
+
+[dat-32.029]
+Other
+
+[dat-32.030]
+Attack Auxiliary
+
+[dat-32.031]
+Defense Auxiliary
+
+[dat-32.032]
+Movement Auxiliary
+
+[dat-32.033]
+Destroyers
+
+[dat-32.034]
+Cruisers
+
+[dat-32.035]
+Battleship
+
+[dat-32.036]
+Carrier
+
+[dat-32.037]
+Aviation Battleship
+
+[dat-32.038]
+Submarines
+
+[dat-32.039]
+\#U70Frigate
+
+[dat-32.040]
+Fighter
+
+[dat-32.041]
+Attacker
+
+[dat-32.042]
+Bomber
+
+[dat-32.043]
+Recon
+
+[dat-32.044]
+Attack Helicopter
+
+[dat-32.045]
+ASW Helicopter
+
+[dat-32.046]
+Rescue Helicopter
+
+[dat-32.047]
+\#U79Fighter UFO
+
+[dat-32.048]
+\#U79Bomber UFO
+
+[dat-32.049]
+\#B51Back #B50OK
+
+[dat-32.051]
+\#B6Previous #B7Next #B3Stop/Turn #B51Back
+
+[dat-32.052]
+\#B6Previous #B7Next #B51Back
+
+[dat-32.053]
+\#B6Previous #B7Next #B50More Text #B51Back
+
+[dat-32.054]
+Age
+
+[dat-32.055]
+Nation
+
+[dat-32.056]
+Sex
+
+[dat-32.057]
+Schultz
+
+[dat-32.058]
+Reinhard Schultz
+
+[dat-32.060]
+Lt. Commander, Wilkian Royal Guard
+Captain in the Freedom Forces
+
+[dat-32.061]
+28
+
+[dat-32.062]
+Male
+
+[dat-32.063]
+Wilkia
+
+[dat-32.064]
+\#U90An elite officer of the Wilkian Royal Fleet.
+\#U90Trained under Takashige Tsukuba at the Naval
+\#U90College. Right after he graduated a coup broke
+\#U90out in the General Maneuvers. He protected the
+\#U90King and the nation's leaders, who were aboard
+\#U90the Royal Fleet's flagship, and escaped with
+\#U90them. Once the exile government is formed he
+\#U90fights all over the world as the mainstay of
+\#U90the Freedom Forces, in battle after battle
+\#U90with the Empire and its superweapons.
+
+[dat-32.065]
+Werner
+
+[dat-32.066]
+Klaus Werner
+
+[dat-32.068]
+\#U90Lieutenant, Wilkian Royal Guard
+\#U90Executive Officer to Schultz
+\#U90Former Imperial agent
+
+[dat-32.069]
+27
+
+[dat-32.070]
+Male
+
+[dat-32.071]
+Wilkia
+
+[dat-32.072]
+\#U90One year below Schultz at the Naval College.
+\#U90Weisenberger's illegitimate son, though he grew
+\#U90up not knowing it. Shortly before he graduated
+\#U90his father told him the secret of his birth. He
+\#U90learned how precarious his homeland was, still
+\#U90bound by the influence of the great powers, and
+\#U90agreed to help with the plan to break free. Torn
+\#U90between spy and adjutant, between the ideals he
+\#U90believed in and reality, he comes close to
+\#U90breaking down, but is saved by Schultz. He then
+\#U90vows to fight, to atone for his own errors and
+\#U90to set right the mistaken path of his homeland.
+\#U90After the war he goes into diplomacy.
+
+[dat-32.073]
+Tsukuba
+
+[dat-32.074]
+T. Tsukuba
+
+[dat-32.075]
+\#U60Tsukuba Takashige
+
+[dat-32.076]
+\#U90Special Service Lieutenant, Japanese Navy
+\#U90Tactical adviser in Wilkia
+\#U90Executive Officer to Schultz
+
+[dat-32.077]
+57
+
+[dat-32.078]
+Male
+
+[dat-32.079]
+Jpn. 
+
+[dat-32.080]
+\#U90In the Great European War, in his youth, his
+\#U90ship's senior officers were killed. He took
+\#U90command in their place, and for this
+\#U90distinguished service was given exceptional
+\#U90promotion. He gained experience on many ships,
+\#U90and for his skill in reading a battle became an
+\#U90instructor at the Japanese naval academy. Right
+\#U90before the coup he was guest instructor at the
+\#U90Wilkian Naval College; Schultz was his last
+\#U90student. With Amagi, he frees the Wilkian Royal
+\#U90Fleet when it is interned in Japan, and covers
+\#U90it; hunted by the Japanese forces in league with
+\#U90the Empire, he goes with Schultz and the others.
+
+[dat-32.081]
+Braun
+
+[dat-32.082]
+Ernestine Braun
+
+[dat-32.084]
+\#U90Lieutenant, Navy of the Republic of Germany
+\#U90Tactical engineer in Wilkia
+\#U90Tactical aide to the Freedom Forces
+
+[dat-32.085]
+28
+
+[dat-32.086]
+Female
+
+[dat-32.087]
+Germany
+
+[dat-32.088]
+\#U90An engineering officer of the German navy, with
+\#U90a doctorate in weapons and tactics. She came to
+\#U90Wilkia with a mission for technical exchange,
+\#U90but her true aim was the mysterious engine that
+\#U90Wilkia and Germany were rumored to be studying
+\#U90in secret. Caught by the coup during her stay,
+\#U90she is rescued by Schultz's ship while fleeing
+\#U90from the Empire's pursuers with her colleagues.
+\#U90She then formally becomes tactical aide to the
+\#U90Freedom Forces, and works out the principles of
+\#U90the superweapons that the Empire sends out, and
+\#U90tactics against them. After the war she devotes
+\#U90herself to making superweapons harmless.
+
+[dat-32.089]
+Nagi
+
+[dat-32.090]
+Nagi
+
+[dat-32.092]
+Ensign, Wilkian Royal Guard
+Chief Radio Officer to Schultz
+
+[dat-32.093]
+23
+
+[dat-32.094]
+Female
+
+[dat-32.095]
+Wilkia
+
+[dat-32.096]
+\#U90The chief radio officer of Schultz's ship, a
+\#U90woman officer who sorts out the information
+\#U90and notices sent by headquarters and other
+\#U90fleets, and reports them to the captain. She
+\#U90also looks after charts and other documents,
+\#U90brings together what radar and sonar show,
+\#U90and more: the unsung heroine who does
+\#U90several jobs alone. She stands in for the
+\#U90adjutant when there is none. She takes care
+\#U90to speak like a soldier, but when she lets
+\#U90her guard down her true self often shows.
+
+[dat-32.097]
+Amagi
+
+[dat-32.098]
+Hitoshi Amagi
+
+[dat-32.099]
+\#U60Amagi Hitoshi
+
+[dat-32.100]
+Captain, Japanese Navy
+Imperial fleet commander
+
+[dat-32.101]
+52
+
+[dat-32.102]
+Male
+
+[dat-32.103]
+Jpn. 
+
+[dat-32.104]
+\#U90A naval officer from the academy, and an old
+\#U90friend of Tsukuba's. They became the closest of
+\#U90friends when he backed up the destroyer that
+\#U90Tsukuba commanded for a time in the Great
+\#U90European War. For that feat he was given a sword
+\#U90that is the pair to Tsukuba's. Of late he served
+\#U90at Yokosuka naval headquarters, but he opposed
+\#U90Vice Admiral Kimizuka's arbitrary internment of
+\#U90the Wilkian leaders and the Royal Fleet, and
+\#U90helps them escape. But once the Empire annexes
+\#U90Japan he stands in the way of Schultz and
+\#U90Tsukuba as a loyal soldier of the Empire.
+
+[dat-32.105]
+Weisenberger
+
+[dat-32.106]
+\#U80Friedrich Weisenberger
+
+[dat-32.108]
+\#U70Former General and Defense Council Chairman
+Head of State of the Empire of Wilkia
+
+[dat-32.109]
+59
+
+[dat-32.110]
+Male
+
+[dat-32.111]
+Wilkia
+
+[dat-32.112]
+\#U90An elite soldier who won distinction in the
+\#U90Russo-Wilkian War and was a fleet's chief of
+\#U90staff in the Great European War. Before the
+\#U90coup he was both General and Chairman of the
+\#U90Defense Council. With strong ties to the
+\#U90military clique, he dug up and developed
+\#U90superweapons in secret from the King and the
+\#U90assembly, then staged the coup. He then calls
+\#U90himself head of state of the Empire of Wilkia
+\#U90and declares war on the whole world. Believing
+\#U90that only rule by overwhelming power can end
+\#U90all conflict and bring true peace and equality,
+\#U90he wages a war of aggression with superweapons.
+
+[dat-32.113]
+Gartner
+
+[dat-32.114]
+Albert Gartner
+
+[dat-32.116]
+\#U90Captain, Wilkian Royal Guard
+\#U90Deputy Commander of the Royal Fleet
+\#U90Commander of the Freedom Forces
+
+[dat-32.117]
+46
+
+[dat-32.118]
+Male
+
+[dat-32.119]
+Wilkia
+
+[dat-32.120]
+\#U90A former staff officer of the Wilkian royal
+\#U90navy. When the coup broke out the commander was
+\#U90killed, and he had no choice but to act in his
+\#U90place. When the Freedom Forces were formed, the
+\#U90King of the Wilk formally named him fleet
+\#U90commander. He has never had ambitions such as
+\#U90rising in the world, and knows that he is
+\#U90better suited to assisting others, but as no
+\#U90one else is fit for it he does the duty that he
+\#U90was given. Strait-laced, and a born worrier.
+
+[dat-32.121]
+Wilk
+
+[dat-32.122]
+\#U80Manfred von Wilk
+
+[dat-32.124]
+King of Wilkia
+
+[dat-32.125]
+71
+
+[dat-32.126]
+Male
+
+[dat-32.127]
+Wilkia
+
+[dat-32.128]
+\#U90The present King of Wilkia. Born right after its
+\#U90war of independence, Manfred took the throne on
+\#U90his father's death, after the Russo-Wilkian War.
+\#U90He upheld his father's parliamentary monarchy,
+\#U90took in immigrants from Germany and elsewhere,
+\#U90and worked to rebuild and develop the land, but
+\#U90was troubled by the rights in the country that
+\#U90had to be given to other nations for their
+\#U90troops in the war of independence. Aboard the
+\#U90Idavoll, the Royal Fleet's flagship, when the
+\#U90coup broke out, he got away abroad. He becomes
+\#U90the banner of the liberation movement, as the
+\#U90symbol of the lawful government.
+
+[dat-32.129]
+Garfield
+
+[dat-32.130]
+Conrad Garfield
+
+[dat-32.132]
+Vice Admiral, British Navy
+Commander of the Scapa Flow fleet
+
+[dat-32.133]
+52
+
+[dat-32.134]
+Male
+
+[dat-32.135]
+Britain
+
+[dat-32.136]
+\#U90Commander of the British base at Scapa
+\#U90Flow. He welcomes the heroes of the Freedom
+\#U90Forces, who saved it from a surprise attack
+\#U90by a great Imperial fleet. When the
+\#U90superweapon Dual Crater, a giant landing
+\#U90ship, attacks again with a fleet, he sails
+\#U90out in the battlecruiser Inflexible to meet
+\#U90it, but is sunk. He shares his ship's fate.
+
+[dat-32.137]
+Gibson
+
+[dat-32.138]
+Stanley Gibson
+
+[dat-32.140]
+Earl of the British Empire
+Lord of the Admiralty, British Navy
+
+[dat-32.141]
+63
+
+[dat-32.142]
+Male
+
+[dat-32.143]
+Britain
+
+[dat-32.144]
+\#U90Britain's Lord of the Admiralty (elsewhere, the
+\#U90Minister of the Navy). With the King of the Wilk
+\#U90and Gartner, he built the front against the
+\#U90Empire in Europe. He sent a telegram of thanks
+\#U90to Schultz and the others, who kept Britain safe
+\#U90from the Empire's many attacks, and from the
+\#U90bombs of the superweapon Archaeopteryx. After
+\#U90the war he becomes Prime Minister.
+
+[dat-32.145]
+Kimizuka
+
+[dat-32.146]
+Akinari Kimizuka
+
+[dat-32.147]
+\#U60Kimizuka Akinari
+
+[dat-32.148]
+\#U90Former Vice Admiral, Japanese Navy
+\#U90Former commander, First Fleet at Yokosuka
+\#U90Supreme Commander, Imperial Japan Area Army
+
+[dat-32.149]
+54
+
+[dat-32.150]
+Male
+
+[dat-32.151]
+Jpn. 
+
+[dat-32.152]
+\#U90In league with the Empire, he helped it seize
+\#U90the King's party and occupy Japan. He then
+\#U90became commander-in-chief of the Japan Area
+\#U90Army, with the Empire behind him. He hates
+\#U90Hitoshi Amagi, who once defied him to free the
+\#U90Royal Fleet, and whom his men trust deeply, and
+\#U90always sends him to the very front, in the
+\#U90Mediterranean and then the Pacific. But Amagi's
+\#U90feats grow too great; he has to dismiss him,
+\#U90and shows his own small-mindedness all the
+\#U90more. When the Freedom Forces come to free
+\#U90Yokosuka he firmly refuses to surrender, and
+\#U90dies in defeat in his headquarters.
+
+[dat-32.153]
+Yae
+
+[dat-32.154]
+Yae Tsukuba
+
+[dat-32.155]
+\#U60Tsukuba Yae
+
+[dat-32.156]
+Wife of Takashige Tsukuba
+
+[dat-32.157]
+48
+
+[dat-32.158]
+Female
+
+[dat-32.159]
+Jpn. 
+
+[dat-32.160]
+\#U90The wife of Takashige Tsukuba. She was in
+\#U90Japan, waiting for her husband to come home
+\#U90from his post in Wilkia, when the Wilkian coup
+\#U90broke out and the Empire then occupied Japan,
+\#U90and they were parted. When the exploits of
+\#U90Lieutenant Tsukuba, who joined the Freedom
+\#U90Forces, become known even in Japan, Kimizuka
+\#U90starts to hunt for her, but Amagi has told his
+\#U90men to protect her, and she comes to no harm.
+
+[dat-32.161]
+Destroyer
+
+[dat-32.162]
+Destroyer#z90#U60#Z
+
+[dat-32.163]
+\#U90A class of warship. Developed to catch and
+\#U90sink torpedo boats. A fairly small, fast hull
+\#U90with small guns, torpedoes and depth charges.
+
+[dat-32.164]
+Cruiser
+
+[dat-32.165]
+Cruiser#z90#U60#Z
+
+[dat-32.166]
+\#U90A class of warship. A medium-sized, fairly fast
+\#U90ocean ship of long range. Divided into heavy
+\#U90and light cruisers by guns and displacement.
+
+[dat-32.167]
+Battleship
+
+[dat-32.168]
+Battleship#z90#U60#Z
+
+[dat-32.169]
+\#U90A class of warship. The main force, with
+\#U90powerful guns to attack ships and land. Types
+\#U90that favor speed are also called battlecruisers.
+
+[dat-32.170]
+Carriers
+
+[dat-32.171]
+Aircraft Carrier#z90#U60#Z
+
+[dat-32.172]
+\#U90A class of warship. Carries many aircraft, which
+\#U90far outrange guns and are quick to deploy, and
+\#U90attacks its targets with their power.
+
+[dat-32.173]
+Aviation Battleship
+
+[dat-32.174]
+Aviation Battleship#z90#U60#Z
+
+[dat-32.175]
+\#U90A class of warship. A special type, with a
+\#U90battleship's guns and a carrier's mobility.
+\#U90Built only in Japan, but never sent into battle.
+
+[dat-32.176]
+Frigate
+
+[dat-32.177]
+Frigate
+
+[dat-32.178]
+\#U90A class of warship. A fast modern ship: a hull
+\#U90about a destroyer's size, with new electronics
+\#U90and missiles and guns linked to them.
+
+[dat-32.179]
+Submarine
+
+[dat-32.180]
+Submarine#z90#U60#Z
+
+[dat-32.181]
+\#U90A class of warship. Can sail below the surface.
+\#U90Slower than surface ships but very stealthy.
+\#U90Its main arms are torpedoes and missiles.
+
+[dat-32.182]
+Transport
+
+[dat-32.183]
+Transport#z90#U60#Z
+
+[dat-32.184]
+\#U90A class of warship. An auxiliary that takes
+\#U90supplies and men to other ships and land
+\#U90forces. Nearly unarmed, so it needs an escort.
+
+[dat-32.185]
+Torpedo Boat
+
+[dat-32.186]
+Torpedo Boat#z90#U60#Z
+
+[dat-32.187]
+\#U90A class of warship. A small craft with
+\#U90torpedoes, which closes in on enemy ships to
+\#U90fire. Its tiny hull makes ocean voyages hard.
+
+[dat-32.188]
+Hull Symbols
+
+[dat-32.189]
+Hull Symbols#z90#U60#Z
+
+[dat-32.190]
+Symbols for the types of warship (from the US system).
+\#U70BB: battleship  BC: battlecruiser  CA: heavy cruiser  CL: light cruiser
+\#U70DD: destroyer (and JMSDF escort)  DE: destroyer escort
+\#U70FF: frigate  CV: fleet carrier  SS: submarine
+
+[dat-32.191]
+Nautical Mile
+
+[dat-32.192]
+Nautical Mile#z90#U60(sea mile)#Z
+
+[dat-32.193]
+\#U90A distance at sea: 1 minute of latitude along
+\#U90a meridian. The British and US values once
+\#U90differed a little; set in 1929 at 1852m.
+
+[dat-32.194]
+Knot
+
+[dat-32.195]
+Knot#z90#U60(kt)#Z
+
+[dat-32.196]
+\#U90A unit of speed for ships, currents and so on
+\#U90(kt). 1 nautical mile (1852m) in one hour. For
+\#U90a real ship, 40kt is ample to be called fast.
+
+[dat-32.197]
+Dreadnought Types
+
+[dat-32.198]
+Dreadnought/Super-Dreadnought#z90#U60#Z
+
+[dat-32.199]
+\#U90A class of battleship design, by the British
+\#U90navy's epoch-making Dreadnought. As much
+\#U90fire: dreadnought. More: super-dreadnought.
+
+[dat-32.200]
+Turbine
+
+[dat-32.201]
+Turbine#z90#U60(main engine)#Z
+
+[dat-32.202]
+\#U90Main engine: the ship's power plant. In this
+\#U90game, the parts that pass power on. If
+\#U90efficient, even a weak engine gives high speed.
+
+[dat-32.203]
+Boiler
+
+[dat-32.204]
+Boiler#z90#U60(main boiler)#Z
+
+[dat-32.205]
+\#U90The internal combustion engine itself,
+\#U90the source of a ship's power. Carrying
+\#U90many gives high output, but adds weight.
+
+[dat-32.206]
+Kingdom of Wilkia
+
+[dat-32.207]
+Kingdom of Wilkia#z90#U60(Kingdom of Virkia)#Z
+
+[dat-32.208]
+\#U90A parliamentary monarchy under the King of the
+\#U90Wilk. Long ruled by others; won independence
+\#U90from Imperial Russia in the late 1800s.
+
+[dat-32.209]
+The Wilk
+
+[dat-32.210]
+The Wilk#z90#U60(Wirki)#Z
+
+[dat-32.211]
+\#U90A Danish tribe. Said to have gone from Iceland
+\#U90to the New World about the 1200s, on west over
+\#U90the sea, and settled by the Amur River.
+
+[dat-32.212]
+\#u90Royal Guard
+
+[dat-32.213]
+Wilkian Royal Guard
+
+[dat-32.214]
+\#U90Forces left under the King's direct command. In
+\#U90peace they defend the area near the capital.
+\#U90Far fewer in number than the Defense Force.
+
+[dat-32.215]
+\#u90Defense Force
+
+[dat-32.216]
+Wilkian Defense Force
+
+[dat-32.217]
+\#U90Forces under Wilkia's Defense Council; 80% of
+\#U90the nation's troops. To use force they needed
+\#U90the vote of the council and the King's consent.
+
+[dat-32.218]
+\#u80Defense Council
+
+[dat-32.219]
+\#u80Defense Council
+
+[dat-32.220]
+\#U90An assembly run by members whom the people
+\#U90elect. Of late many seats were held by former
+\#U90soldiers, centered on Chairman Weisenberger.
+
+[dat-32.221]
+Crimean War
+
+[dat-32.222]
+Crimean War
+
+[dat-32.223]
+\#U90Britain and the West opposed Imperial Russia's
+\#U90move south on Turkey, and used Wilkia's
+\#U90independence movement to stir up Russia's rear.
+
+[dat-32.224]
+Republic of Germany
+
+[dat-32.225]
+Republic of Germany
+
+[dat-32.226]
+\#U90A republic set up by revolution in the Great
+\#U90European War, when Prussia was overthrown.
+\#U90Wilkia and Japan sent troops to support it.
+
+[dat-32.227]
+Great European War
+
+[dat-32.228]
+Great European War#z90#U60#Z
+
+[dat-32.229]
+\#U90Another name for World War I. In this game,
+\#U90though, its course and end differ from history
+\#U90in many ways (see Republic of Germany, etc.).
+
+[dat-32.230]
+Russo-Wilkian War
+
+[dat-32.231]
+Russo-Wilkian War#z90#U60#Z
+
+[dat-32.232]
+\#U90Begun in the late 19th century by the Margravate
+\#U90of Wilkia, along with the Crimean War, to win
+\#U90independence from Russia. Peace after 2 years.
+
+[dat-32.233]
+Special Service Officer
+
+[dat-32.234]
+Special Service Officer#z90#U60#Z
+
+[dat-32.235]
+\#U90A kind of rank. For special merit, a petty
+\#U90officer may rise past the usual limit and be
+\#U90treated as an officer (in some countries).
+
+[dat-32.236]
+\#u80Wilkian Rebels
+
+[dat-32.237]
+\#u80Wilkian Rebels
+
+[dat-32.238]
+\#U90The faction under General Weisenberger that rose
+\#U90in arms under cover of the General Maneuvers of
+\#U90the Defense Force and the Royal Guard.
+
+[dat-32.239]
+Coup d'Etat
+
+[dat-32.240]
+Coup d'Etat
+
+[dat-32.241]
+\#U90The unlawful use of armed force by some of
+\#U90those who make up the existing order, with
+\#U90the aim of seizing the leading power.
+
+[dat-32.242]
+General Maneuvers
+
+[dat-32.243]
+General Maneuvers#z90#U60#Z
+
+[dat-32.244]
+\#U90A great mock battle that Wilkia's Royal Guard
+\#U90and Defense Force hold each year. Its movements
+\#U90of troops hid the last steps to the coup.
+
+[dat-32.245]
+Offshore Oil Field
+
+[dat-32.246]
+Offshore Oil Field#z90#U60#Z
+
+[dat-32.247]
+\#U90An offshore oil field that Wilkia is building in
+\#U90the Sea of Okhotsk. Ensign Nagi mistook it on
+\#U90radar for an enemy ship in the escape, but...
+
+[dat-32.248]
+Sakhalin Strait
+
+[dat-32.249]
+Sakhalin Strait
+
+[dat-32.250]
+\#U90The narrow strait between Sakhalin and the
+\#U90mainland (Strait of Tartary, Mamiya Strait).
+\#U90The usual way to the capital, Schwannburg.
+
+[dat-32.251]
+\#u90Schwannburg
+
+[dat-32.252]
+Schwannburg
+
+[dat-32.253]
+\#U90The capital of Wilkia, at the mouth of the
+\#U90Amur River. Named by likening their forebears,
+\#U90who came by way of the New World, to swans.
+
+[dat-32.254]
+\#u80Schildhafen
+
+[dat-32.255]
+Schildhafen
+
+[dat-32.256]
+\#U90The main naval port of the Defense Force,
+\#U90at the southern tip of Wilkia. It lies
+\#U90where Vladivostok is in the real world.
+
+[dat-32.257]
+Yokosuka
+
+[dat-32.258]
+Yokosuka#z90#U60#Z
+
+[dat-32.259]
+\#U90A port city on Japan's Pacific side. With Kure,
+\#U90a vital base at the heart of the Japanese navy.
+\#U90Tsukuba, Amagi and Kimizuka belong to it.
+
+[dat-32.260]
+\#u72Damage Control
+
+[dat-32.261]
+Damage Control
+
+[dat-32.262]
+\#U90A warship's system, gear and crew for dealing
+\#U90with damage. Meant to stop it spreading (fire,
+\#U90blasts, capsizing) and keep the ship working.
+
+[dat-32.263]
+Launch
+
+[dat-32.264]
+Launch#z90#U60(ship's motorboat)#Z
+
+[dat-32.265]
+\#U90A small motor craft, such as a motorboat. A
+\#U90ship carries several, to land and pick up men
+\#U90outside a port, and to escape if it sinks.
+
+[dat-32.266]
+Geneva Convention
+
+[dat-32.267]
+Geneva Convention
+
+[dat-32.268]
+\#U90Proposed by the Red Cross in the mid 1800s,
+\#U90signed in Geneva. A law of war with rules for
+\#U90treating the sick, wounded and prisoners.
+
+[dat-32.269]
+Empire of Wilkia
+
+[dat-32.270]
+Empire of Wilkia
+
+[dat-32.271]
+\#U90The new order that the Wilkian rebels
+\#U90proclaimed. It brought Japan under its rule by
+\#U90force, and called on all nations to surrender.
+
+[dat-32.272]
+Hawaii
+
+[dat-32.273]
+Hawaii
+
+[dat-32.274]
+\#U90Islands in the middle of the North Pacific,
+\#U90with the volcano Kilauea. Also the main port of
+\#U90the US Pacific Fleet, active in the Far East.
+
+[dat-32.275]
+Docking
+
+[dat-32.276]
+Docking#z90#U60#Z
+
+[dat-32.277]
+\#U90Bringing a ship into dock. It has to be docked
+\#U90for full maintenance, repairs or refits.
+
+[dat-32.278]
+Engineering Officer
+
+[dat-32.279]
+Engineering Officer#z90#U60#Z
+
+[dat-32.280]
+\#U90An officer meant less for fighting than
+\#U90for using highly specialized knowledge and
+\#U90skills. Design engineers are one example.
+
+[dat-32.281]
+Guest Officer
+
+[dat-32.282]
+Guest Officer#z90#U60#Z
+
+[dat-32.283]
+\#U90An officer received into another nation's
+\#U90forces, with the same treatment and powers as
+\#U90those of equal rank. Military advisers, for one.
+
+[dat-32.284]
+Patrol
+
+[dat-32.285]
+Patrol
+
+[dat-32.286]
+\#U90Scouting, going the rounds and keeping watch,
+\#U90to discover an enemy's advance or attack
+\#U90early. Planes used for it are patrol planes.
+
+[dat-32.287]
+Capture
+
+[dat-32.288]
+Capture#z90#U60#Z
+
+[dat-32.289]
+\#U90To seize. In the navy, chiefly to make a
+\#U90hostile or neutral ship under way surrender by
+\#U90armed force and the like, and take it along.
+
+[dat-32.290]
+Commerce Raiding
+
+[dat-32.291]
+Commerce Raiding#z90#U60#Z
+
+[dat-32.292]
+\#U90Attacking the enemy's transport; in the navy,
+\#U90sinking transport ships. The aim is to starve
+\#U90the enemy of money and goods, and so of war.
+
+[dat-32.293]
+Raiding
+
+[dat-32.294]
+Raiding#z90#U60#Z
+
+[dat-32.295]
+\#U90When a force apart from the main one, with no
+\#U90set target, judges the war situation for itself,
+\#U90attacks the enemy and supports the main force.
+
+[dat-32.296]
+\#u90Freedom Forces
+
+[dat-32.297]
+Wilkian Freedom Forces
+
+[dat-32.298]
+\#U90Forces reorganized around the Wilkian royal
+\#U90navy. Their aim is to free Wilkia itself
+\#U90and the nations under the Empire's rule.
+
+[dat-32.299]
+Landing Ship
+
+[dat-32.300]
+Landing Ship#z90#U60#Z
+
+[dat-32.301]
+\#U90A ship meant to put land forces (men, vehicles,
+\#U90guns) ashore in territory that the enemy holds.
+\#U90The size depends on its use and scale.
+
+[dat-32.302]
+Torpedo Attack
+
+[dat-32.303]
+Torpedo Attack#z90#U60#Z
+
+[dat-32.304]
+\#U90An attack with torpedoes. Ships' armor is
+\#U90generally weak below the waterline, so torpedoes
+\#U90can do great damage and cause flooding.
+
+[dat-32.305]
+Torpedo Squadron
+
+[dat-32.306]
+Torpedo Squadron#z90#U60#Z
+
+[dat-32.307]
+\#U90A formation of destroyers, organized for
+\#U90attack with torpedoes. A cruiser with improved
+\#U90signal facilities is often its flagship.
+
+[dat-32.308]
+\#u80US Pacific Fleet
+
+[dat-32.309]
+\#u80US Pacific Fleet
+
+[dat-32.310]
+\#U90The main US fleet in the Pacific. All but wiped
+\#U90out early in the war by a lightning attack of
+\#U90the Empire's superweapons; later rebuilt.
+
+[dat-32.311]
+\#u80California Base
+
+[dat-32.312]
+\#u80California Base
+
+[dat-32.313]
+\#U90The US Pacific Fleet's home port on the
+\#U90West Coast. Badly damaged by a superweapon
+\#U90bomber's surprise attack early in the war.
+
+[dat-32.314]
+Galapagos Islands
+
+[dat-32.315]
+Galapagos Islands
+
+[dat-32.316]
+\#U90Islands on the equator, due west of Ecuador.
+\#U90Closed off, each has its own ecology. They
+\#U90gave rise to the theory of evolution.
+
+[dat-32.317]
+Urbina Bay
+
+[dat-32.318]
+Urbina Bay
+
+[dat-32.319]
+\#U90The bay inside the bend of Isabela, the largest
+\#U90of the Galapagos Islands. A South American fleet
+\#U90that aided the Empire had its anchorage there.
+
+[dat-32.320]
+Shakedown Cruise
+
+[dat-32.321]
+Shakedown Cruise#z90#U60#Z
+
+[dat-32.322]
+\#U90A training cruise held when the crew is not
+\#U90yet used to handling the ship, such as after
+\#U90a change of ship or on a newly built one.
+
+[dat-32.323]
+Mine
+
+[dat-32.324]
+Mine#z90#U60#Z
+
+[dat-32.325]
+\#U90An explosive set floating in the water. Goes
+\#U90off on contact with something. Usually laid
+\#U90in great numbers to bar enemy ships' way.
+
+[dat-32.326]
+Superweapon
+
+[dat-32.327]
+Superweapon#z90#U60(supernormal weapon class)#Z
+
+[dat-32.328]
+\#U90The weapons made and sent into battle by the
+\#U90Empire that overturn military and physical
+\#U90common sense. Not a class by function.
+
+[dat-32.329]
+Anchorage Attack
+
+[dat-32.330]
+Anchorage Attack#z90#U60#Z
+
+[dat-32.331]
+\#U90An anchorage is a port where ships lie. The
+\#U90attack is a raid on enemy ships at rest in
+\#U90port, to sink them while they can't resist.
+
+[dat-32.332]
+Anti-Submarine Net
+
+[dat-32.333]
+Anti-Submarine Net#z90#U60#Z
+
+[dat-32.334]
+\#U90A large net set up to keep enemy submarines
+\#U90out of a port. It has gaps in a few places
+\#U90so that friendly ships can pass.
+
+[dat-32.335]
+Panama Canal
+
+[dat-32.336]
+Panama Canal#z90#U60#Z
+
+[dat-32.337]
+\#U90A canal built in Panama, where the land between
+\#U90the Pacific and the Atlantic is narrowest. Safer
+\#U90and far shorter than rounding South America.
+
+[dat-32.338]
+\#u80Lake Gatun/Locks
+
+[dat-32.339]
+\#u80Lake Gatun/Locks#z90#U60#Z
+
+[dat-32.340]
+\#U90The lake toward the Atlantic end of the Panama
+\#U90Canal, with the Gatun Locks. Real locks are
+\#U90narrow, and ships must wait for the water level.
+
+[dat-32.341]
+Light Signal
+
+[dat-32.342]
+Light Signal#z90#U60#Z
+
+[dat-32.343]
+\#U90Communication that uses the blinking of
+\#U90a light as a code. Chiefly for messages
+\#U90between ships when radio can't be used.
+
+[dat-32.344]
+\#u88Active Sonar
+
+[dat-32.345]
+Active Sonar
+
+[dat-32.346]
+\#U90Sends a sound (a ping) into the water, times
+\#U90its return, and estimates the distance to an
+\#U90obstacle. Opposite: passive sonar.
+
+[dat-32.347]
+Passive Sonar
+
+[dat-32.348]
+Passive Sonar
+
+[dat-32.349]
+\#U90Gathers sound in the water. Studies the
+\#U90sounds of man-made things to detect ships,
+\#U90torpedoes and so on. Opposite: active sonar.
+
+[dat-32.350]
+Bermuda Fleet
+
+[dat-32.351]
+Bermuda Fleet
+
+[dat-32.352]
+\#U90A British fleet. From the naval base on Bermuda
+\#U90it carries out operations in the South
+\#U90Atlantic. Wiped out by a superweapon submarine.
+
+[dat-32.353]
+\#u80Exile Government
+
+[dat-32.354]
+\#u80Exile Government
+
+[dat-32.355]
+\#U90A provisional government until the homeland is
+\#U90retaken, made up of the King and the leaders
+\#U90who escaped from it. Seated in London.
+
+[dat-32.356]
+Plymouth
+
+[dat-32.357]
+Plymouth
+
+[dat-32.358]
+\#U90A port town in the south of Britain, long one
+\#U90of its largest naval ports. The main port of
+\#U90call for the Freedom Forces in southern Europe.
+
+[dat-32.359]
+Interception
+
+[dat-32.360]
+Interception#z90#U60#Z
+
+[dat-32.361]
+Predicting the enemy's course, lying
+in wait, and meeting them in battle.
+
+[dat-32.362]
+\#u80Operation Geirvimul
+
+[dat-32.363]
+Operation Geirvimul
+
+[dat-32.364]
+\#U90The Freedom Forces' strategy to stabilize
+\#U90Europe early in the war, and its operations.
+\#U90Geirvimul means "a dense mass of spears."
+
+[dat-32.365]
+Transfer
+
+[dat-32.366]
+Transfer#z90#U60#Z
+
+[dat-32.367]
+\#U90Moving a ship from one port to another
+\#U90that is far away. The chief aim is simply
+\#U90to bring the ship (or fleet) to that port.
+
+[dat-32.368]
+Amsterdam
+
+[dat-32.369]
+Amsterdam
+
+[dat-32.370]
+\#U90The largest Dutch trading port, where British
+\#U90supplies for Germany and the Netherlands land.
+\#U90The Dutch opposed the Empire from the start.
+
+[dat-32.371]
+\#u90Shetland Islands
+
+[dat-32.372]
+\#u90Shetland Islands
+
+[dat-32.373]
+\#U90A main British naval port, built on the Orkney
+\#U90Islands north of Britain. The key base for
+\#U90British naval activity in northern Europe.
+
+[dat-32.374]
+Scapa Flow
+
+[dat-32.375]
+Scapa Flow
+
+[dat-32.376]
+\#U90The Scapa Flow islands, off the north of
+\#U90Britain; or the Scapa Flow base there, the
+\#U90main port of the British navy in the north.
+
+[dat-32.377]
+Mobile Fleet
+
+[dat-32.378]
+Mobile Fleet#z90#U60#Z
+
+[dat-32.379]
+\#U90A fleet built around carriers, with air power
+\#U90as its main force. It can strike farther,
+\#U90wider and sooner than a fleet with only guns.
+
+[dat-32.380]
+Norwegian Sea
+
+[dat-32.381]
+Norwegian Sea
+
+[dat-32.382]
+\#U90The sea that spreads from the west of Norway
+\#U90toward Britain and Ireland. Near the Arctic
+\#U90Circle, and often covered with drift ice.
+
+[dat-32.383]
+All Hands Ashore
+
+[dat-32.384]
+All Hands Ashore#z90#U60#Z
+
+[dat-32.385]
+\#U90It means leave for all but the men on watch. In
+\#U90port the port and starboard watches take turns,
+\#U90and usually go ashore one side at a time.
+
+[dat-32.386]
+Strait of Dover
+
+[dat-32.387]
+Strait of Dover
+
+[dat-32.388]
+\#U90A narrow strait between southern Britain
+\#U90and France and Belgium. A short cut from
+\#U90south to north Europe, but easy to ambush.
+
+[dat-32.389]
+Faroe Islands
+
+[dat-32.390]
+Faroe Islands
+
+[dat-32.391]
+\#U90They lie northwest of Britain's Orkney and
+\#U90Shetland Islands. Now Danish. One route from
+\#U90northern Europe to the Atlantic runs close by.
+
+[dat-32.392]
+Brest
+
+[dat-32.393]
+Brest
+
+[dat-32.394]
+\#U90A city at the tip of Brittany (long ago
+\#U90also Little Britain), in western France.
+\#U90The home port of the North French Fleet.
+
+[dat-32.395]
+North French Fleet
+
+[dat-32.396]
+North French Fleet
+
+[dat-32.397]
+\#U90The French fleet stationed at Brest, active in
+\#U90the Atlantic. Hit hard by a raid of the Imperial
+\#U90fleet, it was saved by the Freedom Forces.
+
+[dat-32.398]
+Kiel
+
+[dat-32.399]
+Kiel
+
+[dat-32.400]
+\#U90A port city in northern Germany, on the Baltic.
+\#U90Raided and occupied by Europeans who side with
+\#U90the Empire, it is its largest European base.
+
+[dat-32.401]
+Emden
+
+[dat-32.402]
+Emden
+
+[dat-32.403]
+\#U90A port city in northwest Germany, long known for
+\#U90shipyards and fishing. Since the Empire came it
+\#U90is sealed off, some say for secret research.
+
+[dat-32.404]
+Landing Party
+
+[dat-32.405]
+Landing Party#z90#U60#Z
+
+[dat-32.406]
+\#U90The part of a ship's crew that lands on enemy
+\#U90ground for an operation. Some are standing
+\#U90units, others are formed for the occasion.
+
+[dat-32.407]
+\#u90Strait of Gibraltar
+
+[dat-32.408]
+\#u90Strait of Gibraltar
+
+[dat-32.409]
+\#U90The strait between the western ends of Europe
+\#U90and Africa: the way to the Mediterranean.
+\#U90Gibraltar is the city at its European tip.
+
+[dat-32.410]
+Tsukuba's Short Sword
+
+[dat-32.411]
+Tsukuba's Short Sword
+
+[dat-32.412]
+\#U90The short sword given to Tsukuba for his feats
+\#U90in the Great European War. Amagi has the long
+\#U90one. Forged from a flagship's gun barrel.
+
+[dat-32.413]
+Salvage
+
+[dat-32.414]
+Salvage
+
+[dat-32.415]
+\#U90Finding the position of something sunk on
+\#U90the sea floor, and raising it. Done chiefly
+\#U90for the hulls of wrecks and their cargo.
+
+[dat-32.416]
+Superweapon Engine
+
+[dat-32.417]
+Superweapon Engine
+
+[dat-32.418]
+\#U90The mysterious engine that drives superweapons;
+\#U90its origin and principle are unknown. Wilkia and
+\#U90Germany seem to have studied it together once.
+
+[dat-32.419]
+Superweapon Noise
+
+[dat-32.420]
+Superweapon Noise
+
+[dat-32.421]
+\#U90Fierce noise on radar, sonar and other precise
+\#U90electronics when a superweapon appears.
+\#U90Thought to come from its engine starting.
+
+[dat-32.422]
+\#u80US Atlantic Fleet
+
+[dat-32.423]
+US Atlantic Fleet
+
+[dat-32.424]
+\#U90The main US fleet on the Atlantic side,
+\#U90centered on the port of Norfolk. Sent forces to
+\#U90the Freedom Forces' Mediterranean operation.
+
+[dat-32.425]
+\#u60Wilhelmshaven
+
+[dat-32.426]
+\#u60Wilhelmshaven
+
+[dat-32.427]
+\#U90Germany's main North Sea naval port, at the base
+\#U90of the Jutland Peninsula. The German revolution
+\#U90began here; occupied as the war opened.
+
+[dat-32.428]
+Toulon
+
+[dat-32.429]
+Toulon
+
+[dat-32.430]
+\#U90A port town on the Mediterranean in the south
+\#U90of France, east of Marseille. Site of Toulon
+\#U90base, home port of the South French Fleet.
+
+[dat-32.431]
+South French Fleet
+
+[dat-32.432]
+South French Fleet
+
+[dat-32.433]
+\#U90The French fleet active from Toulon. It took
+\#U90part in the Freedom Forces' Mediterranean
+\#U90operation, and helped them advance.
+
+[dat-32.434]
+Vesuvius
+
+[dat-32.435]
+Vesuvius
+
+[dat-32.436]
+\#U90A great volcano in central west Italy, famed for
+\#U90Pompeii, a whole ancient town buried in ash. The
+\#U90Empire had a superweapon facility there.
+
+[dat-32.437]
+Sicily
+
+[dat-32.438]
+Sicily
+
+[dat-32.439]
+\#U90An island off the southwest of Italy. Long known
+\#U90as a granary, it was conquered again and again
+\#U90by great powers, and a unique society arose.
+
+[dat-32.440]
+Pillbox
+
+[dat-32.441]
+Pillbox
+
+[dat-32.442]
+\#U90A small position built of thick reinforced
+\#U90concrete, strong enough to stand up to a tank's
+\#U90gun. Also called a "special fire point."
+
+[dat-32.443]
+Twin-Hulled Ship
+
+[dat-32.444]
+Twin-Hulled Ship#z90#U60#Z
+
+[dat-32.445]
+\#U90The idea of joining two ships side by
+\#U90side. It is thought that they could carry
+\#U90huge guns that no ordinary ship can.
+
+[dat-32.446]
+Cyclades
+
+[dat-32.447]
+Cyclades
+
+[dat-32.448]
+\#U90Countless islands scattered over the Aegean,
+\#U90east of Greece. To the northeast are the
+\#U90Dardanelles, the gateway to the Black Sea.
+
+[dat-32.449]
+Crete
+
+[dat-32.450]
+Crete
+
+[dat-32.451]
+\#U90A long island south of Greece. Famed as
+\#U90the birthplace of the Cretan civilization.
+\#U90The Empire had a large air base there.
+
+[dat-32.452]
+Black Sea Base
+
+[dat-32.453]
+Black Sea Base#z90#U60#Z
+
+[dat-32.454]
+\#U90A relay base between Wilkia and Europe, thought
+\#U90to be lent to the Empire by the USSR in a secret
+\#U90pact. Probably has a large defense fleet.
+
+[dat-32.455]
+\#u90Suez Base/Canal
+
+[dat-32.456]
+\#u90Suez Base/Canal
+
+[dat-32.457]
+\#U90A city southwest of the Mediterranean, famed
+\#U90for its canal to the Red Sea. Seized by the
+\#U90Empire as a base for supply and attack.
+
+[dat-32.458]
+\#u80Op. Aida's Tears
+
+[dat-32.459]
+\#u80Op. Aida's Tears
+
+[dat-32.460]
+\#U90Half of the last operation in the Mediterranean,
+\#U90to cut the Empire's supplies there and to
+\#U90Europe. Aims to retake Suez base and the canal.
+
+[dat-32.461]
+Cyprus
+
+[dat-32.462]
+Cyprus
+
+[dat-32.463]
+\#U90A large island north of Suez, famed as the
+\#U90last fortress of the Crusades. The Empire's
+\#U90ships anchored there until mid-war.
+
+[dat-32.464]
+Flight Deck
+
+[dat-32.465]
+Flight Deck
+
+[dat-32.466]
+\#U90A deck made for aircraft. Kept as clear as
+\#U90possible, and as long and straight as can be,
+\#U90for landing and takeoff. Some are armored.
+
+[dat-32.467]
+Bosporus
+
+[dat-32.468]
+Bosporus
+
+[dat-32.469]
+\#U90The natural border between the Greek world and
+\#U90Asia, beyond the Dardanelles. Vital to shipping
+\#U90from the Black Sea to the Mediterranean.
+
+[dat-32.470]
+Railway Gun
+
+[dat-32.471]
+Railway Gun
+
+[dat-32.472]
+\#U90A giant gun, normally too big to tow, built as
+\#U90one with a rail car. It must be taken apart
+\#U90where the gauge differs, so is inefficient.
+
+[dat-32.473]
+New Bomb
+
+[dat-32.474]
+New Bomb
+
+[dat-32.475]
+\#U90A bomb far more explosive than ordinary ones.
+\#U90Said to have been used by the Empire, impatient
+\#U90at the advance on Suez; its kind is unknown.
+
+[dat-32.476]
+\#u90Operation Merseburg
+
+[dat-32.477]
+Operation Merseburg
+
+[dat-32.478]
+\#U90The great European counteroffensive that the
+\#U90Freedom Forces launched mid-war, to retake Kiel,
+\#U90the Empire's base, and end the war in Europe.
+
+[dat-32.479]
+Trondheim
+
+[dat-32.480]
+Trondheim
+
+[dat-32.481]
+\#U90A port town deep in a Norwegian fjord, with
+\#U90Norway's best naval port. The Empire took it
+\#U90with a superweapon soon after the war began.
+
+[dat-32.482]
+Master Ship
+
+[dat-32.483]
+Master Ship
+
+[dat-32.484]
+\#U90The first of the superweapons, the original
+\#U90of them all. Dr. Braun inferred it from her
+\#U90study of them. It may or may not exist.
+
+[dat-32.485]
+Jutland Peninsula
+
+[dat-32.486]
+Jutland Peninsula
+
+[dat-32.487]
+\#U90The peninsula on the North Sea where Denmark
+\#U90lies. Between it and Scandinavia are the
+\#U90Skagerrak (north) and the Kattegat (east).
+
+[dat-32.488]
+Kattegat
+
+[dat-32.489]
+Kattegat
+
+[dat-32.490]
+\#U90The strait east of Jutland, the way from the
+\#U90North Sea to the Baltic. On the Baltic's
+\#U90southwest shore is Kiel, the Empire's base.
+
+[dat-32.491]
+Superweapon Rampage
+
+[dat-32.492]
+Superweapon Rampage
+
+[dat-32.493]
+\#U90What befell the superweapon in the Baltic. It
+\#U90gave off abnormal heat, attacked with an unknown
+\#U90weapon, then broke up. Its true power, perhaps?
+
+[dat-32.494]
+\#u79El Salvador Base
+
+[dat-32.495]
+El Salvador Base
+
+[dat-32.496]
+\#U90A naval base built around El Salvador when the
+\#U90Empire moved into Central America. It seems it
+\#U90was left alone until the full counterattack.
+
+[dat-32.497]
+\#u70Imperial Pacific Fleet
+
+[dat-32.498]
+\#u70Imperial Pacific Fleet
+
+[dat-32.499]
+\#U90A fleet that the Empire of Wilkia built around
+\#U90carriers. From its home port in Hawaii it is to
+\#U90stop any advance on Japan and Wilkia itself.
+
+[dat-32.500]
+Ram
+
+[dat-32.501]
+Ram#z90#U60#Z
+
+[dat-32.502]
+\#U90A projection that does great damage when the
+\#U90ship rams an enemy. Usually under the bow's
+\#U90waterline. Given up after the dreadnoughts.
+
+[dat-32.503]
+Kure
+
+[dat-32.504]
+Kure#z90#U60#Z
+
+[dat-32.505]
+\#U90A port city on Japan's Inland Sea, with Kure
+\#U90base and arsenal, a main naval port. Rumor
+\#U90has it that a superweapon came from Hawaii.
+
+[dat-32.506]
+Annihilation
+
+[dat-32.507]
+Annihilation#z90#U60#Z
+
+[dat-32.508]
+\#U90What happens when normal matter collides with
+\#U90antimatter of opposite charge. All the mass
+\#U90turns to energy, and gives off immense heat.
+
+[dat-32.509]
+Ultimate Superweapon
+
+[dat-32.510]
+Ultimate Superweapon
+
+[dat-32.511]
+\#U90The original of all superweapons, which the
+\#U90Empire found in the Arctic and tried to
+\#U90start. Weisenberger called it "Ragnarok."
+

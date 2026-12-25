@@ -1,0 +1,1533 @@
+[dat-40.000]
+About Operating a Ship
+
+[dat-40.001]
+Ship Handling Training
+
+[dat-40.002]
+About the Display
+
+[dat-40.003]
+About Attacking
+
+[dat-40.004]
+Attack Training
+
+[dat-40.005]
+About Precision Fire Mode
+
+[dat-40.006]
+Precision Fire Training
+
+[dat-40.007]
+About Intercept Mode
+
+[dat-40.008]
+About Aircraft Control
+
+[dat-40.009]
+Ground Attack Training
+
+[dat-40.010]
+About Repairs and Damage
+
+[dat-40.011]
+Mock Battle Training
+
+[dat-40.012]
+About the Camera
+
+[dat-40.013]
+About the Tactics Menu
+
+[dat-40.014]
+Night Mock Battle Training
+
+[dat-40.015]
+About Operating a Submarine
+
+[dat-40.016]
+Submarine Handling Training
+
+[dat-40.017]
+Sub Weapon/Periscope Training
+
+[dat-40.018]
+About Mine, Depth Charge and Missile Alerts
+
+[dat-40.019]
+End Tutorial
+
+[dat-40.020]
+For experiments
+
+[dat-40.021]
+Go on to the next topic?
+
+[dat-40.022]
+\#u80#B2End tutorial  #B50Next  #B3Once more
+
+[dat-40.023]
+This tutorial topic is finished.
+
+[dat-40.024]
+\#u80#B2End tutorial  #B3Once more
+
+[dat-40.025]
+Stop the tutorial and quit?
+
+[dat-40.026]
+\#u80#B2End tutorial  #B51Cancel  #B3Once more
+
+[dat-40.027]
+Stop the tutorial and quit?
+
+[dat-40.028]
+\#u80#B2End tutorial  #B51Cancel  #B3Once more
+
+[dat-40.029]
+Go on to the next topic?
+
+[dat-40.030]
+\#u80#B2Back to menu  #B50Next  #B3Once more
+
+[dat-40.031]
+This tutorial topic is finished.
+
+[dat-40.032]
+\#u80#B2Back to menu  #B3Once more
+
+[dat-40.033]
+Stop the tutorial and go back to the menu?
+
+[dat-40.034]
+\#u80#B2Back to menu  #B51Cancel  #B50Next  #B3Once more
+
+[dat-40.035]
+Stop the tutorial and go back to the menu?
+
+[dat-40.036]
+\#u80#B2Back to menu  #B51Cancel  #B3Once more
+
+[dat-40.037]
+The tutorial will be skipped
+(For the submarine tutorial from the 2nd time through)
+
+[dat-40.039]
+Automatic operation
+
+[dat-40.040]
+The tutorial will now end.
+
+[dat-40.041]
+\#g0202Running out of ammunition? What do you#nthink you're doing! I'll resupply you#nas a special favor, so don't waste it
+
+[dat-40.042]
+\#g0302You are out of ammunition. I will resupply#nyou, so please resume the training
+
+[dat-40.043]
+\#g0202Your HP is down! Begin repairs at once!
+
+[dat-40.044]
+\#g0202Where are you going in the middle#nof an exercise!? Turn back at#nonce and resume the exercise!
+
+[dat-40.045]
+\#g0302We are in training. Please turn back#nat once and let's resume the training
+
+[dat-40.046]
+"Options" can't be used during an exercise
+
+[dat-40.051]
+Test message
+Trial #B6
+\#B7
+
+[dat-40.052]
+Test
+
+[dat-40.075]
+\#g0200I will now begin the explanation#nof "Operating a Ship"#b#lIn the tactics part, you will actually#nsteer a ship and carry out operations#b#lSo first, let me explain how to move#na ship, which is the basis of it all
+
+[dat-40.077]
+\#W1#g0200At present the engine output bar is at#nN (neutral), and the ship is stopped
+
+[dat-40.079]
+\#g0200You change the ship's speed with #B68#B69
+
+[dat-40.081]
+Raise the speed by one step (auto)
+
+[dat-40.083]
+Wait for set frames (auto)
+
+[dat-40.085]
+Raise the speed by one step (auto)
+
+[dat-40.087]
+Wait for set frames (auto)
+
+[dat-40.089]
+Raise the speed by one step (auto)
+
+[dat-40.091]
+Wait for set frames (auto)
+
+[dat-40.093]
+Lower the speed by one step (auto)
+
+[dat-40.095]
+Wait for set frames (auto)
+
+[dat-40.097]
+Lower the speed by one step (auto)
+
+[dat-40.099]
+Wait for set frames (auto)
+
+[dat-40.101]
+Lower the speed by one step (auto)
+
+[dat-40.103]
+Wait for set frames (auto)
+
+[dat-40.105]
+Lower the speed by one step (auto)
+
+[dat-40.107]
+Wait for set frames (auto)
+
+[dat-40.109]
+Raise the speed by one step (auto)
+
+[dat-40.111]
+Wait for set frames (auto)
+
+[dat-40.113]
+\#g0200When you press #B68, the speed rises by#none step and the ship moves forward#b#lThe speed can rise up to 3 steps#b#lIf you carry "Rapid Acceleration" as an#nauxiliary, press #B68 twice quickly at#nthe third step to accelerate rapidly#b#lWhen you press #B69, you slow down#nby one step. Slow down as far as R#n(rear), and the ship goes backward#b#lIf you carry "Rapid Reverse" as an#nauxiliary, press #B69 twice quickly while#ngoing backward to reverse rapidly#b#lYou steer the ship with #B64#B65#b#lIf you carry "Rapid Turning" as an#nauxiliary, press the steering key for the#nsame direction twice quickly to turn rapidly
+
+[dat-40.115]
+\#g0200That is all for "Operating a Ship"
+
+[dat-40.117]
+\#g0200Now I'll have you actually operate a ship#b#lWe begin with training in#nmoving forward and backward#b#lOperate the ship with #B68#B69,#nand stop it in the marked area
+
+[dat-40.119]
+\#g0202#w00Operate the ship with #B68#B69,#nand stop it in the marked area
+
+[dat-40.120]
+Moving and stopping the ship
+
+[dat-40.121]
+\#g0200It seems you can move a ship#b#lNext we go on to training in turning#b#lOperate the ship with #B68#B69#B64#B65,#nand stop it in the marked area
+
+[dat-40.123]
+Reset the camera (auto)
+
+[dat-40.125]
+\#g0202#w00Operate the ship with #B68#B69#B64#B65,#nand stop it in the marked area
+
+[dat-40.126]
+Steering, moving and stopping the ship
+
+[dat-40.127]
+\#g0200You have finished moving the ship, I see#b#lThen last of all, let's take#na turn around these waters
+
+[dat-40.129]
+\#g0200With #B68#B69#B64#B65, I'll have you collect all of#nthe buoys floating in the waters around us#b#lOnce you have collected all the buoys, come#nback to where you are now and stop the#nship, and the handling training is over
+
+[dat-40.131]
+\#g0202#w00Operate the ship with #B68#B69#B64#B65,#nand take it to the checkpoints
+
+[dat-40.132]
+Steering and moving the ship
+
+[dat-40.133]
+\#g0200You have finished moving the ship, I see#b#lThis ends the whole of the#n"Operating a Ship" exercise
+
+[dat-40.135]
+\#g0200First, let me explain the ship's "display"
+
+[dat-40.137]
+\#W1#g0200The circle shown at the center of the#nscreen is your ship's "surrounding radar"#b#lThe surrounding radar shows battleships,#ntorpedoes, aircraft and so on
+
+[dat-40.139]
+\#g0200The ship shown in green lines at the#ncenter of the radar is your own ship
+
+[dat-40.141]
+\#g0200The ship shapes shown in yellow lines,#non the other hand, stand for enemy ships
+
+[dat-40.143]
+\#g0200And the ships shown in blue#nlines stand for friendly ships
+
+[dat-40.145]
+\#g0200The facilities shown as green#nsquares, like these, are neutral
+
+[dat-40.147]
+\#g0200You can change the range of the radar#nin 4 steps by holding #B20 and pressing #B02.#nChoose the one that suits the situation
+
+[dat-40.149]
+Show the quick menu (auto)
+
+[dat-40.151]
+Change the range (auto)
+
+[dat-40.153]
+Wait for set frames (auto)
+
+[dat-40.155]
+Change the range (auto)
+
+[dat-40.157]
+Wait for set frames (auto)
+
+[dat-40.159]
+Change the range (auto)
+
+[dat-40.161]
+Wait for set frames (auto)
+
+[dat-40.163]
+Change the range (auto)
+
+[dat-40.165]
+Wait for set frames (auto)
+
+[dat-40.167]
+Hide the quick menu (auto)
+
+[dat-40.169]
+\#W1#g0200What you see at the bottom left#nof the screen is the minimap#b#lThe minimap shows where your#nship and the enemy ships now are#nwithin the area of operations
+
+[dat-40.171]
+\#W1#g0200On the minimap, your ship#nis shown as a green arrow
+
+[dat-40.173]
+\#W1#g0200And the yellow dots stand for the enemy
+
+[dat-40.175]
+\#W1#g0200In the present stage, the targets of#nthe primary objective are shown not#nas dots but as crosses, so take note
+
+[dat-40.177]
+\#W1#g0200The blue dots stand for#nfriends (allied forces).#b#lAllied radar can detect the#nenemy, and passes on information#nabout the enemies around it#b#lIt is shown on the#nminimap, so make use of it
+
+[dat-40.179]
+\#W1#g0200The green dots, on the other#nhand, stand for neutrals
+
+[dat-40.181]
+\#g0200The messages shown at the top of the screen#nare about your objectives and the scenario
+
+[dat-40.183]
+Show a scenario message (auto)
+
+[dat-40.185]
+Wait for set frames (auto)
+
+[dat-40.187]
+Wait for set frames (auto)
+
+[dat-40.189]
+\#g0200Press #B04 to open the tactics menu#b#lIn the tactics menu you can check#nthe "name of the present scenario,"#b#lthe "primary objective," the#n"secondary objective" and so on
+
+[dat-40.191]
+Show the pause menu (auto)
+
+[dat-40.193]
+Wait for set frames (auto)
+
+[dat-40.195]
+Close the pause menu (auto)
+
+[dat-40.197]
+\#g0200The "primary objective" is what you#nmust do in order to clear the stage#b#lThe "secondary objective" raises#nyour rating at the end of the#nstage if you meet its conditions
+
+[dat-40.199]
+\#g0200That is all for the "display"
+
+[dat-40.201]
+\#g0200I will now explain "attacking"
+
+[dat-40.203]
+\#g0200The round cursor at the center#nof the screen is your sight
+
+[dat-40.205]
+\#g0200You can move the sight with #B15
+
+[dat-40.207]
+\#g0200The color and shape of the sight show the#nstate of the weapon you have selected#b#lWhen the sight is green, it is pointing#nwithin the range of the selected weapon#b#lPress #B60 at that time, and the#nweapon now selected is fired
+
+[dat-40.209]
+Pad input: put the sight on an enemy ship (auto)
+
+[dat-40.211]
+\#g0200When the center of the sight is#nlit, the target is within range#nand inside the ring of the sight
+
+[dat-40.213]
+Pad input: to where the sight turns red (auto)
+
+[dat-40.215]
+\#g0200When the sight is red, it is pointing#noutside the range of the selected weapon
+
+[dat-40.217]
+Pad input: to depth charges (auto)
+
+[dat-40.219]
+Pad input: to depth charges (auto)
+
+[dat-40.221]
+Wait for set frames (auto)
+
+[dat-40.223]
+\#g0200When "Off Arc" is shown below the sight,#nthe sight is outside the weapon's arc of#nfire, and the weapon can't be used#b#lDepending on the distance#nand angle to the enemy,#b#lthere are times when you can't attack even#nright beside your own ship, so be careful#b#lThis is no longer shown when the#ndifficulty is HARD or above, so take note
+
+[dat-40.225]
+Pad input: switch to a weapon with 0 shots left (auto)
+
+[dat-40.227]
+Wait for set frames (auto)
+
+[dat-40.229]
+\#g0200When the center of the sight is#n"E," the selected weapon is out#nof ammunition and can't attack
+
+[dat-40.231]
+Reset the camera (auto)
+
+[dat-40.233]
+Pad input: switch weapon (to 10cm gun) (auto)
+
+[dat-40.235]
+Pad input: move the sight (auto)
+
+[dat-40.237]
+\#g0200When the center of the sight is "+,"#nyou are in anti-ship / anti-ground mode
+
+[dat-40.239]
+Pad input: move the sight (to anti-air mode) (auto)
+
+[dat-40.241]
+\#g0200When the center of the sight is#n"○," you are in anti-air mode
+
+[dat-40.243]
+Pad input: move the sight (to anti-submarine mode) (auto)
+
+[dat-40.245]
+Pad input: move the sight (to anti-submarine mode) (auto)
+
+[dat-40.247]
+Pad input: to depth charges (auto)
+
+[dat-40.249]
+Pad input: to depth charges (auto)
+
+[dat-40.251]
+\#g0200When the center of the sight is#n"↓," you are in anti-submarine mode#b#lThe attack mode switches automatically#nwith the height of the sight
+
+[dat-40.253]
+Pad input: switch weapon (to 10cm gun) (auto)
+
+[dat-40.255]
+Pad input: switch weapon (to 10cm gun) (auto)
+
+[dat-40.257]
+Pad input: move the sight to its default position (auto)
+
+[dat-40.259]
+\#g0200Next, let me explain weapons#b#lYou can carry up to 7 types of#nweapons, which you equip in Refit Mode
+
+[dat-40.261]
+\#W1#g0200When you switch weapons, the weapon panel#nis shown at the bottom right of the screen
+
+[dat-40.263]
+\#W1#g0200The numbers from 1 to 7 at the far left#nare the slot numbers of the weapons
+
+[dat-40.265]
+\#W1#g0200The figure to the right of the#nweapon's number is the#nammunition that weapon has left
+
+[dat-40.267]
+\#W1#g0200The weapon now selected is#nshown below the weapon panel
+
+[dat-40.269]
+\#g0200You can switch the selected#nweapon to the slot above with#n#B61, and to the one below with #B62
+
+[dat-40.271]
+Switch weapon [down] (auto)
+
+[dat-40.273]
+Wait for set frames (auto)
+
+[dat-40.275]
+Switch weapon [down] (auto)
+
+[dat-40.277]
+Wait for set frames (auto)
+
+[dat-40.279]
+Switch weapon [down] (auto)
+
+[dat-40.281]
+Wait for set frames (auto)
+
+[dat-40.283]
+Switch weapon [up] (auto)
+
+[dat-40.285]
+Wait for set frames (auto)
+
+[dat-40.287]
+Switch weapon [up] (auto)
+
+[dat-40.289]
+Wait for set frames (auto)
+
+[dat-40.291]
+Switch weapon [up] (auto)
+
+[dat-40.293]
+\#g0200That is all for "attacking"
+
+[dat-40.295]
+\#g0200Now we will carry out actual attack#ntraining. We begin with ground targets#b#lSelect the anti-ground weapon "10cm#nGun," put the sight on the ground#ntarget with #B15, and open fire with #B60
+
+[dat-40.297]
+\#g0202#w00Select the anti-ground weapon "10cm#nGun," put the sight on the ground#ntarget with #B15, and attack with #B60
+
+[dat-40.298]
+Ground target training
+
+[dat-40.299]
+\#g0200Destruction of the ground target confirmed!#b#lVery good. Next we go on#nto anti-ship training
+
+[dat-40.301]
+Wait for set frames (auto)
+
+[dat-40.303]
+Change map to place things again
+
+[dat-40.305]
+\#g0200Select the anti-ship weapon "48.3cm#nTorpedo," put the sight on the ship target#nwith #B15, and begin the attack with #B60#b#lWith torpedoes and depth charges, the#ndirections and distances at which you can#nattack are very different from those of guns
+
+[dat-40.307]
+\#g0202#w00Select the anti-ship weapon "48.3cm#nTorpedo," put the sight on the enemy#nship with #B15, and attack with #B60
+
+[dat-40.308]
+Anti-ship training
+
+[dat-40.309]
+\#g0200Sinking of the target ship confirmed!#b#lGood, next is anti-submarine training
+
+[dat-40.311]
+Wait for set frames (auto)
+
+[dat-40.313]
+Change map to place things again
+
+[dat-40.315]
+\#g0200Select the anti-submarine#nweapon "Depth Charge,"#b#lput the sight on the enemy ship with #B15,#nand begin dropping depth charges with #B60
+
+[dat-40.317]
+\#g0202#w00Select the anti-submarine weapon "Depth#nCharge," put the sight on the enemy#nsubmarine with #B15, and attack with #B60
+
+[dat-40.318]
+Anti-submarine training
+
+[dat-40.319]
+\#g0200Sinking of the target submarine confirmed!#b#lThat is all for the#nbasics of attack training
+
+[dat-40.321]
+\#g0200I will now explain "precision fire"
+
+[dat-40.323]
+\#g0200In precision fire you can zoom in#non the target and take careful aim
+
+[dat-40.325]
+\#g0200For precision fire, put the sight on#nthe target and change the mode with #B67
+
+[dat-40.327]
+To Precision Fire Mode (auto)
+
+[dat-40.329]
+Wait for set frames (auto)
+
+[dat-40.331]
+\#g0200"Precision fire" hits more#noften than a normal attack,#b#lbut it is harder to see what is#ngoing on around your own ship, so#nbeware of attacks from close range
+
+[dat-40.333]
+\#g0200During precision fire, the sight#nautomatically stays locked on to the target#b#lIf there are other targets near#nit, you can change the one you#nare locked on to by moving #B15
+
+[dat-40.335]
+Change the lock-on target [left] (auto)
+
+[dat-40.337]
+Wait for set frames (auto)
+
+[dat-40.339]
+Change the lock-on target [right] (auto)
+
+[dat-40.341]
+Wait for set frames (auto)
+
+[dat-40.343]
+Change the lock-on target [right] (auto)
+
+[dat-40.345]
+Wait for set frames (auto)
+
+[dat-40.347]
+Change the lock-on target [left] (auto)
+
+[dat-40.349]
+Wait for set frames (auto)
+
+[dat-40.351]
+Leave Precision Fire Mode (auto)
+
+[dat-40.353]
+\#g0200That is all for "precision fire"
+
+[dat-40.355]
+\#g0200Now we will carry out#nprecision fire training#b#lChange to Precision Fire Mode with#n#B67, select the anti-ship weapon "10cm#nGun," and open fire on the target
+
+[dat-40.357]
+\#g0202#w00Change to Precision Fire Mode with #B67
+
+[dat-40.358]
+Precision Fire Training
+
+[dat-40.359]
+Wait for set frames (auto)
+
+[dat-40.361]
+\#g0202#w00Select the anti-ship weapon "10cm#nGun," put the sight on the target#nwith #B15, and attack with #B60
+
+[dat-40.362]
+Precision Fire Training
+
+[dat-40.363]
+\#g0200Destruction of the target confirmed!#b#lThis ends the precision fire training
+
+[dat-40.365]
+Leave precision fire (auto)
+
+[dat-40.367]
+Wait for set frames (auto)
+
+[dat-40.369]
+\#g0200I will now explain "Intercept Mode"
+
+[dat-40.371]
+\#g0200When your ship carries#nweapons that can intercept,#b#lyou can intercept torpedoes and rockets#nfired by the enemy, enemy aircraft and so on
+
+[dat-40.373]
+\#g0200There are two ways to intercept, "Manual#nIntercept Mode" and "Auto Intercept Mode."#nPress #B66 to use "Manual Intercept Mode"
+
+[dat-40.375]
+To Intercept Mode (auto)
+
+[dat-40.377]
+Order the enemy to attack (auto)
+
+[dat-40.379]
+Order the enemy to attack (auto)
+
+[dat-40.381]
+Wait for a set time (auto)
+
+[dat-40.383]
+\#g0200In "Manual Intercept Mode" the intercept#nweapons fire only while you hold #B66, and#nstop firing when you let go of #B66#b#lYou could call "Manual Intercept Mode"#na mode for saving ammunition, in which#nyou intercept when you need to
+
+[dat-40.385]
+Order the enemy to attack (auto)
+
+[dat-40.387]
+Order the enemy to attack (auto)
+
+[dat-40.389]
+Wait for a set time (auto)
+
+[dat-40.391]
+Leave Intercept Mode (auto)
+
+[dat-40.393]
+\#g0200"Auto Intercept Mode,"#b#lon the other hand, is a mode in which the#nintercept weapons in the ship's auto weapon#nslots defend and intercept automatically#b#lYou can switch automatic interception#non and off for each weapon under#n"Auto Wpn" in the tactics menu
+
+[dat-40.395]
+Show the pause menu (auto)
+
+[dat-40.397]
+Wait for a set time (auto)
+
+[dat-40.399]
+Choose Auto Wpn (auto)
+
+[dat-40.401]
+Choose 7.7mm Machine Gun (auto)
+
+[dat-40.403]
+Choose 7.7mm Machine Gun (auto)
+
+[dat-40.405]
+Close the pause menu (auto)
+
+[dat-40.407]
+Close the pause menu (auto)
+
+[dat-40.409]
+\#g0200"Auto Intercept Mode"#b#lattacks any target within the intercept#nrange without condition, so you need to#nbeware of running out of ammunition#b#lThe accuracy of "Manual Intercept#nMode" and "Auto Intercept Mode"#nvaries with your command ability
+
+[dat-40.411]
+\#g0200That is all for "Intercept Mode"
+
+[dat-40.413]
+\#g0200I will now explain "aircraft control"
+
+[dat-40.415]
+\#g0200"Aircraft control" is the function#nfor ordering the aircraft your ship#ncarries to take off and to return
+
+[dat-40.417]
+Pad input: switch weapon to open the weapon panel (auto)
+
+[dat-40.419]
+\#W1#g0200When you open the weapon panel with#n#B61 or #B62, aircraft marks are shown in#nthe 2nd and 3rd rows from the bottom
+
+[dat-40.421]
+\#W1#g0200In "Refit Mode" you can register your#naircraft in two groups, group A and group B#b#lWith aircraft control, you can order each#ngroup separately to take off and to return
+
+[dat-40.423]
+\#g0200Select an aircraft group with #B61 or #B62, then#npress #B60, and the aircraft begin to take off
+
+[dat-40.425]
+Switch weapon [down] (auto)
+
+[dat-40.427]
+Wait for set frames (auto)
+
+[dat-40.429]
+Switch weapon [down] (auto)
+
+[dat-40.431]
+Wait for set frames (auto)
+
+[dat-40.433]
+Switch weapon [down] (auto)
+
+[dat-40.435]
+Wait for set frames (auto)
+
+[dat-40.437]
+Switch weapon [down] (auto)
+
+[dat-40.439]
+Wait for set frames (auto)
+
+[dat-40.441]
+Switch weapon [down] (auto)
+
+[dat-40.443]
+Wait for set frames (auto)
+
+[dat-40.445]
+Switch weapon [down] (auto)
+
+[dat-40.447]
+Wait for set frames (auto)
+
+[dat-40.449]
+Pad input: move the sight (auto)
+
+[dat-40.451]
+Aircraft group A takes off (auto)
+
+[dat-40.453]
+Wait for set frames (auto)
+
+[dat-40.455]
+\#g0200Select the same aircraft group once more and#npress #B60, and the aircraft begin to return
+
+[dat-40.457]
+Aircraft group A returns (auto)
+
+[dat-40.459]
+Wait for set frames (auto)
+
+[dat-40.461]
+\#W1#g0200In the tactics menu you can change the#ngrouping of your aircraft at any time#b#lOpen the menu with the #B04 button, choose#n"Aircraft," and press #B50 on any aircraft#nslot to change the group it belongs to
+
+[dat-40.463]
+Show the pause menu (auto)
+
+[dat-40.465]
+Wait for set frames (auto)
+
+[dat-40.467]
+Choose Aircraft (auto)
+
+[dat-40.469]
+Wait for set frames (auto)
+
+[dat-40.471]
+Change the group of Air 1
+
+[dat-40.473]
+Wait for set frames (auto)
+
+[dat-40.475]
+Change the group of Air 1
+
+[dat-40.477]
+Wait for set frames (auto)
+
+[dat-40.479]
+Close the pause menu (auto)
+
+[dat-40.481]
+Close the pause menu (auto)
+
+[dat-40.483]
+\#g0200That is all for "aircraft control"
+
+[dat-40.485]
+\#g0200We will now carry out ground attack training#b#lWe begin with training in "Intercept Mode"#b#lPress #B66 to start "Manual#nIntercept Mode," and intercept the#nenemy rockets flying at this ship
+
+[dat-40.487]
+Order the enemy to attack (auto)
+
+[dat-40.489]
+Order the enemy to attack (auto)
+
+[dat-40.491]
+\#g0202#w00Press #B66 to start "Manual Intercept Mode,"#nand intercept the enemy ship's rockets
+
+[dat-40.492]
+Intercept Mode training
+
+[dat-40.493]
+Order the enemy to attack (auto)
+
+[dat-40.495]
+Order the enemy to attack (auto)
+
+[dat-40.497]
+\#g0200Good. It seems you managed to intercept the#nenemy's attack with "Manual Intercept Mode"
+
+[dat-40.499]
+Wait for a set time (auto)
+
+[dat-40.501]
+Intercept Mode off (auto)
+
+[dat-40.503]
+Wait for a set time (auto)
+
+[dat-40.505]
+Change map to place things again
+
+[dat-40.507]
+\#g0200Next we go on to aircraft control training#b#lAt present this ship has "Bombers"#nassigned to aircraft group A#b#lSelect aircraft group A with #B61 or #B62,#nthen send out the bombers with #B60, and#nI'll have you attack the ground target
+
+[dat-40.509]
+Move the sight automatically (auto)
+
+[dat-40.511]
+\#g0202#w00Select aircraft group A with #B61 or#n#B62, then send out the bombers with#n#B60 and attack the ground target
+
+[dat-40.512]
+Aircraft control training
+
+[dat-40.513]
+\#g0200Destruction of the ground#ntarget by aircraft confirmed!
+
+[dat-40.515]
+Wait for a set time (auto)
+
+[dat-40.517]
+Change map to place things again
+
+[dat-40.519]
+\#g0200Last, we carry out general training in#nall the operations so far. Destroy all#nthe enemy ground targets that are left
+
+[dat-40.521]
+\#g0202#w00Destroy all the enemy ground targets
+
+[dat-40.522]
+Ground Attack Training
+
+[dat-40.523]
+\#g0200Destruction of all enemy#nground targets confirmed!#b#lThis ends the ground#nattack training. Well done
+
+[dat-40.525]
+\#g0200I will now explain "repairs#nand damage" to your ship
+
+[dat-40.527]
+\#W1#g0200The HP bar at the bottom of the screen#nshows how much your ship can still endure#b#lHP goes down every time you take damage
+
+[dat-40.529]
+\#W1#g0200When you take damage,#nsecondary damage may occur#b#lYou are told of it by the battle messages#nand by the icons below the HP bar#b#lFrom the left, the icons stand for#n"deck damaged," "fire," "flooding,"#n"rudder damaged" and "engine damaged"#b#lEach kind of secondary damage#nhas the following features
+
+[dat-40.531]
+Deck damaged (auto)
+
+[dat-40.533]
+\#W1#g0200With the "deck damaged,"#naircraft can't take off or land
+
+[dat-40.535]
+Fire breaks out (auto)
+
+[dat-40.537]
+\#W1#g0200With a "fire," your ship's HP#ngoes down little by little
+
+[dat-40.539]
+Flooding (auto)
+
+[dat-40.541]
+\#W1#g0200With "flooding," your ship's#nspeed drops little by little
+
+[dat-40.543]
+Rudder damaged (auto)
+
+[dat-40.545]
+\#W1#g0200With the "rudder damaged," the#nship turns less well, and it#nbecomes hard to change course
+
+[dat-40.547]
+Engine damaged (auto)
+
+[dat-40.549]
+\#W1#g0200With the "engine damaged," your#nship's speed drops sharply
+
+[dat-40.551]
+\#W1#g0200If you leave a "fire" or "flooding" alone#nfor a while, it may lead to further damage#b#lA "fire" can reach the magazine#nand set off an explosion#b#l"Flooding" causes "engine damage"
+
+[dat-40.553]
+Wait for set frames (auto)
+
+[dat-40.555]
+\#W1#g0200When HP reaches 0, your ship sinks and#nthe operation fails, so you need to#n"repair" before all your HP is gone#b#lTo repair, open the tactics menu#nwith #B04 and choose "Repair"
+
+[dat-40.557]
+Show the pause menu (auto)
+
+[dat-40.559]
+Choose Repair (auto)
+
+[dat-40.561]
+Choose Full repair (auto)
+
+[dat-40.563]
+Wait for repairs to finish
+
+[dat-40.565]
+\#W1#g0200A "Full" repair mends HP and#nsecondary damage, and a "Quick"#nrepair mends secondary damage only#b#lWhen you choose "Full,"#b#lyour ship's HP bar is shown at the center of#nthe screen, and the repair is complete once#na set amount of damage has been recovered#b#l"Quick" mends only secondary damage, so#nHP isn't recovered, but it has the#nadvantage that the repair is over at once
+
+[dat-40.567]
+\#W1#g0200During a "Full" repair the engine stops#ncompletely, and you can't use your weapons#b#lWhen the HP has been recovered, the#nweapons are made ready, and you become#nable to use them one after another#b#lThey become ready starting with#nweapon slot 1, so if you put an#nintercept weapon in slot 1,#b#lyou can use Intercept Mode#nright after the repair ends#b#lHowever, while "repairing"#nand "readying weapons"#b#lyou take more damage than usual,#nso you should avoid repairing#nwhen surrounded by the enemy
+
+[dat-40.569]
+Show the weapon panel (auto)
+
+[dat-40.571]
+\#W1#g0200You can also carry out a "Full"#nrepair from the weapon panel#b#lWhen you open the weapon panel#nwith #B61 or #B62, a "repair" mark#nis shown at the very bottom
+
+[dat-40.573]
+Switch weapon [down] (auto)
+
+[dat-40.575]
+Wait for set frames (auto)
+
+[dat-40.577]
+Switch weapon [down] (auto)
+
+[dat-40.579]
+Wait for set frames (auto)
+
+[dat-40.581]
+Switch weapon [down] (auto)
+
+[dat-40.583]
+Wait for set frames (auto)
+
+[dat-40.585]
+Switch weapon [down] (auto)
+
+[dat-40.587]
+Wait for set frames (auto)
+
+[dat-40.589]
+Switch weapon [down] (auto)
+
+[dat-40.591]
+Wait for set frames (auto)
+
+[dat-40.593]
+Switch weapon [down] (auto)
+
+[dat-40.595]
+Wait for set frames (auto)
+
+[dat-40.597]
+Switch weapon [down] (auto)
+
+[dat-40.599]
+Wait for set frames (auto)
+
+[dat-40.601]
+Switch weapon [down] (auto)
+
+[dat-40.603]
+Wait for set frames (auto)
+
+[dat-40.605]
+\#g0200Select "repair" with #B61 or #B62, then#npress #B60, and a "Full" repair begins
+
+[dat-40.607]
+\#g0200That is all for "repairs and damage"
+
+[dat-40.609]
+\#g0200Now we will carry out a mock battle#b#lIt is over when you destroy all the targets#b#lThis time, however, the targets will be#nattacking this ship too, so be careful#b#lWhen you take heavy damage, be#nsure to mend the ship's HP and#nsecondary damage with "Repair"#b#lThere is no limit to the number#nof repairs in this training#b#lAlso, if you choose Retreat from the#n#B04 menu in this training, the message#nfor ending the tutorial is shown#b#lNow, let the exercise begin
+
+[dat-40.611]
+Order the enemy to attack
+
+[dat-40.613]
+Order the enemy to attack
+
+[dat-40.615]
+\#g0202#w00Destroy all the targets#b#lWhen you take heavy damage, be sure to#nmend HP and secondary damage with "Repair"
+
+[dat-40.616]
+Mock Battle Training
+
+[dat-40.617]
+Wait for set frames (auto)
+
+[dat-40.619]
+\#g0200Destruction of all targets confirmed!#b#lThis ends the first half of#nthe mock battle training
+
+[dat-40.621]
+\#g0200I will now begin the#nexplanation of the "camera"
+
+[dat-40.623]
+Show the quick menu (auto)
+
+[dat-40.625]
+Wait for set frames (auto)
+
+[dat-40.627]
+\#g0200To operate the "camera" you#nmainly use "Quick Menu A"#b#lThe "quick menu" is a simple menu#nthat is shown while you hold #B20#b#lIt is shown while you hold #B20,#nand disappears when you let go#b#lShow the "quick menu" and press#n#B02#B03#B00#B01, and each has its own effect
+
+[dat-40.629]
+\#g0200#B02 on the "quick menu" is "switch#nradar range." You can change the#narea shown on the radar in 4 steps
+
+[dat-40.631]
+\#g0200#B00 on the "quick menu" is "switch view#ndistance." You can change the distance#nbetween your ship and the camera in 3 steps
+
+[dat-40.633]
+Wait for set frames (auto)
+
+[dat-40.635]
+Zoom the camera out (auto)
+
+[dat-40.637]
+Wait for set frames (auto)
+
+[dat-40.639]
+Zoom the camera out (auto)
+
+[dat-40.641]
+Wait for set frames (auto)
+
+[dat-40.643]
+Zoom the camera out (auto)
+
+[dat-40.645]
+\#g0200#B03 and #B01 on the "quick menu" are the#n"camera zoom." #B03 zooms in, and #B01 zooms out#b#lIf you keep zooming in,#nyou enter "Binocular Mode"#b#lYou can also use this camera zoom in#n"Precision Fire Mode." Put it to good use#naccording to the distance to the enemy#b#lYou leave "Binocular Mode" by#nzooming all the way out, or with #B01#b#lYou can't attack in "Binocular Mode"
+
+[dat-40.647]
+Enter Binocular Mode (auto)
+
+[dat-40.649]
+Hide the quick menu (auto)
+
+[dat-40.651]
+Wait for set frames (auto)
+
+[dat-40.653]
+Move the view (auto)
+
+[dat-40.655]
+\#g0200In "Binocular Mode" you can#nmove your view freely with #B15#b#lHold #B20 and press #B03 to zoom in, and#nhold #B20 and press #B01 to zoom out
+
+[dat-40.657]
+Leave Binocular Mode (auto)
+
+[dat-40.659]
+\#g0200If you equip "Night Vision,"#n"Thermal Vision" or the like as an#nauxiliary, you gain a vision aid
+
+[dat-40.661]
+\#g0200Open the tactics menu with #B04, choose#n"Vision Aid," and choose the vision#naid you want, to change how you see#b#l"Night Vision Mode" lets you catch sight#nof the enemy even in the dark of night#b#lIn bright conditions, however,#nit makes things harder to see,#nso take care when you use it
+
+[dat-40.663]
+Show the pause menu (auto)
+
+[dat-40.665]
+Wait for set frames (auto)
+
+[dat-40.667]
+Choose Vision Aid (auto)
+
+[dat-40.669]
+Wait for set frames (auto)
+
+[dat-40.671]
+Close the pause menu (auto)
+
+[dat-40.673]
+Close the pause menu (auto)
+
+[dat-40.675]
+\#g0200That is all for the "camera"
+
+[dat-40.677]
+\#g0200Here I will explain the "tactics menu"
+
+[dat-40.679]
+\#g0200Press #B04 to open the tactics menu#b#lIn the tactics menu you can choose "Repair,"#n"Auto Wpn," "Aircraft," "Auto-Turn," "Vision#nAid," "View," "Full Radar," "Event"#b#land "Options"
+
+[dat-40.681]
+Show the pause menu (auto)
+
+[dat-40.683]
+Choose "Repair" (auto)
+
+[dat-40.685]
+\#g0200In "Repair" you can choose a#n"Full" or a "Quick" repair
+
+[dat-40.687]
+Cancel the pause menu (auto)
+
+[dat-40.689]
+Choose "Auto Wpn" (auto)
+
+[dat-40.691]
+\#g0200In "Auto Wpn" you can choose the weapons#nto be used in "Auto Intercept Mode"
+
+[dat-40.693]
+Cancel the pause menu (auto)
+
+[dat-40.695]
+Choose "Aircraft" (auto)
+
+[dat-40.697]
+\#g0200In "Aircraft" you can set the#ngroup of any aircraft slot
+
+[dat-40.699]
+Cancel the pause menu (auto)
+
+[dat-40.701]
+Put the cursor on "Auto-Turn" (auto)
+
+[dat-40.703]
+\#W1#g0200When you turn "Auto-Turn" ON, the#nship heads the same way as the sight,#nso you can steer with #B15 alone
+
+[dat-40.705]
+Cancel the pause menu (auto)
+
+[dat-40.707]
+Choose "Vision Aid" (auto)
+
+[dat-40.709]
+\#W1#g0200Choose "Vision Aid" to switch#nbetween your vision aids
+
+[dat-40.711]
+Cancel the pause menu (auto)
+
+[dat-40.713]
+Choose "View" (auto)
+
+[dat-40.715]
+\#W1#g0200In "View" you can change the distance#nbetween your ship and the camera in 3 steps
+
+[dat-40.717]
+Cancel the pause menu (auto)
+
+[dat-40.719]
+Choose "Full Radar" (auto)
+
+[dat-40.721]
+\#W1#g0200In "Full Radar" you can change the#narea shown on the radar in 4 steps
+
+[dat-40.723]
+Cancel the pause menu (auto)
+
+[dat-40.725]
+Choose "Event" (auto)
+
+[dat-40.727]
+\#W1#g0200Choose "Event" to look at the log of#nthe objectives and scenario messages#nshown at the top of the screen
+
+[dat-40.729]
+Cancel the pause menu (auto)
+
+[dat-40.731]
+Choose "Options" (auto)
+
+[dat-40.733]
+\#g0200In "Options"#b#lyou can change the settings of the whole#ngame, such as the volume of the music and#nwhether things are shown on the screen
+
+[dat-40.735]
+Open "Sound" (auto)
+
+[dat-40.737]
+\#g0200In "Sound" you can adjust the volume of the#nmusic, the sound effects and the voices
+
+[dat-40.739]
+Close "Sound" (auto)
+
+[dat-40.741]
+Move to "Aim Speed" (auto)
+
+[dat-40.743]
+\#g0200In "Aim Speed" you can change#nhow fast the sight moves
+
+[dat-40.745]
+Move to "Aim Range" (auto)
+
+[dat-40.747]
+\#g0200In "Aim Range" you can set#nhow far the sight moves#b#lWhen you make it "Centered," the sight is#nfixed at the center of the screen, and you#nbecome able to operate the camera with #B15
+
+[dat-40.749]
+Move to "Aim Sway" (auto)
+
+[dat-40.751]
+\#g0200In "Aim Sway" you can set whether the#nsight sways with the ship. If you are#nsure of your skill, you should turn it on
+
+[dat-40.753]
+Open "Controls" (auto)
+
+[dat-40.755]
+\#g0200In "Controls" you can check what each key#ndoes, and swap the functions of #B15 and #B12#b#lIf you swap #B15 and #B12, you can#naim with precision using #B12
+
+[dat-40.757]
+Close "Controls" (auto)
+
+[dat-40.759]
+Open "Display" (auto)
+
+[dat-40.761]
+\#g0200In "Display" you can set each item#nshown on the screen in Tactics#nMode to "Show," "Simple" or "Hide"
+
+[dat-40.763]
+Close "Display" (auto)
+
+[dat-40.765]
+Open "Save Settings" (auto)
+
+[dat-40.767]
+\#g0200In "Save Settings" you can set#nwhen you are asked to save#b#lIf you choose "Each Stage"#nunder "Ask to Save," you are#nasked after the end of a stage#b#lIf you choose "Each Area" under "Ask to#nSave," you are asked when you clear an area#b#lIf you choose "None" under "Ask#nto Save," you aren't asked#b#lYou then have to save by yourself,#nfrom the dock, whenever you wish
+
+[dat-40.769]
+Close "Save Settings" (auto)
+
+[dat-40.771]
+Move to "Restore Defaults" (auto)
+
+[dat-40.773]
+\#W1#g0200With "Restore Defaults" you can#nput the settings back to what#nthey were at the beginning
+
+[dat-40.775]
+Close the pause menu (auto)
+
+[dat-40.777]
+Move the cursor to "Retreat" (auto)
+
+[dat-40.779]
+\#W1#g0200Choose "Retreat" to withdraw#nfrom the area of operations#b#lHowever, if you "Retreat" before you#nhave achieved the primary objective,#nthe operation fails, so take care#b#lWhen you meet the conditions of#nthe primary objective, "Retreat"#b#lchanges to "Leave," and you can leave#nthe battle area with no problem
+
+[dat-40.781]
+Close the pause menu (auto)
+
+[dat-40.783]
+\#g0200That is all for the "tactics menu"#b#lThis ends the "explanation#nof the tactics screen"
+
+[dat-40.785]
+\#g0200Now, last of all, we will#ncarry out a night mock battle#b#lVisibility isn't good this time, so#nI'll have you destroy all the targets#nwhile making good use of "Vision Aid"#b#lYou switch "Vision Aid" after#nshowing the tactics menu with #B04#b#lThis time too the targets will attack,#nso when you take heavy damage,#b#lbe sure to mend the ship's HP and#nsecondary damage with "Repair"#b#lAlso, some aircraft can't fly at night#b#lThe aircraft you are carrying#nnow are of a type that can't be#nsent out at night, so take note#b#lThere is no limit to the number#nof repairs during this exercise#b#lNow, let the exercise begin
+
+[dat-40.791]
+\#g0200Make good use of "Vision Aid"#nand destroy all the targets#b#lYou switch "Vision Aid" with #B13#b#lWhen you take damage, be sure to mend#nHP and secondary damage with "Repair"
+
+[dat-40.792]
+Night Mock Battle Training
+
+[dat-40.793]
+Wait for set frames (auto)
+
+[dat-40.795]
+\#g0200Destruction of all targets confirmed!#b#lThis ends the night mock battle training#b#lVery well done indeed
+
+[dat-40.797]
+\#g0300I will now explain "handling a submarine"#b#lBesides the basic operation of a ship,#na submarine can submerge and surface
+
+[dat-40.799]
+\#g0300You submerge and surface#nwith "Quick Menu B," on #B18
+
+[dat-40.801]
+Show the quick menu (auto)
+
+[dat-40.803]
+Wait for set frames (auto)
+
+[dat-40.805]
+\#g0300Hold #B18 and press #B01 to begin to submerge
+
+[dat-40.807]
+Go down to a depth of 100m (auto)
+
+[dat-40.809]
+Hide the quick menu (auto)
+
+[dat-40.811]
+Wait for set frames (auto)
+
+[dat-40.813]
+\#g0300When a submarine submerges,#nthe depth gauge is shown#b#lThe gauge now points to around 100,#nwhich shows that the submarine is#nat a depth of about 100m
+
+[dat-40.815]
+\#g0300A submarine's weapons are divided into#nunderwater weapons and surface weapons#b#lWhen the submarine is under the water,#nonly the underwater weapons can be used.#b#lWhen it is on the surface,#nall the weapons can be used#b#lYou are now under the water, so you#ncan only use the underwater weapons#b#lWeapons that can't be used are shown in red#b#lWhile submerged, you have the advantage that#nyou are harder for the enemy to detect,#b#land harder to attack, since the#nweapons the enemy can use are limited#b#lHowever, please note the drawbacks:#nwhile submerged you move more slowly,#b#land you can't intercept automatically#nor attack ground targets
+
+[dat-40.817]
+Show the quick menu (auto)
+
+[dat-40.819]
+Wait for set frames (auto)
+
+[dat-40.821]
+Go down to a depth of 300 (auto)
+
+[dat-40.823]
+Hide the quick menu (auto)
+
+[dat-40.825]
+Wait for set frames (auto)
+
+[dat-40.827]
+\#g0300A submarine can go down to a depth of 300m.#nThe deeper you go, the harder it is for#nenemies on the surface to detect you
+
+[dat-40.829]
+Show the quick menu (auto)
+
+[dat-40.831]
+Wait for set frames (auto)
+
+[dat-40.833]
+Come up to a depth of 50m (auto)
+
+[dat-40.835]
+Hide the quick menu (auto)
+
+[dat-40.837]
+Wait for set frames (auto)
+
+[dat-40.839]
+\#g0300Hold #B18 and press #B03 to begin to surface.#nWhen you have come up to around 50m, the#nsubmarine stops for the moment#b#lA depth of less than 50m is#ncalled "periscope depth." I will#nexplain the periscope later
+
+[dat-40.841]
+\#g0300Hold #B18 and press #B03 once#nmore to go on surfacing
+
+[dat-40.843]
+Show the quick menu (auto)
+
+[dat-40.845]
+Wait for set frames (auto)
+
+[dat-40.847]
+Come up to a depth of 0m (auto)
+
+[dat-40.849]
+Hide the quick menu (auto)
+
+[dat-40.851]
+Wait for set frames (auto)
+
+[dat-40.853]
+\#g0300When you reach 0m, you are#non the surface of the sea#b#lOn the surface it is easy to see the enemy,#nand you can attack with surface weapons#b#lYou can also move faster#nthan when you are submerged#b#lHowever, please take care, as the#nenemy can detect you more easily and#nyou are more likely to be attacked
+
+[dat-40.855]
+\#g0300When you press #B02 while the submarine#nis on the surface, you enter "Precision#nFire Mode," just as with a surface ship
+
+[dat-40.857]
+To Precision Fire Mode (auto)
+
+[dat-40.859]
+Wait for set frames (auto)
+
+[dat-40.861]
+Leave Precision Fire Mode (auto)
+
+[dat-40.863]
+\#g0300Next, let me explain the "periscope"#b#lWith the periscope you can#ncheck what is happening on the#nsurface while you are submerged
+
+[dat-40.865]
+Show the quick menu (auto)
+
+[dat-40.867]
+Wait for set frames (auto)
+
+[dat-40.869]
+Go down to a depth of 100m (auto)
+
+[dat-40.871]
+Hide the quick menu (auto)
+
+[dat-40.873]
+Wait for set frames (auto)
+
+[dat-40.875]
+\#g0300When you are at "periscope depth,"#nless than 50m, hold #B20 and press#n#B03 to enter "Periscope Mode"
+
+[dat-40.877]
+Show the quick menu (auto)
+
+[dat-40.879]
+Wait for set frames (auto)
+
+[dat-40.881]
+Come up to a depth of 50m (auto)
+
+[dat-40.883]
+Wait for set frames (auto)
+
+[dat-40.885]
+Enter Periscope Mode (auto)
+
+[dat-40.887]
+Hide the quick menu (auto)
+
+[dat-40.889]
+Wait for set frames (auto)
+
+[dat-40.891]
+\#g0300In "Periscope Mode" you can't attack, just#nas in "Binocular Mode" on the surface, but#nyou can move your view freely with #B15#b#lHold #B20 and press #B03 to zoom in, and#nhold #B20 and press #B01 to zoom out#b#lYou leave "Periscope Mode" by zooming#nall the way out or pressing #B51#b#lAlso, if you press #B02 in "Periscope Mode,"#nyou change to "Precision Fire Mode"
+
+[dat-40.893]
+Enter Precision Fire Mode (auto)
+
+[dat-40.895]
+Wait for set frames (auto)
+
+[dat-40.897]
+\#g0300In this mode you can attack with#nprecision fire while under the water,#njust as you can on the surface
+
+[dat-40.899]
+Leave Precision Fire Mode (auto)
+
+[dat-40.901]
+Wait for set frames (auto)
+
+[dat-40.903]
+Show the quick menu (auto)
+
+[dat-40.905]
+\#g0300Last, let me explain "rapid#ndive/surface" and "to periscope depth"#b#lHold #B18 and press #B02, and you surface#nautomatically if you are under the water,#b#lor dive automatically to great depth#n(300m) if you are on the surface#b#lPlease make use of it when you want to#nattack while surfacing or diving rapidly,#nor to do something else meanwhile#b#lHold #B18 and press #B00, and you move#nautomatically to periscope depth (50m),#b#lwhether you are on the#nsurface or under the water#b#lWith both "rapid dive/surface"#nand "to periscope depth,"#b#lif you change the depth by hand on the way,#nthe automatic movement ends at that point
+
+[dat-40.907]
+Hide the quick menu (auto)
+
+[dat-40.909]
+\#g0300That is all for "handling a submarine"
+
+[dat-40.911]
+\#g0300Now let's actually handle a submarine#b#lFirst, let's begin with training in#nmoving forward and backward and#nturning, just as with a surface ship#b#lPlease operate the submarine with#n#B68#B69#B64#B65, and touch the underwater buoys
+
+[dat-40.913]
+\#g0302#w00Please operate the submarine with#n#B68#B69#B64#B65, and touch the underwater buoys
+
+[dat-40.914]
+Steering and moving a submarine
+
+[dat-40.915]
+\#g0300Contact with the underwater buoys confirmed
+
+[dat-40.917]
+Wait for a set time (auto)
+
+[dat-40.919]
+Change map to place things again
+
+[dat-40.921]
+\#g0300Next, let's submerge and surface as well#b#lTo surface and submerge,#nhold #B18 and press #B03 and #B01#b#lPlease operate the submarine#nwith #B68#B69#B18#B64#B65#B03#B01, and#ntouch the underwater buoys
+
+[dat-40.923]
+\#g0302#w00Please operate the submarine#nwith #B68#B69#B18#B64#B65#B03#B01, and#ntouch the underwater buoys
+
+[dat-40.924]
+Submerging and surfacing
+
+[dat-40.925]
+\#g0300Contact with the underwater buoys confirmed#b#lThis ends the training in#n"operating a submarine"
+
+[dat-40.927]
+\#g0300Next, let's carry out attack#ntraining with the submarine#b#lFirst we'll attack with an underwater weapon#b#lWhile submerged, please select the#nunderwater weapon "48.3cm Turret Torpedo,"#b#lput the sight on the#ntarget with #B15, and attack
+
+[dat-40.929]
+\#g0302#w00While submerged, please put the sight on#nthe target with #B15 and attack with the#nunderwater weapon "48.3cm Turret Torpedo"
+
+[dat-40.930]
+Underwater weapon training
+
+[dat-40.931]
+\#g0300Destruction of the target confirmed
+
+[dat-40.933]
+Wait for a set time (auto)
+
+[dat-40.935]
+Change map to place things again
+
+[dat-40.937]
+\#g0300Next, let's attack with a surface weapon#b#lWith the submarine on the surface, please#nput the sight on the target with #B15 and#nattack with the surface weapon "10cm Gun"
+
+[dat-40.939]
+\#g0302#w00With the submarine on the surface, please#nput the sight on the target with #B15 and#nattack with the surface weapon "10cm Gun"
+
+[dat-40.940]
+Surface weapon training
+
+[dat-40.941]
+\#g0300Destruction of the target confirmed
+
+[dat-40.943]
+Wait for a set time (auto)
+
+[dat-40.945]
+Change map to place things again
+
+[dat-40.947]
+\#g0300Next, let's try precision#nfire from "Periscope Mode"#b#lFirst, please bring the submarine#nup to 50m, then hold #B20 and press#n#B03 to enter "Periscope Mode"#b#lPlease note that the periscope#ndoesn't reach the surface unless#nthe ship is less than 50m deep
+
+[dat-40.949]
+\#g0302#w00Please bring the submarine up to#na depth of 50m, then hold #B20 and#npress #B03 to enter Periscope Mode
+
+[dat-40.950]
+Periscope precision fire training
+
+[dat-40.951]
+\#g0300You are in "Periscope Mode"#b#lNext, please change to "Precision#nFire Mode" with the #B67 button
+
+[dat-40.953]
+\#g0302#w00Please change to Precision Fire Mode with #B67
+
+[dat-40.954]
+Periscope precision fire training
+
+[dat-40.955]
+\#g0300You are in Precision Fire Mode#b#lNext, please select the underwater#nweapon "48.3cm Turret Torpedo" and#nattack the enemy surface ship
+
+[dat-40.957]
+\#g0302#w00Please attack the enemy surface ship#nwith the "48.3cm Turret Torpedo"
+
+[dat-40.958]
+Periscope precision fire training
+
+[dat-40.959]
+\#g0300Destruction of the target confirmed#b#lThis ends the "attack#ntraining with the submarine"
+
+[dat-40.961]
+Submarine explanation 4
+

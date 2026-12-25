@@ -1,0 +1,2532 @@
+[dat-36.0000]
+ Gun 
+
+[dat-36.0002]
+ HA Gun 
+
+[dat-36.0006]
+ Torpedo 
+
+[dat-36.0022]
+Turbine
+
+[dat-36.0023]
+Funnel
+
+[dat-36.0034]
+Guns
+
+[dat-36.0036]
+50Cal. 
+
+[dat-36.0037]
+55Cal. 
+
+[dat-36.0038]
+60Cal. 
+
+[dat-36.0039]
+65Cal. 
+
+[dat-36.0040]
+70Cal. 
+
+[dat-36.0041]
+75Cal. 
+
+[dat-36.0042]
+\#z80#u80 Twin#C#Z
+
+[dat-36.0043]
+\#z80#u80 Triple#C#Z
+
+[dat-36.0046]
+\#z80#u80 Quad#C#Z
+
+[dat-36.0066]
+Sp. Warhead
+
+[dat-36.0067]
+Time Fuse Shell
+
+[dat-36.0068]
+Prox. Fuse Shell
+
+[dat-36.0069]
+Armor Piercing
+
+[dat-36.0070]
+New Armor Piercing
+
+[dat-36.0071]
+HA Guns
+
+[dat-36.0073]
+Machine Guns
+
+[dat-36.0074]
+7.7mm Machine Gun
+
+[dat-36.0075]
+12.7mm Machine Gun
+
+[dat-36.0076]
+20mm Machine Gun
+
+[dat-36.0077]
+25mm Machine Gun
+
+[dat-36.0078]
+28mm Machine Gun
+
+[dat-36.0079]
+37mm Machine Gun
+
+[dat-36.0080]
+40mm Machine Gun
+
+[dat-36.0085]
+Special MGs
+
+[dat-36.0086]
+40mm Vulcan Gun
+
+[dat-36.0087]
+57mm Vulcan Gun
+
+[dat-36.0088]
+88mm Vulcan Gun
+
+[dat-36.0089]
+127mm Gatling Gun
+
+[dat-36.0090]
+203mm Gatling Gun
+
+[dat-36.0091]
+254mm Gatling Gun
+
+[dat-36.0092]
+305mm Gatling Gun
+
+[dat-36.0093]
+356mm Gatling Gun
+
+[dat-36.0094]
+381mm Gatling Gun
+
+[dat-36.0095]
+406mm Gatling Gun
+
+[dat-36.0096]
+New Guns
+
+[dat-36.0097]
+76mm Rapid-Fire Gun
+
+[dat-36.0098]
+88mm Rapid-Fire Gun
+
+[dat-36.0099]
+102mm Rapid-Fire Gun
+
+[dat-36.0100]
+114mm Rapid-Fire Gun
+
+[dat-36.0101]
+127mm Rapid-Fire Gun
+
+[dat-36.0102]
+152mm Rapid-Fire Gun
+
+[dat-36.0109]
+Torpedoes
+
+[dat-36.0111]
+\#z80#u80 Quint#C#Z
+
+[dat-36.0113]
+\#z80#u80 Septuple#C#Z
+
+[dat-36.0116]
+Anti-Sub Homing
+
+[dat-36.0117]
+New Anti-Sub Homing
+
+[dat-36.0118]
+32.4cm Homing
+
+[dat-36.0119]
+45.0cm Homing
+
+[dat-36.0120]
+48.3cm Homing
+
+[dat-36.0121]
+53.3cm Homing
+
+[dat-36.0122]
+61.0cm Homing
+
+[dat-36.0123]
+68.0cm Homing
+
+[dat-36.0124]
+80.0cm Homing
+
+[dat-36.0125]
+Acoustic Homing
+
+[dat-36.0126]
+Mine-Sweeping
+
+[dat-36.0127]
+45.0cm Oxygen
+
+[dat-36.0128]
+48.3cm Oxygen
+
+[dat-36.0129]
+53.3cm Oxygen
+
+[dat-36.0130]
+61.0cm Oxygen
+
+[dat-36.0131]
+68.0cm Oxygen
+
+[dat-36.0132]
+80.0cm Oxygen
+
+[dat-36.0133]
+Supersonic
+
+[dat-36.0134]
+New Supersonic
+
+[dat-36.0137]
+Sp. Warhead
+
+[dat-36.0138]
+Long-Range Anti-Sub
+
+[dat-36.0139]
+Mines/Charges
+
+[dat-36.0140]
+Depth Charge
+
+[dat-36.0141]
+Rocket D. Charge
+
+[dat-36.0142]
+Contact Mine
+
+[dat-36.0143]
+Proximity Mine
+
+[dat-36.0144]
+Decoy Launcher I
+
+[dat-36.0145]
+Guided Mine
+
+[dat-36.0146]
+Decoy Launcher II
+
+[dat-36.0147]
+Anti-Sub Rocket
+
+[dat-36.0148]
+Sub-Depth Mine
+
+[dat-36.0149]
+New Anti-Sub Rocket
+
+[dat-36.0150]
+Missiles
+
+[dat-36.0151]
+Anti-Ship Missile I
+
+[dat-36.0152]
+Anti-Ship Missile II
+
+[dat-36.0153]
+Anti-Ship Missile III
+
+[dat-36.0154]
+Multi-Purpose Msl. I
+
+[dat-36.0155]
+Multi-Purpose Msl. II
+
+[dat-36.0156]
+Multi-Purpose Msl. III
+
+[dat-36.0157]
+Anti-Ship VLS I
+
+[dat-36.0158]
+Anti-Ship VLS II
+
+[dat-36.0159]
+Anti-Ship VLS III
+
+[dat-36.0160]
+Multi-Purpose VLS I
+
+[dat-36.0161]
+Multi-Purpose VLS II
+
+[dat-36.0162]
+Multi-Purpose VLS III
+
+[dat-36.0163]
+Anti-Air Missile I
+
+[dat-36.0164]
+Anti-Air Missile II
+
+[dat-36.0165]
+Anti-Air Missile III
+
+[dat-36.0166]
+Anti-Air VLS I
+
+[dat-36.0167]
+Anti-Air VLS II
+
+[dat-36.0168]
+Anti-Air VLS III
+
+[dat-36.0169]
+Laser Pointer
+
+[dat-36.0170]
+Cluster Missile I
+
+[dat-36.0171]
+Cluster Missile II
+
+[dat-36.0172]
+Cluster Missile III
+
+[dat-36.0173]
+Cluster VLS I
+
+[dat-36.0174]
+Cluster VLS II
+
+[dat-36.0175]
+Cluster VLS III
+
+[dat-36.0176]
+Anti-Sub Missile I
+
+[dat-36.0177]
+Anti-Sub Missile II
+
+[dat-36.0178]
+Anti-Sub Missile III
+
+[dat-36.0179]
+Anti-Sub VLS I
+
+[dat-36.0180]
+Anti-Sub VLS II
+
+[dat-36.0181]
+Anti-Sub VLS III
+
+[dat-36.0182]
+ASROC I
+
+[dat-36.0183]
+ASROC II
+
+[dat-36.0184]
+ASROC III
+
+[dat-36.0185]
+Cruise Missile
+
+[dat-36.0186]
+Special Warhead VLS
+
+[dat-36.0187]
+RAM Launcher
+
+[dat-36.0188]
+Drill Missile
+
+[dat-36.0189]
+Super-Long-Range SSM
+
+[dat-36.0190]
+Special Warhead "A"
+
+[dat-36.0191]
+Special Warhead "T"
+
+[dat-36.0192]
+Rocket Gun
+
+[dat-36.0193]
+12cm 30-Tube Rocket
+
+[dat-36.0194]
+20cm 12-Tube Rocket
+
+[dat-36.0195]
+30cm Rocket Gun
+
+[dat-36.0196]
+Napalm Howitzer
+
+[dat-36.0197]
+38cm Rocket Gun
+
+[dat-36.0198]
+45cm Rocket Gun
+
+[dat-36.0199]
+60cm Rocket Gun
+
+[dat-36.0200]
+Dubious Cannon
+
+[dat-36.0201]
+80cm Rocket Gun
+
+[dat-36.0202]
+Chaff Grenade
+
+[dat-36.0203]
+Signal Guns
+
+[dat-36.0204]
+Flares
+
+[dat-36.0205]
+Signal Flare
+
+[dat-36.0206]
+Salute Gun
+
+[dat-36.0207]
+Bio Weapons
+
+[dat-36.0208]
+Crab Ray
+
+[dat-36.0209]
+New Crab Ray
+
+[dat-36.0210]
+Cat Beam
+
+[dat-36.0211]
+Kitty Beam
+
+[dat-36.0212]
+Optical Wpn.
+
+[dat-36.0213]
+AA Pulse Laser I
+
+[dat-36.0214]
+AA Pulse Laser II
+
+[dat-36.0215]
+AA Pulse Laser III
+
+[dat-36.0216]
+Death Ray Projector
+
+[dat-36.0217]
+Super Death Ray
+
+[dat-36.0218]
+Krypton Laser
+
+[dat-36.0219]
+Electron Laser
+
+[dat-36.0220]
+New Krypton Laser
+
+[dat-36.0221]
+New Electron Laser
+
+[dat-36.0222]
+α Laser I
+
+[dat-36.0223]
+α Laser II
+
+[dat-36.0224]
+α Laser III
+
+[dat-36.0225]
+β Laser I
+
+[dat-36.0226]
+β Laser II
+
+[dat-36.0227]
+β Laser III
+
+[dat-36.0228]
+γ Laser I
+
+[dat-36.0229]
+γ Laser II
+
+[dat-36.0230]
+δ Laser I
+
+[dat-36.0231]
+δ Laser II
+
+[dat-36.0232]
+γ Laser III
+
+[dat-36.0233]
+δ Laser III
+
+[dat-36.0234]
+ε Laser I
+
+[dat-36.0235]
+ε Laser II
+
+[dat-36.0236]
+ε Laser III
+
+[dat-36.0237]
+Plasma Wpn.
+
+[dat-36.0238]
+Particle Gun I
+
+[dat-36.0239]
+Particle Gun II
+
+[dat-36.0240]
+Particle Gun III
+
+[dat-36.0241]
+Diff. Particle Gun I
+
+[dat-36.0242]
+Diff. Particle Gun II
+
+[dat-36.0243]
+Diff. Particle Gun III
+
+[dat-36.0244]
+Guided Particle Gun I
+
+[dat-36.0245]
+Guided Particle Gun II
+
+[dat-36.0246]
+Guided Particle Gun III
+
+[dat-36.0247]
+Plasma Gun
+
+[dat-36.0248]
+New Plasma Gun
+
+[dat-36.0249]
+Diff. Plasma Gun
+
+[dat-36.0250]
+New Diff. Plasma
+
+[dat-36.0251]
+Guided Plasma Gun
+
+[dat-36.0252]
+New Guided Plasma
+
+[dat-36.0253]
+EM Weapons
+
+[dat-36.0254]
+Turret Railgun
+
+[dat-36.0255]
+Railgun I
+
+[dat-36.0256]
+Railgun II
+
+[dat-36.0257]
+Railgun α
+
+[dat-36.0258]
+Railgun β
+
+[dat-36.0259]
+Railgun ∞
+
+[dat-36.0260]
+Wave Weapons
+
+[dat-36.0261]
+Wave Gun
+
+[dat-36.0262]
+α Wave Gun
+
+[dat-36.0263]
+β Wave Gun
+
+[dat-36.0264]
+Super Wave Gun
+
+[dat-36.0265]
+Squid Ink Wave Gun
+
+[dat-36.0266]
+Antimatter
+
+[dat-36.0267]
+Photon Howitzer
+
+[dat-36.0268]
+Antimatter Gun
+
+[dat-36.0269]
+Hull
+
+[dat-36.0270]
+Destroyer I
+
+[dat-36.0271]
+Jpn. 
+
+[dat-36.0272]
+US 
+
+[dat-36.0273]
+UK 
+
+[dat-36.0274]
+Ger. 
+
+[dat-36.0275]
+Destroyer II
+
+[dat-36.0276]
+Destroyer III
+
+[dat-36.0277]
+Destroyer IV
+
+[dat-36.0278]
+Destroyer V
+
+[dat-36.0279]
+Frigate I
+
+[dat-36.0280]
+Frigate II
+
+[dat-36.0281]
+Cruiser I
+
+[dat-36.0282]
+Cruiser II
+
+[dat-36.0283]
+Cruiser III
+
+[dat-36.0284]
+Cruiser IV
+
+[dat-36.0285]
+Cruiser V
+
+[dat-36.0286]
+Cruiser VI
+
+[dat-36.0287]
+Cruiser VII
+
+[dat-36.0288]
+Cruiser VIII
+
+[dat-36.0289]
+Cruiser IX
+
+[dat-36.0290]
+Cruiser X
+
+[dat-36.0291]
+Carrier I
+
+[dat-36.0292]
+Carrier II
+
+[dat-36.0293]
+Carrier III
+
+[dat-36.0294]
+Carrier IV
+
+[dat-36.0295]
+Battleship I
+
+[dat-36.0296]
+Battleship II
+
+[dat-36.0297]
+Battleship III
+
+[dat-36.0298]
+Battleship IV
+
+[dat-36.0299]
+Battleship V
+
+[dat-36.0300]
+Battleship VI
+
+[dat-36.0301]
+Battleship VII
+
+[dat-36.0302]
+Battleship VIII
+
+[dat-36.0303]
+Aviation Battleship I
+
+[dat-36.0304]
+Aviation Battleship II
+
+[dat-36.0305]
+Aviation Battleship III
+
+[dat-36.0306]
+Submarine I
+
+[dat-36.0307]
+Submarine II
+
+[dat-36.0308]
+Shark Submarine
+
+[dat-36.0309]
+Tiny Destroyer
+
+[dat-36.0310]
+Small Destroyer
+
+[dat-36.0311]
+Twin Destroyer
+
+[dat-36.0312]
+Special Cruiser
+
+[dat-36.0313]
+Twin Cruiser
+
+[dat-36.0314]
+Small Battleship
+
+[dat-36.0315]
+Drill Battleship
+
+[dat-36.0316]
+Duck Battleship
+
+[dat-36.0317]
+Twin Battleship
+
+[dat-36.0318]
+Drill Battleship II
+
+[dat-36.0319]
+Giant Aviation BB
+
+[dat-36.0320]
+Giant Carrier
+
+[dat-36.0321]
+Fwd. Bridge
+
+[dat-36.0322]
+Destroyer Bridge I
+
+[dat-36.0323]
+Destroyer Bridge II
+
+[dat-36.0324]
+Destroyer Bridge III
+
+[dat-36.0325]
+Destroyer Bridge IV
+
+[dat-36.0326]
+Destroyer Bridge V
+
+[dat-36.0327]
+Destroyer Bridge α
+
+[dat-36.0328]
+Cruiser Bridge I
+
+[dat-36.0329]
+Cruiser Bridge II
+
+[dat-36.0330]
+Cruiser Bridge III
+
+[dat-36.0331]
+Cruiser Bridge IV
+
+[dat-36.0332]
+Cruiser Bridge V
+
+[dat-36.0333]
+Cruiser Bridge α
+
+[dat-36.0334]
+Carrier Bridge I
+
+[dat-36.0335]
+Carrier Bridge II
+
+[dat-36.0336]
+Carrier Bridge III
+
+[dat-36.0337]
+Carrier Bridge IV
+
+[dat-36.0338]
+Carrier Bridge V
+
+[dat-36.0339]
+Carrier Bridge α
+
+[dat-36.0340]
+Battleship Bridge I
+
+[dat-36.0341]
+Battleship Bridge II
+
+[dat-36.0342]
+Battleship Bridge III
+
+[dat-36.0343]
+Battleship Bridge IV
+
+[dat-36.0344]
+Battleship Bridge V
+
+[dat-36.0345]
+Battleship Bridge VI
+
+[dat-36.0346]
+Battleship Bridge α
+
+[dat-36.0347]
+Battleship Bridge β
+
+[dat-36.0348]
+Submarine Bridge I
+
+[dat-36.0349]
+Submarine Bridge II
+
+[dat-36.0350]
+Destroyer Bridge β
+
+[dat-36.0351]
+Cruiser Bridge β
+
+[dat-36.0352]
+Cruiser Bridge γ
+
+[dat-36.0353]
+Battleship Bridge γ
+
+[dat-36.0354]
+Battleship Bridge δ
+
+[dat-36.0355]
+New Cruiser Bridge
+
+[dat-36.0356]
+New Carrier Bridge
+
+[dat-36.0357]
+New Battleship Br.
+
+[dat-36.0358]
+Mystery BB Bridge
+
+[dat-36.0359]
+Aft Bridge
+
+[dat-36.0360]
+Destroyer Bridge VI
+
+[dat-36.0361]
+Battleship Bridge VII
+
+[dat-36.0362]
+Extensions
+
+[dat-36.0363]
+Launcher
+
+[dat-36.0364]
+Large Launcher
+
+[dat-36.0365]
+Catapult
+
+[dat-36.0366]
+Elevator
+
+[dat-36.0367]
+Helipad
+
+[dat-36.0368]
+Large Helipad
+
+[dat-36.0369]
+Magazine
+
+[dat-36.0370]
+Light Magazine
+
+[dat-36.0371]
+Large Magazine
+
+[dat-36.0372]
+Boiler
+
+[dat-36.0373]
+Boiler I
+
+[dat-36.0374]
+Destroyer
+
+[dat-36.0375]
+Cruiser
+
+[dat-36.0376]
+Carrier
+
+[dat-36.0377]
+Battleship
+
+[dat-36.0378]
+Boiler II
+
+[dat-36.0379]
+Boiler III
+
+[dat-36.0380]
+Boiler IV
+
+[dat-36.0381]
+Boiler V
+
+[dat-36.0382]
+Boiler VI
+
+[dat-36.0383]
+Boiler VII
+
+[dat-36.0384]
+Boiler VIII
+
+[dat-36.0385]
+Boiler α
+
+[dat-36.0386]
+Boiler β
+
+[dat-36.0387]
+Diesel I
+
+[dat-36.0388]
+Diesel II
+
+[dat-36.0389]
+Diesel III
+
+[dat-36.0390]
+Diesel IV
+
+[dat-36.0391]
+Diesel α
+
+[dat-36.0392]
+Submarine Reactor I
+
+[dat-36.0393]
+Submarine Reactor II
+
+[dat-36.0394]
+Submarine Reactor III
+
+[dat-36.0395]
+Submarine Reactor IV
+
+[dat-36.0396]
+Submarine Reactor α
+
+[dat-36.0397]
+Reactor I
+
+[dat-36.0398]
+Reactor II
+
+[dat-36.0399]
+Reactor III
+
+[dat-36.0400]
+Reactor IV
+
+[dat-36.0401]
+Reactor V
+
+[dat-36.0402]
+Reactor VI
+
+[dat-36.0403]
+Reactor VII
+
+[dat-36.0404]
+Reactor VIII
+
+[dat-36.0405]
+Reactor α
+
+[dat-36.0406]
+Reactor β
+
+[dat-36.0407]
+Gas Turbine I
+
+[dat-36.0408]
+Gas Turbine II
+
+[dat-36.0409]
+Gas Turbine III
+
+[dat-36.0410]
+Gas Turbine IV
+
+[dat-36.0411]
+Gas Turbine V
+
+[dat-36.0412]
+Gas Turbine VI
+
+[dat-36.0413]
+Gas Turbine VII
+
+[dat-36.0414]
+Gas Turbine VIII
+
+[dat-36.0415]
+Gas Turbine α
+
+[dat-36.0416]
+Gas Turbine β
+
+[dat-36.0417]
+Fusion Reactor I
+
+[dat-36.0418]
+Fusion Reactor II
+
+[dat-36.0419]
+Boiler γ
+
+[dat-36.0420]
+Boiler δ
+
+[dat-36.0421]
+Boiler ε
+
+[dat-36.0422]
+Reactor γ
+
+[dat-36.0423]
+Reactor δ
+
+[dat-36.0424]
+Reactor ε
+
+[dat-36.0425]
+Fusion Reactor III
+
+[dat-36.0426]
+Fusion Reactor IV
+
+[dat-36.0427]
+Gas Turbine γ
+
+[dat-36.0428]
+Gas Turbine δ
+
+[dat-36.0429]
+Gas Turbine ε
+
+[dat-36.0430]
+Turbine
+
+[dat-36.0431]
+Destroyer Turb. I
+
+[dat-36.0432]
+Destroyer Turb. II
+
+[dat-36.0433]
+Destroyer Turb. III
+
+[dat-36.0434]
+Destroyer Turb. IV
+
+[dat-36.0435]
+Destroyer Turb. V
+
+[dat-36.0436]
+Destroyer Turb. VI
+
+[dat-36.0437]
+Destroyer Turb. VII
+
+[dat-36.0438]
+Destroyer Turb. VIII
+
+[dat-36.0439]
+Destroyer Turb. α
+
+[dat-36.0440]
+Destroyer Turb. β
+
+[dat-36.0441]
+Standard Turbine I
+
+[dat-36.0442]
+Standard Turbine II
+
+[dat-36.0443]
+Standard Turbine III
+
+[dat-36.0444]
+Standard Turbine IV
+
+[dat-36.0445]
+Standard Turbine V
+
+[dat-36.0446]
+Standard Turbine VI
+
+[dat-36.0447]
+Standard Turbine VII
+
+[dat-36.0448]
+Standard Turbine VIII
+
+[dat-36.0449]
+Standard Turbine α
+
+[dat-36.0450]
+Standard Turbine β
+
+[dat-36.0451]
+Submarine Motor I
+
+[dat-36.0452]
+Submarine Motor II
+
+[dat-36.0453]
+Submarine Motor III
+
+[dat-36.0454]
+Submarine Motor IV
+
+[dat-36.0455]
+Submarine Motor α
+
+[dat-36.0456]
+Destroyer Turb. γ
+
+[dat-36.0457]
+Destroyer Turb. δ
+
+[dat-36.0458]
+Destroyer Turb. ε
+
+[dat-36.0459]
+Standard Turbine γ
+
+[dat-36.0460]
+Standard Turbine δ
+
+[dat-36.0461]
+Standard Turbine ε
+
+[dat-36.0462]
+Funnel
+
+[dat-36.0463]
+Destr. Funnel
+
+[dat-36.0464]
+Cruiser Funnel
+
+[dat-36.0465]
+BB Funnel
+
+[dat-36.0466]
+Attack Aux.
+
+[dat-36.0467]
+Radar I
+
+[dat-36.0468]
+Radar II
+
+[dat-36.0469]
+Radar III
+
+[dat-36.0470]
+Radar IV
+
+[dat-36.0471]
+Radar V
+
+[dat-36.0472]
+Radar VI
+
+[dat-36.0473]
+Radar α
+
+[dat-36.0474]
+Radar β
+
+[dat-36.0475]
+Fire Ctrl. Radar I
+
+[dat-36.0476]
+Fire Ctrl. Radar II
+
+[dat-36.0477]
+Fire Ctrl. Radar III
+
+[dat-36.0478]
+Fire Ctrl. Radar IV
+
+[dat-36.0479]
+Fire Ctrl. Radar V
+
+[dat-36.0480]
+Fire Ctrl. Radar VI
+
+[dat-36.0481]
+Fire Ctrl. Radar α
+
+[dat-36.0482]
+Fire Ctrl. Radar β
+
+[dat-36.0483]
+Fire Ctrl. Radar γ
+
+[dat-36.0484]
+Aegis System I
+
+[dat-36.0485]
+Aegis System II
+
+[dat-36.0486]
+Aegis System III
+
+[dat-36.0487]
+Firing Delay Sys. I
+
+[dat-36.0488]
+Firing Delay Sys. II
+
+[dat-36.0489]
+Firing Delay Sys. III
+
+[dat-36.0490]
+Firing Delay Sys. IV
+
+[dat-36.0491]
+Firing Delay Sys. V
+
+[dat-36.0492]
+Firing Delay Sys. VI
+
+[dat-36.0493]
+Firing Delay Sys. α
+
+[dat-36.0494]
+Firing Delay Sys. β
+
+[dat-36.0495]
+Firing Delay Sys. γ
+
+[dat-36.0496]
+Auto Intercept I
+
+[dat-36.0497]
+Auto Intercept II
+
+[dat-36.0498]
+Auto Intercept III
+
+[dat-36.0499]
+Sonar I
+
+[dat-36.0500]
+Sonar II
+
+[dat-36.0501]
+Sonar III
+
+[dat-36.0502]
+Sonar IV
+
+[dat-36.0503]
+Sonar V
+
+[dat-36.0504]
+Sonar VI
+
+[dat-36.0505]
+Sonar α
+
+[dat-36.0506]
+Sonar β
+
+[dat-36.0507]
+Mine Detection
+
+[dat-36.0508]
+3D Search Radar
+
+[dat-36.0509]
+Fish Finder
+
+[dat-36.0510]
+Weapons Command
+
+[dat-36.0511]
+New Weapons Cmd.
+
+[dat-36.0512]
+Gun Command Radar
+
+[dat-36.0513]
+New Gunnery Radar
+
+[dat-36.0514]
+Multi-Purpose Radar
+
+[dat-36.0515]
+Infrared Tracking
+
+[dat-36.0516]
+Electro-Optical Dir. I
+
+[dat-36.0517]
+Electro-Optical Dir. II
+
+[dat-36.0518]
+Night Vision
+
+[dat-36.0519]
+Thermal Vision
+
+[dat-36.0520]
+Digital Vision
+
+[dat-36.0521]
+Auto Reload Sys. I
+
+[dat-36.0522]
+Auto Reload Sys. II
+
+[dat-36.0523]
+Auto Reload Sys. III
+
+[dat-36.0524]
+Auto Reload Sys. IV
+
+[dat-36.0525]
+Auto Reload Sys. V
+
+[dat-36.0526]
+Auto Reload Sys. VI
+
+[dat-36.0527]
+Auto Reload Sys. α
+
+[dat-36.0528]
+Auto Reload Sys. β
+
+[dat-36.0529]
+Auto Reload Sys. γ
+
+[dat-36.0530]
+Defense Aux.
+
+[dat-36.0531]
+Jamming System I
+
+[dat-36.0532]
+Jamming System II
+
+[dat-36.0533]
+Jamming System III
+
+[dat-36.0534]
+Jamming System IV
+
+[dat-36.0535]
+Jamming System V
+
+[dat-36.0536]
+Jamming System VI
+
+[dat-36.0537]
+Jamming System α
+
+[dat-36.0538]
+Jamming System β
+
+[dat-36.0539]
+Auto Fire Ext. I
+
+[dat-36.0540]
+Auto Fire Ext. II
+
+[dat-36.0541]
+Auto Fire Ext. III
+
+[dat-36.0542]
+Auto Fire Ext. IV
+
+[dat-36.0543]
+Auto Fire Ext. V
+
+[dat-36.0544]
+Auto Fire Ext. VI
+
+[dat-36.0545]
+Auto Fire Ext. α
+
+[dat-36.0546]
+Auto Fire Ext. β
+
+[dat-36.0547]
+Emergency Pump I
+
+[dat-36.0548]
+Emergency Pump II
+
+[dat-36.0549]
+Emergency Pump III
+
+[dat-36.0550]
+Emergency Pump IV
+
+[dat-36.0551]
+Emergency Pump V
+
+[dat-36.0552]
+Emergency Pump VI
+
+[dat-36.0553]
+Emergency Pump α
+
+[dat-36.0554]
+Emergency Pump β
+
+[dat-36.0555]
+Gravity Field I
+
+[dat-36.0556]
+Gravity Field II
+
+[dat-36.0557]
+Gravity Field III
+
+[dat-36.0558]
+Gravity Field IV
+
+[dat-36.0559]
+Gravity Field V
+
+[dat-36.0560]
+Gravity Field VI
+
+[dat-36.0561]
+Gravity Field α
+
+[dat-36.0562]
+Gravity Field β
+
+[dat-36.0563]
+EM Shield I
+
+[dat-36.0564]
+EM Shield II
+
+[dat-36.0565]
+EM Shield III
+
+[dat-36.0566]
+EM Shield IV
+
+[dat-36.0567]
+EM Shield V
+
+[dat-36.0568]
+EM Shield VI
+
+[dat-36.0569]
+EM Shield α
+
+[dat-36.0570]
+EM Shield β
+
+[dat-36.0571]
+Good Luck Charm
+
+[dat-36.0572]
+Fire Insurance
+
+[dat-36.0573]
+Flood Insurance
+
+[dat-36.0574]
+Damage Insurance
+
+[dat-36.0575]
+Move. Aux.
+
+[dat-36.0576]
+Rapid Accel./Decel.
+
+[dat-36.0577]
+Bow Thruster
+
+[dat-36.0578]
+New Steering Gear
+
+[dat-36.0579]
+Enigma Auxiliary
+
+[dat-36.0580]
+Enigma Propulsion
+
+[dat-36.0581]
+Enigma Propulsion II
+
+[dat-36.0582]
+Enigmatech α
+
+[dat-36.0583]
+Enigmatech β
+
+[dat-36.0584]
+Enigmatech γ
+
+[dat-36.0585]
+Enigmatech δ
+
+[dat-36.0586]
+Enigmatech ε
+
+[dat-36.0587]
+Enigmatech ζ
+
+[dat-36.0588]
+Seaplanes
+
+[dat-36.0589]
+E13A Type 0
+
+[dat-36.0590]
+A6M2-N Type 2
+
+[dat-36.0591]
+Kyofu
+
+[dat-36.0592]
+Zuiun
+
+[dat-36.0593]
+Seiran
+
+[dat-36.0594]
+Seiran Kai
+
+[dat-36.0597]
+Walrus
+
+[dat-36.0598]
+Sea Otter
+
+[dat-36.0599]
+Kingfisher
+
+[dat-36.0600]
+Seahawk
+
+[dat-36.0601]
+Attacker
+
+[dat-36.0602]
+B5N Type 97
+
+[dat-36.0603]
+Tenzan
+
+[dat-36.0604]
+Ryusei Kai
+
+[dat-36.0605]
+Kikka
+
+[dat-36.0606]
+Kikka Kai
+
+[dat-36.0608]
+TBD Devastator
+
+[dat-36.0609]
+Avenger
+
+[dat-36.0610]
+Skyraider
+
+[dat-36.0611]
+Skyhawk
+
+[dat-36.0612]
+Hornet
+
+[dat-36.0613]
+Super Hornet
+
+[dat-36.0615]
+Corsair II
+
+[dat-36.0616]
+Swordfish
+
+[dat-36.0617]
+Albacore
+
+[dat-36.0618]
+Barracuda
+
+[dat-36.0619]
+Avenger
+
+[dat-36.0620]
+Beaufort Mk1
+
+[dat-36.0621]
+Sea Mosquito
+
+[dat-36.0622]
+Spearfish
+
+[dat-36.0623]
+Tornado GR.1
+
+[dat-36.0624]
+Mihawk
+
+[dat-36.0626]
+Stuka
+
+[dat-36.0629]
+Fighter
+
+[dat-36.0630]
+A5M Type 96
+
+[dat-36.0631]
+Zero Model 21
+
+[dat-36.0632]
+Zero Model 32
+
+[dat-36.0633]
+Raiden
+
+[dat-36.0634]
+Shiden
+
+[dat-36.0635]
+Zero Model 52
+
+[dat-36.0636]
+Zero Model 54
+
+[dat-36.0637]
+Shiden Kai
+
+[dat-36.0638]
+Reppu
+
+[dat-36.0639]
+Shusui
+
+[dat-36.0640]
+Jinpu
+
+[dat-36.0641]
+Shinden
+
+[dat-36.0642]
+Shinden Kai
+
+[dat-36.0644]
+Eagle
+
+[dat-36.0645]
+Buffalo
+
+[dat-36.0646]
+Wildcat
+
+[dat-36.0647]
+Lightning
+
+[dat-36.0648]
+Hellcat
+
+[dat-36.0649]
+Tigercat
+
+[dat-36.0650]
+Corsair
+
+[dat-36.0651]
+Mustang
+
+[dat-36.0652]
+Bearcat
+
+[dat-36.0653]
+Phantom
+
+[dat-36.0654]
+F9F Panther
+
+[dat-36.0655]
+Shooting Star
+
+[dat-36.0656]
+Tomcat
+
+[dat-36.0657]
+Raptor
+
+[dat-36.0658]
+Pogo
+
+[dat-36.0660]
+Roc Mk1
+
+[dat-36.0661]
+Sea Hurricane
+
+[dat-36.0662]
+Spitfire Mk1
+
+[dat-36.0663]
+Fulmar
+
+[dat-36.0664]
+Beaufighter
+
+[dat-36.0665]
+Firefly
+
+[dat-36.0666]
+Martlet
+
+[dat-36.0667]
+Spitfire Mk5a
+
+[dat-36.0668]
+Typhoon
+
+[dat-36.0669]
+Tempest
+
+[dat-36.0670]
+Spitfire Mk14e
+
+[dat-36.0671]
+Seafire
+
+[dat-36.0672]
+Corsair Mk1
+
+[dat-36.0673]
+Meteor
+
+[dat-36.0674]
+Sea Fury
+
+[dat-36.0676]
+Tornado F.3
+
+[dat-36.0677]
+Sea Hornet II
+
+[dat-36.0678]
+Hellcat Mk1
+
+[dat-36.0679]
+Sea Harrier FRS.1
+
+[dat-36.0680]
+Harrier GR.5
+
+[dat-36.0681]
+Sea Harrier FA.2
+
+[dat-36.0688]
+Komet
+
+[dat-36.0690]
+Salamander
+
+[dat-36.0691]
+Pfeil
+
+[dat-36.0693]
+Triebflugel
+
+[dat-36.0694]
+Haunebu I
+
+[dat-36.0695]
+Haunebu III
+
+[dat-36.0697]
+Fw190 Jet
+
+[dat-36.0699]
+Me262HG III
+
+[dat-36.0700]
+Bomber
+
+[dat-36.0701]
+D3A Type 99
+
+[dat-36.0702]
+Suisei Model 12
+
+[dat-36.0703]
+Suisei Model 43
+
+[dat-36.0704]
+Suisei Model 54
+
+[dat-36.0705]
+Karyu
+
+[dat-36.0706]
+Phantom II
+
+[dat-36.0707]
+Soten
+
+[dat-36.0708]
+Dauntless
+
+[dat-36.0709]
+Vindicator
+
+[dat-36.0710]
+Helldiver
+
+[dat-36.0711]
+Mitchell
+
+[dat-36.0712]
+Corsair
+
+[dat-36.0713]
+Skywarrior
+
+[dat-36.0714]
+Vigilante
+
+[dat-36.0715]
+Skua
+
+[dat-36.0716]
+Battle
+
+[dat-36.0717]
+Blenheim
+
+[dat-36.0718]
+Mosquito
+
+[dat-36.0719]
+Harrier
+
+[dat-36.0723]
+Ho IXB
+
+[dat-36.0724]
+Blitz
+
+[dat-36.0725]
+Haunebu II
+
+[dat-36.0726]
+Haunebu IV
+
+[dat-36.0727]
+Stuka
+
+[dat-36.0728]
+Stuka
+
+[dat-36.0729]
+Ho XVIIIA
+
+[dat-36.0730]
+Ho XVIIIB
+
+[dat-36.0731]
+Recon
+
+[dat-36.0732]
+C3N Type 97
+
+[dat-36.0733]
+D4Y1-C Type 2
+
+[dat-36.0734]
+Saiun
+
+[dat-36.0738]
+Hawkeye
+
+[dat-36.0739]
+Spitfire PR.Mk1
+
+[dat-36.0740]
+Mosquito PR.Mk16
+
+[dat-36.0741]
+Mosquito PR.Mk32
+
+[dat-36.0743]
+Fledermaus
+
+[dat-36.0744]
+Fledermaus II
+
+[dat-36.0745]
+Windig
+
+[dat-36.0746]
+Helicopters
+
+[dat-36.0749]
+Super Puma
+
+[dat-36.0750]
+Kamov
+
+[dat-36.0751]
+Seasprite
+
+[dat-36.0752]
+Forger
+
+[dat-36.0753]
+Chinook
+
+[dat-36.0754]
+Merlin
+
+[dat-36.0755]
+Sea Lynx
+
+[dat-36.0756]
+Sea King
+
+[dat-36.0757]
+Seiran
+
+[dat-36.0758]
+Seiran Kai
+
+[dat-36.0759]
+G4M Type 1
+
+[dat-36.0760]
+G3M Type 96
+
+[dat-36.0761]
+B5N Type 97
+
+[dat-36.0764]
+Type 97 Model 12
+
+[dat-36.0765]
+Tenzan Model 11
+
+[dat-36.0766]
+Shinrai
+
+[dat-36.0781]
+Swordfish
+
+[dat-36.0782]
+Walrus
+
+[dat-36.0783]
+Wellington
+
+[dat-36.0784]
+Beaufighter
+
+[dat-36.0785]
+Sea Mosquito
+
+[dat-36.0786]
+Spearfish
+
+[dat-36.0787]
+Buccaneer
+
+[dat-36.0788]
+Jaguar
+
+[dat-36.0789]
+Tornado GR.4
+
+[dat-36.0790]
+Barracuda Mk2
+
+[dat-36.0791]
+Beaufort Mk2
+
+[dat-36.0792]
+Mosquito NF
+
+[dat-36.0796]
+A6M2-N Type 2
+
+[dat-36.0797]
+Kyofu
+
+[dat-36.0798]
+Zero Model 22
+
+[dat-36.0800]
+Raiden Model 11
+
+[dat-36.0801]
+Zero Model 52b
+
+[dat-36.0802]
+Reppu Model 11
+
+[dat-36.0838]
+Roc Mk1
+
+[dat-36.0839]
+Sea Hurricane
+
+[dat-36.0840]
+Spitfire
+
+[dat-36.0841]
+Spitfire Mk5
+
+[dat-36.0842]
+Spitfire Mk14
+
+[dat-36.0843]
+Corsair
+
+[dat-36.0844]
+Harrier GR.1
+
+[dat-36.0845]
+Tornado F.3
+
+[dat-36.0846]
+Hurricane Mk2a
+
+[dat-36.0847]
+Sea Hurricane Mk2B
+
+[dat-36.0848]
+Wildcat
+
+[dat-36.0849]
+Firefly F
+
+[dat-36.0850]
+Typhoon Mk1A
+
+[dat-36.0851]
+Hellcat Mk1
+
+[dat-36.0852]
+Seafire Mk1b
+
+[dat-36.0853]
+Meteor F
+
+[dat-36.0854]
+Sea Harrier FRS.1
+
+[dat-36.0855]
+Harrier GR.5
+
+[dat-36.0857]
+Sea Harrier FA.2
+
+[dat-36.0861]
+Haunebu I
+
+[dat-36.0862]
+Haunebu III
+
+[dat-36.0867]
+Triebflugel
+
+[dat-36.0868]
+H6K Type 97
+
+[dat-36.0869]
+F1M Type 0
+
+[dat-36.0870]
+H8K Type 2
+
+[dat-36.0871]
+Ginga Model 11
+
+[dat-36.0873]
+Type 99 Model 21
+
+[dat-36.0874]
+Suisei Model 33
+
+[dat-36.0891]
+Lancaster
+
+[dat-36.0892]
+Vampire
+
+[dat-36.0893]
+Harrier
+
+[dat-36.0899]
+Haunebu II
+
+[dat-36.0900]
+Haunebu IV
+
+[dat-36.0903]
+E13A Type 0
+
+[dat-36.0904]
+Zuiun
+
+[dat-36.0905]
+E13A Type 0a
+
+[dat-36.0910]
+Sea Otter
+
+[dat-36.0911]
+Spitfire PR
+
+[dat-36.0912]
+Mosquito Mk16
+
+[dat-36.0913]
+Mosquito Mk32
+
+[dat-36.0915]
+Fledermaus
+
+[dat-36.0916]
+Fledermaus II
+
+[dat-36.0917]
+Helicopters
+
+[dat-36.0931]
+Special Planes
+
+[dat-36.0932]
+Duck Recon
+
+[dat-36.0933]
+Duck Fighter
+
+[dat-36.0934]
+Duck Attacker
+
+[dat-36.0935]
+Duck Bomber
+
+[dat-36.0936]
+Time Fuse Shell
+
+[dat-36.0937]
+Prox. Fuse Shell
+
+[dat-36.0938]
+Contact Minelayer
+
+[dat-36.0939]
+Prox. Minelayer
+
+[dat-36.0940]
+Special Mines
+
+[dat-36.0941]
+Flamethrower
+
+[dat-36.0942]
+Cluster Rocket Gun
+
+[dat-36.0943]
+New Flamethrower
+
+[dat-36.0944]
+Chaff Grenade
+
+[dat-36.0945]
+Squid Ring Laser
+
+[dat-36.0946]
+Wave Pistol
+
+[dat-36.0947]
+Funnel I
+
+[dat-36.0948]
+Funnel II
+
+[dat-36.0949]
+Funnel III
+
+[dat-36.0950]
+Funnel IV
+
+[dat-36.0951]
+Funnel V
+
+[dat-36.0952]
+Funnel VI
+
+[dat-36.0953]
+Funnel VII
+
+[dat-36.0954]
+Funnel VIII
+
+[dat-36.0955]
+Funnel α
+
+[dat-36.0956]
+Enigmatech η
+
+[dat-36.0957]
+Enigmatech Θ
+
+[dat-36.0958]
+Enigmatech ι
+
+[dat-36.0959]
+Enigmatech κ
+
+[dat-36.0960]
+57mm Rapid-Fire Gun
+
+[dat-36.0961]
+100mm Rapid-Fire Gun
+
+[dat-36.0963]
+Discount Device
+
+[dat-36.0964]
+Discount Device II
+
+[dat-36.0965]
+Swordfish F
+
+[dat-36.0966]
+Destroyer Bridge γ
+
+[dat-36.0967]
+Cruiser Bridge VI
+
+[dat-36.0968]
+Cruiser Bridge δ
+
+[dat-36.0969]
+Carrier Bridge VI
+
+[dat-36.0970]
+Carrier Bridge β
+
+[dat-36.0971]
+Carrier V
+
+[dat-36.0972]
+Destroyer VI
+
+[dat-36.0973]
+Carrier VI
+
+[dat-36.0974]
+ECM I
+
+[dat-36.0975]
+ECM II
+
+[dat-36.0976]
+ECM III
+
+[dat-36.0977]
+ECCM I
+
+[dat-36.0978]
+ECCM II
+
+[dat-36.0979]
+GPS Guidance
+
+[dat-36.0980]
+INS Guidance
+
+[dat-36.0982]
+Rapid Accel. I
+
+[dat-36.0983]
+Rapid Accel. II
+
+[dat-36.0984]
+Rapid Reverse I
+
+[dat-36.0985]
+Rapid Reverse II
+
+[dat-36.0986]
+Rapid Turning I
+
+[dat-36.0987]
+Rapid Turning II
+
+[dat-36.0988]
+True Drill Battleship
+
+[dat-36.0989]
+ECCM III
+
+[dat-36.0990]
+Warhead Armor
+
+[dat-36.0991]
+New Warhead Armor
+
+[dat-36.0992]
+Spitfire Mk14e
+
+[dat-36.0993]
+45.0cm Sub
+
+[dat-36.0994]
+48.3cm Sub
+
+[dat-36.0995]
+EMP Missile
+
+[dat-36.0996]
+Napalm Missile
+
+[dat-36.0997]
+48.3cm Turret
+
+[dat-36.0998]
+61cm Sub
+
+[dat-36.0999]
+61cm Turret
+
+[dat-36.1000]
+80cm Sub
+
+[dat-36.1001]
+80cm Turret
+
+[dat-36.1003]
+Sub Contact Mines
+
+[dat-36.1004]
+Sub Prox. Mines
+
+[dat-36.1005]
+Sub Acoustic
+
+[dat-36.1006]
+Sub Supersonic
+
+[dat-36.1007]
+Sub New Supersonic
+
+[dat-36.1008]
+Ammo Assembler
+
+[dat-36.1009]
+Super Gravity EM
+
+[dat-36.1011]
+Jinden
+
+[dat-36.1014]
+Rafale M
+
+[dat-36.1018]
+Rafale C
+
+[dat-36.1019]
+Mirage C
+
+[dat-36.1023]
+Mirage D
+
+[dat-36.1031]
+Guns
+
+[dat-36.1032]
+Sp. Warhead
+
+[dat-36.1033]
+HA Guns
+
+[dat-36.1034]
+Machine Guns
+
+[dat-36.1035]
+Special MGs
+
+[dat-36.1036]
+New Guns
+
+[dat-36.1037]
+Torpedoes
+
+[dat-36.1038]
+Mines/Chgs.
+
+[dat-36.1039]
+Missiles
+
+[dat-36.1040]
+Rockets
+
+[dat-36.1041]
+Flares
+
+[dat-36.1042]
+Bio Weapons
+
+[dat-36.1043]
+Optical Wpn.
+
+[dat-36.1044]
+Plasma Wpn.
+
+[dat-36.1045]
+EM Weapons
+
+[dat-36.1046]
+Wave Weapons
+
+[dat-36.1047]
+Antimatter
+
+[dat-36.1048]
+Hull
+
+[dat-36.1049]
+Fwd. Bridge
+
+[dat-36.1050]
+Aft Bridge
+
+[dat-36.1051]
+Extensions
+
+[dat-36.1052]
+Boiler
+
+[dat-36.1053]
+Turbine
+
+[dat-36.1054]
+Funnel
+
+[dat-36.1055]
+Attack Aux.
+
+[dat-36.1056]
+Defense Aux.
+
+[dat-36.1057]
+Move. Aux.
+
+[dat-36.1058]
+Enigmatech
+
+[dat-36.1059]
+Attacker
+
+[dat-36.1060]
+Fighter
+
+[dat-36.1061]
+Bomber
+
+[dat-36.1062]
+Recon
+
+[dat-36.1063]
+Helicopters
+
+[dat-36.1064]
+Special
+
