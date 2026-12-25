@@ -5,4 +5,4 @@ name = "Warship Gunner 2 Portable in English"
 version = "0.1"
 authors = ["Machine translated, directed by bquenin"]
 license = "CC-BY-NC-SA-4.0"
-description = "Machine translated and not yet reviewed by a human translator. A first full pass of the whole script: the story with its briefings and radio talk, the menus, the lists of parts, ships and aircraft, the medals, the gallery and the tutorials. NOTES.md has the names and terms chosen, what has been seen on screen, and what is still open."
+description = "Machine translated and not yet reviewed by a human translator. A first full pass of the whole script: the story with its briefings and radio talk, the menus, the lists of parts, ships and aircraft, the medals, the gallery and the tutorials. Seen on screen, in PPSSPP: the main menu and options, parts of the three tutorials, the refit and research screens, the first mission, the second stage's briefing and start, and a battle report; the rest has only been built. NOTES.md has the names and terms chosen, what has been seen on screen, and what is still open."

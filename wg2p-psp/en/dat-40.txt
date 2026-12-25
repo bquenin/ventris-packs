@@ -647,7 +647,7 @@ Wait for a set time (auto)
 Leave Intercept Mode (auto)
 
 [dat-40.393]
-\#g0200"Auto Intercept Mode,"#b#lon the other hand, is a mode in which the#nintercept weapons in the ship's auto weapon#nslots defend and intercept automatically#b#lYou can switch automatic interception#non and off for each weapon under#n"Auto Weapons" in the tactics menu
+\#g0200"Auto Intercept Mode,"#b#lon the other hand, is a mode in which the#nintercept weapons in the ship's auto weapon#nslots defend and intercept automatically#b#lYou can switch automatic interception#non and off for each weapon under#n"Auto Wpn" in the tactics menu
 
 [dat-40.395]
 Show the pause menu (auto)
@@ -656,7 +656,7 @@ Show the pause menu (auto)
 Wait for a set time (auto)
 
 [dat-40.399]
-Choose Auto Weapons (auto)
+Choose Auto Wpn (auto)
 
 [dat-40.401]
 Choose 7.7mm Machine Gun (auto)
@@ -1088,7 +1088,7 @@ Close the pause menu (auto)
 \#g0200Here I will explain the "tactics menu"
 
 [dat-40.679]
-\#g0200Press #B04 to open the tactics menu#b#lIn the tactics menu you can choose "Repair,"#n"Auto Weapons," "Aircraft," "Auto-Turn,"#n"Vision Aid," "View," "Full Radar," "Events"#b#land "Options"
+\#g0200Press #B04 to open the tactics menu#b#lIn the tactics menu you can choose "Repair,"#n"Auto Wpn," "Aircraft," "Auto-Turn," "Vision#nAid," "View," "Full Radar," "Event"#b#land "Options"
 
 [dat-40.681]
 Show the pause menu (auto)
@@ -1103,10 +1103,10 @@ Choose "Repair" (auto)
 Cancel the pause menu (auto)
 
 [dat-40.689]
-Choose "Auto Weapons" (auto)
+Choose "Auto Wpn" (auto)
 
 [dat-40.691]
-\#g0200In "Auto Weapons" you can choose the#nweapons to be used in "Auto Intercept Mode"
+\#g0200In "Auto Wpn" you can choose the weapons#nto be used in "Auto Intercept Mode"
 
 [dat-40.693]
 Cancel the pause menu (auto)
@@ -1157,10 +1157,10 @@ Choose "Full Radar" (auto)
 Cancel the pause menu (auto)
 
 [dat-40.725]
-Choose "Events" (auto)
+Choose "Event" (auto)
 
 [dat-40.727]
-\#W1#g0200Choose "Events" to look at the log of#nthe objectives and scenario messages#nshown at the top of the screen
+\#W1#g0200Choose "Event" to look at the log of#nthe objectives and scenario messages#nshown at the top of the screen
 
 [dat-40.729]
 Cancel the pause menu (auto)

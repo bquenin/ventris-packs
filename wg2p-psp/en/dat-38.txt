@@ -236,22 +236,19 @@ Weight
 Choose "Engine" and OK → cursor on "Boiler" (auto)
 
 [dat-38.099]
-\#g0400"Boiler"
-(A part that generates#nthe heat that powers the ship,#nsuch as a steam boiler)
+\#g0400"Boiler"#n(A part that generates the heat that#npowers the ship, such as a steam boiler)
 
 [dat-38.101]
 Choose "Turbine" (auto)
 
 [dat-38.103]
-\#g0400"Turbine"
-(Machinery such as a#nturbine, which turns the heat from the#nboiler into power to move the ship)
+\#g0400"Turbine"#n(Machinery, such as a turbine,#b#lthat turns the boiler's heat#ninto power to move the ship)
 
 [dat-38.105]
 Choose "Funnel" (auto)
 
 [dat-38.107]
-\#g0400"Funnel"
-(Lets out the smoke#nfrom boilers that burn fuel)
+\#g0400"Funnel"#n(Lets out the smoke from#nboilers that burn fuel)
 
 [dat-38.109]
 Close the menu (auto)
@@ -260,8 +257,7 @@ Close the menu (auto)
 Choose Facility and OK → cursor on forward bridge (auto)
 
 [dat-38.113]
-\#g0400"Forward Bridge"
-(The control tower#nthat commands the whole ship)
+\#g0400"Forward Bridge"#n(The control tower that#ncommands the whole ship)
 
 [dat-38.115]
 Close the menu (auto)
@@ -1107,8 +1103,7 @@ Cancel (auto)
 \#g0400Now let's place a weapon in slot 1
 
 [dat-38.573]
-\#g0400Please place the following weapon at the#nflashing place:
-"10cm Gun, 45Cal., Twin"
+\#g0400Please place the following#nweapon at the flashing place:#n"10cm Gun, 45Cal., Twin"
 
 [dat-38.575]
 \#g0400Please choose "Weapons" and press #B50
@@ -1300,15 +1295,13 @@ Move to "Attacker" (auto)
 Move to "Bomber" (auto)
 
 [dat-38.675]
-\#g0400"Bombers" are powerful against#nground targets
-Like attackers,#nthey can't attack submarines
+\#g0400"Bombers" are powerful#nagainst ground targets#nLike attackers, they can't attack submarines
 
 [dat-38.677]
 Move to "Recon" (auto)
 
 [dat-38.679]
-\#g0400"Recon" planes are powerful#nagainst submarines
-They can't#nattack ground targets or ships
+\#g0400"Recon" planes are powerful#nagainst submarines#nThey can't attack ground targets or ships
 
 [dat-38.681]
 Open "Fighter" (auto)
