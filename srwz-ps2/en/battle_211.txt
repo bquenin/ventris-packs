@@ -1,0 +1,657 @@
+[battle_211.3236]
+"All right, this ship attacks next!"
+
+[battle_211.3271]
+"Now we bombard! Fire!"
+
+[battle_211.3298]
+"Take the ship forward! We'll attack from here, too!"
+
+[battle_211.3347]
+"I don't care about a little damage! Don't let them bring down our friends!"
+
+[battle_211.3398]
+"We'll use this ship as a wall! Friendly machines, get back!"
+
+[battle_211.3439]
+"Three more seconds of defense! After that, we take evasive action!"
+
+[battle_211.3486]
+"A direct hit?!"
+
+[battle_211.3503]
+"Ugh! Thrust down to 68%!"
+
+[battle_211.3538]
+"Mmgh! She won't last at this rate!"
+
+[battle_211.3575]
+"The forward hatch was hit!"
+
+[battle_211.3598]
+"Launch the dummies!"
+
+[battle_211.3617]
+"Roger!"
+
+[battle_211.3628]
+"What's our anti-aircraft fire doing?!"
+
+[battle_211.3653]
+"We're doing it!!"
+
+[battle_211.3672]
+"What's happened to the search for the enemy?!"
+
+[battle_211.3693]
+"Please wait! The Minovsky Particles are too dense!"
+
+[battle_211.3742]
+"Hm, no real damage?"
+
+[battle_211.3773]
+"The living block and the Mobile Suit hangar are both all right!"
+
+[battle_211.3836]
+"All sections, check for damage!"
+
+[battle_211.3861]
+"Roger!"
+
+[battle_211.3872]
+"Ngh! What happened?!!"
+
+[battle_211.3899]
+"Damage to the starboard side!"
+
+[battle_211.3916]
+"Evasive action, and hurry!"
+
+[battle_211.3937]
+"Rapid descent!"
+
+[battle_211.3952]
+"Hard to starboard! Dodge it!!"
+
+[battle_211.3975]
+"Hm, no real damage?"
+
+[battle_211.4006]
+"A counterattack... No good?!"
+
+[battle_211.4027]
+"Ngh! The enemy's desperate, too..."
+
+[battle_211.4056]
+"All gun turrets, destroy the enemy one by one!"
+
+[battle_211.4089]
+"Lay down a barrage!!"
+
+[battle_211.4110]
+"Don't waste your shots!!"
+
+[battle_211.4135]
+"(silence: not shown in the finished game)..............."
+
+[battle_211.4178]
+"Launch the missiles, one after another!"
+
+[battle_211.4203]
+"(silence: not shown in the finished game)..............."
+
+[battle_211.4246]
+"Launch missiles!!"
+
+[battle_211.4267]
+"(silence: not shown in the finished game)..............."
+
+[battle_211.4310]
+"Concentrate your attacks!"
+
+[battle_211.4335]
+"Sights set!"
+
+[battle_211.4350]
+"Launch missiles!!"
+
+[battle_211.4371]
+"The enemy's coming into range!"
+
+[battle_211.4396]
+"Mega Particle Cannon, fiiire!!"
+
+[battle_211.4425]
+"The course is clear!"
+
+[battle_211.4442]
+"All right, Mega Particle Cannon, fiiire!!"
+
+[battle_211.4477]
+"Ngh! Hurry and put out the fires!!"
+
+[battle_211.4508]
+"We're doing it!!"
+
+[battle_211.4527]
+"All right, now give them the real thing!"
+
+[battle_211.4556]
+"Missiles, horizontal launch!!"
+
+[battle_211.4581]
+"Don't waste your shots!!"
+
+[battle_211.4606]
+"Lay down a barrage!!"
+
+[battle_211.4627]
+"Clear out the enemy ahead!"
+
+[battle_211.4654]
+"Ngh! Are we too far away at this distance?!"
+
+[battle_211.4691]
+"Lay down a barrage!!"
+
+[battle_211.4712]
+"Clear out the enemy ahead!"
+
+[battle_211.4739]
+"(silence: not shown in the finished game)..............."
+
+[battle_211.4782]
+"Mega Particle Cannon, fiiire!!"
+
+[battle_211.4811]
+"The enemy's coming into range!"
+
+[battle_211.4836]
+"Main Battery, full salvo!!"
+
+[battle_211.4859]
+"The course is clear!"
+
+[battle_211.4876]
+"All right, Mega Particle Cannon, fiiire!!"
+
+[battle_211.4911]
+"Enemy unit still there at 12 o'clock!"
+
+[battle_211.4946]
+"Clear out the enemy ahead!"
+
+[battle_211.4973]
+"Enemy ship approaching ahead!"
+
+[battle_211.4994]
+"Shoot them down, whatever it takes!"
+
+[battle_211.5023]
+"Titans unit approaching!"
+
+[battle_211.5054]
+"Lay down a barrage!!"
+
+[battle_211.5075]
+"Titans unit approaching!"
+
+[battle_211.5106]
+"Lay down a barrage!!"
+
+[battle_211.5127]
+"Mobile Suits, distance 4,500!"
+
+[battle_211.5160]
+"Don't waste your shots!!"
+
+[battle_211.5185]
+"Mobile Suits, distance 4,500!"
+
+[battle_211.5218]
+"Don't waste your shots!!"
+
+[battle_211.5243]
+"New enemy model approaching fast!"
+
+[battle_211.5270]
+"Lay down a barrage!!"
+
+[battle_211.5291]
+"Final target confirmed!"
+
+[battle_211.5312]
+"I'm sorry... I want your lives, all of you."
+
+[battle_211.5345]
+"Final target confirmed!"
+
+[battle_211.5366]
+"I'm sorry... I want your lives, all of you."
+
+[battle_211.5399]
+"Captain, are we firing just to threaten them...?"
+
+[battle_211.5426]
+"As if the enemy would think of what suits us..."
+
+[battle_211.5473]
+"The enemy's coming into range!"
+
+[battle_211.5498]
+"Main Battery, full salvo!!"
+
+[battle_211.5521]
+"Lay down a barrage!!"
+
+[battle_211.5542]
+"Clear out the enemy ahead!"
+
+[battle_211.5569]
+"Concentrate your fire on the enemy ahead!"
+
+[battle_211.5596]
+"Concentrate your attacks!"
+
+[battle_211.5621]
+"Enemy ship approaching ahead!"
+
+[battle_211.5642]
+"Shoot them down, whatever it takes!"
+
+[battle_211.5671]
+"Titans unit approaching!"
+
+[battle_211.5702]
+"Lay down a barrage!!"
+
+[battle_211.5723]
+"Titans unit approaching!"
+
+[battle_211.5754]
+"Lay down a barrage!!"
+
+[battle_211.5775]
+"Mobile Suits, distance 4,500!"
+
+[battle_211.5808]
+"Don't waste your shots!!"
+
+[battle_211.5833]
+"Mobile Suits, distance 4,500!"
+
+[battle_211.5866]
+"Don't waste your shots!!"
+
+[battle_211.5891]
+"New enemy model approaching fast!"
+
+[battle_211.5918]
+"Lay down a barrage!!"
+
+[battle_211.5939]
+"Final target confirmed!"
+
+[battle_211.5960]
+"I'm sorry... I want your lives, all of you."
+
+[battle_211.5993]
+"Final target confirmed!"
+
+[battle_211.6014]
+"I'm sorry... I want your lives, all of you."
+
+[battle_211.6047]
+"Captain, are we firing just to threaten them...?"
+
+[battle_211.6074]
+"As if the enemy would think of what suits us..."
+
+[battle_211.6121]
+"Clear the line of fire! We'll cover you from here, too!"
+
+[battle_211.6168]
+"Captain! The Argama will cover you!"
+
+[battle_211.6203]
+"All right, this ship attacks next!"
+
+[battle_211.6238]
+"We're going in to cover the lieutenant!"
+
+[battle_211.6265]
+"All right, this ship attacks next!"
+
+[battle_211.6300]
+"We're going in to cover the lieutenant!"
+
+[battle_211.6327]
+"All right, this ship attacks next!"
+
+[battle_211.6362]
+"We're going in to cover the lieutenant!"
+
+[battle_211.6389]
+"All right, this ship attacks next!"
+
+[battle_211.6424]
+"At this rate our friends will...!"
+
+[battle_211.6451]
+"We're using the Argama as a shield! Fall back while you can!"
+
+[battle_211.6500]
+"Kamille can't hold out!"
+
+[battle_211.6527]
+"We're using the Argama as a shield! Fall back while you can!"
+
+[battle_211.6576]
+"The captain's being cornered!"
+
+[battle_211.6607]
+"I don't care about a little damage! Don't let them bring down our friends!"
+
+[battle_211.6658]
+"The lieutenant's machine won't last like that!"
+
+[battle_211.6695]
+"We're using the Argama as a shield! Fall back while you can!"
+
+[battle_211.6744]
+"The lieutenant's machine won't last like that!"
+
+[battle_211.6781]
+"I don't care about a little damage! Don't let them bring down our friends!"
+
+[battle_211.6832]
+"The lieutenant's machine won't last like that!"
+
+[battle_211.6869]
+"I don't care about a little damage! Don't let them bring down our friends!"
+
+[battle_211.6920]
+"All sections, check for damage!"
+
+[battle_211.6945]
+"No damage!"
+
+[battle_211.6966]
+"All right, take evasive action every three seconds!"
+
+[battle_211.7003]
+"Roger!"
+
+[battle_211.7014]
+"All sections, check for damage!"
+
+[battle_211.7039]
+"Minor damage to the starboard side! The catapult can still be used!"
+
+[battle_211.7078]
+"What's our anti-aircraft fire doing?!"
+
+[battle_211.7103]
+"This is the best we can do!"
+
+[battle_211.7126]
+"Ugh! Find out what the damage is!"
+
+[battle_211.7157]
+"The port engine block was hit!"
+
+[battle_211.7190]
+"Fire near the living block! The noncombatants seem to be all right!"
+
+[battle_211.7255]
+"Ngh! Hurry and put out the fires!!"
+
+[battle_211.7286]
+"Captain, are we firing just to threaten them...?"
+
+[battle_211.7313]
+"As if the enemy would think of what suits us..."
+
+[battle_211.7360]
+"Captain, are we firing just to threaten them...?"
+
+[battle_211.7387]
+"As if the enemy would think of what suits us..."
+
+[battle_211.7434]
+"Titans unit approaching!"
+
+[battle_211.7465]
+"Lay down a barrage!!"
+
+[battle_211.7486]
+"Final target confirmed!"
+
+[battle_211.7507]
+"I'm sorry... I want your lives, all of you."
+
+[battle_211.7540]
+"Final target confirmed!"
+
+[battle_211.7561]
+"I'm sorry... I want your lives, all of you."
+
+[battle_211.7594]
+"Captain, are we firing just to threaten them...?"
+
+[battle_211.7621]
+"As if the enemy would think of what suits us..."
+
+[battle_211.7668]
+"Titans unit approaching!"
+
+[battle_211.7699]
+"Lay down a barrage!!"
+
+[battle_211.7720]
+"Enemy ship approaching ahead!"
+
+[battle_211.7741]
+"Shoot them down, whatever it takes!"
+
+[battle_211.7770]
+"New enemy model approaching fast!"
+
+[battle_211.7797]
+"Lay down a barrage!!"
+
+[battle_211.7818]
+"Mobile Suits, distance 4,500!"
+
+[battle_211.7851]
+"Don't waste your shots!!"
+
+[battle_211.7876]
+"Mobile Suits, distance 4,500!"
+
+[battle_211.7909]
+"Don't waste your shots!!"
+
+[battle_211.7934]
+"Captain, are we firing just to threaten them...?"
+
+[battle_211.7961]
+"As if the enemy would think of what suits us..."
+
+[battle_211.8008]
+"Enemy ship approaching ahead!"
+
+[battle_211.8029]
+"All right, Mega Particle Cannon, fiiire!!"
+
+[battle_211.8064]
+"Titans unit approaching!"
+
+[battle_211.8095]
+"Mega Particle Cannon, fiiire!!"
+
+[battle_211.8124]
+"Titans unit approaching!"
+
+[battle_211.8155]
+"Mega Particle Cannon, fiiire!!"
+
+[battle_211.8184]
+"Mobile Suits, distance 4,500!"
+
+[battle_211.8217]
+"Mega Particle Cannon, fiiire!!"
+
+[battle_211.8246]
+"Mobile Suits, distance 4,500!"
+
+[battle_211.8279]
+"Mega Particle Cannon, fiiire!!"
+
+[battle_211.8308]
+"New enemy model approaching fast!"
+
+[battle_211.8335]
+"All right, Mega Particle Cannon, fiiire!!"
+
+[battle_211.8370]
+"Final target confirmed!"
+
+[battle_211.8391]
+"All right, Mega Particle Cannon, fiiire!!"
+
+[battle_211.8426]
+"Final target confirmed!"
+
+[battle_211.8447]
+"All right, Mega Particle Cannon, fiiire!!"
+
+[battle_211.8482]
+"Captain, are we firing just to threaten them...?"
+
+[battle_211.8509]
+"As if the enemy would think of what suits us..."
+
+[battle_211.8556]
+"Captain, are we firing just to threaten them...?"
+
+[battle_211.8583]
+"As if the enemy would think of what suits us..."
+
+[battle_211.8630]
+"Titans unit approaching!"
+
+[battle_211.8661]
+"Main Battery, full salvo!!"
+
+[battle_211.8684]
+"Final target confirmed!"
+
+[battle_211.8705]
+"Main Battery, full salvo!!"
+
+[battle_211.8728]
+"Final target confirmed!"
+
+[battle_211.8749]
+"Main Battery, full salvo!!"
+
+[battle_211.8772]
+"Captain, are we firing just to threaten them...?"
+
+[battle_211.8799]
+"As if the enemy would think of what suits us..."
+
+[battle_211.8846]
+"Titans unit approaching!"
+
+[battle_211.8877]
+"Main Battery, full salvo!!"
+
+[battle_211.8900]
+"Enemy ship approaching ahead!"
+
+[battle_211.8921]
+"Main Battery, full salvo!!"
+
+[battle_211.8944]
+"New enemy model approaching fast!"
+
+[battle_211.8971]
+"Main Battery, full salvo!!"
+
+[battle_211.8994]
+"Mobile Suits, distance 4,500!"
+
+[battle_211.9027]
+"Main Battery, full salvo!!"
+
+[battle_211.9050]
+"Mobile Suits, distance 4,500!"
+
+[battle_211.9083]
+"Mega Particle Cannon, fiiire!!"
+
+[battle_211.9112]
+"Captain, are we firing just to threaten them...?"
+
+[battle_211.9139]
+"As if the enemy would think of what suits us..."
+
+[battle_211.9186]
+"Captain! The Argama will cover you!"
+
+[battle_211.9221]
+"All right, this ship attacks next!"
+
+[battle_211.9256]
+"The captain's being cornered!"
+
+[battle_211.9287]
+"I don't care about a little damage! Don't let them bring down our friends!"
+
+[battle_211.9338]
+"A counterattack... No good?!"
+
+[battle_211.9359]
+"Titans unit approaching!"
+
+[battle_211.9390]
+"Final target confirmed!"
+
+[battle_211.9411]
+"I'm sorry... I want your lives, all of you."
+
+[battle_211.9444]
+"Final target confirmed!"
+
+[battle_211.9465]
+"I'm sorry... I want your lives, all of you."
+
+[battle_211.9498]
+"Captain, are we firing just to threaten them...?"
+
+[battle_211.9525]
+"As if the enemy would think of what suits us..."
+
+[battle_211.9572]
+"Titans unit approaching!"
+
+[battle_211.9603]
+"Enemy ship approaching ahead!"
+
+[battle_211.9624]
+"New enemy model approaching fast!"
+
+[battle_211.9651]
+"Mobile Suits, distance 4,500!"
+
+[battle_211.9684]
+"Mobile Suits, distance 4,500!"
+
+[battle_211.9717]
+"Captain, are we firing just to threaten them...?"
+
+[battle_211.9744]
+"As if the enemy would think of what suits us..."
+
