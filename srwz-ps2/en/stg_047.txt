@@ -748,7 +748,7 @@ Yazan
 
 [stg_047.51472]
 Quattro
-"To think that he can handle a machine tuned for Enhanced Humans that well..."
+"To think that he can handle a machine tuned for Cyber-Newtypes that well..."
 
 [stg_047.51552]
 Yazan
@@ -768,7 +768,7 @@ Yazan
 
 [stg_047.51840]
 Amuro
-"Ngh! This kind is tougher than an Enhanced Human with an unstable mind...!"
+"Ngh! This kind is tougher than a Cyber-Newtype with an unstable mind...!"
 
 [stg_047.51936]
 Kamille
@@ -932,7 +932,7 @@ Gavane
 
 [stg_047.54816]
 Roberto
-"In our world, Captain Bright's something of a legend, who won record results in the last great war."
+"In our world, Captain Bright's something of a legend, who won record results in the last war."
 
 [stg_047.54928]
 Roberto
@@ -1128,7 +1128,7 @@ Lowen
 
 [stg_047.58160]
 Quattro
-"But that unit should have lost most of its Enhanced Humans and Extended, who were its main strength..."
+"But that unit should have lost most of its Cyber-Newtypes and Extended, who were its main strength..."
 
 [stg_047.58272]
 Lowen
@@ -1336,7 +1336,7 @@ Emma
 
 [stg_047.61744]
 {HERO}
-"Roger, sir."
+"Roger."
 
 [stg_047.61760]
 {HERO}
