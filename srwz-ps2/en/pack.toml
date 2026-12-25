@@ -1,0 +1,8 @@
+format = 1
+game = "srwz-ps2"
+language = "en"
+name = "Super Robot Wars Z in English"
+version = "0.1"
+authors = ["Machine translated, directed by bquenin"]
+license = "CC-BY-NC-SA-4.0"
+description = "Machine translated and not yet reviewed by a human translator. A first full pass of the whole script: the scenes of every stage on both heroes' routes, the battle lines, the library, the keywords, the scenario chart, the tutorial, the menus and the lists. It needs a ventris release that can put a translation into Super Robot Wars Z. Seen on screen, in PCSX2: the title menu, the choice of hero, the start of the first stage with its map menus and first battles, three pages of the library, and the first lesson of the tutorial; the rest, the intermission and the endings among it, has only been built. NOTES.md has the names and terms chosen, what has been seen on screen, and what is still open."
