@@ -4981,7 +4981,7 @@ CQ
   <No unit>
 
 [program.3429304]
-Squad
+Sqd.
 
 [program.3429312]
 HP
@@ -5380,7 +5380,7 @@ In the carrier
 +15%
 
 [program.3432120]
-No change
+ ±0%
 
 [program.3432136]
 %

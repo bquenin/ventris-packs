@@ -19,6 +19,7 @@ was made for (the app names it on the game's page).
 | Ganbare Goemon: Tōkai Dōchū Ōedo Tengurigaeshi no Maki (Nintendo DS, Japan) | English | [`goemon-nds/en`](goemon-nds/en) | 0.1 | Machine translated, directed by bquenin; not yet reviewed by a human translator | The opening, written across with the build option `horizontal-storyteller`, the trial and the first half of area 1; through a test image that runs chosen scripts, a shop, the quiz, the fortune teller, townspeople of four towns and scenes of areas 3 to 7. The rest, the ending among it, has only been built. |
 | G.O.D pure (PlayStation, Japan) | English | [`god-ps1/en`](god-ps1/en) | 0.1 | Machine translated, directed by bquenin; not yet reviewed by a human translator. Names follow the Super Famicom fan translation by Dynamic-Designs. Needs ventris 0.6.0 or later | The opening, the first town's caption, a shop, a battle with its Tactics, speeches of most of the boss battles, the equipment screen, the diary and the notebook; two later areas after their doors. The rest, the ending among it, has only been built. |
 | Warship Gunner 2 Portable (PlayStation Portable, Japan) | English | [`wg2p-psp/en`](wg2p-psp/en) | 0.1 | Machine translated, directed by bquenin; not yet reviewed by a human translator. Established names follow the English release of Warship Gunner 2 (PlayStation 2) where a public page gives them | The main menu and its options, parts of the three tutorials, the refit and research screens, the first mission, and the second one's briefing, start and battle report. The rest, the endings among it, has only been built. |
+| Super Robot Wars Z (PlayStation 2, Japan) | English | [`srwz-ps2/en`](srwz-ps2/en) | 0.1 | Machine translated, directed by bquenin; not yet reviewed by a human translator. Names follow the official English of each series and of the later Super Robot Wars games where a public page gives them. Needs a ventris release that can put a translation into this game | The title menu, the choice of hero, the start of the first stage with its map menus and first battles, three pages of the library, and the first lesson of the tutorial. The rest, the intermission and the endings among it, has only been built. |
 
 ![A line of dialogue in Tales of Phantasia's blue text window, in Japanese and in English](images/top-dialogue.png)
 
@@ -37,8 +38,10 @@ towns, the shops, the quiz and the guide bubbles. G.O.D pure's is a first full p
 what the bosses say in battle, the menus, the lists of items, Psycho and monsters, the shops, the notebook
 and the diary, drawn in narrow letters by a renderer ventris puts into the game. Warship Gunner 2
 Portable's is a first full pass of the whole script: the story with its briefings and radio talk, the
-menus, the lists of parts, ships and aircraft, the medals, the gallery and the tutorials. All of them build
-with nothing refused.
+menus, the lists of parts, ships and aircraft, the medals, the gallery and the tutorials. Super Robot Wars Z's
+is a first full pass of the whole script: the scenes of every stage on both heroes' routes, the battle
+lines, the library, the keywords, the scenario chart, the tutorial, the menus and the lists. All of them
+build with nothing refused.
 
 Each pack's `NOTES.md` holds the names and terms it chose, how its strings are written, and exactly what
 has and has not been seen on screen.
