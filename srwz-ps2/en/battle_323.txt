@@ -1,0 +1,981 @@
+[battle_323.04604]
+"I am beginning the attack."
+
+[battle_323.04623]
+"...Here I go."
+
+[battle_323.04636]
+"Attack target confirmed."
+
+[battle_323.04655]
+"There...!"
+
+[battle_323.04670]
+"Mopping up enemy units."
+
+[battle_323.04689]
+"I will destroy the target."
+
+[battle_323.04708]
+"Awright! Let's do this!"
+
+[battle_323.04743]
+"Toga! Destroy it before the gravitons reach criticality!"
+
+[battle_323.04790]
+"Roger. I will do the judging."
+
+[battle_323.04819]
+"Everyone, are you ready?"
+
+[battle_323.04842]
+"I'm ready whenever you are, Toga!"
+
+[battle_323.04879]
+"Eina, is graviton circulation at criticality?"
+
+[battle_323.04912]
+"Um, er... I th-think we're still all right! Master Toga!"
+
+[battle_323.04969]
+"Toga! There's an enemy on the right!"
+
+[battle_323.04996]
+"I will destroy it."
+
+[battle_323.05009]
+"It won't get away...!"
+
+[battle_323.05028]
+"No change of attack target...!"
+
+[battle_323.05055]
+"Taaaaah!"
+
+[battle_323.05074]
+"Haaaaah!"
+
+[battle_323.05093]
+"To all Gran Divas. We attack in waves!"
+
+[battle_323.05144]
+"Roger!"
+
+[battle_323.05155]
+"Here we go, Eiji!"
+
+[battle_323.05178]
+"Got it!"
+
+[battle_323.05193]
+"Uoooooh!"
+
+[battle_323.05212]
+"Right and Left Driller cockpits, deploy boosters!"
+
+[battle_323.05271]
+"Roger!"
+
+[battle_323.05282]
+"V-very good, sir!"
+
+[battle_323.05309]
+"Gooooooo!!"
+
+[battle_323.05334]
+"Pardon me for coming from behiiind!"
+
+[battle_323.05365]
+"Now! Leele!"
+
+[battle_323.05386]
+"...!"
+
+[battle_323.05397]
+"To all Gran Divas. We destroy the target with an all-out attack."
+
+[battle_323.05452]
+"Roger!"
+
+[battle_323.05463]
+"We're going first!"
+
+[battle_323.05486]
+"You're not getting away!"
+
+[battle_323.05507]
+"Eat thiiis!"
+
+[battle_323.05528]
+"Right and Left Driller cockpits, boosters at full power!"
+
+[battle_323.05591]
+"Roger!"
+
+[battle_323.05602]
+"V-very good, sir!"
+
+[battle_323.05629]
+"Gooooooo!!"
+
+[battle_323.05654]
+"Pardon me for coming from behiiind!"
+
+[battle_323.05685]
+"Now! Leele!"
+
+[battle_323.05706]
+"...!"
+
+[battle_323.05717]
+"Graviton Missiles, automatic mode!"
+
+[battle_323.05772]
+"Leg weapons, fire missiles!"
+
+[battle_323.05805]
+"Everyone, use your assigned weapons! Mop up the enemy units!"
+
+[battle_323.05854]
+"Enemy unit acquired! Mizuki!"
+
+[battle_323.05879]
+"Leave it to me! Graviton Rifle!"
+
+[battle_323.05916]
+"Target locked on!"
+
+[battle_323.05945]
+"You won't get away this time! Graviton Rifle!"
+
+[battle_323.05998]
+"Cut him in half, straight down the front, Toga!"
+
+[battle_323.06035]
+"Graviton Swooord!"
+
+[battle_323.06066]
+"Blaze uup!"
+
+[battle_323.06093]
+"Ergo Eeeend!!"
+
+[battle_323.06122]
+"Left Driller cockpit, Graviton Tornado Punch, stand by!"
+
+[battle_323.06199]
+"Roger!"
+
+[battle_323.06210]
+"Graviton Tornadooo!"
+
+[battle_323.06243]
+"Puuunch!!"
+
+[battle_323.06270]
+"This is the power of a drill!"
+
+[battle_323.06295]
+"Left Driller cockpit! I am using the Graviton Tornado Punch!"
+
+[battle_323.06368]
+"Tornado Punch, standing by, okay!"
+
+[battle_323.06407]
+"Graviton Tornadooo!"
+
+[battle_323.06440]
+"Puuunch!!"
+
+[battle_323.06467]
+"This is the power of a drill!"
+
+[battle_323.06492]
+"Toga! Use the Graviton Arc!"
+
+[battle_323.06527]
+"Graviton Aaarc!!"
+
+[battle_323.06562]
+"Toga, now!"
+
+[battle_323.06585]
+"Graviton! Aaaaarc!!"
+
+[battle_323.06628]
+"G-Shadow cockpit, Gravity Crescent, stand by!"
+
+[battle_323.06697]
+"Y-yes!"
+
+[battle_323.06712]
+"Gravity Cresceent!"
+
+[battle_323.06749]
+"Shoot...!"
+
+[battle_323.06766]
+"Toga, use the Gravity Crescent!"
+
+[battle_323.06819]
+"Gravity Crescent, stand by!"
+
+[battle_323.06862]
+"Gravity Crescent!!"
+
+[battle_323.06893]
+"Shoot!"
+
+[battle_323.06908]
+"Gran Knights! Now, be the fangs that cut a way to the future!"
+
+[battle_323.06969]
+"Super Heavy Sword! Ergo Stooorm!!"
+
+[battle_323.07006]
+"Haaaaaah!!"
+
+[battle_323.07027]
+"Super! Heavy! Slaaash!!"
+
+[battle_323.07058]
+"Ergo End."
+
+[battle_323.07077]
+"Super Heavy Sword, come forth!"
+
+[battle_323.07096]
+"Ergo Stooorm!!"
+
+[battle_323.07123]
+"Uoooooh!!"
+
+[battle_323.07144]
+"Super! Heavy! Slaaash!!"
+
+[battle_323.07175]
+"Ergo End."
+
+[battle_323.07194]
+"Toga! When they hit you, you hit 'em back!"
+
+[battle_323.07229]
+"I know."
+
+[battle_323.07246]
+"The battle is not over yet."
+
+[battle_323.07275]
+"That's right! You're going to keep us company a little longer!"
+
+[battle_323.07322]
+"Eina, recalculate relative distance!"
+
+[battle_323.07355]
+"R-roger! Ummm..."
+
+[battle_323.07390]
+"Changing attack target."
+
+[battle_323.07409]
+"You were too slow to evade."
+
+[battle_323.07428]
+"Break away at once."
+
+[battle_323.07445]
+"I will take it here."
+
+[battle_323.07468]
+"All units, to your assigned positions!"
+
+[battle_323.07493]
+"Attack as I instruct!"
+
+[battle_323.07522]
+"Attack target confirmed."
+
+[battle_323.07541]
+"What're you doing, Toga?! Hit back!"
+
+[battle_323.07578]
+"......"
+
+[battle_323.07589]
+"Counterattack impossible at present..."
+
+[battle_323.07614]
+"W-wait, this is bad, Toga! With the enemy right there!"
+
+[battle_323.07671]
+"Did I lose sight of it?"
+
+[battle_323.07686]
+"Target lost..."
+
+[battle_323.07705]
+"It has broken away already?
+
+[battle_323.07726]
+"You coward! Fight me fair and square!"
+
+[battle_323.07771]
+"Slow."
+
+[battle_323.07780]
+"Just as I read it."
+
+[battle_323.07795]
+"It will not hit...!"
+
+[battle_323.07818]
+"It seems we're safe for the moment."
+
+[battle_323.07849]
+"Evasion successful."
+
+[battle_323.07862]
+"That was splendid, Master Togaaa!"
+
+[battle_323.07889]
+"It didn't hit us..."
+
+[battle_323.07910]
+"Moving straight to the counterattack."
+
+[battle_323.07933]
+"We have grown more skilled too. It is useless to gather data on us."
+
+[battle_323.07992]
+"It has no effect."
+
+[battle_323.08009]
+"Hit...!"
+
+[battle_323.08022]
+"...? How weak..."
+
+[battle_323.08041]
+"We go on fighting as we are."
+
+[battle_323.08068]
+"That all you got?! Go home and try again!"
+
+[battle_323.08105]
+"No, I will not let it break away. I defeat it here, for certain!"
+
+[battle_323.08156]
+"It kept up with our movements...?!"
+
+[battle_323.08191]
+"Hmmm... You're quicker than I thought."
+
+[battle_323.08226]
+"Everyone, check for damage."
+
+[battle_323.08253]
+"Right Driller, no problem! I can shoot the Pressure Punch or anything!"
+
+[battle_323.08320]
+"All parts are working normally! No problems... I think!"
+
+[battle_323.08375]
+"Roger."
+
+[battle_323.08384]
+"It doesn't look like anything around us was damaged."
+
+[battle_323.08413]
+"G-Shadow cockpit. Concentrate on the enemy ahead, not on what is around us."
+
+[battle_323.08474]
+"That power... I can't be careless."
+
+[battle_323.08501]
+"We're sluggish...! Was the drive system hit...?"
+
+[battle_323.08544]
+"Our movements were read...?!"
+
+[battle_323.08569]
+"Bastard! Now you've gone and done it!"
+
+[battle_323.08606]
+"Ngh! The enemy's pretty good, too...!"
+
+[battle_323.08651]
+"But that ends here."
+
+[battle_323.08678]
+"We took that one straight on...?!"
+
+[battle_323.08705]
+"I'll pay you back for this, count on it! Remember that!"
+
+[battle_323.08756]
+"Eina, report the damage!"
+
+[battle_323.08787]
+"U... ummm... There's no problem with the God Combine system!"
+
+[battle_323.08840]
+"No! I can't keep track of it...!"
+
+[battle_323.08869]
+"Deal with it calmly."
+
+[battle_323.08892]
+"Record that Zeravire attack. Be on your guard for it from now on."
+
+[battle_323.08945]
+"We have to destroy it before it evolves any further...!"
+
+[battle_323.08994]
+"Eat this! Graviton Missiles!"
+
+[battle_323.09031]
+"Uguuuh!"
+
+[battle_323.09048]
+"I did not think there was an enemy stronger than the power of Ergo!"
+
+[battle_323.09085]
+"Now it's do or die! Charge right in, Toga!"
+
+[battle_323.09136]
+"I cannot agree to a reckless plan."
+
+[battle_323.09167]
+"Guh! That attack just now...!"
+
+[battle_323.09194]
+"I never thought Gravion could be cornered like this...!"
+
+[battle_323.09247]
+"At this rate...!"
+
+[battle_323.09268]
+"Hang in there, Toga! None of us has given up!"
+
+[battle_323.09319]
+"M-Master Toga! It's too dangerous to go on!"
+
+[battle_323.09364]
+"The enemy is still standing. We can't withdraw!"
+
+[battle_323.09403]
+"W-we can't hold any longer...!"
+
+[battle_323.09434]
+"Until the gravitons reach criticality, Gravion can fight...!"
+
+[battle_323.09493]
+"Ngh! I did not think the Zeravire had this much power!"
+
+[battle_323.09546]
+"It has already evolved this far...?!"
+
+[battle_323.09585]
+"We can't fight! Leaving the front!"
+
+[battle_323.09618]
+"Ngh! We're withdrawing!"
+
+[battle_323.09641]
+"We can't fight! Leaving the front!"
+
+[battle_323.09674]
+"Damn it! Guess we've got no other choice!"
+
+[battle_323.09709]
+"I-it's no good! We can't fight any more!"
+
+[battle_323.09760]
+"Ngh! We're withdrawing!"
+
+[battle_323.09783]
+"Toga! I'm all set over here!"
+
+[battle_323.09816]
+"Roger. Launching Graviton Pressure Punch."
+
+[battle_323.09871]
+"Graviton Pressurrre!"
+
+[battle_323.09906]
+"Puuuuunch!!"
+
+[battle_323.09931]
+"Left Driller cockpit, Graviton Pressure Punch, stand by!"
+
+[battle_323.10010]
+"Roger!"
+
+[battle_323.10021]
+"Graviton Pressurrre!"
+
+[battle_323.10056]
+"Puuuuunch!!"
+
+[battle_323.10081]
+"Eina, here we go!"
+
+[battle_323.10104]
+"Y-yes!"
+
+[battle_323.10119]
+"Miss Leele, please don't push yourself too hard."
+
+[battle_323.10172]
+"Thank you, Eina."
+
+[battle_323.10199]
+"After the attack, maybe I'll collect some data on your durability!"
+
+[battle_323.10258]
+"That's Miss Mizuki for you! So devoted to your work!"
+
+[battle_323.10309]
+"Wawawawawa! We've got no energyyy!"
+
+[battle_323.10364]
+"Eina, calm down a little!"
+
+[battle_323.10393]
+"Enemy unit has withdrawn out of range!"
+
+[battle_323.10426]
+"Hmmm, what a surprisingly nimble child."
+
+[battle_323.10461]
+"The enemy's attack went way off to the side!"
+
+[battle_323.10496]
+"Honestly... Where are they aiming?"
+
+[battle_323.10535]
+"The Zeravire's attack missed!"
+
+[battle_323.10570]
+"Eina, you mustn't lose your nerve over a little thing like this!"
+
+[battle_323.10619]
+"R-roger!"
+
+[battle_323.10644]
+"Aaah! My glasses!"
+
+[battle_323.10667]
+"What?! What happened to your glasses, Eina?!"
+
+[battle_323.10718]
+"The Zeravire's power looks to be less than we expected!"
+
+[battle_323.10775]
+"Then let's take them out while we can!"
+
+[battle_323.10818]
+"Wawawawa! Wh-wh-what do we do?!"
+
+[battle_323.10867]
+"Calm down, Eina! We're not going down yet!"
+
+[battle_323.10916]
+"The enemy squad is concentrating its aim on Gravion!"
+
+[battle_323.10969]
+"Honestly! That's a welcome I could have done without!"
+
+[battle_323.11026]
+"I-it's all because I'm not good enough..."
+
+[battle_323.11061]
+"It's not your fault, Eina. Don't let it bother you."
+
+[battle_323.11110]
+"The load on our armor is over the standard value!"
+
+[battle_323.11161]
+"Ngh! If we're unlucky, the next one's gonna finish us...!"
+
+[battle_323.11216]
+"Eina, can't you do something?!"
+
+[battle_323.11249]
+"I-it's no good! There are errors all over the controls!"
+
+[battle_323.11314]
+"Th-the Zeravire's coming even closer!"
+
+[battle_323.11357]
+"This much damage, in this situation... We're in real trouble...!"
+
+[battle_323.11410]
+"I guess they won't just let us through."
+
+[battle_323.11443]
+"Then we'll just have to wreck 'em in style!"
+
+[battle_323.11478]
+"Damn it! We can't attack!"
+
+[battle_323.11507]
+"Eiji, sometimes waiting is your job."
+
+[battle_323.11548]
+"Heheh! Easy, easy!"
+
+[battle_323.11573]
+"I wonder how long you can stay so relaxed..."
+
+[battle_323.11608]
+"That's not much of a Zeravire."
+
+[battle_323.11639]
+"But we can't be careless...!"
+
+[battle_323.11668]
+"It seems you couldn't copy the original's power, too!"
+
+[battle_323.11721]
+"What's the damage...?!"
+
+[battle_323.11742]
+"You don't have to worry so much, Leele."
+
+[battle_323.11789]
+"Uh...! I didn't think the Zeravire were this good...!"
+
+[battle_323.11834]
+"Damn it! What the hell kinda power is that?!"
+
+[battle_323.11879]
+"That's more than we expected...!"
+
+[battle_323.11906]
+"No way! Gravion's been beaten...!"
+
+[battle_323.11961]
+"I'll pay you back for this, count on it! Remember that!"
+
+[battle_323.12010]
+"Leele, let's do our best together!"
+
+[battle_323.12039]
+"O-okay."
+
+[battle_323.12052]
+"We have to do it...!"
+
+[battle_323.12077]
+"Loosen up your shoulders a little, Leele."
+
+[battle_323.12110]
+"No! It won't reach!"
+
+[battle_323.12133]
+"If we don't do something about this, we're in trouble...!"
+
+[battle_323.12176]
+"Missed by a mile!"
+
+[battle_323.12195]
+"Their aim is off...?"
+
+[battle_323.12220]
+"Leele, are you okay?!"
+
+[battle_323.12243]
+"I-I'm all right!"
+
+[battle_323.12260]
+"Eeeeek!!"
+
+[battle_323.12279]
+"Hey, Leele! Hang in there, Leele!!"
+
+[battle_323.12328]
+"Eeeeeek!"
+
+[battle_323.12349]
+"Damn it! Now I can't look Ayaka in the face!"
+
+[battle_323.12406]
+"Get yourselves ready, everybody!"
+
+[battle_323.12433]
+"Same goes for you, Eiji!"
+
+[battle_323.12460]
+"Why, that...! I'm gonna crush it flat!"
+
+[battle_323.12499]
+"Jeez... What a violent girl..."
+
+[battle_323.12522]
+"You see that?! That's how nimble Gravion is!"
+
+[battle_323.12561]
+"It's not like you're the one who dodged it!"
+
+[battle_323.12604]
+"Heh! We're right here, Zeravire!"
+
+[battle_323.12649]
+"Hey, you! No getting carried away!"
+
+[battle_323.12680]
+"What are you doing, Eiji?!"
+
+[battle_323.12709]
+"Me?! You're saying it's my fault?!"
+
+[battle_323.12740]
+"Don't think you can beat us with that, Zeravire!"
+
+[battle_323.12795]
+"Honestly! Do it right, Eiji!"
+
+[battle_323.12834]
+"Don't blame it on me! You damn Drill Girl!"
+
+[battle_323.12879]
+"Damn that Zeravire! How dare you!"
+
+[battle_323.12918]
+"Like I'd lose to something that can only destroy!"
+
+[battle_323.12951]
+"M-maybe we're done for..."
+
+[battle_323.12974]
+"Damn it! What the hell are we supposed to do?!"
+
+[battle_323.13021]
+"Guuh! The real fight starts now, Zeravire!"
+
+[battle_323.13064]
+"That's Toga for you! You're so dependable!"
+
+[battle_323.13099]
+"......"
+
+[battle_323.13110]
+"As if we'd get hit by your attacks!"
+
+[battle_323.13159]
+"I won't let you go any further, Zeravire!"
+
+[battle_323.13202]
+"Now I'll be a bother to everyone..."
+
+[battle_323.13233]
+"Worry about that later! Let's just get out of here!"
+
+[battle_323.13284]
+"Attack target confirmed."
+
+[battle_323.13303]
+"Graviton Pressurrre!"
+
+[battle_323.13338]
+"Puuunch!!"
+
+[battle_323.13365]
+"Graviton Pressurrre!"
+
+[battle_323.13400]
+"Puuunch!!"
+
+[battle_323.13427]
+"Attack target confirmed."
+
+[battle_323.13446]
+"I will mop up the Zeravire."
+
+[battle_323.13471]
+"I will annihilate the Zeravire."
+
+[battle_323.13496]
+"Z-Zeravire confirmed! It's straight aheaaad!"
+
+[battle_323.13535]
+"Roger. Beginning attack."
+
+[battle_323.13554]
+"There you are, Zeravire!"
+
+[battle_323.13581]
+"Heh! I'm gonna put you out with the non-burnable trash!"
+
+[battle_323.13626]
+"Get ready, Zeravire!"
+
+[battle_323.13657]
+"Zeravire confirmed."
+
+[battle_323.13676]
+"Smash 'em, Toga!"
+
+[battle_323.13697]
+"I'll protect the planet that Dad loved, no matter what!"
+
+[battle_323.13748]
+"That's the spirit, Drill Girl!"
+
+[battle_323.13775]
+"Let's settle it! Zeravire!"
+
+[battle_323.13802]
+"An angel cast out of paradise... The words are romantic, at least."
+
+[battle_323.13863]
+"Damn army won't listen to reason! Let 'em have it!"
+
+[battle_323.13902]
+"......"
+
+[battle_323.13913]
+"I-is this really okay? I mean, they're the Federation Forces, but..."
+
+[battle_323.13964]
+"If you are trying to restrain us, we have no choice."
+
+[battle_323.14013]
+"As Gravion cosplay goes, you flunk!"
+
+[battle_323.14062]
+"I'll protect the planet that Dad loved, no matter what!"
+
+[battle_323.14113]
+"That's the spirit, Drill Girl!"
+
+[battle_323.14140]
+"I will mop up the Zeravire."
+
+[battle_323.14165]
+"Zeravire confirmed."
+
+[battle_323.14184]
+"Smash 'em, Toga!"
+
+[battle_323.14205]
+"Get ready, Zeravire!"
+
+[battle_323.14236]
+"There you are, Zeravire!"
+
+[battle_323.14263]
+"Heh! I'm gonna put you out with the non-burnable trash!"
+
+[battle_323.14308]
+"Z-Zeravire confirmed! It's straight aheaaad!"
+
+[battle_323.14347]
+"Roger. Beginning attack."
+
+[battle_323.14366]
+"I will annihilate the Zeravire."
+
+[battle_323.14391]
+"Let's settle it! Zeravire!"
+
+[battle_323.14418]
+"An angel cast out of paradise... The words are romantic, at least."
+
+[battle_323.14479]
+"Damn army won't listen to reason! Let 'em have it!"
+
+[battle_323.14518]
+"......"
+
+[battle_323.14529]
+"I-is this really okay? I mean, they're the Federation Forces, but..."
+
+[battle_323.14580]
+"If you are trying to restrain us, we have no choice."
+
+[battle_323.14629]
+"As Gravion cosplay goes, you flunk!"
+
+[battle_323.14678]
+"......"
+
+[battle_323.14689]
+"This is for my dad!"
+
+[battle_323.14708]
+"Dad... Watch over me!"
+
+[battle_323.14735]
+"I am beginning the attack."
+
+[battle_323.14754]
+"...Here I go."
+
+[battle_323.14767]
+"Attack target confirmed."
+
+[battle_323.14786]
+"There...!"
+
+[battle_323.14801]
+"Mopping up enemy units."
+
+[battle_323.14820]
+"Haaaaah!"
+
+[battle_323.14839]
+"Taaaaah!"
+
+[battle_323.14858]
+"Leg weapons, fire missiles!"
+
+[battle_323.14891]
+"Counterattack impossible at present..."
+
+[battle_323.14916]
+"W-wait, this is bad, Toga! With the enemy right there!"
+
+[battle_323.14973]
+"......"
+
+[battle_323.14984]
+"To think I forgot to check our stock... I'm a failure as a maid..."
+
+[battle_323.15035]
+"Cheer up, Eina."
+
+[battle_323.15062]
+"What're you doing, Toga?! Hit back!"
+
+[battle_323.15099]
+"......"
+
+[battle_323.15110]
+"Mopping up enemy units."
+
+[battle_323.15129]
+"(silence: not shown in the finished game)..............."
+
+[battle_323.15172]
+"Graviton Swooord!"
+
+[battle_323.15203]
+"!"
+
+[battle_323.15210]
+"Ergo Eeeend!!"
+
+[battle_323.15239]
+"(silence: not shown in the finished game)..............."
+
+[battle_323.15282]
+"Graviton Swooord!"
+
+[battle_323.15313]
+"Blaze uup!"
+
+[battle_323.15340]
+"Ergo Eeeend!!"
+
