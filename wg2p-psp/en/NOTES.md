@@ -222,6 +222,8 @@ romaji (`Shiden Kai`, `Ryusei Kai`), those that go by a type have their designat
   guesses.
 - Some of the default ship names (`dat-18.074` to `dat-18.323`) have more than one reading.
 - The titles of the stages are the pack's own translations, not Koei's.
+- `bev-365.037` says the Atlantic where the game says the Pacific (太平洋), a slip: the patrol is between France and
+  Britain.
 
 ## Left in Japanese
 
