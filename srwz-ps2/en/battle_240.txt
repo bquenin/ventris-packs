@@ -1,0 +1,654 @@
+[battle_240.03364]
+"We're attacking the enemies ahead!"
+
+[battle_240.03399]
+"Roger!"
+
+[battle_240.03418]
+"Where is the enemy?!"
+
+[battle_240.03439]
+"They're in range!"
+
+[battle_240.03456]
+"Captain! The Igelstellungs are ready!"
+
+[battle_240.03507]
+"Set your aim! Igelstellungs, fire!"
+
+[battle_240.03560]
+"Igelstellungs activated!"
+
+[battle_240.03593]
+"Igelstellungs, fire!"
+
+[battle_240.03628]
+"Hold back the enemy with the Igelstellungs!"
+
+[battle_240.03675]
+"Igelstellungs activated!"
+
+[battle_240.03708]
+"(silence: not shown in the finished game)..............."
+
+[battle_240.03751]
+"(silence: not shown in the finished game)..............."
+
+[battle_240.03794]
+"Gottfrieds, fire!"
+
+[battle_240.03825]
+"(silence: not shown in the finished game)..............."
+
+[battle_240.03868]
+"Aim complete!"
+
+[battle_240.03885]
+"Gottfrieds, fire!"
+
+[battle_240.03916]
+"Aim the Gottfrieds!"
+
+[battle_240.03941]
+"Roger! Firing the Gottfrieds!"
+
+[battle_240.03980]
+"Gottfrieds, fire!"
+
+[battle_240.04011]
+"(silence: not shown in the finished game)..............."
+
+[battle_240.04054]
+"Guns 1 and 2 are standing by!"
+
+[battle_240.04091]
+"Lohengrins, fire!"
+
+[battle_240.04122]
+"Roll 30 left, port 20!"
+
+[battle_240.04155]
+"Captain! The Lohengrins are standing by!"
+
+[battle_240.04208]
+"Lohengrins, fire!"
+
+[battle_240.04239]
+"No allies in the line of fire!"
+
+[battle_240.04264]
+"Guns 1 and 2 are standing by!"
+
+[battle_240.04301]
+"Lohengrins, fire!"
+
+[battle_240.04332]
+"We can't let it end without paying them back!"
+
+[battle_240.04381]
+"We're counterattacking! Everyone, get ready!"
+
+[battle_240.04416]
+"We'll go right on after the enemy!"
+
+[battle_240.04447]
+"This ship will go right on intercepting the enemy!"
+
+[battle_240.04484]
+"Understood!"
+
+[battle_240.04503]
+"This ship is now moving to intercept!"
+
+[battle_240.04544]
+"Captain, please give me your orders!"
+
+[battle_240.04577]
+"Port 20! Circle around!"
+
+[battle_240.04608]
+"The enemy is still within range!"
+
+[battle_240.04639]
+"We attack before they can escape!"
+
+[battle_240.04670]
+"Now! Don't let them get away!"
+
+[battle_240.04697]
+"I know!"
+
+[battle_240.04718]
+"Give them cover!"
+
+[battle_240.04733]
+"Archangel, moving forward!"
+
+[battle_240.04768]
+"Fall back! Do you want to die?!"
+
+[battle_240.04803]
+"Leave this to the Archangel!"
+
+[battle_240.04840]
+"We're covering our allies! Archangel, slow ahead!"
+
+[battle_240.04899]
+"Slow ahead!"
+
+[battle_240.04914]
+"Contact the supply unit! And don't neglect to check our surroundings!"
+
+[battle_240.04977]
+"No! I can't believe we can't counterattack..."
+
+[battle_240.05012]
+"Captain! Our energy won't last!"
+
+[battle_240.05049]
+"Kh, it looks like we've used up too much...!"
+
+[battle_240.05082]
+"It won't reach from here! Move forward!"
+
+[battle_240.05123]
+"An attack from out of range?! The enemy's pretty good, too..."
+
+[battle_240.05180]
+"Engines to maximum! Shake them off!"
+
+[battle_240.05207]
+"It looks like there's no damage."
+
+[battle_240.05230]
+"Don't think that the Archangel's just another battleship!"
+
+[battle_240.05283]
+"The archangel's name isn't just for show."
+
+[battle_240.05316]
+"We managed to evade it..."
+
+[battle_240.05341]
+"Take evasive action, and accelerate to maximum!"
+
+[battle_240.05376]
+"Roger!"
+
+[battle_240.05395]
+"We have equipment like this, too, you know."
+
+[battle_240.05432]
+"It looks like we were saved."
+
+[battle_240.05453]
+"Thank goodness... We weren't damaged."
+
+[battle_240.05488]
+"We have the barrier to thank for this, too."
+
+[battle_240.05515]
+"Did I misjudge the distance...?!"
+
+[battle_240.05540]
+"Something like this won't sink the Archangel!"
+
+[battle_240.05599]
+"We can't worry about damage like this! Move ahead!"
+
+[battle_240.05658]
+"It seems there's no serious damage."
+
+[battle_240.05687]
+"We were hit...?! Everyone, check for damage!"
+
+[battle_240.05738]
+"The damage isn't much, is it?"
+
+[battle_240.05775]
+"Don't let your guard down! The next one's coming!"
+
+[battle_240.05810]
+"Evade!"
+
+[battle_240.05821]
+"I won't make it in time!"
+
+[battle_240.05842]
+"It's no good! We can't shake them off!"
+
+[battle_240.05875]
+"It's all right. This much is no problem!"
+
+[battle_240.05914]
+"Check for damage! And don't forget to confirm the enemy's position!"
+
+[battle_240.05971]
+"Aah! The enemy's pretty good, too..."
+
+[battle_240.06006]
+"Ngh! It looks like they've singled out the Archangel...!"
+
+[battle_240.06069]
+"A-at this rate, things will only get worse for us!"
+
+[battle_240.06120]
+"With this firepower... we'd be in trouble if they had the numbers..."
+
+[battle_240.06165]
+"I'll call our units back!"
+
+[battle_240.06192]
+"There's no need! We'll manage here with this ship alone!"
+
+[battle_240.06243]
+"It seems they read our movements."
+
+[battle_240.06280]
+"They've analyzed our evasion algorithm?!"
+
+[battle_240.06321]
+"I can't believe the Archangel's been cornered this badly...!"
+
+[battle_240.06378]
+"Kh, fall back while intercepting! Hurry!"
+
+[battle_240.06415]
+"W-we can't afford to fall yet!"
+
+[battle_240.06466]
+"Heavier anti-aircraft fire! It's dangerous to go on like this!"
+
+[battle_240.06519]
+"Not yet! I won't give up until the very end!"
+
+[battle_240.06564]
+"Thrust is dropping! I can't keep the ship steady!"
+
+[battle_240.06611]
+"Kh, at this rate...!"
+
+[battle_240.06638]
+"Give priority to attitude control! You can do it, can't you?!"
+
+[battle_240.06679]
+"I'll do it, you'll see!"
+
+[battle_240.06702]
+"N-no... The Archangel is...!"
+
+[battle_240.06741]
+"All hands, abandon ship! Hurry!!"
+
+[battle_240.06768]
+"The engines have stopped! I can't control her!"
+
+[battle_240.06801]
+"Ngh... All hands, abandon ship!"
+
+[battle_240.06824]
+"All systems are down...!"
+
+[battle_240.06857]
+"Aah... The Archangel...!"
+
+[battle_240.06890]
+"What's the damage?!"
+
+[battle_240.06905]
+"There isn't any! It's thanks to the Laminate Armor!"
+
+[battle_240.06958]
+"I couldn't dodge it!"
+
+[battle_240.06983]
+"It's all right. The Laminate Armor hasn't been breached."
+
+[battle_240.07036]
+"The enemy's position hasn't changed!"
+
+[battle_240.07067]
+"Attack once more!"
+
+[battle_240.07084]
+"We'll keep attacking!"
+
+[battle_240.07107]
+"Roger!"
+
+[battle_240.07126]
+"Target, the Minerva! Commence the attack!"
+
+[battle_240.07163]
+"She's a ship of the same concept... This is bound to be a hard fight."
+
+[battle_240.07210]
+"Here we come, Captain Gladys...!"
+
+[battle_240.07243]
+"I'll fight, too, for what I hold dear now, and believe in!"
+
+[battle_240.07296]
+"Target, the ZAFT flagship! We'll sink her and settle this!"
+
+[battle_240.07357]
+"Captain Gladys... For what each of us believes in...!"
+
+[battle_240.07412]
+"Captain, we've acquired the enemy that attacked us!"
+
+[battle_240.07453]
+"Counterattack while we can!"
+
+[battle_240.07474]
+"Aim is locked!"
+
+[battle_240.07501]
+"Attack before they get out of range!"
+
+[battle_240.07536]
+"Cover our allies!"
+
+[battle_240.07557]
+"Cover the Akatsuki!"
+
+[battle_240.07580]
+"Follow the Eternal in and attack!"
+
+[battle_240.07611]
+"That's Captain Waltfeld for you."
+
+[battle_240.07644]
+"Cover the Freedom!"
+
+[battle_240.07669]
+"Make the Archangel a shield for our allies!"
+
+[battle_240.07704]
+"We're moving in front of Neo!"
+
+[battle_240.07729]
+"We'll be the Eternal's shield!"
+
+[battle_240.07760]
+"Captain Waltfeld, please fall back!"
+
+[battle_240.07793]
+"I can't believe we can't counterattack at a time like this...!"
+
+[battle_240.07830]
+"The enemy has broken away out of range!"
+
+[battle_240.07865]
+"Ngh...! That was careless of me!"
+
+[battle_240.07894]
+"Engines to maximum! We're shaking them off!"
+
+[battle_240.07933]
+"There's no need for a damage check."
+
+[battle_240.07958]
+"Maintain this speed! Then bring her about!"
+
+[battle_240.07999]
+"It looks like we managed to evade it."
+
+[battle_240.08028]
+"Captain, we evaded it!"
+
+[battle_240.08053]
+"Starboard 40, and full speed ahead!"
+
+[battle_240.08084]
+"Check for damage, just in case!"
+
+[battle_240.08115]
+"If this is all, we'll put intercepting them first!"
+
+[battle_240.08152]
+"Roger!"
+
+[battle_240.08171]
+"The damage is light, all systems are green!"
+
+[battle_240.08216]
+"It seems there's no problem."
+
+[battle_240.08237]
+"The damage is light, all systems are green!"
+
+[battle_240.08282]
+"Don't let your guard down. I can't believe that this is all the Minerva has."
+
+[battle_240.08337]
+"Where is the enemy?!"
+
+[battle_240.08358]
+"They're in range!"
+
+[battle_240.08375]
+"All hands, level one battle stations!"
+
+[battle_240.08400]
+"Roger! Releasing the weapon safeties!"
+
+[battle_240.08447]
+"Missile tubes, load Korinthos!"
+
+[battle_240.08484]
+"Loaded! Firing Korinthos!"
+
+[battle_240.08529]
+"Aft missile tubes, Korinthos loaded!"
+
+[battle_240.08578]
+"Korinthos, fire!"
+
+[battle_240.08605]
+"Missile tubes, load Wombats!"
+
+[battle_240.08644]
+"Loaded! Firing Wombats!"
+
+[battle_240.08691]
+"Aft missile tubes, Wombats loaded!"
+
+[battle_240.08742]
+"Wombats, fire!"
+
+[battle_240.08771]
+"Missile tubes, load Sledgehammers!"
+
+[battle_240.08816]
+"Loaded! Firing Sledgehammers!"
+
+[battle_240.08865]
+"Aft missile tubes, Sledgehammers loaded!"
+
+[battle_240.08918]
+"Sledgehammers, fire!"
+
+[battle_240.08949]
+"We're using the Gottfrieds! Roll 30 left, port 20!"
+
+[battle_240.09010]
+"Roll 30 left, port 20!"
+
+[battle_240.09043]
+"Gottfrieds, fire!"
+
+[battle_240.09074]
+"Start the engines! Lohengrins, stand by!"
+
+[battle_240.09127]
+"Lohengrins on standby!"
+
+[battle_240.09164]
+"Lohengrins, fire!"
+
+[battle_240.09195]
+"Intercept!"
+
+[battle_240.09206]
+"It's no good! We have no weapon with that range!"
+
+[battle_240.09255]
+"Evade! Hard to port!"
+
+[battle_240.09276]
+"The enemy's attack passed by the ship's side!"
+
+[battle_240.09309]
+"The Minerva's attack missed!"
+
+[battle_240.09342]
+"The second wave is coming! Don't let up your guard!"
+
+[battle_240.09389]
+"Deploy the barrier!"
+
+[battle_240.09406]
+"What's our status?!"
+
+[battle_240.09421]
+"It only singed the outer armor!"
+
+[battle_240.09452]
+"Where were we hit?!"
+
+[battle_240.09471]
+"A direct hit to port! The outer armor's cracked!"
+
+[battle_240.09512]
+"Captain! The damage to the ship has reached the danger zone!"
+
+[battle_240.09551]
+"Close off the damaged blocks! Prevent secondary damage!"
+
+[battle_240.09600]
+"Ngh! I didn't think they'd be this good!"
+
+[battle_240.09633]
+"That's ZAFT's treasured new ship for you...!"
+
+[battle_240.09664]
+"Captain Gladys...! We've got reasons why we can't back down, too!"
+
+[battle_240.09725]
+"Ngh! That's Captain Gladys for you...!"
+
+[battle_240.09772]
+"Captain Gladys...! We've got reasons why we can't back down, too!"
+
+[battle_240.09833]
+"Ngh! That's Captain Gladys for you...!"
+
+[battle_240.09880]
+"Ngh! We can't intercept them in time like this...!"
+
+[battle_240.09927]
+"We're hit all over! Trouble in the fire control system!"
+
+[battle_240.09982]
+"Fire in the crew quarters! And there's a lot more damage besides!"
+
+[battle_240.10027]
+"Anyone with free hands, put out the fires!"
+
+[battle_240.10058]
+"Our units won't make it in time to cover us!"
+
+[battle_240.10093]
+"We'll hold until help comes! Everyone, give it your all!"
+
+[battle_240.10134]
+"Captain Gladys...! We won't give up until the very end!"
+
+[battle_240.10193]
+"The plasma tumblers are damaged! Levitators down!"
+
+[battle_240.10248]
+"Ngh! We can't intercept them in time like this...!"
+
+[battle_240.10295]
+"T-to think they've mastered the G this well!"
+
+[battle_240.10334]
+"At this rate it's just like that time!"
+
+[battle_240.10367]
+"This is bad, Captain! If we take any more of the Minerva's attacks...!"
+
+[battle_240.10432]
+"I know! Don't take your eyes off the monitor!"
+
+[battle_240.10485]
+"Captain Gladys... For what each of us believes in...!"
+
+[battle_240.10540]
+"Target, the ZAFT flagship! We'll sink her and settle this!"
+
+[battle_240.10601]
+"I'll fight, too, for what I hold dear now, and believe in!"
+
+[battle_240.10654]
+"Here we come, Captain Gladys...!"
+
+[battle_240.10687]
+"She's a ship of the same concept... This is bound to be a hard fight."
+
+[battle_240.10734]
+"Target, the Minerva! Commence the attack!"
+
+[battle_240.10771]
+"Captain Gladys... For what each of us believes in...!"
+
+[battle_240.10826]
+"Target, the ZAFT flagship! We'll sink her and settle this!"
+
+[battle_240.10887]
+"I'll fight, too, for what I hold dear now, and believe in!"
+
+[battle_240.10940]
+"Here we come, Captain Gladys...!"
+
+[battle_240.10973]
+"She's a ship of the same concept... This is bound to be a hard fight."
+
+[battle_240.11020]
+"Target, the Minerva! Commence the attack!"
+
+[battle_240.11057]
+"Target, the ZAFT flagship! We'll sink her and settle this!"
+
+[battle_240.11118]
+"Captain Gladys... For what each of us believes in...!"
+
+[battle_240.11173]
+"Target, the Minerva! Commence the attack!"
+
+[battle_240.11210]
+"She's a ship of the same concept... This is bound to be a hard fight."
+
+[battle_240.11257]
+"Here we come, Captain Gladys...!"
+
+[battle_240.11290]
+"I'll fight, too, for what I hold dear now, and believe in!"
+
+[battle_240.11343]
+"We can't counterattack! Zero ammunition left!"
+
+[battle_240.11376]
+"It looks like we've wasted too much ammunition...!"
+
+[battle_240.11409]
+"I can't believe we can't counterattack at a time like this...!"
+
+[battle_240.11446]
+"No! I can't believe we can't counterattack..."
+
+[battle_240.11481]
+"Contact the supply unit! And don't neglect to check our surroundings!"
+
